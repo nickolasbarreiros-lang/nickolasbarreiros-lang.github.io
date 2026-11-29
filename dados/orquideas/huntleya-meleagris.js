@@ -29,6 +29,338 @@ export const huntleyaMeleagris = {
     },
     floracao: "Floresce principalmente do final da primavera ao verão, com período indicativo de novembro a fevereiro. Há registros brasileiros em novembro e dezembro, além de ocorrências fora dessa época. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. Relatos de cultivo indicam duração aproximada de 30 dias, variável conforme as condições ambientais. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
     adubacao: "🌿 Orgânica: bokashi sólido para orquídeas, opcional, em porta-adubo removível afastado das raízes. <strong>Período:</strong> substituir a cada 90 dias como referência inicial; retirar resíduos antigos e antecipar a retirada se houver decomposição excessiva.\n🧪 Mineral / Liberação lenta: Osmocote Plus 15-9-12 5M com micronutrientes, como alternativa ao NPK líquido. <strong>Período:</strong> cinco meses nominais; avaliar aos quatro meses em clima quente, sem reposição automática.\n💧 Foliar / Líquido: NPK 20-20-20 com micronutrientes, inicialmente a ¼ da dose do rótulo, molhando raízes hidratadas. <strong>Período:</strong> a cada 7–10 dias no crescimento ativo, intercalando regas sem adubo.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L no crescimento ativo; Rootex 0,5 g/L como alternativa quando necessário. <strong>Período:</strong> SeaCrop a cada 15 dias; Rootex a cada 30 dias, sem aplicações simultâneas. Referências experimentais indiretas.",
+    triagemOrganicaMANA: {
+  "status": "triagem heurística provisória; não homologada",
+  "criterios": [
+    "nutricao",
+    "raizes",
+    "substrato",
+    "liberacao",
+    "salinidade",
+    "decomposicao",
+    "ciencia",
+    "pratica",
+    "ciclo"
+  ],
+  "pesos": [
+    20,
+    15,
+    15,
+    10,
+    10,
+    10,
+    10,
+    5,
+    5
+  ],
+  "matriz": [
+    {
+      "nome": "Bokashi",
+      "notas": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Torta de mamona",
+      "notas": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 63.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Farinha de osso",
+      "notas": [
+        2,
+        3,
+        4,
+        2,
+        4,
+        4,
+        null,
+        null,
+        null
+      ],
+      "indice": 61.25,
+      "cobertura": 80
+    },
+    {
+      "nome": "Húmus",
+      "notas": [
+        3,
+        2,
+        1,
+        3,
+        3,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 46.25,
+      "cobertura": 80
+    },
+    {
+      "nome": "Torta de neem",
+      "notas": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 60,
+      "cobertura": 80
+    },
+    {
+      "nome": "Farinha de peixe",
+      "notas": [
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 51.25,
+      "cobertura": 80
+    },
+    {
+      "nome": "Farinha de sangue",
+      "notas": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 46.25,
+      "cobertura": 80
+    },
+    {
+      "nome": "Farinha de penas",
+      "notas": [
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 52.5,
+      "cobertura": 80
+    },
+    {
+      "nome": "Esterco bovino",
+      "notas": [
+        3,
+        2,
+        1,
+        3,
+        2,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 43.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Esterco de aves",
+      "notas": [
+        3,
+        1,
+        1,
+        3,
+        1,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 37.5,
+      "cobertura": 80
+    },
+    {
+      "nome": "Composto",
+      "notas": [
+        3,
+        2,
+        1,
+        3,
+        3,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 46.25,
+      "cobertura": 80
+    },
+    {
+      "nome": "Orgânico líquido",
+      "notas": [
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        null,
+        null,
+        null
+      ],
+      "indice": 80,
+      "cobertura": 80
+    },
+    {
+      "nome": "Mamona + osso",
+      "notas": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 68.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Mamona + osso + cinza",
+      "notas": [
+        3,
+        2,
+        3,
+        3,
+        1,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 51.25,
+      "cobertura": 80
+    },
+    {
+      "nome": "Bokashi + osso",
+      "notas": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        null,
+        null,
+        null
+      ],
+      "indice": 63.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Bokashi + mamona",
+      "notas": [
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 58.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Húmus + osso",
+      "notas": [
+        3,
+        2,
+        1,
+        2,
+        3,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 43.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Húmus + mamona + osso",
+      "notas": [
+        3,
+        2,
+        1,
+        3,
+        2,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 43.75,
+      "cobertura": 80
+    },
+    {
+      "nome": "Bokashi + mamona + osso",
+      "notas": [
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        null,
+        null,
+        null
+      ],
+      "indice": 58.75,
+      "cobertura": 80
+    }
+  ],
+  "limites": "Notas comparativas inferidas, não medições; orgânico líquido depende de formulação e não é comparável como produto único. Sem dados para dose específica por vaso; não extrapolar doses de outras espécies."
+},
     auditoriaMANA10: {
   "versao": "MANA 1.0 piloto",
   "status": "provisorio - matriz anterior não homologada; revisar modalidades e bioestimulantes",
