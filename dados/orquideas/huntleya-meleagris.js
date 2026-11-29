@@ -47,8 +47,8 @@ export const huntleyaMeleagris = {
         titulo: "Substrato ideal",
         contexto: "Mistura para vaso raso e bastante perfurado",
         resumo: "Mistura aberta que retém umidade moderada e fornece oxigênio continuamente às raízes delicadas.",
-        justificativa: "A receita 35/35/20/10 é proposta horticultural não ensaiada especificamente em Huntleya meleagris; o Orquidário Paulista fornece orientação qualitativa, não homologação de percentuais. Huntleya meleagris não forma pseudobulbos e precisa de umidade relativamente constante, sem secagem completa das raízes. Em vaso raso e bastante perfurado, a casca de pinus oferece estrutura, os chips de coco lavados ajudam a conservar umidade e a perlita e o carvão favorecem a aeração. Observe a secagem no centro do vaso e ajuste as regas à temperatura e à ventilação, evitando encharcamento.",
-        receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 35% chips de coco médios lavados + 20% perlita grossa + 10% carvão vegetal.",
+        justificativa: "Huntleya meleagris não forma pseudobulbos e precisa de umidade relativamente constante, sem secagem completa das raízes. Em vaso raso e bastante perfurado, a casca de pinus oferece estrutura, os chips de coco lavados ajudam a conservar umidade e a perlita e o carvão favorecem a aeração. Observe a secagem no centro do vaso e ajuste as regas à temperatura e à ventilação, evitando encharcamento.",
+        receitaTexto: "35% casca de pinus média + 35% Chips de coco + 20% perlita grossa + 10% carvão vegetal.",
         perfil: ["Sem pseudobulbos", "Folhas em leque", "Alta umidade", "Raízes sensíveis", "Sombra clara"],
         comportamento: [
             { nome: "Retenção", valor: 4, icone: "💧" },
@@ -58,7 +58,7 @@ export const huntleyaMeleagris = {
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Mantém espaços de ar ao redor das raízes." },
-            { asset: "chips-coco", nome: "Chips de coco médios lavados", proporcao: "35%", nota: "umidade", finalidade: "Ajuda a manter água disponível entre regas sem formar massa compacta." },
+            { asset: "chips-coco", nome: "Chips de coco", proporcao: "35%", nota: "umidade", finalidade: "Utilize chips médios previamente lavados para manter água disponível entre regas sem formar massa compacta." },
             { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "Favorece oxigenação e drenagem." },
             { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "estrutura", finalidade: "Complementa a porosidade da mistura." }
         ],
