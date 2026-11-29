@@ -447,7 +447,7 @@ function criarCardEstruturado({
         <article class="card-cultivo-v2 ${classeExtra}">
             <div class="icone-card-v2" aria-hidden="true">${icone}</div>
             <div class="conteudo-card-cultivo-v2">
-                <h4>${titulo}</h4>
+                ${classeExtra === "card-adubacao-v2" ? `<div class="cabecalho-adubacao-mana"><h4>${titulo}</h4><span class="alerta-adubacao-mana"><span aria-hidden="true">⚠</span> Escolha uma modalidade principal de adubação. Não some as doses.</span></div>` : `<h4>${titulo}</h4>`}
                 ${conteudo}
             </div>
         </article>
