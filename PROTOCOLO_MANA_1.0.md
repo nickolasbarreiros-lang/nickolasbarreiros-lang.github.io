@@ -50,3 +50,6 @@ Para recomendações com ciclo de 90 dias, usar obrigatoriamente: **Período:** 
 
 ### Periodicidade objetiva
 Eliminar condicionantes genéricas de crescimento ativo dos intervalos. Preservar restrições sazonais relevantes, com sinais observáveis como queda das folhas, emissão de brotos ou raízes novas. Não eliminar restrições de repouso sem substituição específica.
+
+### Clareza das instruções públicas
+Explicitar a diluição em gramas ou mililitros por litro de água e a ação de repetir a aplicação a cada N dias. Cada modalidade deve ser independente: não mencionar retirada de sachê na adubação líquida. Restrições sazonais devem indicar sinais observáveis e ações concretas, sem inventar intervalos não validados. Evitar instruções vagas como intercale água pura; quando necessário, explicar a lavagem do substrato. Conferir individualmente os textos e preservar as doses durante revisões editoriais.
