@@ -38,3 +38,6 @@ Usar: “Aplique somente depois de hidratar as raízes.” Evitar “molhando ra
 
 ### Alerta global de segurança
 Ao lado do título Adubação recomendada, exibir selo amarelo com ícone de advertência: “Escolha uma modalidade principal de adubação. Não some as doses.” Aplicar globalmente, inclusive impressão, com quebra responsiva em telas estreitas. Bioestimulantes são complementares quando compatíveis.
+
+### Modalidades não recomendadas
+Quando a modalidade for considerada inadequada para a planta no cultivo recomendado, usar a frase padronizada: “Adubação orgânica não é recomendada para essa planta.”; “Adubação mineral de liberação lenta não é recomendada para essa planta.”; ou “Adubação foliar/líquida não é recomendada para essa planta.” Omitir Período quando não aplicável. Não confundir adubação mineral de liberação lenta com fertilizante mineral solúvel. Registrar internamente a justificativa e distinguir inadequação ao suporte de contraindicação comprovada da espécie.
