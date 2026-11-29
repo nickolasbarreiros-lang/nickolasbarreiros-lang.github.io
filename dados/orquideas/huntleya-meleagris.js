@@ -28,7 +28,127 @@ export const huntleyaMeleagris = {
         seloLuz: "laranja"
     },
     floracao: "Floresce principalmente do final da primavera ao verão, com período indicativo de novembro a fevereiro. Há registros brasileiros em novembro e dezembro, além de ocorrências fora dessa época. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. Relatos de cultivo indicam duração aproximada de 30 dias, variável conforme as condições ambientais. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
-    adubacao: "🌿 Orgânica: utilize bokashi em pequena quantidade, dentro de porta-adubo afastado da coroa e das raízes, evitando resíduos acumulados no vaso.\n🧪 Mineral / Liberação lenta: utilize grânulos conforme a dose do fabricante, ajustada ao recipiente e à temperatura, sem contato direto com raízes.\n💧 Foliar / Líquido: aplique fertilizante equilibrado diluído inicialmente a um quarto da dose indicada pelo fabricante. Evite fertilizar raízes desidratadas ou deterioradas.\n📅 Período: orgânica, conforme o intervalo indicado pelo fabricante e a decomposição do produto; mineral, conforme a duração declarada dos grânulos; líquido, a cada sete a dez dias durante o crescimento ativo. Reduza quando o crescimento desacelerar. Não sobreponha doses integrais dos três métodos.",
+    adubacao: "🌿 Orgânica: opcional; evite sólidos em decomposição junto às raízes e aos leques. Se utilizar bokashi, mantenha pequena quantidade em porta-adubo removível.\n🧪 Mineral / Liberação lenta: alternativa condicionada à formulação e temperatura; use produto indicado para orquídeas, sem contato direto com raízes. Não combine doses integrais.\n💧 Foliar / Líquido: prefira aplicação radicular de fertilizante completo com micronutrientes, inicialmente a um quarto da dose do rótulo, sobre substrato hidratado. Evite pulverizar as axilas.\n📅 Período: líquido a cada sete a dez dias durante crescimento ativo, como ponto de partida; orgânico conforme rótulo e decomposição; mineral conforme duração declarada e temperatura. Reduza em crescimento lento. Intercale regas sem fertilizante.",
+    auditoriaMANA10: {
+  "versao": "MANA 1.0 piloto",
+  "status": "provisorio",
+  "criterios": [
+    "raizes",
+    "habitat",
+    "habito",
+    "porte",
+    "velocidade",
+    "reservas",
+    "agua",
+    "salinidade",
+    "ciclo",
+    "floracao",
+    "substrato",
+    "evidencia"
+  ],
+  "pesos": [
+    15,
+    12,
+    8,
+    7,
+    10,
+    8,
+    8,
+    10,
+    8,
+    5,
+    5,
+    4
+  ],
+  "modalidades": [
+    {
+      "modalidade": "organica",
+      "notas": [
+        null,
+        2,
+        2,
+        3,
+        null,
+        3,
+        2,
+        null,
+        3,
+        3,
+        2,
+        null
+      ],
+      "cobertura": 61,
+      "indice": 49.18
+    },
+    {
+      "modalidade": "mineralControlada",
+      "notas": [
+        null,
+        3,
+        3,
+        3,
+        null,
+        3,
+        2,
+        null,
+        3,
+        3,
+        2,
+        2
+      ],
+      "cobertura": 65,
+      "indice": 54.77
+    },
+    {
+      "modalidade": "liquidaRadicular",
+      "notas": [
+        null,
+        5,
+        5,
+        3,
+        null,
+        4,
+        4,
+        null,
+        4,
+        3,
+        5,
+        2
+      ],
+      "cobertura": 65,
+      "indice": 81.54
+    },
+    {
+      "modalidade": "foliar",
+      "notas": [
+        null,
+        3,
+        3,
+        3,
+        null,
+        3,
+        2,
+        null,
+        3,
+        3,
+        3,
+        null
+      ],
+      "cobertura": 61,
+      "indice": 57.38
+    }
+  ],
+  "perfil": "Epífita tropical úmida, sem pseudobulbos, folhas de 15–30 cm; rega regular e substrato com esfagno; ritmo de crescimento, tolerância salina e anatomia radicular não quantificados.",
+  "justificativa": "Líquido radicular permite controle e interrupção imediata, ao contrário de sólidos; meio retentivo exige cautela. Foliar não equivale a radicular e há risco de água nas axilas. Notas são inferências técnicas, não ensaios; cobertura não representa confiança científica.",
+  "fontes": [
+    "https://www.worldfloraonline.org/taxon/wfo-0000215702",
+    "https://www.aos.org/explore/huntleya",
+    "https://www.aos.org/orchids/articles/fertilize-weakly-weekly",
+    "https://orchid.guru/content/orchids/h/huntleya/meleagris/",
+    "https://www.scielo.br/j/rbcs/a/RJQh3gTVVrmvWL9zt9RtwMp/?ilang=pt_BR&lang=en"
+  ],
+  "lacunas": "Nenhum ensaio nutricional específico localizado; sem marca, composição, EC da água ou temperatura do vaso para calcular doses sólidas."
+},
     rega: "Regue abundantemente pela manhã, permitindo que a água atravesse todo o substrato e escorra livremente. Durante o crescimento ativo e os dias quentes, observe diariamente a umidade no interior do recipiente e repita a rega antes da secagem completa. Em períodos frios ou nublados, aumente o intervalo conforme a secagem, sem impor repouso seco. Em placas, a exposição das raízes pode exigir regas mais frequentes. Folhas murchas podem indicar tanto falta de água quanto raízes deterioradas: examine o sistema radicular antes de aumentar a irrigação. Evite água acumulada entre as folhas.",
     suporte: "🥇 Vaso plástico raso, justo e bastante perfurado.\n🥈 Vaso de barro perfurado, onde a umidade ambiental seja alta.\n🥉 Cesto pequeno revestido internamente com esfagno solto, em local muito ventilado.",
     substrato: ["Casca de macadâmia média + casca de pinus média + perlita grossa + pequena fração de fibra de coco grossa lavada","Casca de pinus média + perlita grossa + argila expandida miúda + pequena fração de esfagno de fibra longa solto"],
