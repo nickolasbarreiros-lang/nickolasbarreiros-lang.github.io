@@ -17,19 +17,19 @@ export const huntleyaMeleagris = {
     descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, sem formar pseudobulbos. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
     origem: "América do Sul tropical",
     regiao: "Trinidad · norte e centro da América do Sul (incl. Brasil)",
-    habitat: "Florestas tropicais úmidas · epífita · altitude variável, inclusive 200–600 m em registros brasileiros.",
+    habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros de campo entre 200 e 600 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
     clima: "Intermediário · úmido e muito ventilado.",
-    climaFloracao: "Prefere clima intermediário e muito úmido, com sombra luminosa e excelente ventilação. A montanha costuma favorecer a floração; no litoral, pode florescer se ficar protegida do calor noturno abafado. Como não possui pseudobulbos para armazenar água, precisa de umidade regular nas raízes durante todo o ano. Não faça repouso seco nem provoque frio intenso. Água de boa qualidade ajuda a manter a planta vigorosa.",
+    climaFloracao: "Ocorre em ambientes úmidos de baixa e média altitude, inclusive entre 200 e 600 metros no Brasil. Temperaturas diurnas amenas a quentes e noites mais frescas são referências práticas, não requisitos comprovados de indução floral. Proteja a planta do calor abafado e de geadas, mantendo ventilação e hidratação durante a maturação dos leques. Não há confirmação de uma quebra térmica obrigatória ou de benefício do repouso seco. A regularidade do crescimento favorece a formação das hastes.",
     iluminacao: {
-        sombrite: "60% a 70%",
+        sombrite: "50% a 70%",
         solDireto: "Não permitido",
-        horario: "",
-        observacoes: "Prefere baixa luminosidade, com sombra clara e luz indireta constante, sem sol direto. Um sombrite de 60% a 70% é uma referência inicial, ajustável conforme a claridade e a temperatura do ambiente. Mantenha circulação de ar sem ressecar as folhas. Folhagem firme e crescimento regular indicam bom equilíbrio; folhas muito escuras e crescimento fraco podem sugerir sombra profunda demais. Amarelecimento, manchas secas e folhas aquecidas pedem mais proteção. Faça mudanças de luminosidade gradualmente.",
-        seloLuz: "azul"
+        horario: "Luz filtrada durante todo o dia; evitar sol direto forte.",
+        observacoes: "Ofereça luminosidade moderada, filtrada por sombrite de 50% a 70%, ajustando a proteção conforme a estação e a incidência solar. Evite sol direto forte, especialmente próximo ao meio-dia e durante o verão. No inverno, ambientes muito escuros podem exigir redução do sombreamento, sempre de modo gradual. Folhas firmes e crescimento regular indicam equilíbrio; manchas secas e aquecimento foliar sugerem excesso, enquanto crescimento fraco sob sombra profunda pode indicar deficiência. Preserve circulação de ar sem vento ressecante.",
+        seloLuz: "laranja"
     },
-    floracao: "Floresce principalmente no verão, com registros em janeiro e fevereiro, mas pode florir em outras épocas. Cada haste surge na base das folhas e sustenta uma flor grande, estrelada e cerosa, de aproximadamente 7 a 10 cm. Sépalas, pétalas e labelo combinam tons amarelos, brancos ou creme com desenhos castanho-avermelhados contrastantes. As flores são perfumadas, embora o aroma não tenha uma descrição característica. A floração pode durar cerca de 30 dias.",
-    adubacao: "🌿 Orgânica: bokashi somente em quantidade mínima e em porta-adubo, sem contato com raízes ou coroa.\n💧 Foliar: NPK equilibrado em 1/4 da dose a cada 7–10 dias durante o crescimento ativo.\n🧪 Liberação lenta: usar com muita cautela; adubação líquida diluída oferece maior controle.\n💦 Lavagem: mensalmente, lave o substrato com água de baixa salinidade para reduzir resíduos minerais.",
-    rega: "Mantenha o substrato uniformemente úmido, mas nunca saturado. Como não possui pseudobulbos, a espécie sofre com secas prolongadas; ao mesmo tempo, as raízes também deterioram em meio quente e sem oxigênio. Regue pela manhã e garanta que água acumulada entre as folhas seque antes da noite.",
+    floracao: "Floresce principalmente no verão brasileiro, com registros em janeiro e fevereiro e possibilidade de florações ocasionais em outras estações. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. A duração de aproximadamente 30 dias é uma referência ainda não confirmada por observação controlada. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
+    adubacao: "🌿 Orgânica: utilize bokashi em pequena quantidade, dentro de porta-adubo afastado da coroa e das raízes, evitando resíduos acumulados no vaso.\n💧 Foliar: durante o crescimento ativo, aplique fertilizante equilibrado diluído inicialmente a um quarto da dose indicada pelo fabricante, com intervalos de sete a dez dias. Reduza quando o crescimento desacelerar.\n🧪 Liberação lenta: prefira adubação líquida quando houver dificuldade de controlar sais; caso utilize grânulos, siga a dose do fabricante ajustada ao recipiente e à temperatura, sem contato direto com raízes.\n💦 Lavagem: mensalmente, irrigue abundantemente com água de baixa salinidade para remover resíduos. Evite fertilizar raízes desidratadas ou deterioradas.",
+    rega: "Regue abundantemente pela manhã, permitindo que a água atravesse todo o substrato e escorra livremente. Durante o crescimento ativo e os dias quentes, observe diariamente a umidade no interior do recipiente e repita a rega antes da secagem completa. Em períodos frios ou nublados, aumente o intervalo conforme a secagem, sem impor repouso seco. Em placas, a exposição das raízes pode exigir regas mais frequentes. Folhas murchas podem indicar tanto falta de água quanto raízes deterioradas: examine o sistema radicular antes de aumentar a irrigação. Evite água acumulada entre as folhas.",
     suporte: "🥇 Vaso plástico raso, justo e bastante perfurado.\n🥈 Vaso de barro perfurado, onde a umidade ambiental seja alta.\n🥉 Cesto pequeno revestido internamente com esfagno solto, em local muito ventilado.",
     substrato: ["Casca de macadâmia média + casca de pinus média + perlita grossa + pequena fração de fibra de coco grossa lavada","Casca de pinus média + perlita grossa + argila expandida miúda + pequena fração de esfagno de fibra longa solto"],
     formasCultivo: {
@@ -37,7 +37,7 @@ export const huntleyaMeleagris = {
         destaque: "Vaso plástico vasado",
         resumo: "Espécie sem pseudobulbos e com folhas em leque, sensível à seca completa e ao calor abafado. Requer umidade regular, sombra clara, raízes frescas e oxigenadas.",
         metodos: [
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 5, status: "Mais recomendado na ficha", texto: "Vaso raso, justo e bastante perfurado, para manter umidade sem saturar as raízes." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado-v2", estrelas: 5, status: "Mais recomendado na ficha", texto: "Vaso raso, justo e bastante perfurado, para manter umidade sem saturar as raízes." },
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Alternativa", texto: "Vaso pequeno e perfurado onde a umidade ambiental seja alta; acompanhar a secagem acelerada." },
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Alternativa", texto: "Cesto pequeno, ventilado, com esfagno de fibra longa solto como revestimento interno, sem compactação." },
             { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 2, status: "Uso condicional", texto: "Somente com umidade ambiental muito alta e irrigação frequente; a ausência de pseudobulbos aumenta o risco de desidratação." }
@@ -66,13 +66,13 @@ export const huntleyaMeleagris = {
         notaEvidencia: "MACS 1.1 — revisão documental: Huntleya meleagris, epífita sem pseudobulbos, raízes sensíveis a seca e saturação, requer umidade uniforme e oxigenação. Suportes plástico vasado 5 estrelas, barro e cachepô madeira 4, placa/tronco 2; notas não homologadas. Receita visual 35% pinus médio + 35% chips coco + 20% perlita grossa + 10% carvão = 100%; receitaTexto e itens concordam. A receita principal textual e visual coincidem; as duas alternativas qualitativas são distintas e não equivalem à principal. Avaliar retenção de 35% chips coco e secagem em vaso raso sem pseudobulbos; meta até 25 produtores brasileiros específicos não atingida. POWO aceita Huntleya meleagris, com Batemannia meleagris e Zygopetalum meleagris como sinônimos homotípicos, e registra ocorrência brasileira no Nordeste, Sudeste e Sul. OrquidaRIO (2008) observou populações epífitas entre 200 e 600 m, contrariando restrição anterior a 600–1.300 m; relata orientação histórica de Decker (1946) de mistura de folhas semidecompostas e terra vegetal, sem proporções e não adotada como receita atual. Orquidário Paulista recomenda drenagem rápida e ventilação, sem percentuais. Um produtor brasileiro específico qualitativo, uma referência histórica de cultivo e zero receitas quantitativas específicas confirmadas nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
     },
     errosComuns: [
-    "Deixar raízes secarem completamente.",
+    "Deixar as raízes secarem completamente entre regas.",
     "Usar vaso grande com secagem lenta.",
     "Manter substrato quente e saturado.",
-    "Usar água muito salina.",
-    "Aplicar fertilizante concentrado.",
+    "Usar água com elevada concentração de sais.",
+    "Aplicar fertilizante concentrado sobre raízes sensíveis.",
     "Expor folhas ao sol direto.",
-    "Cultivar em ambiente abafado.",
+    "Cultivar em ambiente abafado sem circulação de ar.",
     "Deixar água parada entre os leques à noite."
 ],
     dica: "🏆 Como esta Huntleya não possui pseudobulbos para armazenar água, o principal cuidado é manter hidratação constante sem sufocar as raízes. Prefira recipiente ventilado e substrato que conserve umidade leve, com regas ajustadas ao calor e à circulação de ar. Evite sol direto e aquecimento excessivo do vaso, especialmente nas horas mais quentes. Não deixe água parada entre as bases das folhas. Folhagem firme e raízes ativas indicam equilíbrio; folhas murchas pedem verificar primeiro o estado das raízes.",
@@ -221,5 +221,5 @@ export const huntleyaMeleagris = {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "intermediario" }
     },
-        avaliacoes: { cultivo: 2, floracao: 3, perfume: 5, luminosidade: 2, agua: 5, raridade: 4 }
+        avaliacoes: { cultivo: 2, floracao: 3, perfume: 5, luminosidade: 3, agua: 5, raridade: 4 }
 };
