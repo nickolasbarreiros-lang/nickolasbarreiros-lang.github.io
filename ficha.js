@@ -367,6 +367,7 @@ function criarInfoCard({
 
 
 function criarLinhasEstruturadas(valor, classe = "") {
+    const destacar = (linha) => classe === "adubacao-rotulos-v49" ? String(linha).replace(/^([^:\n]*?\b(?:Orgânica|Organica|Foliar|Liberação lenta|Liberacao lenta|Lavagem)\s*:)/iu, "<strong>$1</strong>") : linha;
     if (valor === undefined || valor === null) {
         return "";
     }
@@ -374,7 +375,7 @@ function criarLinhasEstruturadas(valor, classe = "") {
     if (Array.isArray(valor)) {
         return `
             <div class="lista-estruturada-v2 ${classe}">
-                ${valor.map((item) => `<p>${item}</p>`).join("")}
+                ${valor.map((item) => `<p>${destacar(item)}</p>`).join("")}
             </div>
         `;
     }
@@ -383,7 +384,8 @@ function criarLinhasEstruturadas(valor, classe = "") {
         const rotulos = {
             organica: ["🌿", "Orgânica"],
             foliar: ["💧", "Foliar"],
-            liberacaoLenta: ["🧪", "Liberação lenta"]
+            liberacaoLenta: ["🧪", "Liberação lenta"],
+            lavagem: ["💦", "Lavagem"]
         };
 
         const linhas = Object.entries(valor)
@@ -416,12 +418,12 @@ function criarLinhasEstruturadas(valor, classe = "") {
     if (linhas.length > 1) {
         return `
             <div class="lista-estruturada-v2 ${classe}">
-                ${linhas.map((linha) => `<p>${linha}</p>`).join("")}
+                ${linhas.map((linha) => `<p>${destacar(linha)}</p>`).join("")}
             </div>
         `;
     }
 
-    return `<p class="info-horizontal">${texto}</p>`;
+    return `<p class="info-horizontal">${destacar(texto)}</p>`;
 }
 
 function criarCardEstruturado({
@@ -430,7 +432,7 @@ function criarCardEstruturado({
     valor,
     classeExtra = ""
 }) {
-    const conteudo = criarLinhasEstruturadas(valor);
+    const conteudo = criarLinhasEstruturadas(valor, classeExtra === "card-adubacao-v2" ? "adubacao-rotulos-v49" : "");
 
     if (!conteudo) {
         return "";
