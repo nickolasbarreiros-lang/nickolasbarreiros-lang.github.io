@@ -9909,3 +9909,14 @@ main.container{
  .erros-comuns-v2 ul {grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .erros-comuns-v2 li {min-height:0!important;break-inside:avoid!important}
 }
+
+/* V4.9 — impressão: evitar fragmentação de containers grid/flex. */
+@media print {
+ .formas-cultivo-foco-v41,.forma-principal-v4 {display:block!important;height:auto!important;min-height:0!important;overflow:visible!important}
+ .forma-principal-v4 {break-inside:avoid!important;page-break-inside:avoid!important}
+ .perfil-cultivo-principal-v417,.chips-perfil-cultivo-principal-v417 {display:block!important;height:auto!important;overflow:visible!important}
+ .chips-perfil-cultivo-principal-v417 span {display:inline-block!important;margin:2px 4px 2px 0!important;visibility:visible!important;opacity:1!important}
+ .comportamento-mistura-v423,.erros-comuns-v2 ul {display:block!important;font-size:0;break-inside:avoid!important;page-break-inside:avoid!important}
+ .comportamento-mistura-v423 > *, .erros-comuns-v2 li {display:inline-flex!important;vertical-align:middle;width:48%!important;margin:3px 1%!important;box-sizing:border-box;font-size:12px!important}
+ .erros-comuns-v2 {display:block!important;overflow:visible!important;break-inside:avoid!important;page-break-inside:avoid!important}
+}
