@@ -85,12 +85,12 @@ export const huntleyaMeleagris = {
         4,
         4,
         3,
-        4,
+        null,
         3,
         5
       ],
-      "indice": 82,
-      "cobertura": 100,
+      "indice": 82.22,
+      "cobertura": 90,
       "justificativaTecnica": "Estrutura grossa e porosa; retenção intermediária; decomposição gradual.",
       "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
@@ -101,12 +101,12 @@ export const huntleyaMeleagris = {
         2,
         5,
         3,
-        4,
+        null,
         5,
         4
       ],
-      "indice": 74,
-      "cobertura": 100,
+      "indice": 73.33,
+      "cobertura": 90,
       "justificativaTecnica": "Estrutura aberta e durável, porém baixa reserva de água.",
       "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
@@ -133,12 +133,12 @@ export const huntleyaMeleagris = {
         5,
         2,
         3,
-        4,
+        null,
         2,
         4
       ],
-      "indice": 71,
-      "cobertura": 100,
+      "indice": 70,
+      "cobertura": 90,
       "justificativaTecnica": "Reserva hídrica elevada; risco de compactação quando comprimido.",
       "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
@@ -334,8 +334,9 @@ export const huntleyaMeleagris = {
     "https://www.orquidariopaulista.com.br/produtos/huntleya-meleagris/",
     "https://www.esalq.usp.br/biblioteca/sites/default/files/publicacoes-a-venda/pdf/SPR_Orquideas.pdf"
   ],
-  "limites": "Notas técnicas preliminares; evidência comercial ausente registrada como null; justificativas individuais e calibração pendentes."
+  "limites": "Evidência comercial individual não rastreada: null em todos os materiais. Auditoria histórica de 03/11 registra um produtor com orientação qualitativa, sem receita quantitativa. Notas especializadas e técnicas provisórias."
 },
+    auditoriaFotograficaV49: { status: "pendente", caminhosDistintos: 4, autoriaLicenca: "não confirmadas", testeVisual: "não realizado", motivo: "Leitura binária WebP indisponível pelo conector; busca por créditos não encontrou registro específico." },
     auditoriaEditorialV49: { status: "provisorio", formaCultivoPalavras: 169, finalidadesPalavras: [26,28,25,27], adaptacaoPalavras: [47,44], fotosCadastradas: 4, pendencias: ["Autoria e licença individual das fotografias", "Teste visual desktop, mobile e impressão", "Rastreabilidade científica e comercial da matriz"] },
     errosComuns: [
     "Deixar as raízes secarem completamente entre regas.",
