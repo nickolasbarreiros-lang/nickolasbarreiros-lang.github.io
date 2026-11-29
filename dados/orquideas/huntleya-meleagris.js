@@ -7,14 +7,14 @@ export const huntleyaMeleagris = {
     sinonimo: "Batemannia meleagris",
     tipo: "Espécie botânica",
     dificuldade: "Moderada",
-    caracteristicas: ["Sem pseudobulbos", "Folhas em leque", "Flor solitária grande", "Muito perfumada", "Alta umidade"],
+    caracteristicas: ["Pseudobulbos inconspícuos", "Folhas em leque", "Flor solitária grande", "Muito perfumada", "Alta umidade"],
     fotos: [
         "imagens/Huntleya meleagris/Huntleya meleagris1.webp",
         "imagens/Huntleya meleagris/Huntleya meleagris2.jpeg",
         "imagens/Huntleya meleagris/Huntleya meleagris3.webp",
         "imagens/Huntleya meleagris/Huntleya meleagris4.webp"
     ],
-    descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, sem formar pseudobulbos. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
+    descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, com pseudobulbos pouco evidentes. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
     origem: "América do Sul tropical",
     regiao: "Trinidad · norte e centro da América do Sul (incl. Brasil)",
     habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros de campo entre 200 e 600 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
@@ -48,23 +48,23 @@ export const huntleyaMeleagris = {
         titulo: "Substrato ideal",
         contexto: "Mistura para vaso raso e bastante perfurado",
         resumo: "Mistura aberta que retém umidade moderada e fornece oxigênio continuamente às raízes delicadas.",
-        justificativa: "Huntleya meleagris não forma pseudobulbos e precisa de umidade relativamente constante, sem secagem completa das raízes. Em vaso raso e bastante perfurado, a casca de pinus oferece estrutura, os chips de coco lavados ajudam a conservar umidade e a perlita e o carvão favorecem a aeração. Observe a secagem no centro do vaso e ajuste as regas à temperatura e à ventilação, evitando encharcamento.",
-        receitaTexto: "35% casca de pinus média + 35% Chips de coco + 20% perlita grossa + 10% carvão vegetal.",
-        perfil: ["Sem pseudobulbos", "Folhas em leque", "Alta umidade", "Raízes sensíveis", "Sombra clara"],
+        justificativa: "A combinação de pinus e chips de coco mantém uma estrutura aberta e oferece reserva de umidade entre regas. O esfagno em pequena proporção complementa a hidratação das raízes, enquanto a perlita preserva os espaços de ar. Use vaso raso e ventilado, sem comprimir a mistura nem enterrar os leques. Ajuste a irrigação observando a umidade no centro do recipiente, especialmente durante períodos frios ou nublados.",
+        receitaTexto: "30% casca de pinus média + 40% Chips de coco + 15% esfagno + 15% perlita grossa.",
+        perfil: ["Pseudobulbos inconspícuos", "Folhas em leque", "Alta umidade", "Raízes sensíveis", "Sombra clara"],
         comportamento: [
-            { nome: "Retenção", valor: 3, icone: "💧" },
+            { nome: "Retenção", valor: 4, icone: "💧" },
             { nome: "Aeração", valor: 4, icone: "💨" },
-            { nome: "Secagem", valor: 4, icone: "⚡" },
+            { nome: "Secagem", valor: 3, icone: "⚡" },
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Forma uma estrutura aberta ao redor das raízes, mantendo espaços para circulação de ar e drenagem após a rega, sem preencher o recipiente com partículas finas." },
-            { asset: "chips-coco", nome: "Chips de coco", proporcao: "35%", nota: "umidade", finalidade: "Os chips previamente lavados absorvem água e liberam parte dela entre regas. Sua estrutura fibrosa ajuda a manter umidade junto às raízes sem eliminar os espaços de ar." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "A perlita de granulometria grossa ajuda a preservar espaços de ar entre os componentes orgânicos, reduzindo a compactação e facilitando a drenagem após irrigação abundante." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "estrutura", finalidade: "O carvão vegetal limpo complementa a estrutura da mistura e favorece a drenagem. Utilize fragmentos sem pó e acompanhe a hidratação, pois sua retenção é relativamente baixa." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "estrutura", finalidade: "Forma uma estrutura aberta ao redor das raízes, mantendo espaços para circulação de ar e drenagem após a rega, sem preencher o recipiente com partículas finas." },
+            { asset: "chips-coco", nome: "Chips de coco", proporcao: "40%", nota: "umidade", finalidade: "Os chips previamente lavados absorvem água e liberam parte dela entre regas. Sua estrutura fibrosa ajuda a manter umidade junto às raízes sem eliminar os espaços de ar." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "15%", nota: "aeração", finalidade: "A perlita de granulometria grossa ajuda a preservar espaços de ar entre os componentes orgânicos, reduzindo a compactação e facilitando a drenagem após irrigação abundante." },
+            { asset: "esfagno", nome: "Esfagno", proporcao: "15%", nota: "umidade", finalidade: "Distribua o esfagno em fibras soltas entre os demais componentes para conservar água disponível junto às raízes, sem formar bolsões compactos ou cobrir a base dos leques." }
         ],
         alerta: "Não deixar secar completamente, impor repouso seco, expor ao sol direto ou usar água muito salina. Evitar calor abafado, substrato saturado e água parada no centro dos leques à noite.",
-        notaEvidencia: "MACS 1.2 provisório: matriz técnica estimada; receita preservada até ensaio comparativo. Meta comercial não atingida. Indicadores calculados pelo modelo, não medidos."
+        notaEvidencia: "MACS 1.2 provisório: receita estimada 30/40/15/15; R/A/S/C = 3,55/3,85/3,15/2,15. Escolhida por equilíbrio hídrico e aeração; não ensaiada. Meta comercial e validação fotográfica pendentes."
     },
     auditoriaMACS12: {
   "status": "provisorio",
@@ -316,12 +316,12 @@ export const huntleyaMeleagris = {
     "Cultivar em ambiente abafado sem circulação de ar.",
     "Deixar água parada entre os leques à noite."
 ],
-    dica: "🏆 Como esta Huntleya não possui pseudobulbos para armazenar água, o principal cuidado é manter hidratação constante sem sufocar as raízes. Prefira recipiente ventilado e substrato que conserve umidade leve, com regas ajustadas ao calor e à circulação de ar. Evite sol direto e aquecimento excessivo do vaso, especialmente nas horas mais quentes. Não deixe água parada entre as bases das folhas. Folhagem firme e raízes ativas indicam equilíbrio; folhas murchas pedem verificar primeiro o estado das raízes.",
+    dica: "🏆 Como esta Huntleya possui pouca reserva hídrica evidente, o principal cuidado é manter hidratação constante sem sufocar as raízes. Prefira recipiente ventilado e substrato que conserve umidade leve, com regas ajustadas ao calor e à circulação de ar. Evite sol direto e aquecimento excessivo do vaso, especialmente nas horas mais quentes. Não deixe água parada entre as bases das folhas. Folhagem firme e raízes ativas indicam equilíbrio; folhas murchas pedem verificar primeiro o estado das raízes.",
     revisaoCientificaIAR: {
         "nome": "Huntleya meleagris",
         "statusTaxonomico": "Huntleya meleagris Lindl. (1837), espécie aceita em POWO; Batemannia meleagris e Zygopetalum meleagris são sinônimos homotípicos.",
         "sinonimosPrincipais": "Batemannia meleagris e Zygopetalum meleagris (homotípicos); Huntleya albidofulva (heterotípico).",
-        "morfologiaDimensoes": "Epífita sem pseudobulbos, folhas lanceoladas em leques, inflorescência axilar ereta com uma flor cerosa, estrelada e perfumada, até 12,5 cm (IOSPE). OrquidaRIO registra hábito semelhante ao de bromélias.",
+        "morfologiaDimensoes": "Epífita com pseudobulbos inconspícuos, folhas lanceoladas em leques, inflorescência axilar ereta com uma flor cerosa, estrelada e perfumada, até 12,5 cm (IOSPE). OrquidaRIO registra hábito semelhante ao de bromélias.",
         "habitatAltitudeClima": "Florestas úmidas tropicais; registros de campo brasileiros entre 200 e 600 m (OrquidaRIO, 2008), além de populações de 600–1.300 m citadas no IOSPE.",
         "distribuicaoGeografica": "América do Sul tropical · Brasil incluído.",
         "cultivoPremiacao": "Orquidário Paulista indica substrato de secagem rápida e ventilação; OrquidaRIO (2008) cita recomendação histórica de Decker (1946), sem percentuais ou ensaio específico.",
@@ -375,7 +375,8 @@ export const huntleyaMeleagris = {
         },
         "faixas": {
             "facil": "0–25",
-            "moderada": "26–50",
+            "relativamenteFacil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }
@@ -383,7 +384,7 @@ export const huntleyaMeleagris = {
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
         "escala": "compatibilidade regional",
-        "metodo": "notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha",
+        "metodo": "Estimativa provisória: ocorrência tropical de baixa e média altitude não sustenta adaptação máxima à montanha; noites amenas podem favorecer floração, mas frio excessivo é desfavorável. Normalização soma ponderada/5.",
         "litoralQuente": {
             "indice": 64,
             "estrelas": 4,
@@ -419,15 +420,15 @@ export const huntleyaMeleagris = {
             }
         },
         "montanhaFrio": {
-            "indice": 97,
+            "indice": 81,
             "estrelas": 5,
             "fatores": {
                 "habitatNatural": {
-                    "nota": 5,
+                    "nota": 4,
                     "peso": 30
                 },
                 "temperatura": {
-                    "nota": 5,
+                    "nota": 4,
                     "peso": 30
                 },
                 "aguaUmidade": {
@@ -447,7 +448,7 @@ export const huntleyaMeleagris = {
                     "peso": 5
                 },
                 "floracao": {
-                    "nota": 5,
+                    "nota": 4,
                     "peso": 20
                 }
             }
