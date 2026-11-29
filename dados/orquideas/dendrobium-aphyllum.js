@@ -127,7 +127,7 @@ export const dendrobiumAphyllum = {
     11
   ],
   "mesesFloracaoIndicativos": true,
-  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias; retire o sachê e suspenda a nutrição no repouso. Intercale água pura.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias. Doses iniciais experimentais, não validadas para a espécie.",
+  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 10 dias. Suspenda após a queda sazonal das folhas e retome quando surgirem novos brotos.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> repita a aplicação a cada 15 dias. Doses iniciais experimentais, não validadas para a espécie.",
   "suporte": "Cachepô de Madeira",
   "substrato": [
     "Casca de pinus + carvão vegetal + esfagno",
