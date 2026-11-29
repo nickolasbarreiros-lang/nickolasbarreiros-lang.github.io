@@ -9898,3 +9898,14 @@ main.container{
  .grade-finalidades-substrato-v4{break-inside:auto!important;page-break-inside:auto!important}
  .grade-cultivo-v2 > .card-adubacao-v2:last-child{grid-column:1 / -1!important;min-height:0!important}
 }
+
+/* V4.9 — segunda auditoria PDF: manter grupos indivisíveis. */
+@media print {
+ .perfil-cultivo-principal-v417 {break-inside:avoid!important;page-break-inside:avoid!important;margin-top:8px;padding-top:8px}
+ .chips-perfil-cultivo-principal-v417 {display:flex!important;flex-wrap:wrap!important;gap:4px!important;break-inside:avoid!important}
+ .chips-perfil-cultivo-principal-v417 span {display:inline-flex!important;width:auto!important;max-width:100%;min-height:0!important;padding:4px 7px!important;white-space:normal!important;break-inside:avoid!important}
+ .comportamento-mistura-v423 {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;break-inside:avoid!important;page-break-inside:avoid!important}
+ .erros-comuns-v2,.erros-comuns-v2 ul {break-inside:avoid!important;page-break-inside:avoid!important}
+ .erros-comuns-v2 ul {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .erros-comuns-v2 li {min-height:0!important;break-inside:avoid!important}
+}
