@@ -27,7 +27,7 @@ export const huntleyaMeleagris = {
         observacoes: "Ofereça luminosidade moderada, filtrada por sombrite de 50% a 70%, ajustando a proteção conforme a estação e a incidência solar. Evite sol direto forte, especialmente próximo ao meio-dia e durante o verão. No inverno, ambientes muito escuros podem exigir redução do sombreamento, sempre de modo gradual. Folhas firmes e crescimento regular indicam equilíbrio; manchas secas e aquecimento foliar sugerem excesso, enquanto crescimento fraco sob sombra profunda pode indicar deficiência. Preserve circulação de ar sem vento ressecante.",
         seloLuz: "laranja"
     },
-    floracao: "Floresce principalmente no verão brasileiro, com registros em janeiro e fevereiro e possibilidade de florações ocasionais em outras estações. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. A duração de aproximadamente 30 dias é uma referência ainda não confirmada por observação controlada. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
+    floracao: "Floresce principalmente no verão brasileiro, com registros em janeiro e fevereiro e possibilidade de florações ocasionais em outras estações. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. A duração das flores ainda não está suficientemente documentada e pode variar conforme as condições de cultivo. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
     adubacao: "🌿 Orgânica: utilize bokashi em pequena quantidade, dentro de porta-adubo afastado da coroa e das raízes, evitando resíduos acumulados no vaso.\n💧 Foliar: durante o crescimento ativo, aplique fertilizante equilibrado diluído inicialmente a um quarto da dose indicada pelo fabricante, com intervalos de sete a dez dias. Reduza quando o crescimento desacelerar.\n🧪 Liberação lenta: prefira adubação líquida quando houver dificuldade de controlar sais; caso utilize grânulos, siga a dose do fabricante ajustada ao recipiente e à temperatura, sem contato direto com raízes.\n💦 Lavagem: mensalmente, irrigue abundantemente com água de baixa salinidade para remover resíduos. Evite fertilizar raízes desidratadas ou deterioradas.",
     rega: "Regue abundantemente pela manhã, permitindo que a água atravesse todo o substrato e escorra livremente. Durante o crescimento ativo e os dias quentes, observe diariamente a umidade no interior do recipiente e repita a rega antes da secagem completa. Em períodos frios ou nublados, aumente o intervalo conforme a secagem, sem impor repouso seco. Em placas, a exposição das raízes pode exigir regas mais frequentes. Folhas murchas podem indicar tanto falta de água quanto raízes deterioradas: examine o sistema radicular antes de aumentar a irrigação. Evite água acumulada entre as folhas.",
     suporte: "🥇 Vaso plástico raso, justo e bastante perfurado.\n🥈 Vaso de barro perfurado, onde a umidade ambiental seja alta.\n🥉 Cesto pequeno revestido internamente com esfagno solto, em local muito ventilado.",
@@ -336,6 +336,7 @@ export const huntleyaMeleagris = {
   ],
   "limites": "Notas técnicas preliminares; evidência comercial ausente registrada como null; justificativas individuais e calibração pendentes."
 },
+    auditoriaEditorialV49: { status: "provisorio", formaCultivoPalavras: 169, finalidadesPalavras: [26,28,25,27], adaptacaoPalavras: [47,44], fotosCadastradas: 4, pendencias: ["Autoria e licença individual das fotografias", "Teste visual desktop, mobile e impressão", "Rastreabilidade científica e comercial da matriz"] },
     errosComuns: [
     "Deixar as raízes secarem completamente entre regas.",
     "Usar vaso grande com secagem lenta.",
@@ -364,126 +365,150 @@ export const huntleyaMeleagris = {
         ]
     },
     indiceDificuldadeCultivo: {
-        "versao": "IDC 3.2 — selo por facilidade",
-        "escala": "dificuldade",
-        "indice": 40,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
-        "criterios": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 40,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+        "temperatura": {
+            "notaDificuldade": 3,
+            "peso": 15,
+            "justificativa": "Calor abafado exige manejo, mas a espécie ocorre em regiões tropicais."
+        },
+        "rega": {
+            "notaDificuldade": 3,
+            "peso": 15,
+            "justificativa": "Rega regular sem secagem completa exige acompanhamento."
+        },
+        "umidade": {
+            "notaDificuldade": 2,
+            "peso": 10,
+            "justificativa": "Umidade ambiental ajuda; recipiente ventilado reduz risco de saturação."
+        },
+        "ventilacao": {
+            "notaDificuldade": 2,
+            "peso": 10,
+            "justificativa": "Circulação de ar habitual de orquidário, evitando vento ressecante."
+        },
+        "luminosidade": {
+            "notaDificuldade": 3,
+            "peso": 10,
+            "justificativa": "Luz filtrada intermediária requer ajuste sazonal."
+        },
+        "raizesSubstrato": {
+            "notaDificuldade": 2,
+            "peso": 10,
+            "justificativa": "Mistura epífita aberta e vaso raso são opções acessíveis."
+        },
+        "sazonalidade": {
+            "notaDificuldade": 2,
+            "peso": 10,
+            "justificativa": "Não há indicação de repouso seco obrigatório."
+        },
+        "floracao": {
+            "notaDificuldade": 3,
+            "peso": 20,
+            "justificativa": "Floração depende de crescimento regular e condições térmicas favoráveis, ainda pouco quantificadas."
+        }
+    },
+    "faixas": {
+        "facil": "0–25",
+        "relativamenteFacil": "26–35",
+        "moderada": "36–50",
+        "dificil": "51–89",
+        "extrema": "90–100"
+    },
+    "status": "estimativa técnica provisória"
+},
+    indiceAdaptacaoRegional: {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória: ocorrência tropical de baixa e média altitude não sustenta adaptação máxima à montanha; noites amenas podem favorecer floração, mas frio excessivo é desfavorável. Normalização soma ponderada/5.",
+    "litoralQuente": {
+        "indice": 64,
+        "estrelas": 4,
+        "fatores": {
+            "habitatNatural": {
+                "nota": 3,
+                "peso": 30,
+                "justificativa": "Há ocorrência em baixadas e restingas, mas não em todo microclima litorâneo."
+            },
             "temperatura": {
-                "notaDificuldade": 3,
-                "peso": 15
+                "nota": 3,
+                "peso": 30,
+                "justificativa": "Noites quentes podem limitar floração."
             },
-            "rega": {
-                "notaDificuldade": 3,
-                "peso": 15
-            },
-            "umidade": {
-                "notaDificuldade": 2,
-                "peso": 10
+            "aguaUmidade": {
+                "nota": 5,
+                "peso": 5,
+                "justificativa": "Umidade regional favorece hidratação com rega ajustada."
             },
             "ventilacao": {
-                "notaDificuldade": 2,
-                "peso": 10
+                "nota": 5,
+                "peso": 5,
+                "justificativa": "Ventilação pode ser obtida em cultivo protegido."
             },
             "luminosidade": {
-                "notaDificuldade": 3,
-                "peso": 10
-            },
-            "raizesSubstrato": {
-                "notaDificuldade": 2,
-                "peso": 10
+                "nota": 2,
+                "peso": 5,
+                "justificativa": "Sol intenso exige filtragem; nota conservadora."
             },
             "sazonalidade": {
-                "notaDificuldade": 2,
-                "peso": 10
+                "nota": 4,
+                "peso": 5,
+                "justificativa": "Ausência de repouso seco facilita manejo."
             },
             "floracao": {
-                "notaDificuldade": 3,
-                "peso": 20
-            }
-        },
-        "faixas": {
-            "facil": "0–25",
-            "relativamenteFacil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
-    },
-    indiceAdaptacaoRegional: {
-        "versao": "IAR 2.0 — revisão científica",
-        "escala": "compatibilidade regional",
-        "metodo": "Estimativa provisória: ocorrência tropical de baixa e média altitude não sustenta adaptação máxima à montanha; noites amenas podem favorecer floração, mas frio excessivo é desfavorável. Normalização soma ponderada/5.",
-        "litoralQuente": {
-            "indice": 64,
-            "estrelas": 4,
-            "fatores": {
-                "habitatNatural": {
-                    "nota": 3,
-                    "peso": 30
-                },
-                "temperatura": {
-                    "nota": 3,
-                    "peso": 30
-                },
-                "aguaUmidade": {
-                    "nota": 5,
-                    "peso": 5
-                },
-                "ventilacao": {
-                    "nota": 5,
-                    "peso": 5
-                },
-                "luminosidade": {
-                    "nota": 2,
-                    "peso": 5
-                },
-                "sazonalidade": {
-                    "nota": 4,
-                    "peso": 5
-                },
-                "floracao": {
-                    "nota": 3,
-                    "peso": 20
-                }
-            }
-        },
-        "montanhaFrio": {
-            "indice": 81,
-            "estrelas": 5,
-            "fatores": {
-                "habitatNatural": {
-                    "nota": 4,
-                    "peso": 30
-                },
-                "temperatura": {
-                    "nota": 4,
-                    "peso": 30
-                },
-                "aguaUmidade": {
-                    "nota": 5,
-                    "peso": 5
-                },
-                "ventilacao": {
-                    "nota": 5,
-                    "peso": 5
-                },
-                "luminosidade": {
-                    "nota": 3,
-                    "peso": 5
-                },
-                "sazonalidade": {
-                    "nota": 4,
-                    "peso": 5
-                },
-                "floracao": {
-                    "nota": 4,
-                    "peso": 20
-                }
+                "nota": 3,
+                "peso": 20,
+                "justificativa": "Calor noturno pode limitar indução."
             }
         }
     },
+    "montanhaFrio": {
+        "indice": 81,
+        "estrelas": 5,
+        "fatores": {
+            "habitatNatural": {
+                "nota": 4,
+                "peso": 30,
+                "justificativa": "Florestas de média altitude oferecem analogia parcial, não equivalência."
+            },
+            "temperatura": {
+                "nota": 4,
+                "peso": 30,
+                "justificativa": "Noites amenas favoráveis; frio excessivo desfavorável."
+            },
+            "aguaUmidade": {
+                "nota": 5,
+                "peso": 5,
+                "justificativa": "Umidade adequada pode ser mantida com irrigação."
+            },
+            "ventilacao": {
+                "nota": 5,
+                "peso": 5,
+                "justificativa": "Ventilação disponível em cultivo protegido."
+            },
+            "luminosidade": {
+                "nota": 3,
+                "peso": 5,
+                "justificativa": "Luz filtrada exige ajuste em dias nublados."
+            },
+            "sazonalidade": {
+                "nota": 4,
+                "peso": 5,
+                "justificativa": "Sem repouso seco obrigatório; rega ajustada ao frio."
+            },
+            "floracao": {
+                "nota": 4,
+                "peso": 20,
+                "justificativa": "Noites amenas potencialmente favoráveis, sem garantia de floração."
+            }
+        }
+    },
+    "status": "estimativa técnica provisória"
+},
         adaptacaoRegional: {
         litoralQuente: { texto: "Em litoral quente, a umidade ambiental favorece a hidratação, mas noites abafadas podem dificultar a indução floral. Reserve um local arejado, com luz filtrada e raízes protegidas do superaquecimento. Ajuste as regas ao calor, sem saturar o recipiente, e observe o crescimento antes de intensificar a adubação." },
         montanhaFrio: { texto: "Em montanha com noites amenas, a redução térmica pode favorecer a indução floral. Mantenha luz filtrada e umidade regular, evitando correntes frias, geadas e água acumulada nas folhas. Durante períodos nublados, reduza a frequência das regas conforme a secagem do substrato, preservando a ventilação." }
