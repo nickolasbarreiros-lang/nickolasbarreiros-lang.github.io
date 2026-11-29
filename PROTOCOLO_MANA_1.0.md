@@ -1,0 +1,34 @@
+# MANA 1.0 — Método de Análise Nutricional e Adubação
+Complemento ao protocolo V4.9. 29/11/2026. Versão operacional experimental, não homologada cientificamente.
+
+## Fluxo obrigatório
+1. Identificar espécie, hábito, habitat, porte, raízes, reservas, crescimento, repouso, floração, água, substrato e clima regional.
+2. Pesquisar estudos específicos, gênero, instituições, rótulos da variante comercial e práticas de produtores brasileiros (meta 25; registrar consultados, úteis e lacunas, sem inventar dados).
+3. Comparar produtos e misturas, separar composição, via de aplicação e finalidade. Enraizador não substitui nutrição.
+4. Calcular adequação, cobertura e registrar justificativa e fonte por nota. Definir dose, intervalo e fase fisiológica. Revisar interações e contraindicações.
+5. Publicar quatro campos; auditar visualmente e tecnicamente. Homologação científica por último, sem confundir implementação com validação.
+
+## Matriz principal
+Pesos percentuais: raízes 15; habitat 12; hábito 8; porte 7; crescimento 10; reservas 8; água 8; salinidade 10; ciclo 8; floração 5; substrato 5; evidência específica 4.
+Comparar orgânica, mineral de liberação controlada e foliar/líquida; distinguir via foliar e radicular dentro da última. Não reutilizar a matriz piloto de quatro vias como ranking homologado.
+
+## Matriz orgânica
+Pesos: nutrição 20; raízes 15; substrato 15; liberação 10; salinidade 10; decomposição 10; ciência 10; prática 5; ciclo 5.
+Candidatos individuais: bokashi, torta de mamona, farinha de osso, húmus, torta de neem, farinha de peixe, sangue, penas, esterco bovino e de aves compostados, composto maturado, orgânico líquido (especificar produto).
+Misturas: mamona+osso; mamona+osso+cinza; bokashi+osso; bokashi+mamona; húmus+osso; húmus+mamona+osso; bokashi+mamona+osso. Cinza é complemento mineral. Avaliar proporção em massa ou volume explicitamente. Mamona tóxica para animais.
+## Mineral
+Comparar Osmocote e Basacote por NPK, micronutrientes, variante, duração nominal, temperatura do substrato e dose por volume. Não confundir NPK com meses. Usar tabela térmica da variante, não extrapolar entre marcas. Não repor automaticamente.
+## Líquido
+Comparar formulações completas, NPK, micronutrientes, via, concentração g/L ou mL/L, qualidade da água, frequência e atividade radicular. Evitar excesso de fósforo para induzir floração sem evidência.
+## Bioestimulantes
+Pesos: raízes 20; fase 20; ciência 20; espécie 15; segurança 10; compatibilidade 10; prática 5. Candidatos: SeaCrop, Rootex, SeaRootz, aminoácidos, húmicos e microbianos. Separar manutenção e recuperação. Não recomendar uso simultâneo automaticamente.
+## Cálculo
+Notas 0–5: contraindicada, muito baixa, baixa, moderada, alta, muito alta. N/D = null, não zero. Índice = 20 × soma(nota × peso)/soma(pesos válidos). Cobertura = soma(pesos válidos)/soma(pesos totais) × 100. Sem notas válidas: índice indisponível. Faixas contínuas: 0–20 contraindicada; >20–40 baixa; >40–60 condicionada; >60–80 recomendada; >80–100 muito recomendada. Contraindicação comprovada prevalece. Cobertura não mede confiança. Notas heurísticas não são dados experimentais. Registrar evidência separadamente: 5 específica experimental, 4 gênero/análoga, 3 instituição, 2 produtor documentado, 1 inferência, null ausente. Pesos e faixas experimentais.
+## Periodicidade e dose
+Pesos para análise de intervalo: crescimento 20; raízes 15; ciclo 15; liberação 15; rega 10; substrato 10; temperatura 10; porte 5. Não converter escore em dias sem calibração. Referências iniciais a investigar: orgânico sólido 90 dias; mineral conforme variante e temperatura; líquido 7–15 dias; SeaCrop 15 dias; Rootex 30 dias quando necessário. Não são regras universais. Dose sólida em g/vaso com volume informado ou g/L substrato; solúvel em g/L ou mL/L água. Registrar rótulo, dose de origem, ajuste e motivo; não inventar precisão. Se evidência insuficiente, indicar explicitamente a lacuna. Evitar sobreposição de doses integrais.
+## Menu público
+Quatro campos em negrito, layout 2×2 desktop, fundo cinza claro: Orgânica; Mineral / Liberação lenta; Foliar / Líquido; Bioestimulantes / Raízes. Cada campo contém produto, NPK quando aplicável, dose, aplicação, fase e **Período**. Orgânica: principal e alternativa quando justificadas, proporção da mistura. Não usar “conforme rótulo” como única orientação quando houver intervalo verificável. Manter 90–140 palavras como alvo editorial, sem sacrificar segurança. Sem nomes de índices internos na ficha pública; preservar incertezas relevantes.
+## Piloto Huntleya meleagris
+Arquivo dados/orquideas/huntleya-meleagris.js. Triagem de 19 candidatos, doses e intervalos já registrados. Bokashi e mistura mamona+osso, Osmocote 15-09-12 5M, NPK 20-20-20, SeaCrop e Rootex são candidatos provisórios, não prescrições comprovadas. Revisar rótulos exatos, fontes, notas individuais e compatibilidade antes da homologação.
+## Critérios de encerramento
+Conferir fontes e rótulos, justificar cada nota, registrar lacunas, testar espécies contrastantes (Cattleya amethystoglossa, Bulbophyllum ambrosia, Dendrobium aphyllum, Epidendrum fulgens), verificar desktop/mobile/impressão. Não declarar validação científica sem evidência suficiente. Este documento complementa, não substitui, o protocolo V4.9.
