@@ -29,7 +29,7 @@ Conformidade estrutural: true
 ## leptotes-unicolor
 Conformidade estrutural: true
 
-🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> até 90 dias no crescimento.
+🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,25 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; reduza após maturação. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
@@ -37,7 +37,7 @@ Conformidade estrutural: true
 ## cattleya-aclandiae-tipo
 Conformidade estrutural: true
 
-🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> até 90 dias no crescimento.
+🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; priorize raízes ativas em montagem. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
@@ -45,7 +45,7 @@ Conformidade estrutural: true
 ## cattleya-lueddemanniana-tipo
 Conformidade estrutural: true
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias no crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; reduza após maturação dos brotos. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
@@ -53,7 +53,7 @@ Conformidade estrutural: true
 ## cattleya-walkeriana
 Conformidade estrutural: true
 
-🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> até 90 dias no crescimento. Retire quando cessar o crescimento.
+🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta. Retire quando cessar o crescimento.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; suspenda quando o crescimento parar. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
@@ -61,7 +61,7 @@ Conformidade estrutural: true
 ## cattleya-intermedia
 Conformidade estrutural: true
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias no crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; reduza após maturação. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
@@ -69,7 +69,7 @@ Conformidade estrutural: true
 ## cattleya-leopoldii-dark-princess
 Conformidade estrutural: true
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias no crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; mantenha nutrição durante alongamento dos pseudobulbos. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
