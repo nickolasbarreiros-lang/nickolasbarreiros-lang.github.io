@@ -44,3 +44,6 @@ Quando a modalidade for considerada inadequada para a planta no cultivo recomend
 
 ### Concisão editorial
 Não repetir advertências genéricas de embalagem nos cartões de adubação. A toxicidade da torta de mamona permanece registrada neste protocolo; observar o rótulo e impedir acesso de animais. Preservar alertas específicos de cultivo e segurança relevantes.
+
+### Renovação da adubação orgânica
+Para recomendações com ciclo de 90 dias, usar obrigatoriamente: **Período:** substitua o adubo antigo por uma nova dose a cada 90 dias, durante o crescimento ativo da planta. Preservar restrições de repouso. Não usar 'até 90 dias' como instrução de aplicação.
