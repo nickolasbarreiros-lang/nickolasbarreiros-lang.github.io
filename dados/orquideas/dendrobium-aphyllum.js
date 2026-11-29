@@ -127,7 +127,7 @@ export const dendrobiumAphyllum = {
     11
   ],
   "mesesFloracaoIndicativos": true,
-  "adubacao": "🌿 Orgânica: durante o crescimento, use pequena porção de bokashi em porta-adubo, afastada dos brotos e raízes. Retire ao iniciar o repouso.\n💧 Foliar/radicular: aplique NPK equilibrado a 1/4 da dose do rótulo a cada 7–15 dias durante o crescimento ativo, sobre raízes previamente hidratadas. Suspenda quando as canas amadurecerem e iniciarem o repouso.\n🧪 Liberação lenta: opcional em recipiente, em quantidade conservadora conforme o rótulo e a duração do produto. Evite aplicações que continuem liberando nutrientes durante o repouso.\n🚿 Lavagem de sais: durante o crescimento, passe água limpa abundantemente pelo suporte a cada 15–30 dias, deixando drenar por completo.",
+  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.\n🧪 Mineral / Liberação lenta: Prefira líquido; dispense grânulos no suporte. <strong>Período:</strong> não aplicável.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; retire o sachê e suspenda a nutrição no repouso. Intercale água pura.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.",
   "suporte": "Cachepô de Madeira",
   "substrato": [
     "Casca de pinus + carvão vegetal + esfagno",
