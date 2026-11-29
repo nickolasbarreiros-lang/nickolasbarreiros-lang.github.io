@@ -28,7 +28,28 @@ export const huntleyaMeleagris = {
         seloLuz: "laranja"
     },
     floracao: "Floresce principalmente do final da primavera ao verão, com período indicativo de novembro a fevereiro. Há registros brasileiros em novembro e dezembro, além de ocorrências fora dessa época. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. Relatos de cultivo indicam duração aproximada de 30 dias, variável conforme as condições ambientais. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
-    adubacao: "🌿 Orgânica: bokashi sólido para orquídeas, opcional, em porta-adubo removível afastado das raízes. <strong>Período:</strong> substituir a cada 90 dias como referência inicial; retirar resíduos antigos e antecipar a retirada se houver decomposição excessiva.\n🧪 Mineral / Liberação lenta: Osmocote Plus 15-9-12 5M com micronutrientes, como alternativa ao NPK líquido. <strong>Período:</strong> cinco meses nominais; avaliar aos quatro meses em clima quente, sem reposição automática.\n💧 Foliar / Líquido: NPK 20-20-20 com micronutrientes, inicialmente a ¼ da dose do rótulo, molhando raízes hidratadas. <strong>Período:</strong> a cada 7–10 dias no crescimento ativo, intercalando regas sem adubo.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L no crescimento ativo; Rootex 0,5 g/L como alternativa quando necessário. <strong>Período:</strong> SeaCrop a cada 15 dias; Rootex a cada 30 dias, sem aplicações simultâneas. Referências experimentais indiretas.",
+    adubacao: "🌿 Orgânica: Bokashi 2 g/vaso de aproximadamente 1 L; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. Use porta-adubo. <strong>Período:</strong> 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote Osmocote 15-09-12 5M, 2 g/L de substrato, em cobertura. <strong>Período:</strong> cinco meses; avaliar aos quatro em clima quente.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L, sobre raízes hidratadas. <strong>Período:</strong> 7–10 dias no crescimento ativo. Escolha uma modalidade principal; não some doses.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L ou Rootex 0,5 g/L quando necessário. <strong>Período:</strong> SeaCrop 15 dias; Rootex 30 dias. Doses iniciais conservadoras, ajustar à resposta da planta.",
+    dosesMANA: {
+  "status": "proposta de doses iniciais, não validadas para a espécie",
+  "organica": {
+    "referencia": "Cattlianthe Chocolate Drop: 5 g bokashi ou 10 g mistura 1:1 v/v a cada 90 dias; Dendrobium nobile 3,5–5 g bokashi",
+    "proposta": "2 g por vaso de cerca de 1 L, hipótese conservadora, não conversão validada"
+  },
+  "mineral": {
+    "referencia": "FORTH 5–10 g/L a cada 5 meses",
+    "proposta": "2 g/L, redução heurística, não comprovada"
+  },
+  "liquido": {
+    "referencia": "FORTH 2 g/L foliar semanal ou 1 g/L fertirrigação quinzenal",
+    "proposta": "0,5 g/L a cada 7–10 dias, hipótese conservadora"
+  },
+  "fontes": [
+    "https://www.scielo.br/j/hb/a/psYNv6tY7DppxrBNVkHfZNp/?lang=pt",
+    "https://doi.org/10.5016/1984-5529.2025.v53.1439",
+    "https://forthjardim.com.br/files/forth-cote-14-14-14-100-osmocote-3-meses_folheto.pdf",
+    "https://forthjardim.com.br/produto/forth-orquideas-manutencao-20-20-20"
+  ]
+},
     triagemOrganicaMANA: {
   "status": "triagem heurística provisória; não homologada",
   "criterios": [
