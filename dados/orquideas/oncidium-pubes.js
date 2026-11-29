@@ -34,7 +34,7 @@ export const oncidiumPubes = {
         "observacoes": "Prefere luminosidade alta e filtrada, com boa ventilação para formar pseudobulbos compactos e favorecer a floração. Um sombrite de 50% a 60% é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte. Folhas firmes, verde-oliva claras, sugerem equilíbrio; folhas muito escuras e pseudobulbos alongados podem indicar pouca luz. Amarelecimento brusco, manchas secas e aquecimento pedem mais proteção. Ajuste a exposição gradualmente.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente de agosto a outubro. As inflorescências surgem na base dos pseudobulbos, são semieretas ou pendentes e podem apresentar ramificações, reunindo de poucas a dezenas de flores. As flores medem aproximadamente 1 a 2 cm, em tons pardos ou amarelados, com manchas castanhas e pequenos detalhes pilosos no labelo e na coluna. O perfume e a duração das flores ainda são pouco conhecidos.",
+    "floracao": "Floresce principalmente de agosto a outubro. As inflorescências surgem na base dos pseudobulbos, são semieretas ou pendentes e podem apresentar ramificações, reunindo de poucas a dezenas de flores. As flores medem aproximadamente 1 a 2 cm, em tons pardos ou amarelados, com manchas castanhas e pequenos detalhes pilosos no labelo e na coluna. As flores são inodoras ou apresentam fragrância imperceptível ao olfato humano. A floração dura, em média, de 15 a 25 dias.",
     "adubacao": "🌿 Orgânica: bokashi em pequena porção dentro de porta-adubo, afastado do rizoma e dos brotos.\n💧 Foliar/mineral: NPK equilibrado, como 20-20-20, em 1/4 da dose a cada 10–15 dias durante brotação, enraizamento e formação do pseudobulbo.\n🧪 Liberação lenta: poucos grânulos apenas em vasos muito drenantes, sem contato com raízes novas.\n🚿 Flushing: uma rega abundante só com água pura aproximadamente uma vez por mês. Reduza a adubação quando o pseudobulbo estiver maduro para evitar crescimento vegetativo excessivo.",
     "rega": "Regue generosamente enquanto novos brotos e raízes estiverem ativos, permitindo que o substrato se aproxime da secagem antes da próxima irrigação. Após a maturação, aumente moderadamente o intervalo. Pseudobulbos ligeiramente sulcados podem ser normais; enrugamento profundo com substrato úmido sugere raízes mortas por abafamento. Raízes novas apresentam pontas claras ou verdes; raízes escuras, ocas ou moles indicam substrato velho, excesso de água ou falta de oxigênio.",
     "suporte": "🥇 Vaso de barro pesado ou plástico bem perfurado com ancoragem: evita tombamento pelo peso da haste.\n🥈 Cesto de madeira: permite boa aeração e livre desenvolvimento das inflorescências arqueadas.\n🥉 Placa de madeira dura: indicada apenas em ambientes úmidos com regas frequentes.\nTutores devem ser instalados cedo e presos com folga, sem apertar a haste ainda em alongamento.",
@@ -231,7 +231,7 @@ export const oncidiumPubes = {
         "avaliacoes": {
         "cultivo": 3,
         "floracao": 4,
-        "perfume": 2,
+        "perfume": 1,
         "luminosidade": 4,
         "agua": 3,
         "raridade": 3
