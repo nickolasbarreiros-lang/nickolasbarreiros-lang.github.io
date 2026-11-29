@@ -128,7 +128,7 @@ export const maxillariaImbricata = {
     12
   ],
   "mesesFloracaoIndicativos": true,
-  "adubacao": "🌿 Orgânica: use pequena quantidade de bokashi em porta-adubo, afastado das raízes e dos brotos, somente durante crescimento ativo. Em montagem sem substrato, prefira adubação mineral diluída.\n💧 Foliar/radicular: utilize fertilizante equilibrado a 1/4 da dose do rótulo a cada 15 dias durante crescimento, sobre raízes previamente hidratadas. Reduza quando o crescimento desacelerar.\n🧪 Liberação lenta: opcional em recipiente, respeitando dose e duração do fabricante; mantenha os grânulos afastados da base e considere a liberação mais rápida no calor.\n🚿 Lavagem de sais: regue abundantemente com água limpa a cada 15–30 dias, deixando drenar completamente. Suspenda a adubação se houver raízes danificadas até recuperar o crescimento.",
+  "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.\n🧪 Mineral / Liberação lenta: Prefira líquido; dispense grânulos no suporte. <strong>Período:</strong> não aplicável.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; rizoma alongado; prefira líquido em placa. Intercale água pura.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.",
   "suporte": "Placa / tronco",
   "substrato": [
     "Casca de pinus + carvão vegetal + esfagno",
