@@ -90,7 +90,9 @@ export const huntleyaMeleagris = {
         5
       ],
       "indice": 82,
-      "cobertura": 100
+      "cobertura": 100,
+      "justificativaTecnica": "Estrutura grossa e porosa; retenção intermediária; decomposição gradual.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "carvao-vegetal",
@@ -104,7 +106,9 @@ export const huntleyaMeleagris = {
         4
       ],
       "indice": 74,
-      "cobertura": 100
+      "cobertura": 100,
+      "justificativaTecnica": "Estrutura aberta e durável, porém baixa reserva de água.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "casca-macadamia",
@@ -118,7 +122,9 @@ export const huntleyaMeleagris = {
         4
       ],
       "indice": 70,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Estrutura rígida e durável, com retenção inferior à dos chips.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "esfagno",
@@ -132,7 +138,9 @@ export const huntleyaMeleagris = {
         4
       ],
       "indice": 71,
-      "cobertura": 100
+      "cobertura": 100,
+      "justificativaTecnica": "Reserva hídrica elevada; risco de compactação quando comprimido.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "chips-coco",
@@ -146,7 +154,9 @@ export const huntleyaMeleagris = {
         5
       ],
       "indice": 77.78,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Reserva hídrica e porosidade combinadas; lavar sais antes do uso.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "fibra-coco",
@@ -160,7 +170,9 @@ export const huntleyaMeleagris = {
         3
       ],
       "indice": 60,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Retém água, mas fibras finas podem reduzir macroporos.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "casca-arroz-carbonizada",
@@ -174,7 +186,9 @@ export const huntleyaMeleagris = {
         3
       ],
       "indice": 56.67,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Material leve e poroso, com reserva hídrica limitada.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "terra-vegetal",
@@ -188,7 +202,9 @@ export const huntleyaMeleagris = {
         1
       ],
       "indice": 36.67,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Partículas finas limitam oxigenação em recipiente úmido.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "composto-organico",
@@ -202,7 +218,9 @@ export const huntleyaMeleagris = {
         1
       ],
       "indice": 33.33,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Decomposição e partículas finas aumentam risco de saturação.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "brita",
@@ -216,7 +234,9 @@ export const huntleyaMeleagris = {
         3
       ],
       "indice": 50,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Drenagem elevada, peso alto e baixa retenção.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "argila-expandida",
@@ -230,7 +250,9 @@ export const huntleyaMeleagris = {
         4
       ],
       "indice": 64.44,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Porosidade estrutural e estabilidade; reserva hídrica limitada.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "pedra-pomes",
@@ -244,7 +266,9 @@ export const huntleyaMeleagris = {
         4
       ],
       "indice": 74.44,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Porosidade mineral estável com retenção intermediária.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "perlita",
@@ -258,7 +282,9 @@ export const huntleyaMeleagris = {
         4
       ],
       "indice": 73.33,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Leve e aerada; complementa materiais que retêm água.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "vermiculita",
@@ -272,7 +298,9 @@ export const huntleyaMeleagris = {
         2
       ],
       "indice": 50,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Alta retenção e risco de colapso estrutural.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     },
     {
       "asset": "areia-grossa",
@@ -286,7 +314,9 @@ export const huntleyaMeleagris = {
         2
       ],
       "indice": 38.89,
-      "cobertura": 90
+      "cobertura": 90,
+      "justificativaTecnica": "Peso e preenchimento de macroporos limitam adequação.",
+      "lacuna": "Estimativa ordinal; sem ensaio comparativo específico. Evidência individual ainda requer rastreabilidade."
     }
   ],
   "criterios": [
