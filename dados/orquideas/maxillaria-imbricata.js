@@ -128,7 +128,7 @@ export const maxillariaImbricata = {
     12
   ],
   "mesesFloracaoIndicativos": true,
-  "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.\n🧪 Mineral / Liberação lenta: Prefira líquido; dispense grânulos no suporte. <strong>Período:</strong> não aplicável.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; rizoma alongado; prefira líquido em placa. Intercale água pura.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.",
+  "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; rizoma alongado; prefira líquido em placa. Intercale água pura.\n🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.",
   "suporte": "Placa / tronco",
   "substrato": [
     "Casca de pinus + carvão vegetal + esfagno",
