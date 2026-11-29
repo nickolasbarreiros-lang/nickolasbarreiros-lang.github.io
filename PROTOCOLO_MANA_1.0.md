@@ -35,3 +35,6 @@ Conferir fontes e rótulos, justificar cada nota, registrar lacunas, testar esp�
 
 ### Padronização editorial da aplicação líquida
 Usar: “Aplique somente depois de hidratar as raízes.” Evitar “molhando raízes hidratadas” e construções redundantes. Aplicar esta regra na auditoria de todas as fichas.
+
+### Alerta global de segurança
+Ao lado do título Adubação recomendada, exibir selo amarelo com ícone de advertência: “Escolha uma modalidade principal de adubação. Não some as doses.” Aplicar globalmente, inclusive impressão, com quebra responsiva em telas estreitas. Bioestimulantes são complementares quando compatíveis.
