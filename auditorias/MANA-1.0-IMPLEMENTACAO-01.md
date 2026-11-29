@@ -4,49 +4,49 @@ Auditoria editorial atualizada: 11 menus conferidos, incluindo piloto. Modalidad
 
 ## maxillaria-imbricata
 
-🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; rizoma alongado; prefira líquido em placa. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
 
 ## miltonia-flavescens
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; raízes finas; reduza após maturação. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
 
 ## dendrobium-aphyllum
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; retire o sachê e suspenda a nutrição no repouso. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
 
 ## papilionanthe-teres
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 7 dias no crescimento ativo; prefira líquido nas raízes aéreas. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
 
 ## maxillaria-johannis
 
-🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; hábito escandente; mantenha o sachê longe dos brotos. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
 
 ## cattleya-amethystoglossa-var-aurea
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; reduza após maturação dos pseudobulbos. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
 
 ## epidendrum-secundum
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 10 dias no crescimento ativo; em recipiente drenante, longe da base dos caules. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
@@ -60,7 +60,7 @@ Auditoria editorial atualizada: 11 menus conferidos, incluindo piloto. Modalidad
 
 ## prosthechea-fragrans
 
-🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. Mamona tóxica para animais. <strong>Período:</strong> até 90 dias, durante crescimento.
+🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> até 90 dias, durante crescimento.
 🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante. <strong>Período:</strong> cinco meses nominais; avaliar antes no calor.
 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20, 0,5 g/L. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> 15 dias no crescimento ativo; reduza quando o crescimento desacelerar. Intercale água pura.
 🌱 Bioestimulantes / Raízes: SeaCrop 1 mL/L, opcional, se compatível com o rótulo. <strong>Período:</strong> 15 dias no crescimento. Doses iniciais experimentais, não validadas para a espécie.
