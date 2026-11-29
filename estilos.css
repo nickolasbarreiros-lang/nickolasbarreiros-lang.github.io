@@ -9942,3 +9942,9 @@ main.container{
 .card-cultivo-v2.card-adubacao-v2{background:#f2f3f4!important;border-color:#d8dcdf!important}
 .grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .conteudo-card-cultivo-v2 > :is(.linha-chips-v2,.linha-indicadores-v3){width:auto!important;min-width:0!important;flex:0 1 auto!important;margin:0!important}
 @media print{.card-cultivo-v2{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* MANA: alerta global de adubação */
+.card-adubacao-v2 .cabecalho-adubacao-mana{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;width:100%;margin-bottom:10px}
+.card-adubacao-v2 .cabecalho-adubacao-mana h4{margin:0!important;width:auto!important;flex:0 0 auto}
+.alerta-adubacao-mana{display:inline-flex;align-items:center;gap:6px;background:#fff3cd;color:#805600;border:1px solid #e5c36b;border-radius:6px;padding:5px 9px;font-size:.78rem;font-weight:700;line-height:1.35;max-width:100%;box-sizing:border-box}
+@media print{.alerta-adubacao-mana{print-color-adjust:exact;-webkit-print-color-adjust:exact;break-inside:avoid}}
