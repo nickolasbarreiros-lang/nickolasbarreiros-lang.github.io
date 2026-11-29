@@ -32,3 +32,6 @@ Quatro campos em negrito, layout 2×2 desktop, fundo cinza claro: Orgânica; Min
 Arquivo dados/orquideas/huntleya-meleagris.js. Triagem de 19 candidatos, doses e intervalos já registrados. Bokashi e mistura mamona+osso, Osmocote 15-09-12 5M, NPK 20-20-20, SeaCrop e Rootex são candidatos provisórios, não prescrições comprovadas. Revisar rótulos exatos, fontes, notas individuais e compatibilidade antes da homologação.
 ## Critérios de encerramento
 Conferir fontes e rótulos, justificar cada nota, registrar lacunas, testar espécies contrastantes (Cattleya amethystoglossa, Bulbophyllum ambrosia, Dendrobium aphyllum, Epidendrum fulgens), verificar desktop/mobile/impressão. Não declarar validação científica sem evidência suficiente. Este documento complementa, não substitui, o protocolo V4.9.
+
+### Padronização editorial da aplicação líquida
+Usar: “Aplique somente depois de hidratar as raízes.” Evitar “molhando raízes hidratadas” e construções redundantes. Aplicar esta regra na auditoria de todas as fichas.
