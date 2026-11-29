@@ -367,7 +367,7 @@ function criarInfoCard({
 
 
 function criarLinhasEstruturadas(valor, classe = "") {
-    const destacar = (linha) => classe === "adubacao-rotulos-v49" ? String(linha).replace(/^([^:\n]*?\b(?:Orgânica|Organica|Foliar|Liberação lenta|Liberacao lenta|Lavagem)\s*:)/iu, "<strong>$1</strong>") : linha;
+    const destacar = (linha) => classe === "adubacao-rotulos-v49" ? String(linha).replace(/^([^:\n]*?\b(?:Orgânica|Organica|Mineral\s*\/\s*Liberação lenta|Foliar\s*\/\s*Líquido|Período|Periodo|Foliar|Liberação lenta|Liberacao lenta|Lavagem)\s*:)/iu, "<strong>$1</strong>") : linha;
     if (valor === undefined || valor === null) {
         return "";
     }
@@ -383,9 +383,13 @@ function criarLinhasEstruturadas(valor, classe = "") {
     if (typeof valor === "object") {
         const rotulos = {
             organica: ["🌿", "Orgânica"],
-            foliar: ["💧", "Foliar"],
-            liberacaoLenta: ["🧪", "Liberação lenta"],
-            lavagem: ["💦", "Lavagem"]
+            foliar: ["💧", "Foliar / Líquido"],
+            liberacaoLenta: ["🧪", "Mineral / Liberação lenta"],
+            lavagem: ["💦", "Lavagem"],
+            mineral: ["🧪", "Mineral / Liberação lenta"],
+            mineralLiberacaoLenta: ["🧪", "Mineral / Liberação lenta"],
+            foliarLiquido: ["💧", "Foliar / Líquido"],
+            periodo: ["📅", "Período"]
         };
 
         const linhas = Object.entries(valor)
