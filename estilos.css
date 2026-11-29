@@ -9928,3 +9928,10 @@ main.container{
 .grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2 > *{box-sizing:border-box;min-width:0;margin:0!important;padding:10px 12px!important;border:1px solid #dce6de!important;border-radius:9px;background:#fff;overflow-wrap:anywhere;break-inside:avoid}
 @media screen and (max-width:620px){.grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2{grid-template-columns:minmax(0,1fr)}}
 @media print{.grade-cultivo-v2{display:block!important}.grade-cultivo-v2 > .card-cultivo-v2{margin-bottom:10px;break-inside:avoid;page-break-inside:avoid}.grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+/* V4.9 — títulos e selos na mesma linha, rótulos de adubação em destaque. */
+.grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .conteudo-card-cultivo-v2{display:flex;flex-wrap:wrap;align-items:center;column-gap:12px;row-gap:6px}
+.grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .conteudo-card-cultivo-v2 > h4{margin:0!important;flex:0 0 auto}
+.grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .linha-chips-v2{margin:0!important;flex:0 1 auto}
+.grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .conteudo-card-cultivo-v2 > p{flex:0 0 100%;margin:0!important}
+.grade-cultivo-v2 .card-adubacao-v2 strong{font-weight:700;color:#185637}
