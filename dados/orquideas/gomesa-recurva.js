@@ -27,7 +27,7 @@ export const gomesaRecurva = {
         observacoes: "Aprecia luminosidade alta e filtrada, com ventilação constante para favorecer pseudobulbos vigorosos e floração. Um sombrite próximo de 50%, podendo chegar a 60% em ambientes muito quentes, é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte. Folhas firmes e verde-claras sugerem bom equilíbrio; folhas muito escuras e poucas flores podem indicar pouca luz. Amarelecimento rápido e manchas secas pedem mais proteção. Ajuste a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Pode florescer em janeiro, fevereiro, julho, agosto, novembro e dezembro, conforme o cultivo. As hastes arqueadas e pendentes, com cerca de 10 a 35 cm, formam pequenas cascatas com aproximadamente 15 a 30 flores por haste. Cada flor mede cerca de 2 cm, com sépalas e pétalas verde-amareladas e coluna clara. O perfume pode ser delicado, cítrico e levemente adocicado, ou imperceptível. O conjunto da floração costuma durar cerca de 20 dias.",
+    floracao: "A floração ocorre principalmente durante a primavera e o início do verão, entre setembro e dezembro, no Brasil. Em cultivo, pode ocasionalmente emitir hastes florais fora desse período, dependendo da estabilidade térmica e da umidade. Suas hastes arqueadas e pendentes, com 10 a 35 cm de comprimento, formam delicadas cascatas de aproximadamente 15 a 30 flores por haste. As flores medem cerca de 2 cm e apresentam sépalas e pétalas verde-amareladas, com coluna clara. Em determinados momentos do dia, liberam uma fragrância agradável, com notas que lembram frutas cítricas. A floração costuma durar cerca de 20 dias.",
     adubacao: "🌿 Orgânica: bokashi leve em porta-adubo no início da brotação.\n💧 Foliar: NPK equilibrado em 1/4 da dose, semanalmente ou a cada 10–15 dias durante o crescimento ativo.\n🧪 Liberação lenta: poucos grânulos no perímetro de vaso drenante, sempre afastados das raízes novas.\n💦 Lavagem: faça periodicamente uma rega abundante apenas com água limpa para reduzir o acúmulo de sais.",
     rega: "Durante a brotação, regue quando o substrato estiver próximo da secagem, mantendo umidade regular sem saturação. Após a maturação dos pseudobulbos, aumente gradualmente o intervalo entre as irrigações, sem permitir enrugamento intenso. No final do inverno, ajuste a água à menor atividade vegetativa, mas não imponha dormência seca.",
     suporte: "🥇 Placa de madeira dura ou cortiça, valorizando o hábito pendente.\n🥈 Cachepô pequeno de madeira.\n🥉 Vaso de barro baixo e perfurado, instalado em posição elevada.",
@@ -215,7 +215,7 @@ export const gomesaRecurva = {
         litoralQuente: { texto: "Adapta-se bem em Litoral de clima quente quando cultivada no ponto mais fresco, claro e ventilado. Evite calor parado, vaso grande e excesso de esfagno." },
         montanhaFrio: { texto: "Proteja apenas contra geadas e excesso de água no inverno; as noites naturalmente frescas favorecem a indução floral." }
     },
-    mesesFloracao: [1, 2, 7, 8, 11, 12],
+    mesesFloracao: [9, 10, 11, 12],
     "selosCultivo": {
         "rega": { "nivel": "sazonal", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "ameno" }
