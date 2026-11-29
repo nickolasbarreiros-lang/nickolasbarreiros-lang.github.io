@@ -7,14 +7,14 @@ export const huntleyaMeleagris = {
     sinonimo: "Batemannia meleagris",
     tipo: "Espécie botânica",
     dificuldade: "Moderada",
-    caracteristicas: ["Pseudobulbos inconspícuos", "Folhas em leque", "Flor solitária grande", "Muito perfumada", "Alta umidade"],
+    caracteristicas: ["Sem pseudobulbos desenvolvidos", "Folhas em leque", "Flor solitária grande", "Muito perfumada", "Alta umidade"],
     fotos: [
         "imagens/Huntleya meleagris/Huntleya meleagris1.webp",
         "imagens/Huntleya meleagris/Huntleya meleagris2.jpeg",
         "imagens/Huntleya meleagris/Huntleya meleagris3.webp",
         "imagens/Huntleya meleagris/Huntleya meleagris4.webp"
     ],
-    descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, com pseudobulbos pouco evidentes. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
+    descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, sem pseudobulbos desenvolvidos. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
     origem: "América do Sul tropical",
     regiao: "Trinidad · norte e centro da América do Sul (incl. Brasil)",
     habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros de campo entre 200 e 600 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
@@ -27,7 +27,7 @@ export const huntleyaMeleagris = {
         observacoes: "Ofereça luminosidade moderada, filtrada por sombrite de 50% a 70%, ajustando a proteção conforme a estação e a incidência solar. Evite sol direto forte, especialmente próximo ao meio-dia e durante o verão. No inverno, ambientes muito escuros podem exigir redução do sombreamento, sempre de modo gradual. Folhas firmes e crescimento regular indicam equilíbrio; manchas secas e aquecimento foliar sugerem excesso, enquanto crescimento fraco sob sombra profunda pode indicar deficiência. Preserve circulação de ar sem vento ressecante.",
         seloLuz: "laranja"
     },
-    floracao: "Floresce principalmente no verão brasileiro, com registros em janeiro e fevereiro e possibilidade de florações ocasionais em outras estações. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. A duração das flores ainda não está suficientemente documentada e pode variar conforme as condições de cultivo. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
+    floracao: "Floresce principalmente nos meses quentes, com registros brasileiros em novembro e dezembro e ocorrências ocasionais em outras épocas do ano. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. Relatos de cultivo indicam duração aproximada de 30 dias, variável conforme as condições ambientais. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
     adubacao: "🌿 Orgânica: utilize bokashi em pequena quantidade, dentro de porta-adubo afastado da coroa e das raízes, evitando resíduos acumulados no vaso.\n💧 Foliar: durante o crescimento ativo, aplique fertilizante equilibrado diluído inicialmente a um quarto da dose indicada pelo fabricante, com intervalos de sete a dez dias. Reduza quando o crescimento desacelerar.\n🧪 Liberação lenta: prefira adubação líquida quando houver dificuldade de controlar sais; caso utilize grânulos, siga a dose do fabricante ajustada ao recipiente e à temperatura, sem contato direto com raízes.\n💦 Lavagem: mensalmente, irrigue abundantemente com água de baixa salinidade para remover resíduos. Evite fertilizar raízes desidratadas ou deterioradas.",
     rega: "Regue abundantemente pela manhã, permitindo que a água atravesse todo o substrato e escorra livremente. Durante o crescimento ativo e os dias quentes, observe diariamente a umidade no interior do recipiente e repita a rega antes da secagem completa. Em períodos frios ou nublados, aumente o intervalo conforme a secagem, sem impor repouso seco. Em placas, a exposição das raízes pode exigir regas mais frequentes. Folhas murchas podem indicar tanto falta de água quanto raízes deterioradas: examine o sistema radicular antes de aumentar a irrigação. Evite água acumulada entre as folhas.",
     suporte: "🥇 Vaso plástico raso, justo e bastante perfurado.\n🥈 Vaso de barro perfurado, onde a umidade ambiental seja alta.\n🥉 Cesto pequeno revestido internamente com esfagno solto, em local muito ventilado.",
@@ -50,7 +50,7 @@ export const huntleyaMeleagris = {
         resumo: "Mistura aberta que retém umidade moderada e fornece oxigênio continuamente às raízes delicadas.",
         justificativa: "A combinação de pinus e chips de coco mantém uma estrutura aberta e oferece reserva de umidade entre regas. O esfagno em pequena proporção complementa a hidratação das raízes, enquanto a perlita preserva os espaços de ar. Use vaso raso e ventilado, sem comprimir a mistura nem enterrar os leques. Ajuste a irrigação observando a umidade no centro do recipiente, especialmente durante períodos frios ou nublados.",
         receitaTexto: "30% casca de pinus média + 40% Chips de coco + 15% esfagno + 15% perlita grossa.",
-        perfil: ["Pseudobulbos inconspícuos", "Folhas em leque", "Alta umidade", "Raízes sensíveis", "Sombra clara"],
+        perfil: ["Sem pseudobulbos desenvolvidos", "Folhas em leque", "Alta umidade", "Raízes sensíveis", "Sombra clara"],
         comportamento: [
             { nome: "Retenção", valor: 4, icone: "💧" },
             { nome: "Aeração", valor: 4, icone: "💨" },
@@ -334,8 +334,36 @@ export const huntleyaMeleagris = {
     "https://www.orquidariopaulista.com.br/produtos/huntleya-meleagris/",
     "https://www.esalq.usp.br/biblioteca/sites/default/files/publicacoes-a-venda/pdf/SPR_Orquideas.pdf"
   ],
-  "limites": "Evidência comercial individual não rastreada: null em todos os materiais. Auditoria histórica de 03/11 registra um produtor com orientação qualitativa, sem receita quantitativa. Notas especializadas e técnicas provisórias."
+  "limites": "Três estabelecimentos comerciais identificados, dois com orientação de cultivo e um com materiais explicitados. Sem amostra suficiente ou escala comercial calibrada; notas comerciais permanecem null. Receita proposta não ensaiada.",
+  "evidenciaComercialVerificada": [
+    {
+      "fonte": "Orquidário Paulista",
+      "url": "https://www.orquidariopaulista.com.br/produtos/huntleya-meleagris/",
+      "tipo": "orientação qualitativa de drenagem e ventilação"
+    },
+    {
+      "fonte": "Nhá Mercedes",
+      "url": "https://www.sitionhamercedes.com.br/huntleya-meleagris",
+      "tipo": "mistura qualitativa de pinus, carvão e esfagno, sem proporções"
+    },
+    {
+      "fonte": "Matsuoka",
+      "url": "https://orquidariomatsuoka.com.br/",
+      "tipo": "oferta comercial, sem orientação de substrato no resultado consultado"
+    }
+  ],
+  "evidenciaHorticultural": [
+    {
+      "url": "https://orquideasjph.wordpress.com/2016/12/09/huntleya-meleagris/",
+      "tipo": "relato de partes iguais de pinus, esfagno e carvão; duração aproximada de 30 dias"
+    },
+    {
+      "url": "https://orquidariorecreio.blogspot.com/2018/11/huntleya-meleagris.html",
+      "tipo": "reprodução do relato anterior; não independente"
+    }
+  ]
 },
+    fontesComplementaresV49: ["https://www.scielo.br/pdf/rod/v55n84/2175-7860-rod-55-84-0137.pdf", "https://proflora.jbrj.gov.br/html/Huntleya%20meleagris_2012.html", "https://revistaorquidario.org/download/fasciculo.completepdf.9c7957a65534d907.MjJfMl9yZWR1eC5wZGY%3D.pdf"],
     auditoriaFotograficaV49: { status: "pendente", caminhosDistintos: 4, autoriaLicenca: "não confirmadas", testeVisual: "não realizado", motivo: "Leitura binária WebP indisponível pelo conector; busca por créditos não encontrou registro específico." },
     auditoriaEditorialV49: { status: "provisorio", formaCultivoPalavras: 169, finalidadesPalavras: [26,28,25,27], adaptacaoPalavras: [47,44], fotosCadastradas: 4, pendencias: ["Autoria e licença individual das fotografias", "Teste visual desktop, mobile e impressão", "Rastreabilidade científica e comercial da matriz"] },
     errosComuns: [
