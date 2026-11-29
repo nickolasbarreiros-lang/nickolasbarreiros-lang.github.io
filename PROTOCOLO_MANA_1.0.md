@@ -53,3 +53,11 @@ Eliminar condicionantes genéricas de crescimento ativo dos intervalos. Preserva
 
 ### Clareza das instruções públicas
 Explicitar a diluição em gramas ou mililitros por litro de água e a ação de repetir a aplicação a cada N dias. Cada modalidade deve ser independente: não mencionar retirada de sachê na adubação líquida. Restrições sazonais devem indicar sinais observáveis e ações concretas, sem inventar intervalos não validados. Evitar instruções vagas como intercale água pura; quando necessário, explicar a lavagem do substrato. Conferir individualmente os textos e preservar as doses durante revisões editoriais.
+
+
+## Clareza editorial da ficha pública — revisão 29/11/2026
+
+- Não publicar expressões metodológicas como 'doses iniciais experimentais' ou 'não validadas para a espécie' como instruções de cultivo. Registrar limitações e evidências no relatório interno.
+- Não transformar hipótese em recomendação definitiva: quando produto, dose ou intervalo não estiverem verificados, omitir a prescrição numérica e indicar que não há recomendação específica estabelecida.
+- Explicitar diluição, via de aplicação e intervalo; verificar o rótulo da variante comercial antes de publicar dose.
+- Evitar 'se compatível com o rótulo' como substituto da verificação técnica. Manter alertas práticos de segurança e restrições observáveis.
