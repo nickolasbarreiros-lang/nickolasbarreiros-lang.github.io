@@ -15,7 +15,7 @@ export const huntleyaMeleagris = {
         "imagens/Huntleya meleagris/Huntleya meleagris4.webp"
     ],
     descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, sem pseudobulbos desenvolvidos. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
-    origem: "América do Sul tropical",
+    origem: "América tropical",
     regiao: "Trinidad · norte e centro da América do Sul (incl. Brasil)",
     habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros de campo entre 200 e 600 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
     clima: "Intermediário · úmido e muito ventilado.",
@@ -334,7 +334,7 @@ export const huntleyaMeleagris = {
     "https://www.orquidariopaulista.com.br/produtos/huntleya-meleagris/",
     "https://www.esalq.usp.br/biblioteca/sites/default/files/publicacoes-a-venda/pdf/SPR_Orquideas.pdf"
   ],
-  "limites": "Três estabelecimentos comerciais identificados, dois com orientação de cultivo e um com materiais explicitados. Sem amostra suficiente ou escala comercial calibrada; notas comerciais permanecem null. Receita proposta não ensaiada.",
+  "limites": "Cinco estabelecimentos identificados, incluindo um registro histórico; dois com orientação de cultivo, um com materiais explicitados. Meta de 25 não atingida; notas comerciais permanecem null.",
   "evidenciaComercialVerificada": [
     {
       "fonte": "Orquidário Paulista",
@@ -350,6 +350,16 @@ export const huntleyaMeleagris = {
       "fonte": "Matsuoka",
       "url": "https://orquidariomatsuoka.com.br/",
       "tipo": "oferta comercial, sem orientação de substrato no resultado consultado"
+    },
+    {
+      "fonte": "BR Orquídea",
+      "url": "https://www.br-orquidea.com.br/portugues/default.asp?ct=0&id=plantas_listagem",
+      "tipo": "catálogo BR 00436; sem informação de substrato"
+    },
+    {
+      "fonte": "Orquidário Imirim",
+      "url": "https://proflora.jbrj.gov.br/html/Huntleya%20meleagris_2012.html",
+      "tipo": "registro comercial histórico citado pelo CNCFlora em 2012; disponibilidade atual desconhecida"
     }
   ],
   "evidenciaHorticultural": [
