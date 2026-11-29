@@ -9935,3 +9935,10 @@ main.container{
 .grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .linha-chips-v2{margin:0!important;flex:0 1 auto}
 .grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .conteudo-card-cultivo-v2 > p{flex:0 0 100%;margin:0!important}
 .grade-cultivo-v2 .card-adubacao-v2 strong{font-weight:700;color:#185637}
+
+/* V4.9 — identidade cromática dos menus de cultivo. */
+.card-cultivo-v2.card-rega-v4{background:#eff7fc!important;border-color:#c9e0ee!important}
+.card-cultivo-v2.card-clima-v4{background:#f6f1fb!important;border-color:#dfd2ed!important}
+.card-cultivo-v2.card-adubacao-v2{background:#f2f3f4!important;border-color:#d8dcdf!important}
+.grade-cultivo-v2 :is(.card-rega-v4,.card-clima-v4) .conteudo-card-cultivo-v2 > :is(.linha-chips-v2,.linha-indicadores-v3){width:auto!important;min-width:0!important;flex:0 1 auto!important;margin:0!important}
+@media print{.card-cultivo-v2{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
