@@ -6,7 +6,7 @@ export const huntleyaMeleagris = {
     genero: "Huntleya",
     sinonimo: "Batemannia meleagris",
     tipo: "Espécie botânica",
-    dificuldade: "Difícil",
+    dificuldade: "Moderada",
     caracteristicas: ["Sem pseudobulbos", "Folhas em leque", "Flor solitária grande", "Muito perfumada", "Alta umidade"],
     fotos: [
         "imagens/Huntleya meleagris/Huntleya meleagris1.webp",
@@ -35,15 +35,16 @@ export const huntleyaMeleagris = {
     formasCultivo: {
         perfilVisual: "epifita-sem-pseudobulbos-folhas-leque",
         destaque: "Vaso plástico vasado",
-        resumo: "Espécie sem pseudobulbos e com folhas em leque, sensível à seca completa e ao calor abafado. Requer umidade regular, sombra clara, raízes frescas e oxigenadas.",
+        resumo: "Os leques crescem ao longo do rizoma e exigem espaço lateral. Prefira suportes rasos e ventilados que mantenham umidade regular sem saturação. Proteja as bases foliares e ajuste a frequência de irrigação ao material do suporte e ao clima.",
         metodos: [
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado-v2", estrelas: 5, status: "Mais recomendado na ficha", texto: "Vaso raso, justo e bastante perfurado, para manter umidade sem saturar as raízes." },
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Alternativa", texto: "Vaso pequeno e perfurado onde a umidade ambiental seja alta; acompanhar a secagem acelerada." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Alternativa", texto: "Cesto pequeno, ventilado, com esfagno de fibra longa solto como revestimento interno, sem compactação." },
-            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 2, status: "Uso condicional", texto: "Somente com umidade ambiental muito alta e irrigação frequente; a ausência de pseudobulbos aumenta o risco de desidratação." }
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado-v2", estrelas: 5, status: "Mais recomendado na ficha", texto: "Escolha um vaso raso com perfurações laterais e espaço à frente do rizoma para os novos leques. Fixe a planta sem enterrar as bases foliares. O plástico reduz a perda de água pelas paredes, enquanto os furos favorecem a drenagem e a renovação do ar." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Alternativa", texto: "Use vaso de barro raso e perfurado em ambiente úmido. A evaporação pelas paredes pode refrescar as raízes, mas exige acompanhamento da secagem e da concentração de sais." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Alternativa", texto: "Escolha um cachepô ventilado com espaço para a expansão lateral do rizoma. Forre apenas as aberturas necessárias com esfagno solto, evitando compactação e acompanhando a hidratação das raízes." },
+            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 2, status: "Uso condicional", texto: "Fixe o rizoma em placa ampla, deixando espaço para novos leques e uma pequena proteção de esfagno junto às raízes. Exige umidade elevada e irrigação frequente, sobretudo no calor." }
         ]
     },
     substratoVisual: {
+        modeloComportamento: "MACS-1.2",
         titulo: "Substrato ideal",
         contexto: "Mistura para vaso raso e bastante perfurado",
         resumo: "Mistura aberta que retém umidade moderada e fornece oxigênio continuamente às raízes delicadas.",
@@ -51,20 +52,260 @@ export const huntleyaMeleagris = {
         receitaTexto: "35% casca de pinus média + 35% Chips de coco + 20% perlita grossa + 10% carvão vegetal.",
         perfil: ["Sem pseudobulbos", "Folhas em leque", "Alta umidade", "Raízes sensíveis", "Sombra clara"],
         comportamento: [
-            { nome: "Retenção", valor: 4, icone: "💧" },
+            { nome: "Retenção", valor: 3, icone: "💧" },
             { nome: "Aeração", valor: 4, icone: "💨" },
-            { nome: "Secagem", valor: 2, icone: "⚡" },
+            { nome: "Secagem", valor: 4, icone: "⚡" },
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Mantém espaços de ar ao redor das raízes." },
-            { asset: "chips-coco", nome: "Chips de coco", proporcao: "35%", nota: "umidade", finalidade: "Utilize chips médios previamente lavados para manter água disponível entre regas sem formar massa compacta." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "Favorece oxigenação e drenagem." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "estrutura", finalidade: "Complementa a porosidade da mistura." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Forma uma estrutura aberta ao redor das raízes, mantendo espaços para circulação de ar e drenagem após a rega, sem preencher o recipiente com partículas finas." },
+            { asset: "chips-coco", nome: "Chips de coco", proporcao: "35%", nota: "umidade", finalidade: "Os chips previamente lavados absorvem água e liberam parte dela entre regas. Sua estrutura fibrosa ajuda a manter umidade junto às raízes sem eliminar os espaços de ar." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "A perlita de granulometria grossa ajuda a preservar espaços de ar entre os componentes orgânicos, reduzindo a compactação e facilitando a drenagem após irrigação abundante." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "estrutura", finalidade: "O carvão vegetal limpo complementa a estrutura da mistura e favorece a drenagem. Utilize fragmentos sem pó e acompanhe a hidratação, pois sua retenção é relativamente baixa." }
         ],
         alerta: "Não deixar secar completamente, impor repouso seco, expor ao sol direto ou usar água muito salina. Evitar calor abafado, substrato saturado e água parada no centro dos leques à noite.",
-        notaEvidencia: "MACS 1.1 — revisão documental: Huntleya meleagris, epífita sem pseudobulbos, raízes sensíveis a seca e saturação, requer umidade uniforme e oxigenação. Suportes plástico vasado 5 estrelas, barro e cachepô madeira 4, placa/tronco 2; notas não homologadas. Receita visual 35% pinus médio + 35% chips coco + 20% perlita grossa + 10% carvão = 100%; receitaTexto e itens concordam. A receita principal textual e visual coincidem; as duas alternativas qualitativas são distintas e não equivalem à principal. Avaliar retenção de 35% chips coco e secagem em vaso raso sem pseudobulbos; meta até 25 produtores brasileiros específicos não atingida. POWO aceita Huntleya meleagris, com Batemannia meleagris e Zygopetalum meleagris como sinônimos homotípicos, e registra ocorrência brasileira no Nordeste, Sudeste e Sul. OrquidaRIO (2008) observou populações epífitas entre 200 e 600 m, contrariando restrição anterior a 600–1.300 m; relata orientação histórica de Decker (1946) de mistura de folhas semidecompostas e terra vegetal, sem proporções e não adotada como receita atual. Orquidário Paulista recomenda drenagem rápida e ventilação, sem percentuais. Um produtor brasileiro específico qualitativo, uma referência histórica de cultivo e zero receitas quantitativas específicas confirmadas nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
+        notaEvidencia: "MACS 1.2 provisório: matriz técnica estimada; receita preservada até ensaio comparativo. Meta comercial não atingida. Indicadores calculados pelo modelo, não medidos."
     },
+    auditoriaMACS12: {
+  "status": "provisorio",
+  "pesos": [
+    25,
+    20,
+    20,
+    15,
+    10,
+    5,
+    5
+  ],
+  "matriz": [
+    {
+      "asset": "casca-pinus",
+      "notas": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5
+      ],
+      "indice": 82,
+      "cobertura": 100
+    },
+    {
+      "asset": "carvao-vegetal",
+      "notas": [
+        4,
+        2,
+        5,
+        3,
+        4,
+        5,
+        4
+      ],
+      "indice": 74,
+      "cobertura": 100
+    },
+    {
+      "asset": "casca-macadamia",
+      "notas": [
+        4,
+        2,
+        5,
+        2,
+        null,
+        5,
+        4
+      ],
+      "indice": 70,
+      "cobertura": 90
+    },
+    {
+      "asset": "esfagno",
+      "notas": [
+        4,
+        5,
+        2,
+        3,
+        4,
+        2,
+        4
+      ],
+      "indice": 71,
+      "cobertura": 100
+    },
+    {
+      "asset": "chips-coco",
+      "notas": [
+        4,
+        5,
+        4,
+        2,
+        null,
+        3,
+        5
+      ],
+      "indice": 77.78,
+      "cobertura": 90
+    },
+    {
+      "asset": "fibra-coco",
+      "notas": [
+        3,
+        4,
+        3,
+        2,
+        null,
+        2,
+        3
+      ],
+      "indice": 60,
+      "cobertura": 90
+    },
+    {
+      "asset": "casca-arroz-carbonizada",
+      "notas": [
+        3,
+        2,
+        4,
+        2,
+        null,
+        3,
+        3
+      ],
+      "indice": 56.67,
+      "cobertura": 90
+    },
+    {
+      "asset": "terra-vegetal",
+      "notas": [
+        1,
+        4,
+        1,
+        2,
+        null,
+        1,
+        1
+      ],
+      "indice": 36.67,
+      "cobertura": 90
+    },
+    {
+      "asset": "composto-organico",
+      "notas": [
+        1,
+        4,
+        1,
+        1,
+        null,
+        1,
+        1
+      ],
+      "indice": 33.33,
+      "cobertura": 90
+    },
+    {
+      "asset": "brita",
+      "notas": [
+        2,
+        1,
+        5,
+        1,
+        null,
+        5,
+        3
+      ],
+      "indice": 50,
+      "cobertura": 90
+    },
+    {
+      "asset": "argila-expandida",
+      "notas": [
+        3,
+        2,
+        5,
+        2,
+        null,
+        5,
+        4
+      ],
+      "indice": 64.44,
+      "cobertura": 90
+    },
+    {
+      "asset": "pedra-pomes",
+      "notas": [
+        4,
+        3,
+        5,
+        2,
+        null,
+        5,
+        4
+      ],
+      "indice": 74.44,
+      "cobertura": 90
+    },
+    {
+      "asset": "perlita",
+      "notas": [
+        4,
+        3,
+        5,
+        2,
+        null,
+        4,
+        4
+      ],
+      "indice": 73.33,
+      "cobertura": 90
+    },
+    {
+      "asset": "vermiculita",
+      "notas": [
+        2,
+        5,
+        2,
+        1,
+        null,
+        2,
+        2
+      ],
+      "indice": 50,
+      "cobertura": 90
+    },
+    {
+      "asset": "areia-grossa",
+      "notas": [
+        2,
+        2,
+        2,
+        1,
+        null,
+        4,
+        2
+      ],
+      "indice": 38.89,
+      "cobertura": 90
+    }
+  ],
+  "criterios": [
+    "perfil radicular",
+    "adequação hídrica",
+    "aeração",
+    "evidência especializada",
+    "evidência comercial",
+    "durabilidade",
+    "suporte"
+  ],
+  "fontes": [
+    "https://www.aos.org/explore/huntleya",
+    "https://www.sitionhamercedes.com.br/huntleya-meleagris",
+    "https://www.orquidariopaulista.com.br/produtos/huntleya-meleagris/",
+    "https://www.esalq.usp.br/biblioteca/sites/default/files/publicacoes-a-venda/pdf/SPR_Orquideas.pdf"
+  ],
+  "limites": "Notas técnicas preliminares; evidência comercial ausente registrada como null; justificativas individuais e calibração pendentes."
+},
     errosComuns: [
     "Deixar as raízes secarem completamente entre regas.",
     "Usar vaso grande com secagem lenta.",
@@ -95,9 +336,9 @@ export const huntleyaMeleagris = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 52,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 40,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -213,13 +454,13 @@ export const huntleyaMeleagris = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo exigente. Reserve o local mais fresco, sombreado e ventilado do orquidário, use água de boa qualidade e evite recipientes que superaqueçam. No verão, noites abafadas são o principal gargalo." },
-        montanhaFrio: { texto: "Em ambiente protegido. Mantenha umidade constante e proteja de geadas ou frio excessivo." }
+        litoralQuente: { texto: "Em litoral quente, a umidade ambiental favorece a hidratação, mas noites abafadas podem dificultar a indução floral. Reserve um local arejado, com luz filtrada e raízes protegidas do superaquecimento. Ajuste as regas ao calor, sem saturar o recipiente, e observe o crescimento antes de intensificar a adubação." },
+        montanhaFrio: { texto: "Em montanha com noites amenas, a redução térmica pode favorecer a indução floral. Mantenha luz filtrada e umidade regular, evitando correntes frias, geadas e água acumulada nas folhas. Durante períodos nublados, reduza a frequência das regas conforme a secagem do substrato, preservando a ventilação." }
     },
     mesesFloracao: [1, 2],
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "intermediario" }
     },
-        avaliacoes: { cultivo: 2, floracao: 3, perfume: 5, luminosidade: 3, agua: 5, raridade: 4 }
+        avaliacoes: { cultivo: 3, floracao: 3, perfume: 5, luminosidade: 3, agua: 5, raridade: 4 }
 };
