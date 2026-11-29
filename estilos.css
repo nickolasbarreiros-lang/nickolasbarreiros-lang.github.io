@@ -9920,3 +9920,11 @@ main.container{
  .comportamento-mistura-v423 > *, .erros-comuns-v2 li {display:inline-flex!important;vertical-align:middle;width:48%!important;margin:3px 1%!important;box-sizing:border-box;font-size:12px!important}
  .erros-comuns-v2 {display:block!important;overflow:visible!important;break-inside:avoid!important;page-break-inside:avoid!important}
 }
+
+/* V4.9 — guia de cultivo em faixas horizontais independentes. */
+.grade-cultivo-v2{grid-template-columns:minmax(0,1fr)!important;align-items:start!important;gap:12px!important}
+.grade-cultivo-v2 > .card-cultivo-v2{grid-column:1 / -1!important;grid-row:auto!important;min-height:0!important;height:auto!important;align-self:start!important;align-items:start!important}
+.grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2 > *{box-sizing:border-box;min-width:0;margin:0!important;padding:10px 12px!important;border:1px solid #dce6de!important;border-radius:9px;background:#fff;overflow-wrap:anywhere;break-inside:avoid}
+@media screen and (max-width:620px){.grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2{grid-template-columns:minmax(0,1fr)}}
+@media print{.grade-cultivo-v2{display:block!important}.grade-cultivo-v2 > .card-cultivo-v2{margin-bottom:10px;break-inside:avoid;page-break-inside:avoid}.grade-cultivo-v2 .card-adubacao-v2 .lista-estruturada-v2{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
