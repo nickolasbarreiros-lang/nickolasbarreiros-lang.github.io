@@ -5,7 +5,7 @@ export const aciantheraPubescens = {
     genero: "Acianthera",
     tipo: "Espécie botânica",
     sinonimo: "Pleurothallis pubescens",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     origem: "América Tropical",
     regiao: "México · América Central · Caribe · América do Sul (incl. Brasil, Paraguai, Uruguai e NE da Argentina)",
     habitat: "Epífita de florestas densas e úmidas, com registros aproximadamente entre 500 e 1.900 m. A distribuição vai do México à América do Sul tropical, incluindo o Sul e o Sudeste do Brasil. Há referências a temperaturas de cultivo quentes a frescas, conforme a procedência.",
@@ -102,7 +102,7 @@ export const aciantheraPubescens = {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
         "indice": 29,
-        "classificacao": "Moderada",
+        "classificacao": "Fácil",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -139,10 +139,11 @@ export const aciantheraPubescens = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
-            "extrema": "90–100"
+            "muitoDificil": "90–100"
         }
     },
     indiceAdaptacaoRegional: {

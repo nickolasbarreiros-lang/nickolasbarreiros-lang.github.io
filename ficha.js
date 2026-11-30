@@ -1044,6 +1044,7 @@ function rotuloDificuldadeCultivo(valor) {
     const original = String(valor || "").trim();
     const normalizado = original.toLowerCase();
 
+    if (normalizado.includes("muito fácil")) return "muito fácil";
     if (normalizado.includes("fácil") || normalizado.includes("facil")) return "fácil";
     if (normalizado.includes("moder")) return "moderado";
     if (normalizado.includes("difícil") || normalizado.includes("dificil") || normalizado.includes("avanç")) return "avançado";
@@ -1075,7 +1076,7 @@ function criarSelos(orquidea) {
     }
 
     if (dificuldade.includes("fácil") || dificuldade.includes("facil")) {
-        selos.push(["🟢", "Cultivo fácil"]);
+        selos.push(["🟢", dificuldade.includes("muito") ? "Cultivo muito fácil" : "Cultivo fácil"]);
     } else if (dificuldade.includes("moder")) {
         selos.push(["🟡", "Cultivo moderado"]);
     } else if (dificuldade.includes("difícil") || dificuldade.includes("dificil") || dificuldade.includes("avanç")) {

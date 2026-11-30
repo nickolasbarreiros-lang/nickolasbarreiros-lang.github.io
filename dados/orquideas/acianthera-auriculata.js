@@ -5,7 +5,7 @@ export const aciantheraAuriculata = {
     genero: "Acianthera",
     tipo: "Espécie botânica",
     sinonimo: "Pleurothallis auriculata Lindl.",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     origem: "Brasil e Bolívia",
     regiao: "Brasil — Nordeste, Sudeste e Sul; também registrada na Bolívia",
     habitat: "Epífita de florestas estacionais e outros ambientes florestais tropicais. Há registros brasileiros em floresta mesófila semidecidual e em capões de mata montanos; na Serra do Ouro Branco foi coletada em torno de 1.400 m, e no Paraná há registro ecológico próximo de 1.169 m.",
@@ -97,7 +97,7 @@ export const aciantheraAuriculata = {
         versao: "IDC 3.2 — selo por facilidade",
         escala: "dificuldade",
         indice: 33,
-        classificacao: "Moderada",
+        classificacao: "Fácil",
         cultivoEstrelas: 4,
         criterios: {
             temperatura: { notaDificuldade: 2, peso: 15 },
@@ -109,7 +109,7 @@ export const aciantheraAuriculata = {
             sazonalidade: { notaDificuldade: 1, peso: 10 },
             floracao: { notaDificuldade: 1, peso: 20 }
         },
-        faixas: { facil: "0–25", moderada: "26–50", dificil: "51–89", extrema: "90–100" }
+        faixas: { muitoFacil: "0–25", facil: "26–35", moderada: "36–50", dificil: "51–89", muitoDificil: "90–100" }
     },
     indiceAdaptacaoRegional: {
         versao: "IAR 2.0 — revisão científica",

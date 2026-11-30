@@ -5,7 +5,7 @@ export const aeridesOdorata = {
     nome: "Aerides odorata",
     genero: "Aerides",
     tipo: "Espécie botânica epífita asiática",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Epífita",
         "Muito perfumada",
@@ -150,7 +150,7 @@ export const aeridesOdorata = {
             "facil": "26–35",
             "moderada": "36–50",
             "dificil": "51–89",
-            "extrema": "90–100"
+            "muitoDificil": "90–100"
         }
     },
     indiceAdaptacaoRegional: {

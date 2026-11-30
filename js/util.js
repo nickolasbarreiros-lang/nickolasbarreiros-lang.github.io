@@ -216,9 +216,10 @@ export function criarEstrelas(nota) {
 
 export function obterNivelDificuldade(dificuldade) {
     const niveis = {
-        "Fácil": 1,
-        "Moderada": 2,
-        "Difícil": 3
+        "Muito fácil": 1,
+        "Fácil": 2,
+        "Moderada": 3,
+        "Difícil": 4
     };
 
     return niveis[dificuldade] || 99;

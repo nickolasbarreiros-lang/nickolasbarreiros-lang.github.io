@@ -5,7 +5,7 @@ export const anathallisSclerophylla = {
     genero: "Anathallis",
     tipo: "Espécie botânica epífita neotropical",
     sinonimo: "Pleurothallis sclerophylla",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     origem: "América do Sul tropical e Antilhas venezuelanas",
     regiao: "Antilhas venezuelanas · América do Sul tropical (incl. Brasil)",
     habitat: "Epífita de florestas úmidas e nebulosas, cerca de 480–3.100 m. Também há registro no Brasil em mata de galeria associada a campo rupestre. Para o cultivo, isso reforça a importância de umidade frequente, ar renovado e proteção contra sol direto intenso.",
@@ -31,7 +31,7 @@ export const anathallisSclerophylla = {
         "climaFloracao": { "faixa": "intermediario" }
     },
     avaliacoes: {
-        cultivo: 4,
+        cultivo: 5,
         floracao: 4,
         perfume: 3,
         luminosidade: 2,
@@ -128,7 +128,7 @@ export const anathallisSclerophylla = {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
         "indice": 18,
-        "classificacao": "Fácil",
+        "classificacao": "Muito fácil",
         "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
@@ -169,7 +169,7 @@ export const anathallisSclerophylla = {
             "facil": "26–35",
             "moderada": "36–50",
             "dificil": "51–89",
-            "extrema": "90–100"
+            "muitoDificil": "90–100"
         }
     },
     indiceAdaptacaoRegional: {

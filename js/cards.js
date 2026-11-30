@@ -139,7 +139,7 @@ export function obterClasseDificuldade(dificuldade) {
             .toLowerCase()
             .trim();
 
-    if (valor === "fácil" || valor === "facil") {
+    if (valor === "fácil" || valor === "facil" || valor === "muito fácil") {
         return "dificuldade-facil";
     }
 
