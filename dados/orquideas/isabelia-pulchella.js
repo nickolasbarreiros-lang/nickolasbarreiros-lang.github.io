@@ -64,48 +64,100 @@ export const isabeliaPulchella = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 49.5,
+    "indice": 44,
     "classificacao": "Moderada",
     "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
-        "notaDificuldade": 7,
+        "notaDificuldade": 2,
+        "justificativa": "Tolera de fresco a quente; noites quentes podem reduzir a floração.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://www.aos.org/explore/isabelia",
+          "https://www.orchidweb.com/orchids/other-orchids/species/isabelia-pulchella-syn-neolauchea-pulchello"
+        ],
         "peso": 15
       },
       "rega": {
-        "notaDificuldade": 4,
+        "notaDificuldade": 3,
+        "justificativa": "Planta montada pode pedir rega diária no calor e desidrata com facilidade; as raízes precisam secar depressa.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://www.aos.org/explore/isabelia",
+          "https://orchid.guru/content/orchids/n/neolauchea/pulchella"
+        ],
         "peso": 15
       },
       "umidade": {
-        "notaDificuldade": 5,
+        "notaDificuldade": 3,
+        "justificativa": "Faixa citada de cerca de 65% a 80%.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://orchid.guru/content/orchids/n/neolauchea/pulchella"
+        ],
         "peso": 10
       },
       "ventilacao": {
-        "notaDificuldade": 4,
+        "notaDificuldade": 3,
+        "justificativa": "Pede circulação de ar constante.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://www.aos.org/explore/isabelia"
+        ],
         "peso": 10
       },
       "luminosidade": {
-        "notaDificuldade": 3,
+        "notaDificuldade": 2,
+        "justificativa": "Luz filtrada, baixa a média; há fonte indicando luz forte. Faixa ampla.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://www.orchidweb.com/orchids/other-orchids/species/isabelia-pulchella-syn-neolauchea-pulchello",
+          "https://www.aos.org/explore/isabelia",
+          "https://orchids.fandom.com/wiki/Isabelia_pulchella"
+        ],
         "peso": 10
       },
       "raizesSubstrato": {
-        "notaDificuldade": 5,
+        "notaDificuldade": 4,
+        "justificativa": "Montagem preferida; a planta reage mal à quebra do torrão e as divisões se recuperam com dificuldade.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://www.aos.org/explore/isabelia"
+        ],
         "peso": 10
       },
       "sazonalidade": {
-        "notaDificuldade": 4,
+        "notaDificuldade": 2,
+        "justificativa": "Inverno mais fresco e com menos adubo, sem deixar secar por completo.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html"
+        ],
         "peso": 10
       },
       "floracao": {
-        "notaDificuldade": 6,
+        "notaDificuldade": 3,
+        "justificativa": "Floresce no outono; noites frescas favorecem.",
+        "apoio": "direta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/04/isabelia-pulchella-care-and-culture.html",
+          "https://orchid.guru/content/orchids/n/neolauchea/pulchella"
+        ],
         "peso": 20
       }
     },
     "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
-      "dificil": "51–89",
-      "extrema": "90–100"
+      "muitoFacil": "0–14",
+      "facil": "15–28",
+      "moderada": "29–55",
+      "dificil": "56–89",
+      "muitoDificil": "90–100"
     }
   },
   "indiceAdaptacaoRegional": {

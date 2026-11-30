@@ -1,6 +1,6 @@
 # IDC 3.2 — notas propostas com fontes: grupo A
 
-**Situação: proposta para aprovação. Nenhuma ficha foi alterada.**
+**Situação: aprovado e aplicado na branch em 30/11/2026 (não publicado).**
 
 Consulta em 30/11/2026. Fórmula: IDC = (Σ nota × peso − 100) / 4. A escolha das notas é um julgamento editorial a partir das fontes; as fontes não atribuem notas.
 
