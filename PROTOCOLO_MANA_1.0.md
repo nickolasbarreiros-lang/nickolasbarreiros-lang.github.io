@@ -72,3 +72,8 @@ Não chamar essas orientações de tratamento médico, medicamento ou cura. São
 
 ### Correção da diretriz anterior
 A frase “quando produto, dose ou intervalo não estiverem verificados, omitir a prescrição numérica e indicar que não há recomendação específica estabelecida” não deve ser aplicada automaticamente ao campo Bioestimulantes / Raízes, pois conflita com a referência prática geral acima. Para esta modalidade, manter SeaCrop ou Rootex com as doses e intervalos padronizados, salvo contraindicação ou ajuste específico fundamentado.
+
+
+## Padronização editorial — Bioestimulantes / Raízes
+Texto público padrão: 🌱 **Bioestimulantes / Raízes:** **SeaCrop** (1 mL por litro de água, a cada 15 dias) ou **Rootex** (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando **apenas um** dos produtos (nunca simultaneamente).
+Preservar restrições específicas por espécie, inclusive repouso sazonal. Esta redação substitui a apresentação repetitiva anterior, sem alterar doses nem homologar sua eficácia. Alterar exclusivamente o trecho de bioestimulantes dentro da string de adubação, preservando todos os demais campos; validar sintaxe antes da publicação.
