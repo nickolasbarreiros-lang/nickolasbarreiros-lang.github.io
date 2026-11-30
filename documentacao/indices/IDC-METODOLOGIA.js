@@ -7,8 +7,8 @@
 // O índice mede DIFICULDADE; as estrelas de cultivo medem FACILIDADE:
 // 0–14   Muito fácil    ★★★★★
 // 15–28  Fácil          ★★★★☆
-// 29–40  Moderada       ★★★☆☆
-// 41–89  Difícil        ★★☆☆☆
+// 29–55  Moderada       ★★★☆☆
+// 56–89  Difícil        ★★☆☆☆
 // 90–100 Muito difícil  ★☆☆☆☆
 //
 // Pesos:

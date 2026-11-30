@@ -92,12 +92,12 @@ Todas as notas iguais a 5 resultam em IDC 100.
 5. CLASSIFICAÇÃO OFICIAL POR ESTRELAS
 0 a 14:   ★★★★★ — Muito fácil
 15 a 28:  ★★★★☆ — Fácil
-29 a 40:  ★★★☆☆ — Moderada
-41 a 89:  ★★☆☆☆ — Difícil
+29 a 55:  ★★★☆☆ — Moderada
+56 a 89:  ★★☆☆☆ — Difícil
 90 a 100: ★☆☆☆☆ — Muito difícil
 
 Resultados fracionários são arredondados para o inteiro mais próximo, com 0,5 para cima, antes da classificação (decisão aprovada em 30/11/2026).
-Faixas recalibradas em 30/11/2026 (opção C da análise de equilíbrio); são uma escolha editorial.
+Faixas recalibradas em 30/11/2026 (opção 1 da simulação de faixas); são uma escolha editorial, a rever após a revisão das notas.
 
 6. EXEMPLO DE CÁLCULO (HIPOTÉTICO)
 Critério                 Nota  Peso  Produto

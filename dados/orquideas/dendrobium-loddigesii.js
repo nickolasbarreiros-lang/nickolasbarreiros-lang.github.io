@@ -6,7 +6,7 @@ export const dendrobiumLoddigesii = {
     "sinonimo": "Callista loddigesii",
     "genero": "Dendrobium",
     "tipo": "Espécie botânica",
-    "dificuldade": "Difícil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Espécie compacta de hábito pendente",
         "Hastes finas, articuladas e duráveis",
@@ -95,8 +95,8 @@ export const dendrobiumLoddigesii = {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
         "indice": 48,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -131,7 +131,7 @@ export const dendrobiumLoddigesii = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -220,7 +220,7 @@ export const dendrobiumLoddigesii = {
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
         "avaliacoes": {
-        "cultivo": 2,
+        "cultivo": 3,
         "floracao": 4,
         "perfume": 4,
         "luminosidade": 4,

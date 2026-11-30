@@ -10,17 +10,19 @@ Apoio de cada nota: **Direta** = fonte sobre a espécie; **Indireta** = gênero,
 
 | Orquídea | Proposta anterior | Nova proposta | Classe | Faixa possível* | Direta / Indireta / Sem fonte |
 |---|---|---|---|---|---|
-| Isabelia pulchella | 40 | **44** | Difícil | 44–44 | 8 / 0 / 0 |
+| Isabelia pulchella | 40 | **44** | Moderada | 44–44 | 8 / 0 / 0 |
 | Stelis ciliaris | 45 | **40** | Moderada | 30–53 | 4 / 2 / 2 |
-| Bifrenaria harrisoniae | 25 | **46** | Difícil | 44–49 | 7 / 1 / 0 |
-| Rlc. Chia Lin | 23 | **41** | Difícil | 16–66 | 0 / 8 / 0 |
+| Bifrenaria harrisoniae | 25 | **46** | Moderada | 44–49 | 7 / 1 / 0 |
+| Rlc. Chia Lin | 23 | **41** | Moderada | 16–66 | 0 / 8 / 0 |
 | Octomeria micrantha | 29 | **36** | Moderada | 18–55 | 2 / 4 / 2 |
 
 \* Faixa obtida ao variar em 1 ponto, para baixo e para cima, todas as notas sem apoio direto.
 
-## Alerta sobre as faixas atuais
+## Alerta sobre as faixas da opção C (substituídas)
 
-Se os oito critérios recebem nota 3 ("exigência moderada" na matriz), o IDC é **50**, que nas faixas atuais é **Difícil**. A classe Moderada (29–40) só aparece quando a média ponderada das notas fica abaixo de cerca de 2,6. As faixas (opção C) foram calibradas sobre as notas que já existiam no catálogo; notas atribuídas com a matriz tendem a cair em Difícil. Exemplo: a *Bifrenaria harrisoniae*, chamada de fácil por uma das fontes, resulta em Difícil.
+Depois desta consulta foi aplicada a opção 1 (Moderada 29–55; Difícil 56–89). Com ela, as cinco notas propostas acima resultam em **Moderada**. As classes da tabela de resumo e dos títulos foram atualizadas; o texto abaixo registra o motivo da mudança.
+
+Se os oito critérios recebem nota 3 ("exigência moderada" na matriz), o IDC é **50**, que nas faixas daquela data era **Difícil**. A classe Moderada (29–40) só aparece quando a média ponderada das notas fica abaixo de cerca de 2,6. As faixas (opção C) foram calibradas sobre as notas que já existiam no catálogo; notas atribuídas com a matriz tendem a cair em Difícil. Exemplo: a *Bifrenaria harrisoniae*, chamada de fácil por uma das fontes, resulta em Difícil.
 
 ## Limites das fontes
 
@@ -30,7 +32,7 @@ Se os oito critérios recebem nota 3 ("exigência moderada" na matriz), o IDC é
 
 ## Isabelia pulchella
 
-IDC proposto: **44 — Difícil**
+IDC proposto: **44 — Moderada**
 
 | Critério (peso) | Nota | Apoio | Justificativa | Fontes |
 |---|---|---|---|---|
@@ -66,7 +68,7 @@ IDC proposto: **40 — Moderada**
 
 ## Bifrenaria harrisoniae
 
-IDC proposto: **46 — Difícil**
+IDC proposto: **46 — Moderada**
 
 | Critério (peso) | Nota | Apoio | Justificativa | Fontes |
 |---|---|---|---|---|
@@ -83,7 +85,7 @@ IDC proposto: **46 — Difícil**
 
 ## Rlc. Chia Lin
 
-IDC proposto: **41 — Difícil**
+IDC proposto: **41 — Moderada**
 
 | Critério (peso) | Nota | Apoio | Justificativa | Fontes |
 |---|---|---|---|---|

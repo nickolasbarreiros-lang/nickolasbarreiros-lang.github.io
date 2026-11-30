@@ -1,5 +1,7 @@
 # IDC 3.2 — faixas novas aplicadas (30/11/2026)
 
+**Atualização (30/11/2026):** as faixas desta tabela foram substituídas pela opção 1 (Moderada 29–55; Difícil 56–89). Ver `IDC-3.2-SIMULACAO-FAIXAS.md`. A tabela abaixo é o registro da aplicação anterior.
+
 Aprovado pelo responsável (opção C): Muito fácil 0–14; Fácil 15–28; Moderada 29–40; Difícil 41–89; Muito difícil 90–100. Aplicado a 129 fichas com notas válidas, na branch. Escolha editorial, sem homologação científica.
 
 | Ficha | Antes | IDC antes | IDC agora | Classe agora |

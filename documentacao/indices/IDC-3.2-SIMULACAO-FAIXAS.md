@@ -1,6 +1,6 @@
 # IDC 3.2 — simulação de faixas
 
-**Somente simulação. Nenhuma ficha foi alterada.**
+**Opção 1 aprovada e aplicada na branch em 30/11/2026.** As tabelas comparam as opções com a faixa anterior (opção C). Notas das fichas não foram alteradas.
 
 Base: 129 fichas com as oito notas válidas (1 a 5). Ficam fora 27: 15 sem notas, 10 com nota 0 e 2 com notas fora da escala.
 

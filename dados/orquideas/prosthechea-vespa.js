@@ -4,7 +4,7 @@ export const prosthecheaVespa = {
   "nome": "Prosthechea vespa",
   "genero": "Prosthechea",
   "tipo": "Espécie botânica",
-  "dificuldade": "Difícil",
+  "dificuldade": "Moderada",
   "fotos": [
     "https://garden.org/pics/2016-12-21/robertduval14/3a78c7.jpg",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Prosthechea%20vespa%208.jpg",
@@ -62,8 +62,8 @@ export const prosthecheaVespa = {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
     "indice": 44,
-    "classificacao": "Difícil",
-    "cultivoEstrelas": 2,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -98,7 +98,7 @@ export const prosthecheaVespa = {
         "peso": 20
       }
     },
-    "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
   },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
@@ -195,7 +195,7 @@ export const prosthecheaVespa = {
     }
   },
   "avaliacoes": {
-    "cultivo": 2,
+    "cultivo": 3,
     "floracao": 3,
     "perfume": 2,
     "luminosidade": 4,

@@ -109,7 +109,7 @@ export const aciantheraAuriculata = {
             sazonalidade: { notaDificuldade: 1, peso: 10 },
             floracao: { notaDificuldade: 1, peso: 20 }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         versao: "IAR 2.0 — revisão científica",
