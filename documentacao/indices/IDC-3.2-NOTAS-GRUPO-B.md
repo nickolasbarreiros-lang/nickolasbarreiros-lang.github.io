@@ -1,6 +1,6 @@
 # IDC 3.2 — notas propostas com fontes: grupo B
 
-**Situação: proposta para aprovação. Nenhuma ficha deste grupo foi alterada.**
+**Situação: aprovado e aplicado na branch em 30/11/2026 (não publicado).**
 
 Consulta em 30/11/2026. Fórmula: IDC = (Σ nota × peso − 100) / 4. Faixas: 0–14 Muito fácil; 15–28 Fácil; 29–55 Moderada; 56–89 Difícil; 90–100 Muito difícil. As fontes não atribuem notas; a conversão é um julgamento editorial.
 

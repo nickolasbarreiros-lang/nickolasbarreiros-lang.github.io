@@ -5,7 +5,104 @@ export const cattleyaABrazilianDream = {
     nome: "Cattleya A Brazilian Dream",
     genero: "Cattleya",
     tipo: "Híbrido primário horticultural",
-    dificuldade: "Fácil",
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 53,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 3,
+        "justificativa": "Dias quentes com noites mais frescas nos dois parentais.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Raízes úmidas no crescimento, secando entre regas.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Cerca de 70% a 80% no período de crescimento.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Ventilação regular a constante.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Luz muito clara.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 4,
+        "justificativa": "Raízes precisam secar rápido; replante fora de hora pode enfraquecer a planta.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html",
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Os dois parentais têm descanso de inverno com menos água.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Floração depende de luz, noites frescas e raízes saudáveis.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://travaldo.blogspot.com/2018/05/cattleya-nobilior-orchid-plant-care-and-culture.html",
+          "https://travaldo.blogspot.com/2019/06/cattleya-loddigesii-care-and-culture.html"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–14",
+      "facil": "15–28",
+      "moderada": "29–55",
+      "dificil": "56–89",
+      "muitoDificil": "90–100"
+    }
+  },
+  "avaliacoes": { "cultivo": 3 },
+    dificuldade: "Moderada",
     caracteristicas: [
         "C. nobilior × C. loddigesii",
         "Híbrido primário",
