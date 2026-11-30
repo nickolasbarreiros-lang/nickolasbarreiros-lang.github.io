@@ -1,14 +1,15 @@
 // IDC 3.2 — Índice de Dificuldade de Cultivo
 //
-// O IDC continua medindo DIFICULDADE:
-// 0–25 Fácil | 26–50 Moderada | 51–89 Difícil | 90–100 Extrema.
+// Documento de referência: IDC-3.2-METODOLOGIA.txt
+// IDC = (soma(nota × peso) - 100) / 4, com notas de 1 a 5.
+// Arredondar ao inteiro mais próximo (0,5 para cima) antes de classificar.
 //
-// O selo visual "Cultivo" mede FACILIDADE e, portanto, é inverso ao IDC:
-// 0–25   = ★★★★★
-// 26–35  = ★★★★☆
-// 36–50  = ★★★☆☆
-// 51–89  = ★★☆☆☆
-// 90–100 = ★☆☆☆☆
+// O índice mede DIFICULDADE; as estrelas de cultivo medem FACILIDADE:
+// 0–25   Muito fácil    ★★★★★
+// 26–35  Fácil          ★★★★☆
+// 36–50  Moderada       ★★★☆☆
+// 51–89  Difícil        ★★☆☆☆
+// 90–100 Muito difícil  ★☆☆☆☆
 //
 // Pesos:
 // Temperatura 15%; Rega 15%; Umidade 10%; Ventilação 10%;
@@ -21,11 +22,14 @@ export const idcMetodologia = {
     temperatura: 15, rega: 15, umidade: 10, ventilacao: 10,
     luminosidade: 10, raizesSubstrato: 10, sazonalidade: 10, floracao: 20
   },
+  formula: "(soma(nota × peso) - 100) / 4",
+  arredondamento: "inteiro mais próximo, 0,5 para cima",
   faixas: [
-    {min:0,max:25,nivel:"Fácil"},
-    {min:26,max:50,nivel:"Moderada"},
+    {min:0,max:25,nivel:"Muito fácil"},
+    {min:26,max:35,nivel:"Fácil"},
+    {min:36,max:50,nivel:"Moderada"},
     {min:51,max:89,nivel:"Difícil"},
-    {min:90,max:100,nivel:"Extrema"}
+    {min:90,max:100,nivel:"Muito difícil"}
   ],
   seloCultivo: [
     {min:0,max:25,estrelas:5},

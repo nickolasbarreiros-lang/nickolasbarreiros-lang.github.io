@@ -1,0 +1,132 @@
+ORQUIDÁRIO DIGITAL
+IDC 3.2 — ÍNDICE DE DIFICULDADE DE CULTIVO
+
+1. OBJETIVO
+O IDC mede a dificuldade de cultivo de uma espécie de orquídea em uma escala de 0 a 100. Quanto menor o índice, mais fácil o cultivo. O índice é distinto do IAR, que avalia a adaptação regional.
+
+2. CRITÉRIOS E PESOS OFICIAIS
+Temperatura: 15%
+Rega: 15%
+Umidade: 10%
+Ventilação: 10%
+Luminosidade: 10%
+Raízes e substrato: 10%
+Sazonalidade e repouso: 10%
+Floração: 20%
+TOTAL: 100%
+
+3. ATRIBUIÇÃO DAS NOTAS
+Cada critério recebe uma nota de dificuldade de 1 a 5, justificada nos metadados da espécie.
+1 — Muito fácil
+2 — Fácil
+3 — Moderada
+4 — Difícil
+5 — Muito difícil
+
+O protocolo V4.9 consultado não detalha limites objetivos para cada nota. A matriz abaixo é uma PROPOSTA de padronização, não uma regra oficial já homologada.
+
+TEMPERATURA (15%)
+1: Muito tolerante a variações térmicas.
+2: Tolerante, com pequenas restrições.
+3: Necessita de faixa térmica específica.
+4: Sensível a temperaturas fora da faixa ideal.
+5: Exige controle térmico rigoroso.
+
+REGA (15%)
+1: Muito tolerante a variações na frequência de rega.
+2: Pouco exigente.
+3: Necessita de regas regulares e controladas.
+4: Sensível a erros de rega.
+5: Exige controle hídrico rigoroso.
+
+UMIDADE (10%)
+1: Muito adaptável.
+2: Pouco exigente.
+3: Necessita de umidade moderada e regular.
+4: Exige faixa específica de umidade.
+5: Exige controle rigoroso da umidade.
+
+VENTILAÇÃO (10%)
+1: Ventilação convencional suficiente.
+2: Pouco exigente.
+3: Necessita de ventilação regular.
+4: Necessita de ventilação intensa ou específica.
+5: Exige controle rigoroso da circulação de ar.
+
+LUMINOSIDADE (10%)
+1: Muito adaptável.
+2: Ampla tolerância luminosa.
+3: Necessita de faixa específica de luminosidade.
+4: Sensível a variações de luminosidade.
+5: Exige faixa luminosa muito restrita.
+
+RAÍZES E SUBSTRATO (10%)
+1: Muito adaptáveis a diferentes formas de cultivo.
+2: Pouco exigentes.
+3: Necessitam de substrato ou suporte específico.
+4: Raízes sensíveis a erros de manejo.
+5: Cultivo radicular complexo.
+
+SAZONALIDADE E REPOUSO (10%)
+1: Não necessita de repouso específico.
+2: Repouso pouco definido.
+3: Necessita de redução sazonal das regas.
+4: Repouso específico obrigatório.
+5: Exige repouso rigorosamente controlado.
+
+FLORAÇÃO (20%)
+1: Muito fácil de induzir em condições adequadas de cultivo.
+2: Fácil, com poucas exigências adicionais.
+3: Moderadamente exigente.
+4: Difícil, com condições específicas de indução floral.
+5: Extremamente exigente, com condições de indução difíceis de reproduzir.
+
+4. FÓRMULA OFICIAL
+IDC = [SOMA(nota × peso) - 100] / 4
+
+Utilizar os pesos como números inteiros (15, 10, 20 etc.).
+A soma ponderada mínima é 100 e a máxima é 500.
+Todas as notas iguais a 1 resultam em IDC 0.
+Todas as notas iguais a 5 resultam em IDC 100.
+
+5. CLASSIFICAÇÃO OFICIAL POR ESTRELAS
+0 a 25:   ★★★★★ — Muito fácil
+26 a 35:  ★★★★☆ — Fácil
+36 a 50:  ★★★☆☆ — Moderada
+51 a 89:  ★★☆☆☆ — Difícil
+90 a 100: ★☆☆☆☆ — Muito difícil
+
+Resultados fracionários são arredondados para o inteiro mais próximo, com 0,5 para cima, antes da classificação (decisão aprovada em 30/11/2026).
+
+6. EXEMPLO DE CÁLCULO (HIPOTÉTICO)
+Critério                 Nota  Peso  Produto
+Temperatura                2    15      30
+Rega                       2    15      30
+Umidade                    3    10      30
+Ventilação                 2    10      20
+Luminosidade               2    10      20
+Raízes e substrato         2    10      20
+Sazonalidade e repouso     1    10      10
+Floração                   3    20      60
+TOTAL                          100     220
+
+IDC = (220 - 100) / 4 = 30
+Classificação: ★★★★☆ — Fácil.
+
+7. LIMITAÇÕES E PROPOSTA DE EVOLUÇÃO PARA IDC 3.3
+- As faixas de estrelas são desproporcionais: IDC 51 e IDC 89 recebem a mesma classificação.
+- O protocolo consultado não apresenta uma matriz objetiva de atribuição das 40 notas possíveis (oito critérios com cinco níveis cada).
+- Recomenda-se estabelecer critérios mensuráveis, considerando tolerância térmica, sensibilidade à desidratação e ao encharcamento, exigências de ventilação, luminosidade, repouso e indução floral.
+- Recomenda-se revisar as faixas de classificação e definir explicitamente o tratamento de resultados fracionários.
+- Manter inicialmente os oito critérios e seus pesos, validar a nova metodologia em espécies representativas e registrar as justificativas de cada nota.
+
+Essas recomendações não alteram a metodologia IDC 3.2 vigente sem aprovação e implementação posteriores.
+
+FONTE: Protocolo Orquidário Digital V4.9 — revisão editorial de 27/11/2026, seção 5, página 2.
+
+
+8. DECISÕES APROVADAS EM 30/11/2026
+- Adotar as cinco classes da seção 5, cada uma ligada a uma quantidade de estrelas.
+- Arredondar o índice para o inteiro mais próximo (0,5 para cima).
+- A matriz de notas da seção 3 continua sendo PROPOSTA, ainda não homologada.
+- Os índices gravados nas fichas ainda não foram recalculados.
