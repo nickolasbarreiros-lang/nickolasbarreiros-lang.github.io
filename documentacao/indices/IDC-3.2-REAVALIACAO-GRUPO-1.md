@@ -23,17 +23,21 @@ Data: 30/11/2026. Cenário adotado: planta adulta, cultivador médio no Brasil.
 | Aerides odorata | Meia-sombra, muita água; sem grau de dificuldade | https://www.nparks.gov.sg/florafaunaweb/flora/5/9/5995 |
 | sclerophylla | Noites frescas, umidade 80–85%, repouso no inverno (uma fonte) | https://travaldo.blogspot.com/2018/01/pleurothallis-sclerophylla-care-and-culture.html |
 
+## Decisão de 30/11/2026
+
+Manter como estão nas fichas: *A. pubescens* (29, Moderada, 4 estrelas), *A. sonderiana* (sem índice, Moderada, 4 estrelas), *Aerides odorata* (35, Moderada, 4 estrelas) e *A. glumacea* (52, Difícil, 2 estrelas). As outras seis fichas continuam como proposta, aguardando aprovação.
+
 | Ficha | Site hoje (índice · classe · estrelas de cultivo) | Proposta |
 |---|---|---|
 | *Acianthera auriculata* | 33 · Moderada · 4★ | 40 · Moderada · 3★ |
 | *Acianthera aveniformis* | 29 · Moderada · 4★ | 36 · Moderada · 3★ |
 | *Acianthera bragae* | 29 · Moderada · 4★ | 28 · Fácil · 4★ |
-| *Acianthera glumacea* | 52 · Difícil · 2★ | 35 · Fácil · 4★ |
+| *Acianthera glumacea* | 52 · Difícil · 2★ | Mantido como na ficha (decisão do responsável) |
 | *Acianthera modestissima* | 41 · Moderada · 3★ | 39 · Moderada · 3★ |
-| *Acianthera pubescens* | 29 · Moderada · 4★ | 36 · Moderada · 3★ |
-| *Acianthera sonderiana* | — · Moderada · 4★ | 46 · Moderada · 3★ |
+| *Acianthera pubescens* | 29 · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
+| *Acianthera sonderiana* | — · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
 | *Acianthera teres* | 32.5 · Moderada · 4★ | 28 · Fácil · 4★ |
-| *Aerides odorata* | 35 · Moderada · 4★ | 41 · Moderada · 3★ |
+| *Aerides odorata* | 35 · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
 | *Anathallis sclerophylla* | 18 · Fácil · 4★ | 39 · Moderada · 3★ |
 
 ## Acianthera auriculata
@@ -83,6 +87,8 @@ Soma 210; IDC 27,5 → **28** (Fácil, 4 estrelas).
 
 ## Acianthera glumacea
 
+> **Proposta não adotada.** Em 30/11/2026 o responsável decidiu manter os valores atuais da ficha, que podem não seguir a fórmula aprovada. A análise abaixo fica apenas como registro.
+
 Soma 240; IDC 35,0 → **35** (Fácil, 4 estrelas).
 
 | Critério | Peso | Nota anterior | Nota proposta | Justificativa |
@@ -113,6 +119,8 @@ Soma 255; IDC 38,75 → **39** (Moderada, 3 estrelas).
 
 ## Acianthera pubescens
 
+> **Proposta não adotada.** Em 30/11/2026 o responsável decidiu manter os valores atuais da ficha, que podem não seguir a fórmula aprovada. A análise abaixo fica apenas como registro.
+
 Soma 245; IDC 36,25 → **36** (Moderada, 3 estrelas).
 
 | Critério | Peso | Nota anterior | Nota proposta | Justificativa |
@@ -127,6 +135,8 @@ Soma 245; IDC 36,25 → **36** (Moderada, 3 estrelas).
 | Floração | 20 | 1 | 2 | Montanha facilita; litoral exige local fresco. |
 
 ## Acianthera sonderiana
+
+> **Proposta não adotada.** Em 30/11/2026 o responsável decidiu manter os valores atuais da ficha, que podem não seguir a fórmula aprovada. A análise abaixo fica apenas como registro.
 
 Soma 285; IDC 46,25 → **46** (Moderada, 3 estrelas).
 
@@ -157,6 +167,8 @@ Soma 210; IDC 27,5 → **28** (Fácil, 4 estrelas).
 | Floração | 20 | 4 | 2 | Fontes descrevem como fácil, sem indução especial (inferência). |
 
 ## Aerides odorata
+
+> **Proposta não adotada.** Em 30/11/2026 o responsável decidiu manter os valores atuais da ficha, que podem não seguir a fórmula aprovada. A análise abaixo fica apenas como registro.
 
 Soma 265; IDC 41,25 → **41** (Moderada, 3 estrelas).
 
