@@ -34,5 +34,117 @@ export const aciantheraAuriculata = {
         seloLuz: "azul"
     },
     floracao: "A floração ocorre principalmente de novembro a fevereiro, podendo também surgir em setembro. As hastes curtas apresentam geralmente de quatro a sete flores pequenas e alongadas, em tons amarelos com nuances alaranjadas ou vináceas. O perfume é pouco perceptível. A duração pode variar conforme as condições de cultivo.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,25 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias; proteja as raízes finas.\n🌱 🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente."
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,25 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias; proteja as raízes finas.\n🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.",
+    rega: "Regue de forma completa e deixe o excesso sair imediatamente. O objetivo não é manter a raiz seca por longos períodos nem permanentemente encharcada, mas repetir um ciclo curto de hidratação, drenagem e reoxigenação. Em placa ou tronco, regas podem ser diárias no calor e em tempo seco, dependendo da umidade e da ventilação; em vaso, espere a camada superficial perder parte da umidade antes de regar novamente, sem deixar todo o conjunto desidratar. Observe mais a velocidade real de secagem que um calendário fixo. Se a base permanece molhada por muitas horas em ambiente quente, aumente a ventilação ou reduza a retenção do suporte; folhas progressivamente murchas com suporte secando muito rápido indicam o problema oposto.",
+    suporte: ["Placa de madeira, cortiça ou pequeno tronco com mínima reserva de esfagno.", "Vaso plástico pequeno, raso e muito perfurado.", "Cesto pequeno de madeira ou plástico bem vazado."],
+    formasCultivo: {
+        perfilVisual: "micro-pleurothalidina",
+        destaque: "Placa / tronco",
+        resumo: "Como epífita de pequeno porte, responde bem a um suporte que mantenha as raízes expostas no ar, receba água com frequência e elimine rapidamente o excesso. A montagem reduz o risco de uma zona radicular quente, compactada e permanentemente saturada.",
+        metodos: [
+            { nome: "Placa / tronco", asset: "acianthera-auriculata-placa", estrelas: 5, status: "Ideal", texto: "Mantém as raízes muito oxigenadas e permite que a água escorra logo após a rega. Uma pequena quantidade de esfagno sob as raízes pode prolongar a umidade sem transformar o suporte em uma massa encharcada. É especialmente útil onde calor e alta umidade aumentariam o risco de abafamento radicular em vasos compactos." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 4, status: "Muito recomendado", texto: "Boa alternativa quando se deseja maior estabilidade hídrica. Use recipiente pequeno e raso, com muitos furos e mistura grosseira; o ganho de retenção só é vantajoso enquanto o ar continua circulando entre as raízes." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Muito recomendado", texto: "Combina secagem rápida das laterais com pequena reserva de substrato no centro. Funciona bem quando as regas são frequentes e a mistura interna permanece aberta." },
+            { nome: "Árvore viva", asset: "arvore-viva", estrelas: 4, status: "Muito recomendado", texto: "Pode reproduzir muito bem o hábito epífito quando a casca oferece aderência, sombra filtrada e umidade ambiental. O ponto negativo é o menor controle sobre chuva, secagem e posicionamento da planta." }
+        ]
+    },
+    substrato: ["Chips de coco pequenos preparados + carvão vegetal pequeno + casca de arroz carbonizada","Casca de pinus fina/média + perlita de granulometria adequada a miniaturas + esfagno de fibra longa solto"],
+    substratoVisual: {
+        titulo: "Substrato ideal",
+        contexto: "Placa / tronco principal; mistura opcional para vaso pequeno muito perfurado",
+        resumo: "Mistura aberta para manter umidade regular sem eliminar os macroporos de que as raízes epífitas precisam.",
+        justificativa: "Acianthera auriculata é uma microepífita de raízes finas que precisa de umidade regular e boa oxigenação. A montagem principal em placa ou tronco mantém as raízes expostas, com apenas uma fina camada de esfagno solto. Em vaso pequeno e muito perfurado, a casca de pinus dá apoio, a casca de arroz carbonizada e o carvão favorecem a aeração e o esfagno ajuda a conservar umidade. Não compacte o substrato nem deixe as raízes ressecarem por períodos prolongados.",
+        receitaTexto: "Placa / tronco: raízes expostas e fina camada de esfagno de fibra longa solto. Para vaso pequeno muito perfurado: 40% casca de pinus fina/média + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
+        perfil: ["Raízes epífitas finas", "Aeração muito alta", "Umidade regular", "Secagem controlada", "Baixa compactação", "Base da planta exposta"],
+        comportamento: [
+            { nome: "Retenção", valor: 2, icone: "💧" },
+            { nome: "Aeração", valor: 5, icone: "💨" },
+            { nome: "Secagem", valor: 4, icone: "⚡" },
+            { nome: "Compactação", valor: 1, icone: "🧱" }
+        ],
+        itens: [
+            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "40%", nota: "estrutura + retenção moderada", finalidade: "Cria a estrutura principal e alguma reserva hídrica sem fechar os espaços de ar. Quando começa a fragmentar, a mistura passa a reter água por mais tempo e deve ser renovada." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "25%", nota: "macroporos + leveza", finalidade: "Aumenta a porosidade e reduz a compactação, importante para raízes finas que recebem água frequente." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "20%", nota: "aeração + estabilidade", finalidade: "Ajuda a manter a mistura estruturalmente aberta. Como adubação e água podem concentrar sais em recipientes pequenos, mantenha lavagens periódicas." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "15%", nota: "reserva hídrica controlada", finalidade: "Evita que a mistura muito aerada passe de úmida a completamente seca depressa demais. Deve permanecer solto; compactado, produz exatamente o abafamento que queremos evitar." }
+        ],
+        alerta: "Use vaso pequeno e muito perfurado. Replante quando a drenagem ficar lenta, o pinus se fragmentar ou o esfagno perder estrutura. Não enterre a base dos ramicaules e não compacte o substrato para firmar a planta.",
+        notaEvidencia: "MACS 1.1 — revisão documental: Acianthera auriculata, microepífita de raízes finas. Placa / tronco com raízes expostas e mínima camada de esfagno é cultivo principal; vaso pequeno muito perfurado é alternativa. Receita visual e textual opcional PARA VASO coincidem: 40% pinus fino/médio + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto = 100%. Exatamente duas outras misturas qualitativas: chips de coco pequenos preparados/carvão pequeno/casca de arroz carbonizada e pinus fino-médio/perlita adequada a miniaturas/esfagno de fibra longa solto. Alternativas não fundamentam os percentuais visuais. Manter rizoma e base dos ramicaules expostos, rega conforme secagem e ventilação. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS.",
+    },
+    errosComuns: [
+        "Manter sombra profunda que reduz o vigor da planta.",
+        "Deixar a montagem secar completamente por vários dias.",
+        "Encharcar raízes finas para compensar o calor.",
+        "Usar vaso grande com substrato de secagem lenta.",
+        "Cultivar em calor abafado e sem ventilação.",
+        "Aplicar adubo concentrado nas raízes delicadas.",
+        "Expor as folhas ao sol direto intenso.",
+        "Deixar água acumulada na base dos ramicaules."
+],
+    revisaoCientificaIAR: {
+        nome: "Acianthera auriculata",
+        statusTaxonomico: "Nome aceito pelo POWO/Kew.",
+        sinonimosPrincipais: "Pleurothallis auriculata Lindl. (basiônimo); Specklinia auriculata e Arthrosia auriculata são combinações homotípicas históricas. POWO também inclui Acianthera compressiflora entre os sinônimos heterotípicos.",
+        morfologiaDimensoes: "Literatura brasileira descreve plantas epífitas de 7–10 cm, caulomas de 3,5–5,2 cm, folhas estreito-elípticas a lanceoladas de 3,1–4,8 cm e inflorescências com 4–7 flores. As flores descritas no material da Serra do Ouro Branco medem cerca de 4,5–5 mm nas sépalas.",
+        habitatAltitudeClima: "Epífita de ambientes florestais. Registro em capão de mata a cerca de 1.400 m na Serra do Ouro Branco; estudo ecológico no Paraná registrou A. auriculata em aproximadamente 1.169 m sob exposição moderada à luz. POWO caracteriza o bioma principal como tropical sazonalmente seco.",
+        distribuicaoGeografica: "Bolívia e Brasil; no Brasil, POWO registra Nordeste, Sudeste e Sul.",
+        cultivoPremiacao: "Recomendações de cultivo derivadas do confronto entre hábito epífito, registros ecológicos brasileiros, fenologia publicada e comportamento esperado de raízes finas de Pleurothallidinae. Consultas horticulturais brasileiras foram usadas como evidência complementar, não como autoridade taxonômica.",
+        confianca: "alta",
+        fontes: ["POWO/Kew", "WFO/IPNI", "Flora e Funga do Brasil/JBRJ", "GBIF", "iNaturalist", "Rodriguésia — Serra do Japi", "Rodriguésia — Serra do Ouro Branco", "Field Museum", "Wikimedia Commons/Wikipedia", "orquidários e produtores brasileiros como fonte horticultural complementar"]
+    },
+    indiceDificuldadeCultivo: {
+        versao: "IDC 3.2 — selo por facilidade",
+        escala: "dificuldade",
+        indice: 33,
+        classificacao: "Moderada",
+        cultivoEstrelas: 4,
+        criterios: {
+            temperatura: { notaDificuldade: 2, peso: 15 },
+            rega: { notaDificuldade: 2, peso: 15 },
+            umidade: { notaDificuldade: 2, peso: 10 },
+            ventilacao: { notaDificuldade: 2, peso: 10 },
+            luminosidade: { notaDificuldade: 1, peso: 10 },
+            raizesSubstrato: { notaDificuldade: 2, peso: 10 },
+            sazonalidade: { notaDificuldade: 1, peso: 10 },
+            floracao: { notaDificuldade: 1, peso: 20 }
+        },
+        faixas: { facil: "0–25", moderada: "26–50", dificil: "51–89", extrema: "90–100" }
+    },
+    indiceAdaptacaoRegional: {
+        versao: "IAR 2.0 — revisão científica",
+        escala: "compatibilidade regional",
+        metodo: "notas atribuídas após confronto das fontes botânicas, ecológicas e horticulturais; não derivadas automaticamente do texto da ficha",
+        litoralQuente: {
+            indice: 65,
+            estrelas: 4,
+            fatores: {
+                habitatNatural: { nota: 3, peso: 30 },
+                temperatura: { nota: 3, peso: 30 },
+                aguaUmidade: { nota: 4, peso: 5 },
+                ventilacao: { nota: 4, peso: 5 },
+                luminosidade: { nota: 4, peso: 5 },
+                sazonalidade: { nota: 4, peso: 5 },
+                floracao: { nota: 3, peso: 20 }
+            }
+        },
+        montanhaFrio: {
+            indice: 94,
+            estrelas: 5,
+            fatores: {
+                habitatNatural: { nota: 5, peso: 30 },
+                temperatura: { nota: 5, peso: 30 },
+                aguaUmidade: { nota: 4, peso: 5 },
+                ventilacao: { nota: 4, peso: 5 },
+                luminosidade: { nota: 4, peso: 5 },
+                sazonalidade: { nota: 4, peso: 5 },
+                floracao: { nota: 4, peso: 20 }
+            }
+        }
+    },
+    adaptacaoRegional: {
+        tituloMontanha: "Regiões de montanha e noites frescas",
+        litoral: { texto: "Pode adaptar-se, mas a margem de erro diminui nos períodos mais quentes. Priorize sombra luminosa, montagem ou vaso muito aerado e movimento constante de ar. O maior risco é a combinação de noite quente, substrato saturado e ventilação insuficiente; calor isolado é menos problemático quando as raízes permanecem oxigenadas e conseguem perder calor após a rega." },
+        montanha: { texto: "O conjunto é muito favorável porque se aproxima de vários registros brasileiros em altitude moderada a elevada. No frio úmido, porém, a secagem desacelera: mantenha a ventilação e reduza a frequência de rega conforme o suporte realmente permanecer molhado por mais tempo." }
+    },
+    dica: "🏆 O diferencial desta espécie é hidratar as raízes sem deixar o suporte quente e encharcado. Regue pela manhã, permitindo que a água escorra e o ar circule entre as raízes. Se estiver montada em placa, use uma película solta de esfagno, suficiente para retardar a desidratação sem cobrir o rizoma. Nos dias quentes, observe se a madeira aquece excessivamente e aumente a proteção. Raízes ativas e folhas firmes são melhores indicadores de equilíbrio do que um intervalo fixo de regas."
 };
