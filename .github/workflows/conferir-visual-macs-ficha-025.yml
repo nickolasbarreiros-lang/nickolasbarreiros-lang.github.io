@@ -95,7 +95,7 @@ jobs:
             await page.goto('http://127.0.0.1:8765/orquidea.html?id=oncidium-twinkle',{waitUntil:'networkidle',timeout:60000});
             await page.locator('.formas-cultivo-v4').waitFor({timeout:30000});
             const fullText=await page.locator('#ficha').innerText();
-            if(!fullText.includes('Cultivo fácil'))throw Error('Selo editorial de dificuldade não encontrado');
+            if(!fullText.includes('Cultivo muito fácil'))throw Error('Selo editorial de dificuldade não encontrado');
             const ficheSource=require('fs').readFileSync('dados/orquideas/oncidium-twinkle.js','utf8');
             if(!ficheSource.includes('NÃO validada experimentalmente'))throw Error('Ressalva MACS 1.1 ausente nos dados da ficha');
             const termosInternos = [
