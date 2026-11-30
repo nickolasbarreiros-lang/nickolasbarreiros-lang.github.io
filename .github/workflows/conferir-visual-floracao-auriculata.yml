@@ -38,13 +38,13 @@ jobs:
               const months=calendar.locator('.mes-floracao-v2');
               if(await months.count()!==12)throw Error(label+': esperado 12 meses');
               const active=calendar.locator('.mes-floracao-v2.mes-ativo-v2');
-              if(await active.count()!==5)throw Error(label+': esperado 5 meses destacados');
+              if(await active.count()!==4)throw Error(label+': esperado 4 meses destacados');
               const names=(await active.allTextContents()).map(s=>s.toLowerCase());
-              for(const name of ['jan','fev','set','nov','dez'])if(!names.some(s=>s.includes(name)))throw Error(label+': mês ausente '+name+' em '+names.join(' | '));
+              for(const name of ['jan','fev','nov','dez'])if(!names.some(s=>s.includes(name)))throw Error(label+': mês ausente '+name+' em '+names.join(' | '));
               const note=calendar.locator('.calendario-floracao-nota');
               if(await note.count()!==1||!(await note.innerText()).includes('Meses indicativos'))throw Error(label+': falta aviso indicativo');
               const text=await calendar.locator('.texto-floracao-v2').innerText();
-              if(!text.includes('setembro')||!text.includes('novembro a fevereiro'))throw Error(label+': distinção de janela principal e setembro ausente');
+              if(text.includes('setembro')||!text.includes('novembro a fevereiro'))throw Error(label+': texto deve indicar novembro a fevereiro, sem setembro');
               if(errors.length)throw Error(label+': erros JavaScript '+errors.join(' | '));
             }
             await check('desktop');
