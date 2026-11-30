@@ -145,7 +145,7 @@ export const gongoraBufonia = {
         titulo: "Substrato ideal",
         contexto: "Mistura para cesto suspenso com fundo aberto",
         resumo: "Substrato grosso e arejado, com reserva moderada de umidade para raízes ativas, sem compactação ou bloqueio das hastes.",
-        justificativa: "A receita 35/30/20/15 é uma proposta horticultural não homologada quantitativamente para Gongora bufonia; as fontes consultadas não demonstram superioridade experimental desta combinação. Gongora bufonia produz hastes florais descendentes e precisa de cesto suspenso com fundo livre para a passagem das flores. A fibra de coco lavada e o esfagno solto ajudam a conservar umidade, enquanto a casca de pinus e a casca de arroz carbonizada mantêm a mistura estruturada e ventilada. Não compacte o esfagno nem bloqueie a saída das hastes; ajuste as regas à secagem observada.",
+        justificativa: "Gongora bufonia produz hastes florais descendentes e precisa de cesto suspenso com fundo livre para a passagem das flores. A fibra de coco lavada e o esfagno solto ajudam a conservar umidade, enquanto a casca de pinus e a casca de arroz carbonizada mantêm a mistura estruturada e ventilada. Não compacte o esfagno nem bloqueie a saída das hastes; ajuste as regas à secagem observada.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para cesto suspenso aberto: 35% fibra de coco lavada + 30% casca de pinus média + 20% casca de arroz carbonizada + 15% esfagno de fibra longa solto.",
         perfil: ["Epífita de floresta úmida", "Pseudobulbos sulcados", "Hastes pendentes", "Umidade regular", "Fundo do cesto aberto"],
         comportamento: [

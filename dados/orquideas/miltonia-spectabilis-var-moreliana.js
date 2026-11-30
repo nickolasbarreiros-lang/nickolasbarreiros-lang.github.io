@@ -53,7 +53,7 @@ export const miltoniaSpectabilisVarMoreliana = {
         titulo: "Substrato ideal",
         contexto: "Mistura aerada para vaso raso tipo cuia",
         resumo: "Umidade regular, granulometria média e excelente drenagem para raízes delicadas, sem compactação ou saturação prolongada.",
-        justificativa: "A receita 35/30/25/10 é proposta horticultural sem ensaio quantitativo específico em Miltonia moreliana; estudos com outras Miltonia ou híbridos não a homologam. Miltonia moreliana apresenta rizoma expansivo e raízes delicadas, exigindo espaço lateral e substrato bem ventilado. Em vaso raso tipo cuia, a casca de pinus oferece estrutura, os chips de coco pequenos lavados ajudam a conservar umidade e a perlita e o carvão favorecem a aeração. Escolha granulometria proporcional às raízes e mantenha umidade regular sem saturação.",
+        justificativa: "Miltonia moreliana apresenta rizoma expansivo e raízes delicadas, exigindo espaço lateral e substrato bem ventilado. Em vaso raso tipo cuia, a casca de pinus oferece estrutura, os chips de coco pequenos lavados ajudam a conservar umidade e a perlita e o carvão favorecem a aeração. Escolha granulometria proporcional às raízes e mantenha umidade regular sem saturação. Evite recipientes muito fundos.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 30% chips de coco pequenos lavados + 25% perlita de granulometria compatível com as raízes + 10% carvão vegetal.",
         perfil: ["Epífita simpodial", "Rizoma expansivo", "Raízes capilares", "Vaso raso", "Umidade regular"],
         comportamento: [

@@ -44,7 +44,7 @@ export const aeridesOdorata = {
     formasCultivo: {
         perfilVisual: "aerides",
         destaque: "Raízes Soltas",
-        resumo: "Como vandácea epífita de raízes grossas e aéreas, Aerides odorata pode ser cultivada com raízes expostas, montada ou em meio drenante, conforme orientação específica do NParks; a superioridade entre esses suportes não foi demonstrada quantitativamente.",
+        resumo: "Como vandácea epífita de raízes grossas e aéreas, Aerides odorata pode ser cultivada com raízes expostas, montada ou em meio drenante. A escolha depende da frequência com que você consegue regar: raízes expostas secam depressa, enquanto o recipiente drenante guarda um pouco mais de umidade sem abafar.",
         metodos: [
             { nome: "Raízes Soltas", asset: "aerides-odorata-cultivo-ideal", estrelas: null, status: "Opção técnica provisória", texto: "É a condição mais próxima da lógica de cultivo das vandáceas: raízes totalmente arejadas, livres para crescer e secar rapidamente após regas generosas. Pendure a planta com firmeza e regue generosamente, pois sem substrato a secagem é muito rápida no calor. Evite movimentar ou manipular as raízes já aderidas ao suporte." },
             { nome: "Árvore viva", asset: "arvore-viva", estrelas: null, status: "Opção técnica provisória", texto: "Excelente em clima quente e úmido quando a planta é firmemente presa ao tronco e as raízes podem aderir à casca e permanecer expostas ao ar." },

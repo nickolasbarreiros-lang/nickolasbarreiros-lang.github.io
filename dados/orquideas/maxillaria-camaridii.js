@@ -57,7 +57,7 @@ export const maxillariaCamaridii = {
         titulo: "Substrato ideal",
         contexto: "Mistura grossa para cachepô de madeira ventilado",
         resumo: "Substrato aberto para raízes ativas, com pequena reserva hídrica e drenagem rápida após regas frequentes.",
-        justificativa: "Maxillaria camaridii (nome aceito: Maxillaria lutescens) se beneficia de cachepô de madeira ventilado, com espaço para o crescimento e secagem perceptível entre regas. A mistura 35/25/25/15 é uma hipótese técnica, sem ensaio comparativo específico. A casca de pinus grossa oferece apoio, o carvão e a perlita mantêm espaços de ar e os chips de coco grossos lavados ajudam a conservar alguma umidade. Evite compactação e ajuste as regas conforme a secagem do centro do recipiente.",
+        justificativa: "Maxillaria camaridii (nome aceito: Maxillaria lutescens) se beneficia de cachepô de madeira ventilado, com espaço para o crescimento e secagem perceptível entre regas. A casca de pinus grossa oferece apoio, o carvão e a perlita mantêm espaços de ar e os chips de coco grossos lavados ajudam a conservar alguma umidade. Evite compactação e ajuste as regas conforme a secagem do centro do recipiente.",
         receitaTexto: "Proposta técnica NÃO HOMOLOGADA para a espécie: 35% casca de pinus grossa + 25% carvão vegetal + 25% perlita grossa + 15% chips de coco grossos lavados.",
         perfil: ["Epífita rizomatosa", "Pseudobulbos espaçados", "Raízes arejadas", "Regas frequentes", "Secagem superficial rápida"],
         comportamento: [

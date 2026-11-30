@@ -73,7 +73,7 @@ export const polystachyaConcreta = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para vaso pequeno",
         resumo: "Mistura de casca de pinus, carvão e perlita que sustenta a touceira e seca sem permanecer saturada.",
-        justificativa: "Polystachya concreta se beneficia de vaso pequeno e bem perfurado, com raízes ventiladas e secagem perceptível entre regas. A proporção 45/30/25 é uma hipótese horticultural não validada experimentalmente para a espécie. A casca de pinus média oferece apoio, enquanto o carvão vegetal e a perlita grossa mantêm a mistura aberta e drenante. Observe a umidade junto às raízes e ajuste as regas ao crescimento, evitando compactação e encharcamento prolongado.",
+        justificativa: "Polystachya concreta se beneficia de vaso pequeno e bem perfurado, com raízes ventiladas e secagem perceptível entre regas. A casca de pinus média oferece apoio, enquanto o carvão vegetal e a perlita grossa mantêm a mistura aberta e drenante. Observe a umidade junto às raízes e ajuste as regas ao crescimento, evitando compactação e encharcamento prolongado. Em dias frios, aguarde mais antes de regar.",
         receitaTexto: "Proposta técnica NÃO HOMOLOGADA: 45% casca de pinus média + 30% carvão vegetal + 25% perlita grossa.",
         perfil: ["Epífita cespitosa", "Raízes compactas", "Boa aeração", "Drenagem rápida", "Umidade moderada"],
         comportamento: [

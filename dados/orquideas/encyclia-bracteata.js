@@ -56,7 +56,7 @@ export const encycliaBracteata = {
         titulo: "Substrato ideal",
         contexto: "Proposta para vaso pequeno ou cachepô bem ventilado",
         resumo: "Mistura média e porosa, com boa drenagem e secagem perceptível entre regas.",
-        justificativa: "A composição 35/30/20/15 é hipótese horticultural sem ensaio específico da espécie. Há relato brasileiro de cultivo montado em madeira sem mistura volumétrica, mas não validação comparativa desta receita. Encyclia bracteata tem porte pequeno e se beneficia de raízes bem ventiladas, sem umidade acumulada por muito tempo. A montagem em madeira é uma alternativa para manter as raízes expostas. Em recipiente aberto, as cascas de macadâmia e pinus oferecem apoio, enquanto a perlita e o carvão favorecem a drenagem. Ajuste a granulometria ao calibre das raízes e ao tamanho do recipiente, evitando partículas grandes demais e compactação.",
+        justificativa: "Encyclia bracteata tem porte pequeno e se beneficia de raízes bem ventiladas, sem umidade acumulada por muito tempo. A montagem em madeira é uma alternativa para manter as raízes expostas. Em recipiente aberto, as cascas de macadâmia e pinus oferecem apoio, enquanto a perlita e o carvão favorecem a drenagem. Ajuste a granulometria ao calibre das raízes e ao tamanho do recipiente, evitando partículas grandes demais e compactação.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         perfil: ["Miniatura epífita", "Pseudobulbos unifoliados", "Alta luminosidade filtrada", "Raízes aeradas", "Secagem parcial entre regas"],
         comportamento: [

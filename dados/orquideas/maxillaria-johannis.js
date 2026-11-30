@@ -56,7 +56,7 @@ export const maxillariaJohannis = {
     "observacoes": "Cultive em meia-sombra, com luz filtrada. Os percentuais são referências práticas, não limites medidos para a espécie. Em ambiente quente, aumente a proteção conforme o aquecimento das folhas. Aclimate gradualmente antes de oferecer sol suave no início da manhã. Queimaduras indicam excesso de exposição; brotação fraca pode indicar luz insuficiente.",
     "seloLuz": "laranja"
   },
-  "floracao": "Cada pseudobulbo pode emitir várias inflorescências mais curtas que as folhas. As flores amarelas, sem ornamentação evidente, medem cerca de 2 cm e possuem pétalas menores que as sépalas e labelo amarelo trilobado. Não apresentam recompensa floral aparente, como néctar ou secreções; isso não significa ausência de perfume. Há relato comercial de floração no verão e duração ornamental de cerca de 15 dias, ainda sem confirmação independente. Dezembro a fevereiro são meses indicativos. Perfume, duração individual, sequência de abertura e reflorescência da haste não confirmados.",
+  "floracao": "Cada pseudobulbo pode emitir várias inflorescências mais curtas que as folhas. As flores amarelas, sem ornamentação evidente, medem cerca de 2 cm e possuem pétalas menores que as sépalas e labelo amarelo trilobado. Não apresentam recompensa floral aparente, como néctar ou secreções; isso não significa ausência de perfume. A floração pode ocorrer no verão, com duração de cerca de 15 dias; dezembro a fevereiro são meses indicativos. Perfume, duração de cada flor e reflorescimento da haste ainda são pouco conhecidos.",
   "mesesFloracao": [
     12,
     1,

@@ -119,7 +119,7 @@ export const cattleyaABrazilianDream = {
     ],
     descricao: "Cattleya A Brazilian Dream é um híbrido primário resultante do cruzamento entre Cattleya nobilior e Cattleya loddigesii. Reúne características de duas espécies brasileiras, mas cada exemplar pode apresentar diferenças de porte, pseudobulbos, folhas e arquitetura das flores. A coloração, o perfume e a época de floração também podem variar entre plantas obtidas de sementes. Seu crescimento é simpodial, com novos brotos que formam raízes e estruturas de reserva. Por ser um grex criado em cultivo, não possui distribuição geográfica nem habitat natural próprios. A combinação dos parentais sugere afinidade por ambientes luminosos e bem ventilados, sem garantir comportamento idêntico em todos os indivíduos.",
     origem: "Híbrido horticultural",
-    regiao: "Sem distribuição natural · ano de registro informado como 2019, ainda não confirmado em fonte primária",
+    regiao: "Sem distribuição natural · híbrido horticultural",
     habitat: "Não ocorre na natureza · ecologia derivada dos parentais.",
     clima: "Quente a intermediário · luminoso e ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário e bastante claridade, podendo florescer no litoral e na montanha sem frio intenso. Os botões dependem de pseudobulbos maduros, raízes saudáveis e boa ventilação. Regue normalmente durante o crescimento e aumente os intervalos quando a atividade diminuir. Evite tanto a seca extrema quanto o excesso de água nessa fase; acompanhe o ritmo da própria planta.",
@@ -139,7 +139,7 @@ export const cattleyaABrazilianDream = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "MACS 1.1: cachepô de madeira aberto é a proposta publicada, sem superioridade experimental comprovada sobre vaso plástico vasado ou barro; pontuações anteriores eram heurísticas.",
+    "resumo": "O cachepô de madeira aberto é a opção principal; vaso plástico vasado e barro são alternativas. O cesto aberto ventila as raízes e escorre rapidamente, exigindo regas mais atentas no calor. Firme bem a planta e evite mexer nas raízes sem necessidade.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
@@ -175,7 +175,7 @@ export const cattleyaABrazilianDream = {
     "titulo": "Substrato ideal",
     "contexto": "Proposta de mistura para recipiente",
     "resumo": "Composição sugerida conforme o porte, recipiente e aeração necessários.",
-    "justificativa": "A receita 40/25/20/15 é proposta horticultural para cachepô de madeira, sem homologação quantitativa específica para o grex; estudos dos parentais não comprovam sua superioridade. Cattleya A Brazilian Dream é um híbrido de C. nobilior com C. loddigesii e pode apresentar diferenças de crescimento entre clones. Em cachepô de madeira aberto, as cascas de macadâmia e pinus dão apoio às raízes, enquanto a casca de arroz carbonizada e o carvão ajudam a manter a mistura arejada. Observe a emissão de raízes novas e a secagem do recipiente para ajustar as regas, sem impor um repouso seco rígido.",
+    "justificativa": "Cattleya A Brazilian Dream é um híbrido de C. nobilior com C. loddigesii e pode apresentar diferenças de crescimento entre clones. Em cachepô de madeira aberto, as cascas de macadâmia e pinus dão apoio às raízes, enquanto a casca de arroz carbonizada e o carvão ajudam a manter a mistura arejada. Observe a emissão de raízes novas e a secagem do recipiente para ajustar as regas, sem impor um repouso seco rígido.",
     "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para cachepô de madeira aberto: 40% casca de macadâmia média + 25% casca de pinus média/grossa + 20% casca de arroz carbonizada + 15% carvão vegetal médio.",
     "perfil": [
         "Raízes epífitas",
@@ -213,7 +213,7 @@ export const cattleyaABrazilianDream = {
             "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
         }
     ],
-    "alerta": "Receita inferida para planta adulta; estudos de plântulas dos parentais não demonstram o melhor substrato deste híbrido. Observar secagem e manter drenagem.",
+    "alerta": "Observe a secagem e mantenha a drenagem.",
     "notaEvidencia": "MACS 1.1 — revisão documental: Cattleya A Brazilian Dream (C. nobilior × C. loddigesii) é grex híbrido com variação clonal; raízes epífitas e necessidade de aeração, com secagem ajustada à atividade radicular. Cachepô de Madeira permanece proposta principal publicada, sem superioridade comprovada sobre plástico vasado ou barro; métodos têm estrelas null e rankings anteriores eram heurísticos. Receita visual e textual coincidem: 40% macadâmia média + 25% pinus médio/grosso + 20% casca de arroz carbonizada + 15% carvão vegetal médio = 100%. Duas outras misturas qualitativas editoriais distintas, sem percentuais: pinus/carvão/casca de arroz carbonizada/argila expandida e fibra de coco lavada/macadâmia/carvão/argila expandida. As proporções históricas 45/25/20/10 e 40/30/20/10 não são receitas publicadas nem homologadas. Estudos dos parentais não homologam o substrato do grex. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e suportes NÃO HOMOLOGADOS",
     },
     errosComuns: [

@@ -111,7 +111,7 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
             { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "83%", "nota": "estrutura e drenagem", "finalidade": "Base porosa predominante, permitindo ar e secagem entre regas. Renove o substrato quando a casca começar a se desfazer e reter água demais." },
             { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "17%", "nota": "aeração complementar", "finalidade": "Complementa a estrutura da mistura em proporção 5:1 com a casca. Use pedaços sem pó, que ajudam a água a escoar livremente." }
         ],
-        "alerta": "MACS 1.1: referência quantitativa genérica do Missouri Botanical Garden, cinco partes de casca de abeto média para uma de carvão horticultural (83,3/16,7). A receita com pinus média é adaptação não ensaiada, sem homologação específica deste híbrido. AOS recomenda aeração e secagem entre regas para Cattleyas adultas. Nenhuma proporção foi homologada experimentalmente para este cruzamento. Ajustar a granulometria ao volume radicular e não enterrar o rizoma. Fonte: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids"
+        "alerta": "Cattleyas adultas pedem aeração e secagem entre regas. Ajuste a granulometria ao volume das raízes e não enterre o rizoma."
     },
     substrato: ["Casca de pinus grossa + carvão vegetal + brita fina","Casca de pinus grossa + casca de macadâmia grossa + perlita grossa"],
     errosComuns: [

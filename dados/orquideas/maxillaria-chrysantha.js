@@ -52,7 +52,7 @@ export const maxillariaChrysantha = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para vaso pequeno em ambiente ameno",
         resumo: "Substrato de partículas médias com umidade moderada, drenagem rápida e baixa compactação.",
-        justificativa: "Maxillaria chrysantha se beneficia de vaso pequeno em ambiente ameno, com umidade regular e raízes bem ventiladas. A composição 35/30/25/10 é proposta horticultural não testada experimentalmente para a espécie. As cascas de pinus e macadâmia oferecem estrutura, a perlita grossa mantém a mistura aberta e a fibra de coco grossa lavada ajuda a conservar umidade. Observe a secagem do recipiente, evitando encharcamento, e favoreça noites mais amenas.",
+        justificativa: "Maxillaria chrysantha se beneficia de vaso pequeno em ambiente ameno, com umidade regular e raízes bem ventiladas. As cascas de pinus e macadâmia oferecem estrutura, a perlita grossa mantém a mistura aberta e a fibra de coco grossa lavada ajuda a conservar umidade. Observe a secagem do recipiente, evitando encharcamento, e favoreça noites mais amenas. Em períodos frios, espace as regas conforme a secagem.",
         receitaTexto: "Proposta técnica NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 30% casca de macadâmia triturada + 25% perlita grossa + 10% fibra de coco grossa lavada.",
         perfil: ["Epífita montana", "Noites amenas", "Raízes sensíveis", "Umidade moderada", "Boa ventilação"],
         comportamento: [

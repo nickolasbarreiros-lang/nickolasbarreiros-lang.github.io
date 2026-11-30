@@ -75,7 +75,7 @@ export const brassiaLawrenceana = {
             { nome: "Secagem", valor: 4, icone: "☀️" },
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
-        alerta: "Cesto seca mais rapidamente que vaso plástico. Ajuste a frequência de rega ao microclima e inspecione a decomposição do pinus e do coco; a composição é uma inferência técnica para plantas adultas.",
+        alerta: "Cesto seca mais rapidamente que vaso plástico. Ajuste a frequência de rega ao microclima e inspecione a decomposição do pinus e do coco.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D), sem validação quantitativa de percentuais ou comparação experimental dos suportes. MACS 1.1 — revisão documental: Brassia lawrenceana (nome editorial; POWO adota Brassia cochleata), epífita de raízes vigorosas, requer umidade regular, drenagem e ventilação. Cachepô de Madeira vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% pinus médio + 25% chips de coco médios preparados + 20% macadâmia média + 10% carvão vegetal médio + 10% perlita grossa compatível com o cesto = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/perlita/argila expandida pequena/pouco esfagno solto e macadâmia/pinus/perlita/pouca fibra de coco grossa preparada. Monitorar envelhecimento do pinus e coco, salinidade e secagem no cesto. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
     },
     errosComuns: [

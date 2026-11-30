@@ -55,7 +55,7 @@ export const laeliaFournieri = {
         titulo: "Substrato ideal",
         contexto: "Mistura mineral para vaso baixo e muito perfurado",
         resumo: "Mistura de drenagem imediata, com fração orgânica reduzida, evitando calor e compactação nas raízes sensíveis.",
-        justificativa: "Cattleya fournieri (sin. Laelia fournieri) é uma orquídea rupícola que se beneficia de raízes bem ventiladas e drenagem rápida, sem superaquecimento do recipiente. A mistura proposta, com 70% de materiais minerais e 30% de cascas, busca manter aeração e alguma reserva hídrica, mas suas proporções não foram testadas experimentalmente nesta espécie. Proteja o vaso do sol que aquece excessivamente as raízes e ajuste as regas conforme a secagem e o crescimento da planta.",
+        justificativa: "Cattleya fournieri (sin. Laelia fournieri) é uma orquídea rupícola que se beneficia de raízes bem ventiladas e drenagem rápida, sem superaquecimento do recipiente. A mistura com 70% de materiais minerais e 30% de cascas, busca manter aeração e alguma reserva hídrica. Proteja o vaso do sol que aquece excessivamente as raízes e ajuste as regas conforme a secagem e o crescimento da planta.",
         receitaTexto: "40% brita fina/média + 30% perlita grossa + 20% casca de macadâmia triturada + 10% casca de pinus grossa.",
         perfil: ["Miniatura rupícola", "Raízes sensíveis ao calor", "Alta aeração", "Drenagem imediata", "Pouco volume de substrato"],
         comportamento: [

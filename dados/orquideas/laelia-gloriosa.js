@@ -53,7 +53,7 @@ export const laeliaGloriosa = {
         titulo: "Substrato ideal",
         contexto: "Mistura grossa para cachepô robusto e muito ventilado",
         resumo: "Partículas médias e grossas com aeração elevada, boa sustentação e secagem perceptível entre regas.",
-        justificativa: "A receita 35/30/20/15 é uma proposta horticultural sem ensaio quantitativo específico da espécie; a preferência pelo cachepô robusto decorre do porte, não de comparação experimental. Laelia gloriosa pode formar plantas vigorosas que precisam de cachepô estável, com espaço para o rizoma e boa ventilação. As cascas de macadâmia e pinus oferecem apoio, enquanto a perlita e o carvão ajudam a manter a mistura drenante e arejada. Dimensione o recipiente para o porte adulto e ajuste as regas conforme a secagem observada.",
+        justificativa: "Laelia gloriosa pode formar plantas vigorosas que precisam de cachepô estável, com espaço para o rizoma e boa ventilação. As cascas de macadâmia e pinus oferecem apoio, enquanto a perlita e o carvão ajudam a manter a mistura drenante e arejada. Dimensione o recipiente para o porte adulto e ajuste as regas conforme a secagem observada. Replante quando surgirem raízes novas.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         perfil: ["Epífita de grande porte", "Pseudobulbos robustos", "Rizoma expansivo", "Alta luminosidade", "Raízes ventiladas"],
         comportamento: [

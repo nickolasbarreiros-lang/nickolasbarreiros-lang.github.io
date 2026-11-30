@@ -42,7 +42,7 @@ export const camaridiumCarinatum = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "MACS 1.1: cachepô largo e ventilado é proposta para crescimento lateral; falta comparação experimental dos sete suportes.",
+    "resumo": "Um cachepô largo e ventilado acomoda o crescimento lateral. A planta avança com o rizoma e precisa de espaço para novos brotos. Escolha um suporte arejado, que escorra bem a água, e ajuste as regas conforme a secagem, sem enterrar a base nem deixar as raízes ressecarem por muitos dias.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
@@ -117,7 +117,7 @@ export const camaridiumCarinatum = {
             "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
         }
     ],
-    "alerta": "A mistura de pinus, coco, perlita e carvão é proposta técnica, sem ensaio específico de validação das proporções. Observar secagem e manter drenagem.",
+    "alerta": "Observe a secagem e mantenha a drenagem.",
     "notaEvidencia": "MACS 1.1: POWO/Kew aceita Maxillaria imbricata Barb.Rodr. e trata Camaridium carinatum como sinônimo; espécie epífita do bioma tropical úmido. AOS orienta PARA O GÊNERO Maxillaria cultivo em placa, cesto ou vaso com mistura epífita, advertindo que a diversidade do gênero impede generalizações; fonte não testa esta espécie. Guia Belgrave Orchids descreve suporte aberto para maxilárias rastejantes, mas também é inferência de grupo. Cachepô largo e ventilado é hipótese plausível para acomodar o rizoma alongado; não há comparação experimental específica dos suportes. Receita 35% pinus + 25% chips de coco + 25% perlita grossa + 15% carvão NÃO HOMOLOGADA. Não foi identificada nesta passagem orientação quantitativa de orquidário brasileiro específica de M. imbricata; meta de até 25 produtores não atingida. Receita principal preservada como hipótese técnica, sem validação experimental; menu limitado a duas alternativas qualitativas sem percentuais inventados. As quatro proporções do texto e dos itens visuais coincidem e somam 100%; a existência dos arquivos dos assets não foi inspecionada nesta alteração."
 },
     errosComuns: [

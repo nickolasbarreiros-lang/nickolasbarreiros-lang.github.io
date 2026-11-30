@@ -57,7 +57,7 @@ export const coelogyneFlaccida = {
         "titulo": "Substrato ideal",
         "contexto": "Proposta para cachepô ou recipiente suspenso e ventilado",
         "resumo": "Casca de pinus média e perlita grossa em proporção 3:1, adaptação de receita genérica de casca de abeto (fir bark) e perlita da AOS.",
-        "justificativa": "Coelogyne flaccida se beneficia de recipiente ventilado e mistura que não permaneça saturada por longos períodos. A proporção 3:1 adapta uma orientação genérica da AOS, substituindo casca de abeto por pinus sem ensaio específico da espécie. A casca de pinus média oferece apoio às raízes e a perlita grossa ajuda a manter espaços de ar e drenagem. Durante o crescimento ativo, mantenha regas adequadas; no inverno, reduza a frequência conforme a secagem observada, sem deixar as raízes continuamente encharcadas.",
+        "justificativa": "Coelogyne flaccida se beneficia de recipiente ventilado e mistura que não permaneça saturada por longos períodos. A casca de pinus média oferece apoio às raízes e a perlita grossa ajuda a manter espaços de ar e drenagem. Durante o crescimento ativo, mantenha regas adequadas; no inverno, reduza a frequência conforme a secagem observada, sem deixar as raízes continuamente encharcadas. Observe a umidade no centro do vaso.",
         "receitaTexto": "Adaptação NÃO HOMOLOGADA para a espécie: 75% casca de pinus média + 25% perlita grossa (3:1 em volume); a receita genérica da AOS utiliza casca de abeto, não pinus.",
         "perfil": ["Raízes epífitas", "Umidade equilibrada", "Aeração alta", "Clima fresco", "Hastes florais pendentes"],
         "comportamento": [

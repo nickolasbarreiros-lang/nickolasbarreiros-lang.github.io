@@ -51,7 +51,7 @@ export const epicattleyaReneMarques = {
         titulo: "Substrato ideal",
         contexto: "Mistura para vaso firme e bem drenado",
         resumo: "Partículas médias e grossas que sustentam a planta vigorosa sem reter água continuamente.",
-        justificativa: "Epicattleya René Marqués se beneficia de raízes ventiladas e de uma mistura que seque parcialmente entre regas. A fórmula 35/30/20/15 é proposta técnica, não receita experimentalmente validada para o grex. As cascas de macadâmia e pinus oferecem estrutura, enquanto a perlita e o carvão mantêm a drenagem e os espaços de ar. Em recipiente bem aberto, observe a secagem do centro da mistura e ajuste as regas à emissão de raízes novas, evitando encharcamento prolongado.",
+        justificativa: "Epicattleya René Marqués se beneficia de raízes ventiladas e de uma mistura que seque parcialmente entre regas. As cascas de macadâmia e pinus oferecem estrutura, enquanto a perlita e o carvão mantêm a drenagem e os espaços de ar. Em recipiente bem aberto, observe a secagem do centro da mistura e ajuste as regas à emissão de raízes novas, evitando encharcamento prolongado.",
         receitaTexto: "Proposta NÃO HOMOLOGADA: 35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         perfil: ["Híbrido intergenérico", "Caules altos", "Hastes terminais", "Alta luminosidade", "Raízes aeradas"],
         comportamento: [

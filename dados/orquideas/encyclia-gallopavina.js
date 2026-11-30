@@ -56,7 +56,7 @@ export const encycliaGallopavina = {
         titulo: "Substrato ideal",
         contexto: "Proposta para cachepô bem vazado ou vaso pequeno",
         resumo: "Mistura de granulometria média a grossa, arejada e de secagem perceptível entre regas.",
-        justificativa: "A receita 35/30/20/15 é uma proposta horticultural sem ensaio quantitativo específico da espécie; estudos de substrato com híbridos de Encyclia não a homologam. Encyclia gallopavina se beneficia de raízes ventiladas e secagem perceptível entre regas. Em cachepô vazado ou vaso de barro, as cascas de macadâmia e pinus dão apoio, enquanto a perlita e o carvão mantêm a mistura aberta e drenante. Como os recipientes secam em velocidades diferentes, observe a umidade junto às raízes e ajuste a frequência das regas sem compactar o substrato.",
+        justificativa: "Encyclia gallopavina se beneficia de raízes ventiladas e secagem perceptível entre regas. Em cachepô vazado ou vaso de barro, as cascas de macadâmia e pinus dão apoio, enquanto a perlita e o carvão mantêm a mistura aberta e drenante. Como os recipientes secam em velocidades diferentes, observe a umidade junto às raízes e ajuste a frequência das regas sem compactar o substrato.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         perfil: ["Epífita de raízes grossas", "Pseudobulbos robustos", "Luz alta filtrada", "Crescimento úmido", "Redução discreta após maturação"],
         comportamento: [

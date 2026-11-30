@@ -139,7 +139,7 @@ export const blcChiaLin = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "MACS 1.1: vaso de barro é a proposta principal para estabilidade e secagem; alternativas dependem de ventilação e manejo, sem ensaio comparativo específico.",
+    "resumo": "O vaso de barro é a opção principal; as alternativas dependem da ventilação e do manejo. O barro dá estabilidade à touceira e ajuda a mistura a secar. Use recipiente proporcional às raízes, com furos livres, e replante quando surgirem raízes novas.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
@@ -175,7 +175,7 @@ export const blcChiaLin = {
     "titulo": "Substrato ideal",
     "contexto": "Proposta de mistura para recipiente",
     "resumo": "Composição sugerida conforme o porte, recipiente e aeração necessários.",
-    "justificativa": "A receita 35/30/20/15 é proposta horticultural para plantas adultas, não homologada quantitativamente para o grex Chia Lin. O Orquidário Suzuki registra a comercialização de um clone, mas não fornece percentuais de substrato. Rhyncholaeliocattleya Chia Lin é um híbrido vigoroso de raízes epífitas que se beneficia de vaso firme e mistura bem ventilada. As cascas de macadâmia e pinus dão apoio às raízes, enquanto a brita e o carvão favorecem a drenagem e mantêm espaços de ar. Use recipiente proporcional à touceira, evite compactação e ajuste as regas conforme a secagem observada.",
+    "justificativa": "Rhyncholaeliocattleya Chia Lin é um híbrido vigoroso de raízes epífitas que se beneficia de vaso firme e mistura bem ventilada. As cascas de macadâmia e pinus dão apoio às raízes, enquanto a brita e o carvão favorecem a drenagem e mantêm espaços de ar. Use recipiente proporcional à touceira, evite compactação e ajuste as regas conforme a secagem observada. Mantenha o rizoma descoberto.",
     "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para vaso de barro: 35% casca de macadâmia média + 30% casca de pinus média/grossa + 20% brita pequena/média + 15% carvão vegetal médio.",
     "perfil": [
         "Raízes epífitas",

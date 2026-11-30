@@ -14,7 +14,7 @@ export const maxillariaImbricata = {
     "solDireto": "Somente suave após aclimatação",
     "horario": "Início da manhã"
   },
-  "rega": "Hidrate completamente as raízes e deixe o excesso escorrer. Em placa, acompanhe diariamente a velocidade de secagem no calor; se a madeira secar depressa demais, ajuste a frequência ou use uma pequena reserva de esfagno solto. Em recipiente, examine a umidade interna antes de regar novamente, evitando saturação prolongada. No frio, espace as regas conforme a evaporação. Pseudobulbos progressivamente enrugados podem indicar falta de água ou raízes danificadas, portanto confira ambas as condições. Não imponha um período de seca prolongada, pois não existe evidência suficiente de que ele seja necessário para esta espécie.",
+  "rega": "Hidrate completamente as raízes e deixe o excesso escorrer. Em placa, acompanhe diariamente a velocidade de secagem no calor; se a madeira secar depressa demais, ajuste a frequência ou use uma pequena reserva de esfagno solto. Em recipiente, examine a umidade interna antes de regar novamente, evitando saturação prolongada. No frio, espace as regas conforme a evaporação. Pseudobulbos progressivamente enrugados podem indicar falta de água ou raízes danificadas, portanto confira ambas as condições. Não imponha um período de seca prolongada, pois a necessidade de repouso seco não está estabelecida para esta espécie.",
   "floracao": "Pode florescer em diferentes estações, com registros brasileiros em março, julho e dezembro e registro equatoriano em outubro, sob um sinônimo taxonômico. Não há pico anual comprovado. As flores creme a amarelas, de aproximadamente 3 cm, apresentam labelo trilobado e surgem individualmente em hastes basais de cerca de 4–5 cm. Há relato de néctar e odor desagradável, de intensidade não quantificada. Duração floral e reflorescência na mesma haste permanecem desconhecidas.",
   "fotos": [
     "https://www.orchidspecies.com/orphotdir/maxiimbricata.jpg",
@@ -79,7 +79,7 @@ export const maxillariaImbricata = {
     "contexto": "Substrato indicado para plantio em recipiente",
     "notaEvidencia": "Receita provisória inferida; AOS Repotting e Mounting; sem ensaio específico ou amostra comercial suficiente.; indicadores hídricos qualitativos, não medidos.",
     "resumo": "Mistura aberta com retenção moderada.",
-    "justificativa": "Para cultivo em recipiente raso, a casca de pinus pequena a média sustenta as raízes, enquanto chips de coco lavados fornecem reserva hídrica moderada. Carvão e perlita preservam espaços de ar. A retirada do esfagno reduz o risco de saturação em ambiente úmido, sem exigir seca prolongada. A proposta é inferida do hábito epifítico e de orientações gerais de cultivo, não de ensaios específicos. Em placa, utilize apenas a reserva hídrica necessária.",
+    "justificativa": "Para cultivo em recipiente raso, a casca de pinus pequena a média sustenta as raízes, enquanto chips de coco lavados fornecem reserva hídrica moderada. Carvão e perlita preservam espaços de ar. A retirada do esfagno reduz o risco de saturação em ambiente úmido, sem exigir seca prolongada. Em placa, utilize apenas a reserva hídrica necessária. Observe a secagem antes de regar novamente.",
     "receitaTexto": "50% casca de pinus + 20% chips de coco + 20% carvão vegetal + 10% perlita.",
     "perfil": [
       "Epífita",
@@ -376,7 +376,7 @@ export const maxillariaImbricata = {
       "texto": "Ambientes quentes e úmidos são compatíveis com o hábito epifítico conhecido, desde que exista circulação de ar. Mantenha luz filtrada e acompanhe a hidratação dos segmentos em crescimento. O maior cuidado é evitar a combinação de calor, mistura saturada e pouca ventilação; a facilidade de floração local ainda precisa de confirmação."
     },
     "montanhaFrio": {
-      "texto": "Em regiões de noites frescas, utilize local protegido do frio persistente e de geadas. Como a secagem pode ser lenta no inverno, mantenha a montagem ventilada e ajuste a água pela umidade real. Não há evidência suficiente para afirmar que a altitude seja indispensável à floração."
+      "texto": "Em regiões de noites frescas, utilize local protegido do frio persistente e de geadas. Como a secagem pode ser lenta no inverno, mantenha a montagem ventilada e ajuste a água pela umidade real. Ainda não se sabe se a altitude é indispensável para a floração."
     }
   },
   "selosCultivo": {

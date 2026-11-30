@@ -52,7 +52,7 @@ export const jacquiniellaGlobosa = {
         titulo: "Substrato ideal",
         contexto: "Montagem principal em placa; mistura alternativa para cesto ou vaso muito pequeno",
         resumo: "Suporte arejado com fina reserva localizada de umidade; em recipiente, usar mistura leve sem compactação.",
-        justificativa: "Jacquiniella globosa se beneficia de montagem em madeira ou cortiça, com uma camada fina e solta de esfagno sob as raízes para reduzir a secagem brusca. Em cesto ou vaso muito pequeno, a receita 45/35/20 é uma proposta técnica não testada para a espécie: o pinus fino oferece apoio, a perlita mantém espaços de ar e o esfagno conserva umidade. Observe a secagem do suporte e evite compactar os materiais.",
+        justificativa: "Jacquiniella globosa se beneficia de montagem em madeira ou cortiça, com uma camada fina e solta de esfagno sob as raízes para reduzir a secagem brusca. Em cesto ou vaso muito pequeno, use a receita 45/35/20: o pinus fino oferece apoio, a perlita mantém espaços de ar e o esfagno conserva umidade. Observe a secagem do suporte e evite compactar os materiais.",
         receitaTexto: "45% casca de pinus fina + 35% perlita de granulometria adequada + 20% esfagno de fibra longa solto.",
         perfil: ["Miniatura epífita", "Caules finos", "Sem pseudobulbos verdadeiros", "Umidade regular", "Raízes ventiladas"],
         comportamento: [

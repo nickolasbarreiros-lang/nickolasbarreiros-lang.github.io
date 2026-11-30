@@ -42,7 +42,7 @@ export const cattleyaSchilleriana = {
     "formasCultivo": {
         "perfilVisual": "cattleya",
         "destaque": "Cachepô de Madeira",
-        "resumo": "Espécie bifoliada compacta, de raízes sensíveis ao manuseio, que prefere fixação firme, circulação intensa de ar e secagem rápida. A hierarquia dos suportes segue as recomendações já presentes na ficha, sem alegar pontuação MACS homologada.",
+        "resumo": "Espécie bifoliada compacta, de raízes sensíveis ao manuseio, que prefere fixação firme, circulação intensa de ar e secagem rápida. Escolha um suporte estável e duradouro, para que a planta permaneça muito tempo sem replante, e ajuste as regas à velocidade de secagem de cada recipiente.",
         "metodos": [
             { "nome": "Cachepô de Madeira", "asset": "cesto-madeira", "estrelas": null, "status": "Preferência técnica provisória", "texto": "Permite fixar firmemente o rizoma e manter raízes ventiladas. Use cachepô pequeno e aberto, com espaço apenas para poucas frentes novas e substrato grosso." },
             { "nome": "Placa / tronco", "asset": "placa-tronco", "estrelas": null, "status": "Alternativa provisória", "texto": "Boa opção quando a umidade ambiental e a frequência de regas compensam a secagem rápida. Escolha suporte durável, sem precisar remover raízes aderidas a cada estação." },

@@ -67,7 +67,7 @@ export const cattleyaViolaceaFFlamea = {
         titulo: "Substrato ideal",
         contexto: "Para cachepô de madeira aberto",
         resumo: "Mistura de granulometria média a grossa, aerada e com retenção moderada.",
-        justificativa: "A receita 35/25/20/20 é proposta horticultural para cachepô de madeira, sem homologação quantitativa específica para a forma flamea; a ecologia da espécie-base não valida percentuais. Cattleya violacea f. flamea apresenta necessidades de cultivo semelhantes às demais formas da espécie: raízes bem ventiladas e umidade regular, sem repouso seco severo. Em cachepô de madeira aberto, as cascas de pinus e macadâmia oferecem apoio, o carvão preserva espaços de ar e a fibra de coco lavada ajuda a conservar umidade. Observe a secagem do recipiente e evite acúmulo de sais.",
+        justificativa: "Cattleya violacea f. flamea apresenta necessidades de cultivo semelhantes às demais formas da espécie: raízes bem ventiladas e umidade regular, sem repouso seco severo. Em cachepô de madeira aberto, as cascas de pinus e macadâmia oferecem apoio, o carvão preserva espaços de ar e a fibra de coco lavada ajuda a conservar umidade. Observe a secagem do recipiente e evite acúmulo de sais.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para cachepô de madeira aberto: 35% casca de pinus média + 25% casca de macadâmia média + 20% carvão vegetal médio + 20% fibra de coco lavada.",
         perfil: ["Umidade regular", "Raízes aeradas", "Secagem superficial", "Noites quentes"],
         itens: [

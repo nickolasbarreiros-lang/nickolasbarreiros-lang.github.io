@@ -53,7 +53,7 @@ export const neobenthamiaGracilis = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para vaso pesado e bem drenado",
         resumo: "Mistura leve, com retenção moderada e boa drenagem para uma touceira terrestre ou rupícola de grande porte.",
-        justificativa: "Polystachya neobenthamia (sin. Neobenthamia gracilis) pode alcançar grande porte e precisa de recipiente estável, com espaço para as raízes e boa drenagem. A proporção 35/25/20/20 é uma hipótese horticultural sem ensaio específico. A casca de macadâmia oferece estrutura, a casca de arroz carbonizada e a perlita mantêm a mistura arejada e a fibra de coco grossa lavada ajuda a conservar umidade moderada. Observe a secagem no centro do vaso e ajuste as regas sem compactar o substrato.",
+        justificativa: "Polystachya neobenthamia (sin. Neobenthamia gracilis) pode alcançar grande porte e precisa de recipiente estável, com espaço para as raízes e boa drenagem. A casca de macadâmia oferece estrutura, a casca de arroz carbonizada e a perlita mantêm a mistura arejada e a fibra de coco grossa lavada ajuda a conservar umidade moderada. Observe a secagem no centro do vaso e ajuste as regas sem compactar o substrato.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de macadâmia média + 25% casca de arroz carbonizada + 20% perlita grossa + 20% fibra de coco grossa lavada.",
         perfil: ["Terrestre ou rupícola", "Grande porte", "Touceira de caules altos", "Boa drenagem", "Umidade regular"],
         comportamento: [

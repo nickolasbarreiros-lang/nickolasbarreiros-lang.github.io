@@ -53,7 +53,7 @@ export const miltoniaCandida = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para vaso plástico pequeno e perfurado",
         resumo: "Equilíbrio entre umidade regular e boa drenagem, protegendo raízes finas durante a formação de novos pseudobulbos.",
-        justificativa: "A receita 35/30/25/10 é proposta horticultural sem ensaio quantitativo específico de Miltonia candida; Schnitzer et al. (2010) estudaram outras espécies. Miltonia candida apresenta raízes finas que se beneficiam de umidade regular, boa aeração e substrato sem compactação. Em vaso plástico pequeno e perfurado, a casca de pinus e os chips de coco lavados oferecem apoio e retenção moderada, enquanto a perlita e o carvão mantêm espaços de ar. Acompanhe a secagem do centro do vaso e evite saturação prolongada. Prefira água de baixa salinidade e lave periodicamente a mistura para reduzir o acúmulo de sais.",
+        justificativa: "Miltonia candida apresenta raízes finas que se beneficiam de umidade regular, boa aeração e substrato sem compactação. Em vaso plástico pequeno e perfurado, a casca de pinus e os chips de coco lavados oferecem apoio e retenção moderada, enquanto a perlita e o carvão mantêm espaços de ar. Acompanhe a secagem do centro do vaso e evite saturação prolongada. Prefira água de baixa salinidade e lave periodicamente a mistura para reduzir o acúmulo de sais.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 30% chips de coco pequenos lavados + 25% perlita de granulometria compatível com as raízes + 10% carvão vegetal.",
         perfil: ["Miltonia epífita", "Raízes finas", "Umidade homogênea", "Drenagem eficiente", "Baixa salinidade"],
         comportamento: [

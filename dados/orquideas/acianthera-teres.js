@@ -216,7 +216,6 @@ export const aciantheraTeres = {
     "Hábito rupícola documentado",
     "Touceira compacta",
     "Raízes de secagem rápida",
-    "Flores a conferir na planta adquirida",
     "Sensível a superaquecimento do suporte"
   ],
   "formasCultivo": {

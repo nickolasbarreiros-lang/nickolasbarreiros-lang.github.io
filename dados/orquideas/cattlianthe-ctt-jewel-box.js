@@ -45,7 +45,7 @@ export const cattliantheCttJewelBox = {
     "formasCultivo": {
         "perfilVisual": "cattleya",
         "destaque": "Vaso de Barro",
-        "resumo": "Híbrido vigoroso que forma touceiras e prefere boa sustentação, raízes aeradas e espaço para poucas frentes novas. A recomendação visual prioriza vaso perfurado, conforme a ficha original, sem representar homologação MACS 1.1.",
+        "resumo": "Híbrido vigoroso que forma touceiras e prefere boa sustentação, raízes aeradas e espaço para poucas frentes novas. O vaso perfurado é a forma principal, pois sustenta a touceira e facilita as regas. Ajuste o tamanho às raízes e evite recipientes que permaneçam molhados por muitos dias.",
         "metodos": [
             { "nome": "Vaso de Barro", "asset": "vaso-barro", "estrelas": 5, "status": "Mais recomendado na ficha", "texto": "Vaso firme e bem perfurado, pouco maior que a touceira. Favorece estabilidade, boa drenagem e espaço controlado para novos pseudobulbos." },
             { "nome": "Vaso plástico vasado", "asset": "vaso-plastico-vasado", "estrelas": 5, "status": "Muito recomendado", "texto": "Alternativa leve e ventilada, desde que haja muitos furos e mistura de granulometria média a grossa. Observe a secagem interna." },
@@ -57,7 +57,7 @@ export const cattliantheCttJewelBox = {
         "titulo": "Substrato ideal",
         "contexto": "Mistura proposta para vaso perfurado",
         "resumo": "Composição aberta de granulometria média para sustentar touceiras vigorosas sem reter água em excesso.",
-        "justificativa": "A composição 35/30/20/15 é hipótese horticultural sem ensaio específico da grex. Cattlianthe Jewel Box se beneficia de raízes bem ventiladas e secagem perceptível entre regas. As cascas de macadâmia e pinus oferecem apoio e estrutura, enquanto a perlita e o carvão ajudam a manter a mistura aberta e drenante. Observe a secagem do recipiente e evite compactação, especialmente durante a emissão de raízes novas.",
+        "justificativa": "Cattlianthe Jewel Box se beneficia de raízes bem ventiladas e secagem perceptível entre regas. As cascas de macadâmia e pinus oferecem apoio e estrutura, enquanto a perlita e o carvão ajudam a manter a mistura aberta e drenante. Observe a secagem do recipiente e evite compactação, especialmente durante a emissão de raízes novas. Escolha um vaso proporcional ao volume das raízes.",
         "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para esta grex: 35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         "perfil": ["Raízes epífitas", "Touceira vigorosa", "Boa sustentação", "Aeração alta", "Secagem moderadamente rápida"],
         "comportamento": [

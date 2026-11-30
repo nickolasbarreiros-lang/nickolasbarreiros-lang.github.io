@@ -44,7 +44,7 @@ export const cattleyaGuttataVarCoerulea = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "MACS 1.1: vaso de barro, cachepô de madeira e plástico vasado são alternativas de boa aeração; a escolha depende da estabilidade da touceira e da secagem. Classificações quantitativas anteriores eram heurísticas, não ensaios.",
+    "resumo": "Vaso de barro, cachepô de madeira e vaso plástico vasado são alternativas de boa aeração; a escolha depende da estabilidade da touceira e da secagem. Prefira um recipiente pesado ou bem fixado, pois as plantas altas podem tombar, e mantenha o rizoma sobre a mistura.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
@@ -80,7 +80,7 @@ export const cattleyaGuttataVarCoerulea = {
     "titulo": "Substrato ideal",
     "contexto": "Proposta de mistura para recipiente",
     "resumo": "Composição sugerida conforme o porte, recipiente e aeração necessários.",
-    "justificativa": "A mistura 35/25/25/15 é proposta horticultural sem homologação experimental para Cattleya guttata ou sua seleção coerulea; a recomendação brasileira para a forma alba utiliza ingredientes diferentes e não apresenta percentuais. Cattleya guttata de coloração coerulea pode formar plantas altas, que precisam de recipiente firme e boa circulação de ar. As cascas de macadâmia e pinus dão sustentação, a brita acrescenta estabilidade e drenagem e o carvão ajuda a preservar espaços de ar. Escolha granulometria que não compacte a mistura e ajuste as regas conforme a secagem do vaso.",
+    "justificativa": "Cattleya guttata de coloração coerulea pode formar plantas altas, que precisam de recipiente firme e boa circulação de ar. As cascas de macadâmia e pinus dão sustentação, a brita acrescenta estabilidade e drenagem e o carvão ajuda a preservar espaços de ar. Escolha granulometria que não compacte a mistura e ajuste as regas conforme a secagem do vaso. Mantenha o rizoma descoberto.",
     "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para a seleção coerulea: 35% casca de macadâmia média + 25% casca de pinus média + 25% brita pequena/média + 15% carvão vegetal médio.",
     "perfil": [
         "Raízes epífitas",
@@ -118,7 +118,7 @@ export const cattleyaGuttataVarCoerulea = {
             "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
         }
     ],
-    "alerta": "Proporções heurísticas (35/25/25/15), não validadas experimentalmente para Cattleya guttata; observar secagem, fixação da touceira e estabilidade do vaso.",
+    "alerta": "Observe a secagem, a fixação da touceira e a estabilidade do vaso.",
     "notaEvidencia": "MACS 1.1 — revisão documental: Cattleya guttata f. coerulea (designação horticultural; C. guttata var. caerulea L.C.Menezes é sinônimo heterotípico da espécie em POWO), bifoliada epífita de grande porte; priorizar estabilidade da touceira, drenagem e ventilação. Suportes: vaso barro indicado (heurística 82/100), cachepô madeira 79/100, plástico vasado 78/100 mencionado no resumo, e os métodos agora especificam VASO PLÁSTICO VASADO; estrelas dos métodos são null, portanto não inferir estrelas ou equiparar recipientes. Receita visual 35% macadâmia + 25% pinus + 25% brita fina + 15% carvão = 100%; receitaTexto e itens concordam. Receita principal visual e textual concordam; mantidas somente duas alternativas qualitativas distintas, sem atribuir-lhes os percentuais da principal. Justificativa reconhece percentuais heurísticos não validados; Orquidário Oriental descreve substrato de brita, fibra de coco e pinus para a forma alba, sem proporções; Orquidário 4 Estações indica pinus e cachepô para C. guttata, também sem percentuais. Estudos brasileiros de substrato em C. intermedia e C. loddigesii são de outras espécies e de plântulas, não validam esta mistura para C. guttata adulta. Duas orientações brasileiras qualitativas, zero receitas percentuais específicas verificadas nesta passagem. Validar peso de 25% brita, estabilidade, granulometria e secagem; meta até 25 produtores brasileiros específicos não atingida. Percentuais, notas e estrelas NÃO HOMOLOGADOS."
 },
     errosComuns: [

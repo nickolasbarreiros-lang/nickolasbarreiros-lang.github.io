@@ -130,7 +130,7 @@ export const laeliaLundiiAlba = {
     descricao: "Cattleya lundii f. alba é a designação horticultural da forma de flores claras de Cattleya lundii, pequena orquídea epífita sul-americana. A planta forma touceiras compactas, com pseudobulbos delicados e folhas estreitas, quase cilíndricas. Suas flores brancas a branco-esverdeadas contrastam com a coloração mais pigmentada de outras seleções da espécie; referências de cultivo mencionam flores com cerca de três a quatro centímetros. A espécie ocorre em ambientes tropicais sujeitos à sazonalidade das chuvas, incluindo formações vegetais brasileiras. O porte reduzido e a arquitetura das raízes epífitas tornam a planta particularmente interessante para cultivo montado em suportes pequenos.",
     origem: "América do Sul",
     regiao: "Forma clara de C. lundii · espécie nativa do Brasil, Bolívia, Paraguai e Argentina",
-    habitat: "Como a espécie · epífita de ambientes tropicais sazonalmente secos; ocorrência rupícola ocasional a confirmar.",
+    habitat: "Como a espécie · epífita de ambientes tropicais sazonalmente secos, ocasionalmente rupícolas.",
     clima: "Quente a intermediário · bem ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, boa ventilação e bastante claridade filtrada. Pode florescer no litoral e na montanha, com proteção contra frio intenso. A coloração branca das flores não significa que precise de sombra forte. Mantenha regas regulares enquanto os pseudobulbos crescem e aumente um pouco os intervalos depois da maturação. Não precisa de repouso seco rigoroso; touceiras adultas tendem a florescer melhor.",
     iluminacao: {
@@ -161,7 +161,7 @@ export const laeliaLundiiAlba = {
         titulo: "Substrato ideal",
         contexto: "Montagem principal em placa; mistura alternativa para cesto ou vaso pequeno",
         resumo: "Mistura grosseira, arejada e de secagem perceptível, sem compactar raízes ou base da touceira.",
-        justificativa: "A mistura 35/30/20/15 é proposta horticultural não homologada quantitativamente para Cattleya lundii f. alba; o cultivo principal em placa/tronco não usa percentuais volumétricos. A forma alba de Cattleya lundii mantém porte miniatura e se beneficia de montagem em placa ou tronco, com raízes bem ventiladas. Em cesto ou vaso pequeno, as cascas de macadâmia e pinus oferecem sustentação, enquanto a casca de arroz carbonizada e o carvão preservam espaços de ar. Escolha partículas proporcionais às raízes, fixe a planta com firmeza e permita secagem perceptível entre regas.",
+        justificativa: "A forma alba de Cattleya lundii mantém porte miniatura e se beneficia de montagem em placa ou tronco, com raízes bem ventiladas. Em cesto ou vaso pequeno, as cascas de macadâmia e pinus oferecem sustentação, enquanto a casca de arroz carbonizada e o carvão preservam espaços de ar. Escolha partículas proporcionais às raízes, fixe a planta com firmeza e permita secagem perceptível entre regas.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA, apenas para cesto ou vaso pequeno: 35% casca de macadâmia média + 30% casca de pinus média + 20% casca de arroz carbonizada + 15% carvão vegetal médio.",
         perfil: ["Forma alba", "Miniatura epífita", "Touceira compacta", "Raízes arejadas", "Luz filtrada abundante"],
         comportamento: [

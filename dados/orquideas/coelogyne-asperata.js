@@ -57,7 +57,7 @@ export const coelogyneAsperata = {
         "titulo": "Substrato ideal",
         "contexto": "Proposta para recipiente largo, estável e drenante",
         "resumo": "Mistura de umidade moderada a alta, mas aberta, para sustentar pseudobulbos volumosos sem secar completamente no crescimento.",
-        "justificativa": "Coelogyne asperata se beneficia de umidade regular durante o crescimento, sem perder a ventilação das raízes. A receita 35/30/25/10 é proposta técnica não testada especificamente para a espécie. Os chips de coco e a casca de pinus oferecem apoio e retenção moderada, a perlita mantém espaços de ar e o esfagno solto conserva uma pequena reserva de umidade. Evite compactação e observe a secagem no centro do vaso para ajustar as regas.",
+        "justificativa": "Coelogyne asperata se beneficia de umidade regular durante o crescimento, sem perder a ventilação das raízes. Os chips de coco e a casca de pinus oferecem apoio e retenção moderada, a perlita mantém espaços de ar e o esfagno solto conserva uma pequena reserva de umidade. Evite compactação e observe a secagem no centro do vaso para ajustar as regas.",
         "receitaTexto": "Mistura técnica NÃO HOMOLOGADA: 35% chips de coco médios lavados + 30% casca de pinus média + 25% perlita grossa + 10% esfagno de fibra longa solto.",
         "perfil": ["Raízes epífitas", "Touceira grande e pesada", "Umidade contínua sem encharcamento", "Aeração alta", "Sem repouso seco rigoroso"],
         "comportamento": [

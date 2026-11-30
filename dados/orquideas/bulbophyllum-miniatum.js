@@ -72,7 +72,7 @@ export const bulbophyllumMiniatum = {
         "titulo": "Substrato ideal",
         "contexto": "Receita para cultivo em vaso ou recipiente",
         "resumo": "Mistura arejada com reserva moderada de umidade, destinada ao cultivo em recipiente.",
-        "justificativa": "As raízes superficiais precisam de umidade regular e espaços livres para circulação de ar. Em recipiente aberto, a casca de pinus sustenta o rizoma, enquanto os chips de coco lavados e o esfagno solto reduzem a secagem brusca. A perlita mantém poros entre os componentes. Deixe os pseudobulbos descobertos e ajuste as regas à secagem real. A proporção é uma referência de cultivo, ainda sem ensaio específico para a variedade.",
+        "justificativa": "As raízes superficiais precisam de umidade regular e espaços livres para circulação de ar. Em recipiente aberto, a casca de pinus sustenta o rizoma, enquanto os chips de coco lavados e o esfagno solto reduzem a secagem brusca. A perlita mantém poros entre os componentes. Deixe os pseudobulbos descobertos e ajuste as regas à secagem real. Prefira um recipiente raso e largo.",
         "receitaTexto": "Mistura de referência para recipiente: 35% casca de pinus média + 25% chips de coco médios lavados + 25% perlita grossa + 15% esfagno de fibra longa solto. Montagem em placa/tronco dispensa mistura volumétrica.",
         "perfil": ["Hábito epífito", "Raízes delicadas", "Base exposta", "Umidade regular", "Boa aeração", "Montagem úmida"],
         "comportamento": [

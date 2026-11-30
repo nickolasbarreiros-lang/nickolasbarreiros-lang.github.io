@@ -71,7 +71,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
             { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "83,3%", nota: "estrutura e drenagem", finalidade: "Base porosa para raízes epífitas, com secagem entre regas." },
             { asset: "carvao-vegetal", nome: "Carvão vegetal horticultural", proporcao: "16,7%", nota: "aeração complementar", finalidade: "Complementa a mistura de casca na proporção institucional 5:1." }
         ],
-        alerta: "MACS 1.1: Missouri Botanical Garden publica 5 partes de casca de abeto média para 1 de carvão horticultural para Cattleyas em geral (83,3/16,7); não é ensaio específico de Cattleya Memoria Rita Franke. Orquidário Wolf documenta o cruzamento; O anúncio consultado do Orquidário Santa Clara não informa receita de substrato para C. schilleriana. Não foram identificadas proporções publicadas por produtor para este híbrido. Receita principal adaptada para pinus, com evidência quantitativa em nível de grupo, NÃO homologada experimentalmente para o cruzamento. Fontes: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids ; https://www.orquidariowolf.com.br/produtos/cattleya-memoria-rita-franke1/"
+        alerta: "Ajuste a granulometria ao volume das raízes, observe a secagem e mantenha a drenagem livre."
     },
     revisaoCientificaIAR: {
         "nome": "Cattleya Memoria Rita Franke",

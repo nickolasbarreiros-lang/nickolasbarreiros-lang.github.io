@@ -46,7 +46,7 @@ export const stanhopeaAssidensis = {
         titulo: "Substrato ideal",
         contexto: "Mistura leve para cesto suspenso com fundo aberto",
         resumo: "Partículas grossas mantêm umidade moderada e circulação de ar, sem compactar a saída das hastes florais pelo fundo.",
-        justificativa: "A receita 40/30/20/10 é hipótese horticultural sem ensaio específico da grex; a orientação AOS de casca de abeto e perlita em 3:1 refere-se ao gênero. Stanhopea Assidensis precisa de cesta suspensa com fundo realmente aberto para a passagem das hastes florais descendentes. Os chips de coco grossos lavados ajudam a conservar umidade, a casca de pinus oferece estrutura, a perlita mantém espaços de ar e o esfagno solto reduz a secagem brusca. Distribua os materiais sem compactar ou bloquear as aberturas inferiores.",
+        justificativa: "Stanhopea Assidensis precisa de cesta suspensa com fundo realmente aberto para a passagem das hastes florais descendentes. Os chips de coco grossos lavados ajudam a conservar umidade, a casca de pinus oferece estrutura, a perlita mantém espaços de ar e o esfagno solto reduz a secagem brusca. Distribua os materiais sem compactar ou bloquear as aberturas inferiores. Acompanhe a umidade do cesto.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a grex: 40% chips de coco grossos lavados + 30% casca de pinus média + 20% perlita grossa + 10% esfagno de fibra longa solto.",
         perfil: ["Híbrido primário", "Hastes descendentes", "Cesto suspenso", "Umidade regular", "Fundo livre"],
         comportamento: [

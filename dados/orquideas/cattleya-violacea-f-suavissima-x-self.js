@@ -91,7 +91,7 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
         "titulo": "Substrato ideal",
         "contexto": "Cachepô de madeira aberto",
         "resumo": "Mistura média e grossa, com boa aeração e retenção moderada.",
-        "justificativa": "A receita 35/25/20/20 é proposta horticultural para cachepô de madeira, sem homologação quantitativa específica desta progênie; o cultivo da espécie-base não comprova os percentuais. Cattleya violacea f. suavissima × self pode apresentar diferenças de vigor entre plantas da mesma progênie. Em cachepô de madeira aberto, as cascas de pinus e macadâmia oferecem sustentação, o carvão mantém a mistura arejada e a fibra de coco lavada ajuda a conservar umidade. Mantenha regas regulares conforme a secagem observada e prefira água de baixa salinidade, evitando acúmulo de sais.",
+        "justificativa": "Cattleya violacea f. suavissima × self pode apresentar diferenças de vigor entre plantas da mesma progênie. Em cachepô de madeira aberto, as cascas de pinus e macadâmia oferecem sustentação, o carvão mantém a mistura arejada e a fibra de coco lavada ajuda a conservar umidade. Mantenha regas regulares conforme a secagem observada e prefira água de baixa salinidade, evitando acúmulo de sais.",
         "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para cachepô de madeira aberto: 35% casca de pinus média + 25% casca de macadâmia média + 20% carvão vegetal médio + 20% fibra de coco lavada.",
         "perfil": [
             "Umidade regular",

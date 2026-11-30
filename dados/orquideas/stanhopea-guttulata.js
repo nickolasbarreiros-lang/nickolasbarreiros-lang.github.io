@@ -56,7 +56,7 @@ export const stanhopeaGuttulata = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para cesta suspensa com fundo desobstruído",
         resumo: "Partículas grossas e pequena fração de esfagno solto oferecem umidade durante o crescimento, sem impedir a passagem das hastes descendentes.",
-        justificativa: "A receita 40/30/20/10 é proposta horticultural sem ensaio quantitativo específico da espécie; o Orquidário Matsuoka oferece orientação qualitativa, não valida percentuais. Stanhopea guttulata produz hastes florais descendentes e se beneficia de cesta suspensa com fundo desobstruído. Os chips de coco grossos lavados ajudam a conservar umidade, a casca de pinus oferece apoio, a perlita favorece a aeração e o esfagno solto reduz a secagem rápida. Evite formar uma barreira de partículas ou musgo na passagem das hastes e acompanhe a umidade do cesto.",
+        justificativa: "Stanhopea guttulata produz hastes florais descendentes e se beneficia de cesta suspensa com fundo desobstruído. Os chips de coco grossos lavados ajudam a conservar umidade, a casca de pinus oferece apoio, a perlita favorece a aeração e o esfagno solto reduz a secagem rápida. Evite formar uma barreira de partículas ou musgo na passagem das hastes e acompanhe a umidade do cesto.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 40% chips de coco grossos lavados + 30% casca de pinus média + 20% perlita grossa + 10% esfagno de fibra longa solto.",
         perfil: ["Epífita de porte médio a grande", "Hastes descendentes", "Cesto suspenso", "Umidade regular", "Fundo livre"],
         comportamento: [

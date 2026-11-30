@@ -52,7 +52,7 @@ export const ludisiaDiscolor = {
         titulo: "Substrato ideal",
         contexto: "Mistura orgânica arejada para vaso largo e raso",
         resumo: "Meio leve e humoso, com retenção moderada e boa drenagem, sem compactar nem encharcar os caules rastejantes.",
-        justificativa: "A mistura 35/25/20/20 é proposta horticultural não homologada experimentalmente para Ludisia discolor; a composição e a salinidade da terra vegetal comercial variam. Ludisia discolor é terrestre e prefere substrato leve, rico em matéria orgânica e moderadamente úmido, mas bem drenado. Use terra vegetal humosa, peneirada e de origem confiável, sem excesso de argila ou sais. A fibra de coco fina lavada ajuda a conservar umidade, enquanto o pinus fino e a perlita mantêm a mistura solta. Evite terra compacta ou encharcável e mantenha os caules rastejantes sobre a superfície, cobrindo apenas as raízes.",
+        justificativa: "A composição e a salinidade da terra vegetal comercial variam. Ludisia discolor é terrestre e prefere substrato leve, rico em matéria orgânica e moderadamente úmido, mas bem drenado. Use terra vegetal humosa, peneirada e de origem confiável, sem excesso de argila ou sais. A fibra de coco fina lavada ajuda a conservar umidade, enquanto o pinus fino e a perlita mantêm a mistura solta. Evite terra compacta ou encharcável e mantenha os caules rastejantes sobre a superfície, cobrindo apenas as raízes.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% terra vegetal humosa, leve e peneirada + 25% fibra de coco fina lavada + 20% casca de pinus fina + 20% perlita fina/média.",
         perfil: ["Terrestre", "Rizoma rastejante", "Folhas aveludadas", "Umidade moderada", "Luz indireta"],
         comportamento: [

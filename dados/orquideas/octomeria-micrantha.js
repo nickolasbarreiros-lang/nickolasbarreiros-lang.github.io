@@ -154,7 +154,7 @@ export const octomeriaMicrantha = {
         titulo: "Substrato ideal",
         contexto: "Montagem em madeira ou cortiça com fina lâmina de esfagno",
         resumo: "A montagem principal utiliza suporte rugoso e pequena quantidade de esfagno sob as raízes. Em recipientes rasos, uma mistura leve pode oferecer umidade moderada sem compactar.",
-        justificativa: "A mistura 40/30/30 é proposta horticultural sem homologação quantitativa para Octomeria micrantha; a montagem principal em placa/tronco não utiliza percentuais volumétricos. Octomeria micrantha é uma miniatura epífita de raízes finas. A montagem em placa ou tronco com uma camada fina de esfagno solto permite boa ventilação e umidade próxima às raízes. Em cuia rasa ou cesto pequeno, a fibra de coco lavada ajuda a conservar umidade, o pinus fino oferece apoio e a casca de arroz carbonizada mantém a mistura aberta. Evite compactação e acompanhe a secagem.",
+        justificativa: "Octomeria micrantha é uma miniatura epífita de raízes finas. A montagem em placa ou tronco com uma camada fina de esfagno solto permite boa ventilação e umidade próxima às raízes. Em cuia rasa ou cesto pequeno, a fibra de coco lavada ajuda a conservar umidade, o pinus fino oferece apoio e a casca de arroz carbonizada mantém a mistura aberta. Evite compactação e acompanhe a secagem.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA, somente para cuia rasa ou cesto pequeno: 40% fibra de coco lavada + 30% casca de pinus fina + 30% casca de arroz carbonizada.",
         perfil: ["Miniatura epífita", "Raízes finas", "Touceira cespitosa", "Secagem superficial leve", "Montagem permanente"],
         comportamento: [

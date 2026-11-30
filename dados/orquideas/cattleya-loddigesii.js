@@ -41,7 +41,7 @@ export const cattleyaLoddigesii = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "MACS 1.1: barro e plástico vasado são opções possíveis sem comparação quantitativa; o vaso de barro segue como proposta principal pela secagem lateral.",
+    "resumo": "Vaso de barro e vaso plástico vasado são opções; o barro é o principal por secar também pelas laterais. Cestos e placas também funcionam quando há umidade suficiente. Em qualquer opção, mantenha drenagem livre, firme bem a planta e replante apenas quando surgirem raízes novas.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
@@ -77,7 +77,7 @@ export const cattleyaLoddigesii = {
     "titulo": "Substrato ideal",
     "contexto": "Proposta de mistura para recipiente",
     "resumo": "Composição sugerida conforme o porte, recipiente e aeração necessários.",
-    "justificativa": "A receita de pinus e casca de arroz carbonizada em partes iguais foi testada em plântulas de Cattleya loddigesii por Sorace (2008), mas não homologada para plantas adultas. Cattleya loddigesii se beneficia de raízes ventiladas e de um substrato que retenha alguma umidade sem permanecer encharcado. A casca de pinus média oferece estrutura e a casca de arroz carbonizada mantém a mistura aberta e drenante. Observe a secagem no centro do recipiente, ajuste a granulometria ao porte das raízes e evite compactação, especialmente durante a emissão de brotos e raízes novas.",
+    "justificativa": "Cattleya loddigesii se beneficia de raízes ventiladas e de um substrato que retenha alguma umidade sem permanecer encharcado. A casca de pinus média oferece estrutura e a casca de arroz carbonizada mantém a mistura aberta e drenante. Observe a secagem no centro do recipiente, ajuste a granulometria ao porte das raízes e evite compactação, especialmente durante a emissão de brotos e raízes novas.",
     "receitaTexto": "50% casca de pinus média + 50% casca de arroz carbonizada (1:1 em volume). Mistura testada em plântulas de Cattleya loddigesii; ajustar granulometria e frequência de regas para plantas adultas.",
     "perfil": [
         "Raízes epífitas",
@@ -89,7 +89,7 @@ export const cattleyaLoddigesii = {
         { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "50%", "nota": "estrutura e suporte", "finalidade": "Material avaliado em ensaio com mudas da espécie, isolado ou combinado à casca de arroz carbonizada." },
         { "asset": "casca-arroz-carbonizada", "nome": "Casca de arroz carbonizada", "proporcao": "50%", "nota": "porosidade e drenagem", "finalidade": "Componente da mistura 1:1 testada em plântulas da espécie." }
     ],
-    "alerta": "Mistura 1:1 apoiada por ensaio com plântulas, não validada para plantas adultas. Observar secagem e manter drenagem; não extrapolar a dose de extrato pirolenhoso do estudo de Schnitzer et al. como recomendação geral.",
+    "alerta": "Observe a secagem e mantenha a drenagem.",
     "notaEvidencia": "MACS 1.1 — receita principal corrigida com evidência experimental direta: Sorace (2008), dissertação UEL, 8 tratamentos, 12 repetições, 17 meses, em plântulas de Cattleya loddigesii, encontrou bons resultados com pinus isolado e pinus + casca de arroz carbonizada (1:1 v/v). Receita visual e textual agora 50% pinus + 50% arroz carbonizado = 100%. Schnitzer et al. (2015), Revista Ceres, usaram fibra de coco + pinus + arroz carbonizado (1:1:1) como substrato-base de experimento sobre extrato pirolenhoso; esse estudo NÃO comparou a mistura-base com outros substratos. Não extrapolar resultados de plântulas para adultas nem considerar os percentuais homologados para todo ambiente. Fontes: https://repositorio.uel.br/handle/123456789/10648 ; https://ojs.ceres.ufv.br/ceres/article/view/4222 . Produtores brasileiros com receita quantitativa específica verificada: zero; meta de 25 não atingida. Estrelas dos suportes permanecem nulas, sem ranking experimental."
 },
     errosComuns: [

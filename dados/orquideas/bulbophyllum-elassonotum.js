@@ -77,7 +77,7 @@ export const bulbophyllumElassonotum = {
         "titulo": "Substrato ideal",
         "contexto": "Receita para cultivo em vaso ou recipiente",
         "resumo": "Composição proposta para equilibrar a umidade necessária com oxigenação e drenagem das raízes.",
-        "justificativa": "A proporção 35/25/25/15 é hipótese horticultural sem ensaio específico. Bulbophyllum elassonotum se beneficia de cesto raso, que permite ao rizoma se espalhar e deixa espaço para as inflorescências arqueadas ou pendentes. A casca de pinus oferece apoio, os chips de coco preparados e o esfagno solto ajudam a conservar umidade e a perlita mantém espaços de ar. Evite compactação e observe a secagem do centro do cesto, sobretudo em períodos úmidos.",
+        "justificativa": "Bulbophyllum elassonotum se beneficia de cesto raso, que permite ao rizoma se espalhar e deixa espaço para as inflorescências arqueadas ou pendentes. A casca de pinus oferece apoio, os chips de coco preparados e o esfagno solto ajudam a conservar umidade e a perlita mantém espaços de ar. Evite compactação e observe a secagem do centro do cesto, sobretudo em períodos úmidos.",
         "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 25% chips de coco médios lavados + 25% perlita grossa + 15% esfagno solto.",
         "perfil": [
             "Rizoma longo",

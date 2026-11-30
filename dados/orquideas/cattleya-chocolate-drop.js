@@ -145,7 +145,7 @@ export const cattleyaChocolateDrop = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso plástico vasado",
-    "resumo": "MACS 1.1: vaso plástico vasado é a opção principal da ficha; a pesquisa com mudas utilizou vaso plástico, sem comparar recipientes. Pontuações anteriores eram heurísticas, não resultados de ensaio.",
+    "resumo": "O vaso plástico vasado é a opção principal; compare a secagem antes de trocar de recipiente. Os furos laterais favorecem a aeração e o plástico conserva alguma umidade. Use recipiente proporcional às raízes, firme bem a planta e replante quando surgirem raízes novas.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
@@ -166,7 +166,7 @@ export const cattleyaChocolateDrop = {
             "asset": "vaso-plastico-vasado",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "Os furos aumentam a ventilação e ajudam a evitar saturação; o resultado MACS é uma estimativa, não uma comparação experimental de vasos."
+            "texto": "Os furos aumentam a ventilação e ajudam a evitar saturação."
         },
         {
             "nome": "Vaso plástico",
@@ -181,7 +181,7 @@ export const cattleyaChocolateDrop = {
     "titulo": "Substrato ideal",
     "contexto": "Proposta de mistura para recipiente",
     "resumo": "Referência científica para mudas: pinus e carvão 4:3 em volume; a mistura abaixo é alternativa de cultivo para planta estabelecida.",
-    "justificativa": "A mistura 35/30/20/15 é proposta horticultural não homologada quantitativamente para Cattlianthe Chocolate Drop; a pesquisa brasileira de adubação em mudas com pinus e carvão 4:3 não compara receitas. Cattlianthe Chocolate Drop se beneficia de raízes bem ventiladas e secagem perceptível entre regas. Em vaso plástico vasado, as cascas de pinus e macadâmia oferecem apoio, enquanto a casca de arroz carbonizada e o carvão vegetal ajudam a manter a mistura aberta e drenante. Observe a secagem no centro do vaso e evite compactação, principalmente durante a emissão de raízes novas.",
+    "justificativa": "Cattlianthe Chocolate Drop se beneficia de raízes bem ventiladas e secagem perceptível entre regas. Em vaso plástico vasado, as cascas de pinus e macadâmia oferecem apoio, enquanto a casca de arroz carbonizada e o carvão vegetal ajudam a manter a mistura aberta e drenante. Observe a secagem no centro do vaso e evite compactação, principalmente durante a emissão de raízes novas.",
     "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para vaso plástico vasado: 35% casca de pinus média + 30% casca de macadâmia média + 20% casca de arroz carbonizada + 15% carvão vegetal médio.",
     "perfil": [
         "Raízes epífitas",
@@ -219,7 +219,7 @@ export const cattleyaChocolateDrop = {
             "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
         }
     ],
-    "alerta": "Evidência direta: pinus e carvão (4:3 em volume) foram usados em pesquisa com mudas, sem comparação de substratos. A mistura ilustrada de quatro componentes não tem validação específica; observar a secagem.",
+    "alerta": "Observe a secagem e mantenha a drenagem.",
     "notaEvidencia": "MACS 1.1 — revisão documental: Cattlianthe Chocolate Drop é híbrido de raízes epífitas, com preferência por luminosidade elevada e secagem entre regas. Vaso plástico vasado como proposta principal, sem ensaio comparativo de suportes; métodos têm estrelas null. Receita visual e textual coincidem: 35% pinus médio + 30% macadâmia média + 20% casca de arroz carbonizada + 15% carvão vegetal médio = 100%. Duas outras misturas qualitativas editoriais distintas, sem percentuais: fibra de coco lavada/pinus/carvão/argila expandida e macadâmia/pinus/carvão/casca de arroz carbonizada. As proporções históricas 40/30/20/10 não são receitas exibidas nem homologadas. Pesquisa brasileira citada na ficha usou pinus e carvão 4:3 com mudas, comparando adubações, NÃO substratos; não extrapolar validação à receita de quatro componentes. Sem homologação quantitativa específica nem consulta individualizada a até 25 produtores brasileiros; percentuais e suportes NÃO HOMOLOGADOS",
     },
     errosComuns: [

@@ -52,7 +52,7 @@ export const maxillariaLeucaimata = {
         titulo: "Substrato ideal",
         contexto: "Mistura mineral muito aberta para vaso pequeno",
         resumo: "Predomínio de partículas minerais drenantes, com fração orgânica grossa reduzida para raízes sensíveis à saturação.",
-        justificativa: "Maxillaria leucaimata apresenta hábito epífito ou rupícola e se beneficia de raízes ventiladas e drenagem rápida. A proporção mineral de 65% é uma proposta técnica não testada para esta espécie. Em vaso pequeno, a perlita grossa e a brita mantêm espaços de ar, enquanto as cascas de macadâmia e pinus oferecem apoio e alguma retenção de umidade. Observe a secagem do recipiente e ajuste a granulometria ao tamanho das raízes, evitando compactação e superaquecimento.",
+        justificativa: "Maxillaria leucaimata apresenta hábito epífito ou rupícola e se beneficia de raízes ventiladas e drenagem rápida. Em vaso pequeno, a perlita grossa e a brita mantêm espaços de ar, enquanto as cascas de macadâmia e pinus oferecem apoio e alguma retenção de umidade. Observe a secagem do recipiente e ajuste a granulometria ao tamanho das raízes, evitando compactação e superaquecimento.",
         receitaTexto: "35% perlita grossa + 30% brita fina/média + 25% casca de macadâmia triturada + 10% casca de pinus média.",
         perfil: ["Epífita ou rupícola", "Raízes finas", "Alta oxigenação", "Drenagem rápida", "Umidade sem saturação"],
         comportamento: [

@@ -54,7 +54,7 @@ export const oncidiumPubes = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para vaso estável e perfurado",
         resumo: "Retenção moderada, drenagem eficiente e boa oxigenação para raízes epífitas, sem compactação junto ao rizoma.",
-        justificativa: "A receita 35/30/25/10 é proposta horticultural sem ensaio específico de Gomesa pubes; estudos com Oncidium baueri não validam seus percentuais. Esta orquídea pode produzir hastes longas e se beneficia de vaso estável e bem perfurado, sem enterrar o rizoma. A casca de pinus oferece estrutura, os chips de coco médios lavados conservam umidade moderada e a perlita e o carvão favorecem a aeração. Um vaso de barro pesado ajuda na estabilidade; observe a secagem e ajuste as regas conforme a ventilação.",
+        justificativa: "Esta orquídea pode produzir hastes longas e se beneficia de vaso estável e bem perfurado, sem enterrar o rizoma. A casca de pinus oferece estrutura, os chips de coco médios lavados conservam umidade moderada e a perlita e o carvão favorecem a aeração. Um vaso de barro pesado ajuda na estabilidade; observe a secagem e ajuste as regas conforme a ventilação.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 30% chips de coco médios lavados + 25% perlita grossa + 10% carvão vegetal.",
         perfil: ["Epífita simpodial", "Pseudobulbos bifoliados", "Hastes ramificadas", "Vaso estável", "Boa aeração"],
         comportamento: [
