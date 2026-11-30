@@ -189,7 +189,7 @@ export const aciantheraTeres = {
     }
   },
   "adaptacaoRegional": {
-    "litoralQuente": "Em clima quente, a sobrevivência pode ser boa se o suporte não superaquecer; para florescer, priorize maturação dos brotos e luminosidade filtrada alta. Sombra excessiva pode favorecer folhas sem indução floral, enquanto sol forte sobre rocha ou madeira seca pode danificar raízes. O IAR 80/100 não é probabilidade de florescer.",
+    "litoralQuente": "Em clima quente, a sobrevivência pode ser boa se o suporte não superaquecer; para florescer, priorize maturação dos brotos e luminosidade filtrada alta. Sombra excessiva pode favorecer folhas sem indução floral, enquanto sol forte sobre rocha ou madeira seca pode danificar raízes.",
     "montanhaFrio": "A maior amplitude térmica pode reduzir o aquecimento radicular e facilitar aclimatação à luz, mas não substitui rega ajustada ao suporte. Em períodos frios e chuvosos, prolongue o intervalo de secagem sem criar repouso seco obrigatório. Regue de preferência pela manhã.",
     "montanhaFria": ""
   },
