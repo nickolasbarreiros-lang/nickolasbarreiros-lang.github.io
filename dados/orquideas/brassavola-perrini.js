@@ -22,9 +22,9 @@ export const brassavolaPerrini = {
     descricao: "Uma Brassavola elegante e perfumada, facilmente reconhecida pelas folhas finas e cilíndricas e pelas flores estreladas, com segmentos claros e um amplo labelo branco. O perfume se intensifica à noite, característica típica de muitas Brassavola e uma das grandes atrações dessa planta. O nome Brassavola perrinii ainda é muito encontrado em coleções, embora atualmente seja incluído em Brassavola tuberculata. Plantas identificadas historicamente como “perrinii” também foram registradas em ambientes montanos bastante elevados, por isso sua procedência pode influenciar a tolerância ao calor e a necessidade de noites mais amenas. As hastes curtas geralmente carregam uma a seis flores.",
     origem: "América do Sul",
     regiao: "Bolívia · Paraguai · Brasil · NE Argentina",
-    habitat: "Epífita/litófita · formas históricas até ~2.580 m",
+    habitat: "Epífita/litófita · formas históricas até ~2.580 m. Ocorre na Bolívia, no Paraguai, no Brasil e no nordeste da Argentina, sobre árvores ou rochas. Plantas de origens elevadas podem apreciar noites mais amenas que as de áreas baixas.",
     clima: "Intermediário–fresco se de altitude · muita luz",
-    climaFloracao: "Gosta de muita claridade, boa ventilação e raízes que não permaneçam encharcadas. Pode florescer no litoral quente e na montanha, desde que receba luz suficiente e proteção contra temperaturas extremas. O amadurecimento dos novos crescimentos ajuda a estimular as flores. Na fase menos ativa, espaçe um pouco as regas, sem deixar a planta desidratar. Não precisa de frio intenso.",
+    climaFloracao: "Gosta de muita claridade, boa ventilação e raízes que não permaneçam encharcadas. Pode florescer no litoral quente e na montanha, desde que receba luz suficiente e proteção contra temperaturas extremas. O amadurecimento dos novos crescimentos ajuda a estimular as flores. Na fase menos ativa, espace um pouco as regas, sem deixar a planta desidratar. Não precisa de frio intenso, mas aprecia ventilação constante em todas as fases.",
     iluminacao: {
         sombrite: "30% a 40%",
         solDireto: "Permitido com restrição",
@@ -33,18 +33,18 @@ export const brassavolaPerrini = {
         seloLuz: "vermelho"
     },
     floracao: "Pode florescer em diferentes estações, especialmente entre julho e fevereiro, com variações conforme o exemplar. As hastes curtas produzem geralmente de uma a seis flores estreladas, com sépalas e pétalas estreitas, esverdeadas a esbranquiçadas, e labelo branco, às vezes marcado de púrpura. O perfume é doce e floral, mais intenso à noite, podendo lembrar jasmim, baunilha ou gardênia. Cada flor dura em média cerca de 16 a 17 dias, com variações no cultivo.",
-    rega: "Regue abundantemente, mas garanta que o sistema radicular seque completamente antes da próxima irrigação. Exemplares montados em troncos ou cascas podem receber água diariamente nos dias quentes de verão; em dias frios ou chuvosos, espace bastante as regas. Esta espécie tolera a seca curta muito melhor do que a umidade constante.",
-    adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe das raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a necessidade de reposição após cinco meses da aplicação; em clima quente, confira a duração indicada na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; quando as folhas novas estiverem firmes e totalmente alongadas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Regue abundantemente, mas garanta que o sistema radicular seque completamente antes da próxima irrigação. Exemplares montados em troncos ou cascas podem receber água diariamente nos dias quentes de verão; em dias frios ou chuvosos, espace bastante as regas. Esta espécie tolera a seca curta muito melhor do que a umidade constante. Prefira regar pela manhã, para que as folhas e raízes sequem ao longo do dia. Em vaso ou cachepô, o intervalo costuma ser maior que na placa; confira o interior do recipiente antes de molhar novamente.",
+    adubacao: "🌿 Orgânica: Bokashi (1 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (1 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Quando as folhas novas estiverem firmes e totalmente alongadas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de macadâmia grossa + carvão vegetal grosso + brita fina","Casca de pinus grossa + carvão vegetal grosso + perlita grossa"],
     formasCultivo: {
         perfilVisual: "cattleya",
         destaque: "Placa / tronco",
-        resumo: "Epífita de raízes expostas que aprecia muita luz, ventilação constante e ciclos de hidratação seguidos de secagem.",
+        resumo: "Epífita de raízes expostas que aprecia muita luz, ventilação constante e ciclos de hidratação seguidos de secagem. A montagem em placa ou tronco é a forma principal; recipientes abertos são alternativas quando é difícil regar com a frequência necessária.",
         metodos: [
-            { nome: "Placa / tronco", asset: "brassavola-perrini-placa", estrelas: 5, status: "Ideal", texto: "Permite fixação natural das raízes e secagem rápida, com regas frequentes nos períodos quentes e ventilados." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Muito recomendado", texto: "Oferece espaço e ventilação para raízes pendentes; utilizar preenchimento grosso e pouco retentivo." },
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Muito recomendado", texto: "Recipiente pequeno e bem drenado, adequado quando a frequência de rega em placa é inviável." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 3, status: "Adequado", texto: "Funciona com mistura grossa e ventilação lateral; monitorar secagem e evitar excesso de volume." }
+            { nome: "Placa / tronco", asset: "brassavola-perrini-placa", estrelas: 5, status: "Ideal", texto: "Permite fixação natural das raízes e secagem rápida, com regas frequentes nos períodos quentes e ventilados. Fixe a planta com firmeza, deixando as folhas pendentes e as raízes livres para aderir ao suporte. No calor seco, borrife pouco não basta: molhe bem as raízes em cada rega." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Muito recomendado", texto: "Oferece espaço e ventilação para raízes pendentes; utilizar preenchimento grosso e pouco retentivo. Fixe bem a planta, pendure em local claro e arejado e confira a secagem." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Muito recomendado", texto: "Recipiente pequeno e bem drenado, adequado quando a frequência de rega em placa é inviável. Escolha furos amplos e evite excesso de substrato em volta das raízes." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 3, status: "Adequado", texto: "Funciona com mistura grossa e ventilação lateral; monitorar secagem e evitar excesso de volume. Antes de cada nova rega, observe a umidade no centro do recipiente." }
         ]
     },
     substratoVisual: {
@@ -55,15 +55,16 @@ export const brassavolaPerrini = {
         receitaTexto: "35% Casca de macadâmia + 25% Carvão vegetal + 20% Casca de pinus + 20% Brita (por volume).",
         perfil: ["Raízes epífitas", "Aeração máxima", "Baixa retenção", "Secagem rápida", "Granulometria grossa", "Baixa compactação"],
         itens: [
-            { asset: "macadamia", nome: "Casca de macadâmia", proporcao: "35%", nota: "estrutura", finalidade: "Usar partículas grossas, mantendo espaços de ar e apoio radicular." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Usar carvão em pedaços grossos para manter o substrato aberto e drenante." },
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "20%", nota: "reserva hídrica", finalidade: "Usar casca grossa, que oferece umidade limitada; substituir ao degradar." },
-            { asset: "brita-pura", nome: "Brita", proporcao: "20%", nota: "macroporos", finalidade: "Usar brita lavada pequena/média, com estrutura mineral e macroporos persistentes." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "35%", nota: "estrutura", finalidade: "Usar partículas grossas e sem pó, mantendo espaços de ar e apoio radicular. Renove a mistura quando a casca começar a se decompor." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Usar carvão em pedaços grossos para manter o substrato aberto e drenante. Também ajuda a água a escoar com rapidez." },
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "20%", nota: "reserva hídrica", finalidade: "Usar casca grossa, que oferece umidade limitada; substituir ao degradar. Evite pó e pedaços muito pequenos, que reduzem os espaços de ar." },
+            { asset: "brita", nome: "Brita", proporcao: "20%", nota: "macroporos", finalidade: "Usar brita lavada pequena/média, com estrutura mineral e macroporos persistentes. Como aumenta o peso do conjunto, escolha um recipiente bem firme." }
         ],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
-            { nome: "Retenção", valor: 1, icone: "💧" },
+            { nome: "Retenção", valor: 2, icone: "💧" },
             { nome: "Aeração", valor: 5, icone: "💨" },
-            { nome: "Secagem", valor: 5, icone: "☀️" },
+            { nome: "Secagem", valor: 4, icone: "☀️" },
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         alerta: "Prefira o cultivo em placa ou tronco, mantendo as raízes bem ventiladas. Em vasos, utilize substrato de secagem rápida e evite o acúmulo de umidade."
@@ -71,10 +72,10 @@ export const brassavolaPerrini = {
     errosComuns: [
     "Cultivar em sombra excessiva e prejudicar a floração.",
     "Usar substrato fino que retém água demais.",
-    "Manter raízes molhadas continuamente.",
+    "Manter as raízes continuamente molhadas.",
     "Plantar em vasos grandes e fundos.",
     "Cobrir as raízes com esfagno em excesso.",
-    "Dividir touceiras pequenas prematuramente.",
+    "Dividir touceiras pequenas antes da hora.",
     "Exagerar no nitrogênio durante todo o ano.",
     "Expor folhas cilíndricas ao sol forte sem adaptação."
 ],
@@ -216,8 +217,8 @@ export const brassavolaPerrini = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "É muito bem adaptada ao calor, desde que receba ventilação e secagem rápida. O cultivo montado ou em cachepô aberto reduz o risco de podridão durante períodos chuvosos." },
-        montanhaFrio: { texto: "Tolera noites frescas, mas deve permanecer mais seca durante sequências frias. Proteja de geadas e mantenha alta luminosidade no inverno." }
+        litoralQuente: { texto: "É muito bem adaptada ao calor, desde que receba ventilação e secagem rápida. O cultivo montado ou em cachepô aberto reduz o risco de podridão durante períodos chuvosos. Ofereça muita claridade, com adaptação gradual ao sol suave, e regue pela manhã nos dias quentes." },
+        montanhaFrio: { texto: "Tolera noites frescas, mas deve permanecer mais seca durante sequências frias. Proteja de geadas e mantenha alta luminosidade no inverno. Prefira o local mais claro e ventilado, protegido de vento gelado, e retome regas mais frequentes quando as raízes voltarem a crescer." }
     },
     mesesFloracao: [7, 8, 9, 10, 11, 12, 1, 2],
     "selosCultivo": {

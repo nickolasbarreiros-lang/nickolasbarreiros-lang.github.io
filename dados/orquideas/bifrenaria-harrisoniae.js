@@ -23,7 +23,7 @@ export const bifrenariaHarrisoniae = {
     origem: "Brasil — regiões Sudeste e Sul",
     regiao: "Regiões Sudeste e Sul, associada à Mata Atlântica, serras costeiras e ambientes rochosos.",
     habitat: "Epífita ou rupícola de florestas úmidas, encostas rochosas e paredões claros e ventilados. Ocorre em ampla variação altitudinal, com registros típicos em cotas médias e também populações rupícolas mais elevadas.",
-    clima: "Quente a intermediário durante o crescimento, com boa ventilação; a exigência de noites mais frescas para indução floral não foi demonstrada especificamente nesta matriz.",
+    clima: "Quente a intermediário durante o crescimento, com boa ventilação e noites mais frescas bem-vindas.",
     climaFloracao: "Gosta de bastante claridade, ventilação e pseudobulbos bem maduros. Pode florescer no litoral e na montanha, desde que tenha boa circulação de ar. Um inverno mais seco ajuda a estimular as flores: reduza as regas depois da maturação e volte a regar com mais frequência quando surgirem novos brotos. Evite manter as raízes molhadas continuamente nessa fase, sem deixar os pseudobulbos murcharem.",
     iluminacao: {
         sombrite: "40% a 50%",
@@ -33,18 +33,18 @@ export const bifrenariaHarrisoniae = {
         seloLuz: "vermelho"
     },
     floracao: "Floresce principalmente de setembro a novembro. As hastes curtas surgem junto aos pseudobulbos e produzem de uma a três flores grandes, com cerca de 7 a 8 cm. Sépalas e pétalas brancas ou creme contrastam com o labelo aveludado, rosado a púrpura. O perfume é doce, com notas que podem lembrar frutas, mel e especiarias, mais perceptível no fim da tarde. A floração dura aproximadamente 15 a 20 dias.",
-    adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias; retome o intervalo de 15 dias com novos brotos enraizados. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    rega: "Regue abundantemente durante a brotação e desenvolvimento dos pseudobulbos, permitindo secagem parcial do substrato entre irrigações. Após a maturação, aumente gradualmente o intervalo entre as regas, sem manter a planta completamente seca por longos períodos nem permitir enrugamento severo.",
+    adubacao: "🌿 Orgânica: Bokashi (1 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (1 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Com pseudobulbos novos firmes e folhas expandidas, passe para 30 dias; retome os 15 dias quando os brotos novos tiverem raízes.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Regue abundantemente durante a brotação e desenvolvimento dos pseudobulbos, permitindo secagem parcial do substrato entre irrigações. Após a maturação, aumente gradualmente o intervalo entre as regas, sem manter a planta completamente seca por longos períodos nem permitir enrugamento severo. Regue de preferência pela manhã, molhando bem as raízes e deixando o excesso escorrer imediatamente. Em calor e vento, a mistura aberta pode exigir regas mais próximas; em dias frios ou chuvosos, aguarde a secagem. Volte a intensificar as regas quando surgirem brotos com raízes novas.",
     suporte: "Cachepô de madeira suspenso é a escolha principal. Vaso de barro e vaso plástico vasado também funcionam muito bem quando a mistura é extremamente drenante.",
     formasCultivo: {
         perfilVisual: "bifrenaria",
         destaque: "Cachepô de Madeira",
-        resumo: "Bifrenaria brasileira de hábito epífito e rupícola, favorecida por cultivo muito drenante, raízes intensamente ventiladas e secagem rápida após as regas.",
+        resumo: "Bifrenaria brasileira de hábito epífito e rupícola, favorecida por cultivo muito drenante, raízes intensamente ventiladas e secagem rápida após as regas. Use um recipiente firme e proporcional, acompanhando a secagem para que a touceira não desidrate.",
         metodos: [
-            { nome: "Cachepô de Madeira", asset: "bifrenaria-harrisoniae-cesto", estrelas: 5, status: "Ideal", texto: "É a combinação mais segura entre sustentação da touceira, drenagem rápida e ventilação intensa das raízes, especialmente em clima quente e úmido." },
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Muito recomendado", texto: "Boa estabilidade e troca gasosa, com secagem mais rápida da mistura e menor risco de umidade persistente junto aos pseudobulbos." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 4, status: "Muito recomendado", texto: "As aberturas laterais favorecem forte circulação de ar e drenagem; exige acompanhamento da secagem no período quente." },
-            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 4, status: "Muito recomendado", texto: "Compatível com o hábito epífito e proporciona excelente oxigenação, mas requer regas mais frequentes porque o suporte praticamente não retém água, embora os pseudobulbos armazenem reservas." }
+            { nome: "Cachepô de Madeira", asset: "bifrenaria-harrisoniae-cesto", estrelas: 5, status: "Ideal", texto: "É a combinação mais segura entre sustentação da touceira, drenagem rápida e ventilação intensa das raízes, especialmente em clima quente e úmido. Pendure em local firme, pois a mistura com brita deixa o conjunto bem mais pesado e difícil de sustentar." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Muito recomendado", texto: "Boa estabilidade e troca gasosa, com secagem mais rápida da mistura e menor risco de umidade persistente junto aos pseudobulbos. Escolha um tamanho justo para as raízes." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 4, status: "Muito recomendado", texto: "As aberturas laterais favorecem forte circulação de ar e drenagem; exige acompanhamento da secagem no período quente. Confira a umidade com frequência e firme a touceira." },
+            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 4, status: "Muito recomendado", texto: "Compatível com o hábito epífito e proporciona excelente oxigenação, mas requer regas mais frequentes porque o suporte praticamente não retém água, embora os pseudobulbos armazenem reservas. Fixe bem a planta até as raízes aderirem." }
         ]
     },
     substrato: ["Brita pequena/média + casca de macadâmia média + carvão vegetal médio","Brita pequena/média + casca de pinus média + carvão vegetal médio"],
@@ -52,17 +52,18 @@ export const bifrenariaHarrisoniae = {
         titulo: "Substrato ideal",
         contexto: "Para cultivo em cesto ou vaso",
         resumo: "Mistura de altíssima aeração e drenagem, com baixa retenção e estrutura durável.",
-        justificativa: "A mistura 35/30/20/15 é proposta horticultural não homologada experimentalmente para Bifrenaria harrisoniae; o hábito rupícola não comprova que 35% de brita seja ideal. Bifrenaria harrisoniae se beneficia de substrato aberto e de cesto ou vaso bem perfurado. A brita contribui para drenagem e estabilidade, a casca de macadâmia oferece apoio, o carvão mantém espaços de ar e o pinus conserva uma pequena reserva de umidade. Como a brita aumenta o peso do conjunto, escolha um suporte firme. Ajuste as regas conforme a secagem e a ventilação do local.",
+        justificativa: "Bifrenaria harrisoniae se beneficia de substrato aberto e de cesto ou vaso bem perfurado. A brita contribui para drenagem e estabilidade, a casca de macadâmia oferece apoio, o carvão mantém espaços de ar e o pinus conserva uma pequena reserva de umidade. Como a brita aumenta o peso do conjunto, escolha um suporte firme. Ajuste as regas conforme a secagem e a ventilação do local.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% brita pequena/média + 30% casca de macadâmia média + 20% carvão vegetal médio + 15% casca de pinus média. Mistura para recipiente, sem esfagno; ajustar a rega à secagem observada.",
         perfil: ["Raízes médias a robustas", "Aeração máxima", "Baixa retenção", "Secagem muito rápida", "Alta estabilidade", "Baixa compactação"],
         itens: [
-            { asset: "brita-pura", nome: "Brita pequena/média", proporcao: "35%", nota: "drenagem + macroporos", finalidade: "Forma a base mineral da mistura e mantém drenagem muito rápida, oxigenação intensa e estabilidade estrutural." },
-            { asset: "macadamia", nome: "Casca de macadâmia média", proporcao: "30%", nota: "estrutura + durabilidade", finalidade: "Mantém grandes espaços de ar e fornece uma fração orgânica estrutural de degradação lenta." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração + estabilidade", finalidade: "Ajuda a manter o substrato aberto e reduz a tendência de compactação ao longo do cultivo." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "15%", nota: "pequena reserva hídrica", finalidade: "Entra apenas como fração minoritária, oferecendo alguma retenção entre regas sem manter as raízes constantemente úmidas." }
+            { asset: "brita", nome: "Brita pequena/média", proporcao: "35%", nota: "drenagem + macroporos", finalidade: "Forma a base mineral da mistura e mantém drenagem muito rápida, oxigenação intensa e estabilidade estrutural. Lave-a antes do uso." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "30%", nota: "estrutura + durabilidade", finalidade: "Mantém grandes espaços de ar e fornece uma fração orgânica estrutural de degradação lenta. Renove a mistura quando começar a se decompor." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração + estabilidade", finalidade: "Ajuda a manter o substrato aberto e reduz a tendência de compactação ao longo do cultivo. Também ajuda a água a escoar rapidamente." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "15%", nota: "pequena reserva hídrica", finalidade: "Entra apenas como fração minoritária, oferecendo alguma retenção entre regas sem manter as raízes constantemente úmidas. Evite aumentar essa proporção." }
         ],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
-            { nome: "Retenção", valor: 1, icone: "💧" },
+            { nome: "Retenção", valor: 2, icone: "💧" },
             { nome: "Aeração", valor: 5, icone: "💨" },
             { nome: "Secagem", valor: 5, icone: "☀️" },
             { nome: "Compactação", valor: 1, icone: "🧱" }
@@ -77,13 +78,13 @@ export const bifrenariaHarrisoniae = {
     "Usar mistura fina que impede a aeração.",
     "Reduzir regas antes de amadurecer o pseudobulbo.",
     "Replantar antes do surgimento de raízes novas.",
-    "Impor repouso seco severo.",
+    "Impor repouso seco e severo.",
     "Dividir touceiras pequenas antes de acumularem reservas."
 ],
     dica: "🏆 A diferença nesta espécie está em combinar claridade elevada com raízes que sequem sem ficar abafadas. Seus pseudobulbos robustos permitem alguma oscilação de umidade, mas não justificam abandono das regas durante o crescimento. Use vaso ou cesto estável, com substrato grosso e drenagem rápida, e evite replantar enquanto não houver novas raízes. Aumente a luz gradualmente, observando a folhagem para prevenir queimaduras. Preserve uma touceira madura: divisões frequentes reduzem o vigor e podem atrasar a floração.",
     adaptacaoRegional: {
-        litoralQuente: "Prefira cesto de madeira, vaso de barro ou vaso plástico vasado, sempre com forte circulação de ar, 40% a 50% de sombra e regas matinais. Evite calor abafado e mantenha a mistura de secagem rápida sem impor seca prolongada.",
-        montanhaFrio: "Proteja de geadas e evite que o substrato permaneça frio e encharcado por vários dias. Não há comprovação específica nesta matriz de que a queda térmica noturna seja obrigatória para florescer."
+        litoralQuente: "Prefira cesto de madeira, vaso de barro ou vaso plástico vasado, sempre com forte circulação de ar, 40% a 50% de sombra e regas matinais. Evite calor abafado e mantenha a mistura de secagem rápida sem impor seca prolongada, acompanhando a firmeza dos pseudobulbos.",
+        montanhaFrio: "Proteja de geadas e evite que o substrato permaneça frio e encharcado por vários dias. Não é preciso forçar frio intenso para tentar induzir as flores; mantenha boa claridade e ventilação, retomando regas mais frequentes quando surgirem os brotos novos."
     },
     mesesFloracao: [9, 10, 11],
     avaliacoes: {

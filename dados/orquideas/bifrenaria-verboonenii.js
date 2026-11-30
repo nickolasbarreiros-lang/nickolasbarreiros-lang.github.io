@@ -27,7 +27,7 @@ export const bifrenariaVerboonenii = {
     descricao: "Uma Bifrenaria de presença marcante, com pseudobulbos robustos e flores grandes, carnosas e cerosas que chamam atenção tanto pela aparência quanto pelo perfume. As hastes são curtas e surgem junto à base dos pseudobulbos maduros, normalmente carregando poucas flores, mas de tamanho expressivo e boa duração. Encontrada em áreas montanas do Sudeste brasileiro, em altitudes elevadas, aprecia noites mais amenas e um inverno relativamente mais seco — característica que ajuda a entender por que pode exigir atenção extra quando cultivada no litoral quente. A combinação de porte compacto na floração e flores volumosas torna o conjunto particularmente expressivo quando observado de perto.",
     origem: "Brasil",
     regiao: "MG (conceito histórico); Nordeste e Sudeste do Brasil (táxon aceito amplo)",
-    habitat: "Rupícola montana, 1.000–1.400 m no conceito histórico; epífita/litófita no táxon aceito amplo",
+    habitat: "Rupícola montana, 1.000–1.400 m no conceito histórico; epífita/litófita no táxon aceito amplo. No conceito histórico de Minas Gerais, cresce sobre rochas em florestas de montanha; no táxon aceito amplo, também vive sobre árvores, em regiões de estação seca marcada.",
     clima: "Fresco · montano · inverno mais seco",
     climaFloracao: "Prefere clima ameno de montanha, com noites mais frescas e bastante claridade. No litoral quente, a floração pode ser mais difícil, especialmente onde as noites são abafadas. Deixe os pseudobulbos amadurecerem e reduza as regas na fase de menor crescimento, sem provocar desidratação excessiva. Boa ventilação e diferença moderada entre as temperaturas do dia e da noite favorecem seu desenvolvimento.",
     iluminacao: {
@@ -38,18 +38,18 @@ export const bifrenariaVerboonenii = {
         seloLuz: "vermelho"
     },
     floracao: "Floresce principalmente no outono, entre março e maio. As hastes eretas surgem na base dos pseudobulbos maduros e costumam carregar duas ou três flores grandes e carnosas, com aproximadamente 6 cm. As flores apresentam tons amarelos a esverdeados e labelo destacado. São perfumadas, embora o aroma varie e ainda seja pouco caracterizado. A duração das flores pode variar conforme o exemplar.",
-    rega: "Durante crescimento ativo, regue bem e permita que o substrato drene e se aproxime da secagem antes da próxima irrigação. No outono e inverno, reduza significativamente a frequência conforme a atividade cair, mas não provoque desidratação severa dos pseudobulbos.",
-    adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Durante crescimento ativo, regue bem e permita que o substrato drene e se aproxime da secagem antes da próxima irrigação. No outono e inverno, reduza significativamente a frequência conforme a atividade cair, mas não provoque desidratação severa dos pseudobulbos. Regue de preferência pela manhã, molhando todo o substrato. Em noites quentes e abafadas, evite que a base dos pseudobulbos permaneça molhada. Durante o inverno, observe os pseudobulbos e as raízes: enrugamento acentuado indica que o intervalo ficou longo demais ou que as raízes precisam de avaliação.",
+    adubacao: "🌿 Orgânica: Bokashi (1 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (1 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     dica: "🏆 Nesta Bifrenaria de ambientes montanos, o maior diferencial é proteger as raízes do calor acumulado. Prefira vaso de barro ou cachepô ventilado, com substrato grosso e drenagem rápida, sem deixar o recipiente sob sol forte. Durante o crescimento, regue generosamente e permita boa circulação de ar; em períodos de atividade reduzida, ajuste a frequência à secagem real. Replante quando surgirem novas pontas de raízes, favorecendo a fixação no material fresco. Evite mudanças frequentes de posição e divisões pequenas.",
     formasCultivo: {
         perfilVisual: "bifrenaria",
         destaque: "Vaso de Barro",
-        resumo: "O vaso de barro oferece o melhor equilíbrio entre estabilidade, evaporação e aeração para esta Bifrenaria de forte afinidade rupícola.",
+        resumo: "O vaso de barro oferece o melhor equilíbrio entre estabilidade, evaporação e aeração para esta Bifrenaria de forte afinidade rupícola. Use mistura grossa e drenante, observando a secagem durante os períodos quentes e evitando recipientes abafados.",
         metodos: [
-            { nome: "Vaso de Barro", asset: "bifrenaria-verboonenii-vaso-barro", estrelas: null, status: "Preferência técnica provisória", texto: "Favorece secagem rápida e ajuda a manter as raízes mais frescas e oxigenadas, sem a oscilação extrema de uma montagem nua." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Funciona muito bem com mistura mineral e estrutural bastante aberta, desde que não permaneça úmida por longos períodos." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Oferece excelente ventilação e drenagem, especialmente em locais úmidos e bem ventilados." },
-            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: null, status: "Uso condicional provisório", texto: "Biologicamente possível, mas exige regas mais frequentes e controle maior da desidratação durante o crescimento ativo." }
+            { nome: "Vaso de Barro", asset: "bifrenaria-verboonenii-vaso-barro", estrelas: null, status: "Preferência técnica provisória", texto: "Favorece secagem rápida e ajuda a manter as raízes mais frescas e oxigenadas, sem a oscilação extrema de uma montagem nua. Prefira um tamanho proporcional às raízes e proteja o vaso do sol direto, que aquece suas paredes e raízes." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Funciona muito bem com mistura mineral e estrutural bastante aberta, desde que não permaneça úmida por longos períodos. Fixe bem a touceira e acompanhe a secagem no verão." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Oferece excelente ventilação e drenagem, especialmente em locais úmidos e bem ventilados. Pendure com firmeza, em local claro e arejado, longe de paredes que acumulem calor." },
+            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: null, status: "Uso condicional provisório", texto: "Biologicamente possível, mas exige regas mais frequentes e controle maior da desidratação durante o crescimento ativo. Fixe bem a touceira e observe os pseudobulbos para notar enrugamento." }
         ]
     },
     substrato: ["Brita fina/média + casca de pinus média + carvão vegetal","Brita fina/média + casca de arroz carbonizada + carvão vegetal + casca de macadâmia"],
@@ -58,20 +58,21 @@ export const bifrenariaVerboonenii = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura muito aberta, predominantemente mineral e estrutural, pensada para secar rapidamente sem perder estabilidade.",
-        justificativa: "Esta bifrenária, associada a ambientes rochosos, se beneficia de raízes bem ventiladas e drenagem rápida. A brita oferece estabilidade e espaços de ar, a casca de macadâmia mantém a estrutura, o carvão ajuda na aeração e a menor fração de pinus retém um pouco de umidade. Use recipiente firme e observe a secagem antes de regar novamente.",
+        justificativa: "Esta bifrenária, associada a ambientes rochosos, se beneficia de raízes bem ventiladas e drenagem rápida. A brita oferece estabilidade e espaços de ar, a casca de macadâmia mantém a estrutura, o carvão ajuda na aeração e a menor fração de pinus retém um pouco de umidade. Use recipiente firme e observe a secagem antes de regar novamente. Renove o material degradado.",
         receitaTexto: "Mistura para recipiente: 40% brita pequena/média + 25% casca de macadâmia média + 20% carvão vegetal médio + 15% casca de pinus média. Mistura para recipiente, sem esfagno; ajustar a rega à secagem observada.",
         perfil: ["Raízes robustas", "Aeração máxima", "Baixa retenção", "Secagem muito rápida", "Alta estabilidade", "Baixa compactação"],
-        comportamento: {
-            retencao: 1,
-            aeracao: 5,
-            secagem: 5,
-            compactacao: 1
-        },
+        modeloComportamento: "MACS-1.2",
+        comportamento: [
+            { nome: "Retenção", valor: 2, icone: "💧" },
+            { nome: "Aeração", valor: 5, icone: "💨" },
+            { nome: "Secagem", valor: 5, icone: "⚡" },
+            { nome: "Compactação", valor: 1, icone: "🧱" }
+        ],
         itens: [
-            { asset: "brita-fina", nome: "Brita pequena/média", proporcao: "40%", nota: "base mineral", finalidade: "Mantém grandes espaços de ar, drenagem imediata e estabilidade física." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "25%", nota: "estrutura durável", finalidade: "Acrescenta estrutura orgânica resistente sem fechar a mistura rapidamente." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração", finalidade: "Mantém porosidade e reduz a tendência de compactação." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "15%", nota: "fração orgânica", finalidade: "Fornece pequena reserva hídrica e superfície para raízes sem dominar a mistura." }
+            { asset: "brita", nome: "Brita pequena/média", proporcao: "40%", nota: "base mineral", finalidade: "Mantém grandes espaços de ar, drenagem imediata e estabilidade física. Antes de preparar a mistura, lave-a bem para retirar todo o pó." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "25%", nota: "estrutura durável", finalidade: "Acrescenta estrutura orgânica resistente sem fechar a mistura rapidamente. Renove o substrato quando a casca começar a se desfazer ou reter água demais." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração", finalidade: "Mantém porosidade e reduz a tendência de compactação. Em pedaços sem pó, também ajuda a água a escoar sem acumular no recipiente." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "15%", nota: "fração orgânica", finalidade: "Fornece pequena reserva hídrica e superfície para raízes sem dominar a mistura. Use pedaços de granulometria média, peneirados para retirar o excesso de pó." }
         ],
         alerta: "Evite manter as raízes permanentemente úmidas. Durante o crescimento ativo, regue abundantemente e deixe ocorrer secagem clara antes da próxima rega."
     },
@@ -224,8 +225,8 @@ export const bifrenariaVerboonenii = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Difícil Noites quentes persistentes são o principal gargalo. Evite telhados, paredes quentes e recipientes que acumulem calor." },
-        montanhaFrio: { texto: "Noites frescas e inverno mais seco reproduzem muito melhor as condições naturais." }
+        litoralQuente: { texto: "Adaptação mais delicada. Noites quentes persistentes são o principal obstáculo. Prefira local claro, muito ventilado e protegido do sol forte, evitando telhados, paredes quentes e recipientes que acumulem calor. Regue pela manhã, deixe a mistura drenar livremente e acompanhe a saúde das raízes." },
+        montanhaFrio: { texto: "Noites frescas e inverno mais seco reproduzem muito melhor as condições naturais. Proteja a planta de geadas, mantenha boa claridade filtrada e reduza a frequência das regas no inverno conforme o substrato secar mais devagar, sem deixar os pseudobulbos murcharem." }
     },
     mesesFloracao: [3, 4, 5],
     "selosCultivo": {

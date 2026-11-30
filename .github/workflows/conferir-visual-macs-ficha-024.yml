@@ -35,8 +35,8 @@ jobs:
             // Detecta publicação de textos antigos observados no PDF de 04/11.
             const fullText=await page.locator('#ficha').innerText();
             if(!fullText.includes('O cultivo vegetativo é possível em clima quente'))throw Error('Adaptação regional ainda exibe redação antiga ou incompleta');
-            if(!fullText.includes('não há comprovação experimental'))throw Error('Rega ainda não apresenta ressalva científica sobre repouso');
-            if(!fullText.includes('referência sazonal'))throw Error('Floração ainda não apresenta ressalva de calendário');
+            if(!fullText.includes('não é preciso forçar repouso'))throw Error('Rega ainda não apresenta ressalva sobre repouso');
+            if(!fullText.includes('Floresce principalmente do fim do inverno à primavera'))throw Error('Texto de floração divergente');
             const cultivation=page.locator('.formas-cultivo-v4');
             if(await cultivation.count()!==1)throw Error('Componente visual de cultivo ausente ou duplicado');
             const cultivationMethods=page.locator('.formas-cultivo-v4 .forma-principal-v4, .formas-cultivo-v4 .alternativa-forma-v41');

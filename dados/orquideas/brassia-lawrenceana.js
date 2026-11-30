@@ -24,9 +24,9 @@ export const brassiaLawrenceana = {
     descricao: "Brassia lawrenceana é uma clássica orquídea-aranha, valorizada pelas hastes arqueadas e pelas flores elegantes de segmentos estreitos, amarelo-esverdeados e salpicados de castanho a vinho. Cada pseudobulbo maduro pode produzir uma inflorescência com numerosas flores, criando um conjunto leve e muito ornamental. É uma planta vigorosa, de raízes ativas e crescimento relativamente rápido quando recebe boa luminosidade filtrada, bastante ventilação e água regular. O nome Brassia lawrenceana continua comum no cultivo, embora o Kew atualmente o trate como sinônimo de Brassia cochleata. A arquitetura aberta das flores faz com que a inflorescência pareça ainda maior do que realmente é, sobretudo quando vista de perfil. Em coleções, chama atenção pelo contraste entre as cores discretas e os segmentos alongados.",
     origem: "Norte da América do Sul",
     regiao: "Amazônia · norte e oeste da América do Sul",
-    habitat: "Epífita de florestas úmidas, aproximadamente entre 265 e 1.200 m.",
+    habitat: "Epífita de florestas úmidas, aproximadamente entre 265 e 1.200 m. Ocorre na Amazônia e no norte e oeste da América do Sul, sobre árvores. O ambiente quente, úmido e arejado orienta o cultivo com claridade filtrada e regas regulares.",
     clima: "Quente a intermediário, úmido e ventilado.",
-    climaFloracao: "Prefere clima quente a intermediário, com umidade e boa ventilação. Pode florescer no litoral e na montanha, desde que não enfrente frio prolongado. Mantenha luz filtrada abundante e regas regulares enquanto os pseudobulbos crescem. Depois da maturação, diminua ligeiramente a frequência de rega se o substrato secar mais devagar. Não precisa de repouso seco severo nem de choque térmico.",
+    climaFloracao: "Prefere clima quente a intermediário, com umidade e boa ventilação. Pode florescer no litoral e na montanha, desde que não enfrente frio prolongado. Mantenha luz filtrada abundante e regas regulares enquanto os pseudobulbos crescem. Depois da maturação, diminua ligeiramente a frequência de rega se o substrato secar mais devagar. Não precisa de repouso seco severo nem de choque térmico. Em qualquer fase, proteja as folhas do sol forte.",
     iluminacao: {
         sombrite: "50% a 60%",
         solDireto: "Permitido com restrição",
@@ -35,8 +35,8 @@ export const brassiaLawrenceana = {
         seloLuz: "amarelo"
     },
     floracao: "Pode florescer de setembro a maio, com variações conforme o cultivo e sem necessariamente permanecer florida durante todo o período. As hastes arqueadas exibem várias flores amarelo-esverdeadas, marcadas de castanho ou vinho. Sépalas e pétalas longas e estreitas lembram pernas de aranha, característica marcante da espécie. As flores podem ser perfumadas, com intensidade variável, e costumam permanecer vistosas por um período prolongado.",
-    adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g por litro de substrato drenante. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    rega: "Regue com frequência enquanto novos brotos e raízes estão ativos, deixando o substrato drenar rapidamente. Entre as irrigações, permita leve redução de umidade, sem manter o vaso permanentemente molhado. Quando os pseudobulbos estiverem maduros e a evaporação cair, aumente moderadamente o intervalo entre regas.",
+    adubacao: "🌿 Orgânica: Bokashi (2 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (2 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Quando os brotos novos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Regue com frequência enquanto novos brotos e raízes estão ativos, deixando o substrato drenar rapidamente. Entre as irrigações, permita leve redução de umidade, sem manter o vaso permanentemente molhado. Quando os pseudobulbos estiverem maduros e a evaporação cair, aumente moderadamente o intervalo entre regas. Prefira regar pela manhã, molhando todo o substrato. Em cachepô ou vaso de barro, a secagem costuma ser mais rápida que no plástico; observe o centro da mistura, o peso do recipiente e a firmeza dos pseudobulbos antes de ajustar a frequência. Evite água acumulada nos brotos novos.",
     suporte: [
         "🥇 Cachepô ou cesto de madeira, ótimo para raízes vigorosas e hastes arqueadas.",
         "🥈 Vaso de barro bem perfurado com substrato grosso e aerado.",
@@ -46,12 +46,12 @@ export const brassiaLawrenceana = {
     formasCultivo: {
         perfilVisual: "cattleya",
         destaque: "Cachepô de Madeira",
-        resumo: "Epífita de raízes vigorosas que prefere umidade regular com circulação de ar e drenagem eficiente.",
+        resumo: "Epífita de raízes vigorosas que prefere umidade regular com circulação de ar e drenagem eficiente. O cachepô de madeira acomoda bem o crescimento; em vasos, use mistura aberta e ajuste as regas conforme a secagem.",
         metodos: [
-            { nome: "Cachepô de Madeira", asset: "brassia-lawrenceana-cesto", estrelas: null, status: "Preferência técnica provisória", texto: "Mantém raízes arejadas e permite acomodar a expansão dos pseudobulbos; exige regas ajustadas à secagem do substrato." },
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Alternativa provisória", texto: "Boa estabilidade e troca de ar; observar a secagem mais rápida em períodos quentes." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Retém umidade por mais tempo; usar mistura aberta e controlar as irrigações." },
-            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: null, status: "Com restrições", texto: "Usar vaso pequeno e substrato muito aerado; controlar cuidadosamente a umidade para evitar encharcamento." }
+            { nome: "Cachepô de Madeira", asset: "brassia-lawrenceana-cesto", estrelas: null, status: "Preferência técnica provisória", texto: "Mantém raízes arejadas e permite acomodar a expansão dos pseudobulbos; exige regas ajustadas à secagem do substrato. Pendure em local claro e ventilado, onde as hastes arqueadas tenham espaço para se desenvolver sem encostar em outras plantas. No verão, confira a umidade com maior frequência." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Alternativa provisória", texto: "Boa estabilidade e troca de ar; observar a secagem mais rápida em períodos quentes. Escolha um tamanho justo, com furos livres, e fixe bem a touceira." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Retém umidade por mais tempo; usar mistura aberta e controlar as irrigações. Evite água parada sob o recipiente e confira a secagem antes de regar." },
+            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: null, status: "Com restrições", texto: "Usar vaso pequeno e substrato muito aerado; controlar cuidadosamente a umidade para evitar encharcamento. Prefira um modelo baixo, com vários furos no fundo para o escoamento." }
         ]
     },
     substratoVisual: {
@@ -62,16 +62,17 @@ export const brassiaLawrenceana = {
         receitaTexto: "35% casca de pinus média + 25% chips de coco médios preparados + 20% casca de macadâmia média + 10% carvão vegetal médio + 10% perlita grossa compatível com o cesto.",
         perfil: ["Epífita", "Aeração elevada", "Retenção moderada", "Secagem intermediária", "Granulometria média", "Monitorar envelhecimento"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura e umidade", finalidade: "Sustenta raízes e retém umidade moderada." },
-            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "25%", nota: "reserva hídrica", finalidade: "Reduz a secagem excessiva do cesto; usar material preparado e de baixa salinidade." },
-            { asset: "macadamia", nome: "Casca de macadâmia média", proporcao: "20%", nota: "estrutura", finalidade: "Ajuda a manter poros maiores entre os componentes." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "10%", nota: "aeração", finalidade: "Acrescenta fração rígida e drenante." },
-            { asset: "perlita", nome: "Perlita grossa compatível com o cesto", proporcao: "10%", nota: "macroporos", finalidade: "Favorece a porosidade e reduz o peso do cesto; usar granulometria grossa." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura e umidade", finalidade: "Sustenta raízes e retém umidade moderada. Escolha pedaços médios, sem excesso de pó, e renove a mistura quando começarem a se decompor." },
+            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "25%", nota: "reserva hídrica", finalidade: "Reduz a secagem excessiva do cesto; usar material preparado e de baixa salinidade. Enxágue bem antes do uso e renove quando o material amolecer." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "20%", nota: "estrutura", finalidade: "Ajuda a manter poros maiores entre os componentes. Seu desgaste é lento, o que contribui para conservar a aeração da mistura no cesto." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "10%", nota: "aeração", finalidade: "Acrescenta fração rígida e drenante. Em pedaços sem pó, também facilita o escoamento da água e a circulação de ar na mistura." },
+            { asset: "perlita", nome: "Perlita grossa compatível com o cesto", proporcao: "10%", nota: "macroporos", finalidade: "Favorece a porosidade e reduz o peso do cesto; usar granulometria grossa. Misture de forma uniforme para evitar bolsões úmidos." }
         ],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
             { nome: "Retenção", valor: 3, icone: "💧" },
             { nome: "Aeração", valor: 4, icone: "💨" },
-            { nome: "Secagem", valor: 3, icone: "☀️" },
+            { nome: "Secagem", valor: 4, icone: "☀️" },
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         alerta: "Cesto seca mais rapidamente que vaso plástico. Ajuste a frequência de rega ao microclima e inspecione a decomposição do pinus e do coco; a composição é uma inferência técnica para plantas adultas.",
@@ -227,8 +228,8 @@ export const brassiaLawrenceana = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Muito boa adaptação. A espécie tolera calor e se adapta bem com 50% a 60% de sombreamento, regas regulares e ventilação constante." },
-        montanhaFrio: { texto: "Boa adaptação. Tolera noites frescas, mas deve ser protegida de frio intenso e de substrato permanentemente úmido em períodos de baixa evaporação." }
+        litoralQuente: { texto: "Muito boa adaptação. A espécie tolera calor e se adapta bem com 50% a 60% de sombreamento, regas regulares e ventilação constante. Evite o sol forte nas horas mais quentes, regue pela manhã e observe a secagem em períodos chuvosos para não manter as raízes encharcadas." },
+        montanhaFrio: { texto: "Boa adaptação. Tolera noites frescas, mas deve ser protegida de frio intenso e de substrato permanentemente úmido em períodos de baixa evaporação. Ofereça um local claro e abrigado de vento gelado, reduzindo a frequência das regas quando a mistura demorar a secar." }
     },
     mesesFloracao: [1, 2, 3, 4, 5, 9, 10, 11, 12],
     "selosCultivo": {

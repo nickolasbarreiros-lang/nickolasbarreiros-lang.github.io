@@ -22,9 +22,9 @@ export const bifrenariaAureofulva = {
     descricao: "Uma pequena explosão de tons dourados da flora brasileira! A Bifrenaria aureofulva produz hastes com várias flores amarelo-douradas a alaranjadas, geralmente perfumadas, que se destacam sobre a folhagem verde e plicada. É uma epífita de florestas úmidas do leste e sul do Brasil, formando pseudobulbos compactos com uma única folha no ápice. As flores têm cerca de 2,5 cm e podem aparecer em grupos numerosos para o porte da planta, criando uma floração bastante alegre. Na natureza ocorre desde áreas relativamente baixas até regiões montanas, o que ajuda a explicar sua boa capacidade de adaptação, embora plantas de procedências mais elevadas apreciem noites amenas e excelente ventilação.",
     origem: "Brasil",
     regiao: "Leste e Sul do Brasil · Mata Atlântica",
-    habitat: "Florestas úmidas · epífita · ~200–1.500 m.",
+    habitat: "Florestas úmidas · epífita · ~200–1.500 m. É uma epífita da Mata Atlântica, no leste e no sul do Brasil, que cresce sobre árvores. Plantas de procedências mais altas apreciam noites amenas e ótima ventilação.",
     clima: "Quente a fresco · úmido e ventilado.",
-    climaFloracao: "Prefere clima intermediário a ameno, com noites frescas e boa luminosidade filtrada. A montanha favorece a floração; no litoral quente, procure um local ventilado e protegido do abafamento noturno. Espere os pseudobulbos amadurecerem e diminua um pouco as regas quando o crescimento desacelerar. Evite tanto a seca prolongada quanto o substrato constantemente encharcado.",
+    climaFloracao: "Prefere clima intermediário a ameno, com noites frescas e boa luminosidade filtrada. A montanha favorece a floração; no litoral quente, procure um local ventilado e protegido do abafamento noturno. Espere os pseudobulbos amadurecerem e diminua um pouco as regas quando o crescimento desacelerar. Evite tanto a seca prolongada quanto o substrato constantemente encharcado. Observe a base dos pseudobulbos, onde surgem as hastes.",
     iluminacao: {
         sombrite: "50% a 60%",
         solDireto: "Permitido com restrição",
@@ -33,17 +33,17 @@ export const bifrenariaAureofulva = {
         seloLuz: "amarelo"
     },
     floracao: "Floresce principalmente de janeiro a março, podendo também apresentar flores em maio, junho ou julho. As hastes nascem na base dos pseudobulbos e carregam geralmente de quatro a sete flores alaranjadas, às vezes com estrias avermelhadas, de cerca de 2 a 2,6 cm. As sépalas formam uma estrutura quase tubular. As flores não costumam apresentar perfume e a floração dura aproximadamente 15 a 20 dias.",
-    rega: "Regue bem durante a brotação e formação dos pseudobulbos, permitindo que o substrato perca parte da umidade entre as irrigações. Após a maturação, reduza moderadamente a frequência, sobretudo no inverno. Não mantenha a planta totalmente seca por períodos prolongados e não permita enrugamento acentuado dos pseudobulbos.",
-    adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Regue bem durante a brotação e formação dos pseudobulbos, permitindo que o substrato perca parte da umidade entre as irrigações. Após a maturação, reduza moderadamente a frequência, sobretudo no inverno. Não mantenha a planta totalmente seca por períodos prolongados e não permita enrugamento acentuado dos pseudobulbos. Regue de preferência pela manhã, molhando todo o substrato e deixando o excesso escorrer. Como a mistura drena muito depressa, acompanhe a secagem com atenção nos dias quentes e ventilados. Em períodos chuvosos, aguarde o recipiente perder umidade antes de regar novamente.",
+    adubacao: "🌿 Orgânica: Bokashi (2 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (2 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     formasCultivo: {
         perfilVisual: "bifrenaria",
         destaque: "Vaso de Barro",
-        resumo: "Espécie pseudobulbosa brasileira, epífita e também registrada como rupícola; responde melhor a cultivo firme, muito drenante e arejado, sem permanecer encharcada junto à base dos pseudobulbos.",
+        resumo: "Espécie pseudobulbosa brasileira, epífita e também registrada como rupícola; responde melhor a cultivo firme, muito drenante e arejado, sem permanecer encharcada junto à base dos pseudobulbos. Escolha um recipiente estável, proporcional à touceira, com furos amplos.",
         metodos: [
-            { nome: "Vaso de Barro", asset: "bifrenaria-aureofulva-vaso-barro", estrelas: null, status: "Preferência técnica provisória", texto: "Combina estabilidade para a touceira com maior troca gasosa e secagem mais segura da mistura, reduzindo o risco de umidade persistente junto aos pseudobulbos." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Oferece excelente ventilação lateral e drenagem; exige atenção para não secar rápido demais durante o crescimento ativo." },
-            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: null, status: "Alternativa provisória", texto: "Funciona bem com vaso proporcional à touceira e mistura estrutural muito drenante, controlando a frequência de rega por reter umidade por mais tempo." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Mantém alta aeração e drenagem, mas acelera bastante a secagem e aumenta a necessidade de regas no período quente." }
+            { nome: "Vaso de Barro", asset: "bifrenaria-aureofulva-vaso-barro", estrelas: null, status: "Preferência técnica provisória", texto: "Combina estabilidade para a touceira com maior troca gasosa e secagem mais segura da mistura, reduzindo o risco de umidade persistente junto aos pseudobulbos. É uma boa escolha para quem tende a regar com frequência ou cultiva em local úmido." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Oferece excelente ventilação lateral e drenagem; exige atenção para não secar rápido demais durante o crescimento ativo. Verifique a umidade com frequência e fixe bem a touceira." },
+            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: null, status: "Alternativa provisória", texto: "Funciona bem com vaso proporcional à touceira e mistura estrutural muito drenante, controlando a frequência de rega por reter umidade por mais tempo. Mantenha o fundo livre." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Mantém alta aeração e drenagem, mas acelera bastante a secagem e aumenta a necessidade de regas no período quente. Pendure com firmeza e mantenha a touceira estável." }
         ]
     },
     substrato: ["Brita fina/média + casca de pinus média + carvão vegetal médio","Brita fina/média + casca de arroz carbonizada + carvão vegetal médio + casca de macadâmia média"],
@@ -56,13 +56,14 @@ export const bifrenariaAureofulva = {
         receitaTexto: "35% brita pequena/média + 30% casca de macadâmia média + 20% carvão vegetal médio + 15% casca de pinus média. Mistura para recipiente, sem esfagno; ajustar a rega à secagem observada.",
         perfil: ["Raízes finas a médias", "Aeração máxima", "Baixa retenção", "Secagem muito rápida", "Alta estabilidade", "Baixa compactação"],
         itens: [
-            { asset: "brita-fina", nome: "Brita pequena/média", proporcao: "35%", nota: "drenagem + macroporos", finalidade: "Forma a base mineral da mistura, favorecendo drenagem muito rápida, oxigenação intensa e estabilidade estrutural." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "30%", nota: "estrutura + durabilidade", finalidade: "Mantém grandes espaços de ar e acrescenta uma fração orgânica estrutural de degradação lenta." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração + estabilidade", finalidade: "Ajuda a conservar a mistura aberta e reduz a tendência de compactação ao longo do cultivo." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "15%", nota: "pequena reserva hídrica", finalidade: "Entra apenas como fração minoritária, fornecendo alguma retenção entre regas sem transformar a mistura em um substrato úmido." }
+            { asset: "brita", nome: "Brita pequena/média", proporcao: "35%", nota: "drenagem + macroporos", finalidade: "Forma a base mineral da mistura, favorecendo drenagem muito rápida, oxigenação intensa e estabilidade estrutural. Lave-a bem antes do uso." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "30%", nota: "estrutura + durabilidade", finalidade: "Mantém grandes espaços de ar e acrescenta uma fração orgânica estrutural de degradação lenta. Renove a mistura quando começar a se decompor." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração + estabilidade", finalidade: "Ajuda a conservar a mistura aberta e reduz a tendência de compactação ao longo do cultivo. Também ajuda a água a escoar rapidamente." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "15%", nota: "pequena reserva hídrica", finalidade: "Entra apenas como fração minoritária, fornecendo alguma retenção entre regas sem transformar a mistura em um substrato úmido. Evite aumentar essa proporção." }
         ],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
-            { nome: "Retenção", valor: 1, icone: "💧" },
+            { nome: "Retenção", valor: 2, icone: "💧" },
             { nome: "Aeração", valor: 5, icone: "💨" },
             { nome: "Secagem", valor: 5, icone: "☀️" },
             { nome: "Compactação", valor: 1, icone: "🧱" }
@@ -220,8 +221,8 @@ export const bifrenariaAureofulva = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo moderadamente exigente. Em Litoral de clima quente, use vaso de barro, substrato aberto, 50% a 60% de sombra e forte ventilação. Evite aquecimento excessivo das raízes e seca prolongada." },
-        montanhaFrio: { texto: "Condições muito favoráveis. Noites frescas ajudam a maturação e a floração; no inverno, apenas reduza as regas conforme a evaporação cair." }
+        litoralQuente: { texto: "Cultivo moderadamente exigente. No litoral quente, use vaso de barro, substrato aberto, 50% a 60% de sombra e forte ventilação. Evite aquecimento excessivo das raízes e seca prolongada. Regue pela manhã e acompanhe os pseudobulbos, aumentando a frequência se começarem a enrugar." },
+        montanhaFrio: { texto: "Condições muito favoráveis. Noites frescas ajudam a maturação e a floração; no inverno, apenas reduza as regas conforme a evaporação cair. Proteja a planta de geadas e de chuva fria prolongada, mantendo boa claridade filtrada e ventilação para o substrato não ficar encharcado." }
     },
     mesesFloracao: [1, 2, 3, 5, 6, 7],
     "selosCultivo": {

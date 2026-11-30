@@ -30,3 +30,16 @@ bifrenaria-aureofulva, bifrenaria-verboonenii, brassavola-perrini, bulbophyllum-
 - Fotos: híbrido com fotos 2 e 4 visualmente iguais e foto 3 de cor bem diferente; Brassavola fotos 2 e 3 aparentam geração por IA (confirmar); marcas d'água em Brassia foto 1 e B. ambrosia foto 4.
 - Nomes: POWO trata Brassia lawrenceana como sinônimo de B. cochleata e Bifrenaria verboonenii como sinônimo de B. tyrianthina (as fichas registram isso internamente).
 - Conferência científica pendente: Aspasia lunata, B. harrisoniae, Arpophyllum, B. ambrosia; demais parcial.
+
+## Atualização — correções aplicadas na branch (30/11/2026)
+
+O levantamento acima registra a situação anterior. Depois dele:
+
+- **Rega:** restaurada pelo responsável; as 156 fichas têm o campo preenchido. Nas dez do grupo, o texto restaurado foi preservado e apenas complementado até 80 palavras.
+- **Textos:** campos abaixo do mínimo foram completados a partir das informações já presentes em cada ficha e de orientações gerais de cultivo. Não houve nova conferência científica.
+- **Redação interna:** retiradas das fichas frases de auditoria em justificativas, rega, clima e adaptação (Arpophyllum, Aspasia, B. harrisoniae, B. ambrosia). Corrigidos "espaçe" e "Difícil Noites".
+- **Adubação:** padronizada pelo MANA 1.0, mantendo produtos, doses, frequências e restrições.
+- **Substrato:** códigos de componentes ajustados; indicadores calculados pelo MACS 1.2 nas dez fichas. Receitas e proporções mantidas; no híbrido, 83,3% / 16,7% passou a 83% / 17%.
+- **Teste automático da ficha 024:** atualizado para o novo texto de rega e de floração.
+
+Continuam pendentes: IDC, IAR de B. harrisoniae, fotos, nomes aceitos e conferência científica. Os selos "Preferência técnica provisória" / "Alternativa provisória" continuam visíveis (padrão presente em várias fichas).

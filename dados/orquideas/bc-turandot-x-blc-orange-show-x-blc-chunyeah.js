@@ -18,10 +18,10 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
         "imagens/BC Turandot x (BLC Orange Show x BLC Chunyeah)/BC Turandot x (BLC Orange Show x BLC Chunyeah)3.webp",
         "imagens/BC Turandot x (BLC Orange Show x BLC Chunyeah)/BC Turandot x (BLC Orange Show x BLC Chunyeah)4.jpg"
     ],
-    descricao: "Um híbrido criado para impressionar pelas flores! Este cruzamento reúne linhagens clássicas de Cattleya e parentes próximos conhecidos por flores grandes, vistosas e, em muitos descendentes, perfumadas. A planta tende a formar pseudobulbos robustos e responde bem a luminosidade intensa filtrada, características herdadas de sua longa seleção horticultural. Como se trata de um cruzamento complexo produzido por sementes, cada exemplar pode revelar uma combinação própria de cor, formato, tamanho, perfume e época de floração — essa variabilidade é justamente uma das partes mais interessantes de acompanhar conforme a planta amadurece.",
+    descricao: "Um híbrido criado para impressionar pelas flores! Este cruzamento reúne linhagens clássicas de Cattleya e parentes próximos conhecidos por flores grandes, vistosas e, em muitos descendentes, perfumadas. A planta tende a formar pseudobulbos robustos e responde bem a luminosidade intensa filtrada, características herdadas de sua longa seleção horticultural. Como se trata de um cruzamento complexo produzido por sementes, cada exemplar pode revelar uma combinação própria de cor, formato, tamanho, perfume e época de floração — essa variabilidade é justamente uma das partes mais interessantes de acompanhar conforme a planta amadurece, comparando uma floração com a outra.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · híbrido complexo da aliança Cattleya",
-    habitat: "Sem habitat natural · aliança Cattleya epífita.",
+    habitat: "Sem habitat natural · aliança Cattleya epífita. É um híbrido produzido em cultivo, sem população na natureza. Como referência, seus parentes da aliança Cattleya costumam crescer sobre árvores, com raízes arejadas, boa claridade e alternância entre umidade e secagem.",
     clima: "Quente a intermediário · bem ventilado.",
     climaFloracao: "Este híbrido gosta de clima quente a intermediário e pode florescer no litoral ou na montanha, desde que não passe frio intenso. Ofereça bastante claridade filtrada, ventilação e regas regulares durante o crescimento. As flores aparecem com maior facilidade depois que os novos pseudobulbos amadurecem. Noites um pouco mais frescas podem ajudar, mas não é necessário forçar uma seca ou queda brusca de temperatura.",
     iluminacao: {
@@ -32,41 +32,41 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
         seloLuz: "vermelho"
     },
     floracao: "Floresce em novembro e dezembro, conforme informação de produtor brasileiro, após o amadurecimento dos novos pseudobulbos. As flores costumam ser grandes e vistosas, com formato típico das Cattleyas híbridas. Como se trata de um cruzamento de plantas obtidas por sementes, cores, tamanho, quantidade por haste, perfume e duração podem variar bastante entre exemplares.",
-    adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; em clima quente, confira a duração na tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; quando o pseudobulbo novo estiver firme e a folha totalmente expandida, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    rega: "Regue abundantemente nas primeiras horas da manhã, permitindo que o substrato seque quase completamente antes da próxima irrigação. Intensifique a frequência durante o surgimento de novos brotos e raízes; reduza após a maturação dos pseudobulbos, nos dias frios ou durante períodos chuvosos. Atenção: evite acúmulo de água no miolo dos brotos e nas bainhas ao final da tarde ou à noite para prevenir podridões e abortamento de botões.",
+    adubacao: "🌿 Orgânica: Bokashi (2 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (2 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Quando o pseudobulbo novo estiver firme e a folha totalmente expandida, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Regue abundantemente nas primeiras horas da manhã, permitindo que o substrato seque quase completamente antes da próxima irrigação. Intensifique a frequência durante o surgimento de novos brotos e raízes; reduza após a maturação dos pseudobulbos, nos dias frios ou durante períodos chuvosos. Atenção: evite acúmulo de água no miolo dos brotos e nas bainhas ao final da tarde ou à noite para prevenir podridões e abortamento de botões. Confira o interior do vaso, pois a superfície pode secar antes do centro.",
     suporte: "Vaso de barro, vaso plástico com furos laterais ou cachepô de madeira, sempre em tamanho justo para o sistema radicular.",
     formasCultivo: {
         "perfilVisual": "cattleya",
         "destaque": "Vaso de Barro",
-        "resumo": "Vaso de barro ajustado ao volume das raízes, com drenagem livre. O híbrido forma pseudobulbos robustos e precisa de alternância entre hidratação abundante e secagem perceptível para manter raízes ativas.",
+        "resumo": "Vaso de barro ajustado ao volume das raízes, com drenagem livre. O híbrido forma pseudobulbos robustos e precisa de alternância entre hidratação abundante e secagem perceptível para manter raízes ativas. Fixe a planta com firmeza no recipiente.",
         "metodos": [
             {
                 "nome": "Vaso de Barro",
                 "asset": "vaso-barro",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Favorece a troca de ar pelas paredes e a secagem progressiva; ideal para raízes espessas e ambiente quente."
+                "texto": "Favorece a troca de ar pelas paredes e a secagem progressiva; ideal para raízes espessas e ambiente quente. Escolha um tamanho justo, com furos no fundo, e firme bem o rizoma para que as raízes novas se fixem sem a planta balançar."
             },
             {
                 "nome": "Vaso plástico vasado",
                 "asset": "vaso-plastico-vasado",
                 "estrelas": 4,
                 "status": "Muito recomendado",
-                "texto": "Retém água por mais tempo, útil em locais secos, desde que haja muitos furos e mistura grosseira."
+                "texto": "Retém água por mais tempo, útil em locais secos, desde que haja muitos furos e mistura grosseira. Confira a umidade no centro antes de regar novamente."
             },
             {
                 "nome": "Cachepô de Madeira",
                 "asset": "cesto-madeira",
                 "estrelas": 4,
                 "status": "Muito recomendado",
-                "texto": "Oferece ótima ventilação, mas demanda regas mais frequentes e fixação firme."
+                "texto": "Oferece ótima ventilação, mas demanda regas mais frequentes e fixação firme. Pendure em local claro, protegido de chuva excessiva, e observe a secagem das raízes."
             },
             {
                 "nome": "Placa / tronco",
                 "asset": "placa-tronco",
                 "estrelas": 3,
                 "status": "Alternativa",
-                "texto": "Viável com alta umidade e irrigação frequente; exige mais atenção à hidratação de plantas grandes."
+                "texto": "Viável com alta umidade e irrigação frequente; exige mais atenção à hidratação de plantas grandes. Amarre bem a planta e molhe as raízes com frequência nos dias quentes."
             }
         ]
     },
@@ -74,8 +74,8 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
         "titulo": "Substrato ideal",
         "contexto": "Receita para cultivo em vaso ou recipiente",
         "resumo": "Mistura aberta de referência para Cattleyas, com pinus média predominante e carvão horticultural; secagem controlada em vaso de barro.",
-        "justificativa": "Este híbrido do grupo Cattleya se beneficia de raízes bem ventiladas e secagem perceptível entre regas. A casca de pinus média oferece sustentação e o carvão vegetal horticultural ajuda a manter a mistura aberta e drenante. Em vaso de barro, observe a velocidade real de secagem antes de regar novamente e evite compactar o substrato junto às raízes.",
-        "receitaTexto": "83,3% casca de pinus média + 16,7% carvão vegetal horticultural.",
+        "justificativa": "Este híbrido do grupo Cattleya se beneficia de raízes bem ventiladas e secagem perceptível entre regas. A casca de pinus média oferece sustentação e o carvão vegetal horticultural ajuda a manter a mistura aberta e drenante. Em vaso de barro, observe a velocidade real de secagem antes de regar novamente e evite compactar o substrato junto às raízes. Renove a casca degradada.",
+        "receitaTexto": "83% casca de pinus média + 17% carvão vegetal horticultural.",
         "perfil": [
             "Raízes grossas",
             "Alta aeração",
@@ -84,15 +84,16 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
             "Vaso firme",
             "Base livre"
         ],
+        "modeloComportamento": "MACS-1.2",
         "comportamento": [
             {
                 "nome": "Retenção",
-                "valor": 2,
+                "valor": 3,
                 "icone": "💧"
             },
             {
                 "nome": "Aeração",
-                "valor": 5,
+                "valor": 4,
                 "icone": "💨"
             },
             {
@@ -102,13 +103,13 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
             },
             {
                 "nome": "Compactação",
-                "valor": 1,
+                "valor": 2,
                 "icone": "🧱"
             }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "83,3%", "nota": "estrutura e drenagem", "finalidade": "Base porosa predominante, permitindo ar e secagem entre regas." },
-            { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "16,7%", "nota": "aeração complementar", "finalidade": "Complementa a estrutura da mistura em proporção 5:1 com a casca." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "83%", "nota": "estrutura e drenagem", "finalidade": "Base porosa predominante, permitindo ar e secagem entre regas. Renove o substrato quando a casca começar a se desfazer e reter água demais." },
+            { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "17%", "nota": "aeração complementar", "finalidade": "Complementa a estrutura da mistura em proporção 5:1 com a casca. Use pedaços sem pó, que ajudam a água a escoar livremente." }
         ],
         "alerta": "MACS 1.1: referência quantitativa genérica do Missouri Botanical Garden, cinco partes de casca de abeto média para uma de carvão horticultural (83,3/16,7). A receita com pinus média é adaptação não ensaiada, sem homologação específica deste híbrido. AOS recomenda aeração e secagem entre regas para Cattleyas adultas. Nenhuma proporção foi homologada experimentalmente para este cruzamento. Ajustar a granulometria ao volume radicular e não enterrar o rizoma. Fonte: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids"
     },
@@ -116,10 +117,10 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
     errosComuns: [
     "Cultivar em sombra excessiva e formar brotos fracos.",
     "Usar vasos grandes que demoram a secar.",
-    "Manter raízes constantemente encharcadas.",
+    "Manter as raízes constantemente encharcadas.",
     "Acumular água nas bainhas durante a noite.",
     "Exagerar no nitrogênio após maturar os pseudobulbos.",
-    "Dividir touceiras com poucas reservas.",
+    "Dividir touceiras com poucas reservas acumuladas.",
     "Reduzir a rega enquanto brotos ainda crescem.",
     "Replantar antes da emissão de raízes novas."
 ],
@@ -262,8 +263,8 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Adapta-se muito bem. Use luz forte filtrada, sol suave da manhã, ventilação constante e substrato de secagem rápida." },
-        montanhaFrio: { texto: "Proteja de frio intenso e reduza as regas durante períodos frios, sem permitir desidratação prolongada dos pseudobulbos." }
+        litoralQuente: { texto: "Adapta-se muito bem. Use luz forte filtrada, sol suave da manhã, ventilação constante e substrato de secagem rápida. Regue pela manhã e proteja do sol forte do meio-dia. Em períodos chuvosos, mantenha o vaso em local arejado, que permita escoar e secar." },
+        montanhaFrio: { texto: "Proteja de frio intenso e reduza as regas durante períodos frios, sem permitir desidratação prolongada dos pseudobulbos. Prefira um local claro e abrigado de ventos gelados e geadas, retomando as regas regulares quando surgirem raízes e brotos novos e o substrato voltar a secar mais depressa." }
     },
     mesesFloracao: [11, 12],
     "selosCultivo": {

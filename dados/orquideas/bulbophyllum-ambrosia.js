@@ -25,9 +25,9 @@ export const bulbophyllumAmbrosia = {
     descricao: "Bulbophyllum ambrosia é uma miniatura asiática de rizoma rastejante, com pequenos pseudobulbos espaçados e uma folha por crescimento. As flores surgem isoladas em hastes curtas, geralmente em tons claros, com delicadas marcas rosadas ou avermelhadas. Embora pequenas, destacam-se pelo perfume doce, frequentemente descrito como agradável e intenso, que inspirou o nome ambrosia. Na natureza, a espécie vive sobre árvores e rochas musgosas, em florestas subtropicais do Nepal ao sul da China e à Indochina. Seu crescimento horizontal forma pequenas colônias, enquanto as flores aparecem próximas da folhagem, surpreendendo mais pelo aroma do que pelo tamanho.",
     origem: "Sul e Sudeste da Ásia",
     regiao: "Nepal · Assam · sul da China · Laos · Vietnã",
-    habitat: "Florestas, calcário e rochas musgosas · 300–1.300 m",
+    habitat: "Florestas, calcário e rochas musgosas · 300–1.300 m. Ocorre do Nepal e Assam ao sul da China, Laos e Vietnã. Cresce sobre árvores e rochas musgosas, onde o rizoma avança exposto, com umidade frequente e circulação de ar.",
     clima: "Quente a fresco · úmido e ventilado",
-    climaFloracao: "Prefere clima intermediário a ameno, com umidade elevada e boa ventilação. A montanha costuma favorecer sua floração; no litoral quente, evite noites abafadas e suportes superaquecidos. Durante o inverno ou a fase menos ativa, reduza um pouco as regas conforme a secagem, sem deixar os pequenos pseudobulbos murcharem. Luz filtrada e raízes saudáveis ajudam na formação das flores.",
+    climaFloracao: "Prefere clima intermediário a ameno, com umidade elevada e boa ventilação. A montanha costuma favorecer sua floração; no litoral quente, evite noites abafadas e suportes superaquecidos. Durante o inverno ou a fase menos ativa, reduza um pouco as regas conforme a secagem, sem deixar os pequenos pseudobulbos murcharem. Luz filtrada e raízes saudáveis ajudam na formação das flores durante todo o ciclo.",
     iluminacao: {
         sombrite: "60% a 70%",
         solDireto: "Não permitido",
@@ -36,41 +36,41 @@ export const bulbophyllumAmbrosia = {
         seloLuz: "amarelo"
     },
     floracao: "Floresce principalmente na primavera, entre setembro e novembro. Produz flores solitárias em hastes curtas, com cerca de 2,8 cm, em tons creme a amarelados e delicadas marcas rosadas ou avermelhadas. O perfume é doce e agradável, podendo lembrar mel e amêndoas amargas, e costuma ser perceptível mesmo em plantas pequenas. Cada flor pode durar aproximadamente 14 dias.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Entre aplicações, enxágue as raízes com água sem fertilizante para remover sais acumulados.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    rega: "Durante o crescimento, molhe completamente e deixe o excesso drenar de imediato. Mantenha leve umidade residual, sem deixar o conjunto permanecer seco por vários dias. No inverno ou quando o crescimento desacelerar, aumente apenas moderadamente o intervalo entre regas; não imponha repouso seco. Em montagem, a frequência pode ser maior porque o sistema seca rapidamente.",
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave as raízes e o suporte com água sem fertilizante para evitar depósitos de sais. Se as pontas das raízes escurecerem, suspenda a adubação até surgirem raízes saudáveis.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Durante o crescimento, molhe completamente e deixe o excesso drenar de imediato. Mantenha leve umidade residual, sem deixar o conjunto permanecer seco por vários dias. No inverno ou quando o crescimento desacelerar, aumente apenas moderadamente o intervalo entre regas; não imponha repouso seco. Em montagem, a frequência pode ser maior porque o sistema seca rapidamente. Regue de preferência pela manhã, para que a base dos brotos não permaneça encharcada durante a noite. Pseudobulbos murchos indicam falta de água ou raízes comprometidas.",
     suporte: "🥇 Placa de cortiça ou madeira com fina camada de esfagno sob as raízes.\n🥈 Cesto raso e bem perfurado, acompanhando o avanço do rizoma.\n🥉 Vaso baixo e largo, com meio muito aberto.\nA espécie cresce horizontalmente; reserve espaço livre à frente do rizoma.",
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Placa / tronco",
-        "resumo": "Montagem em placa com fixação suave do rizoma rastejante. A exposição das raízes favorece aeração, mas uma película de umidade junto ao suporte reduz a desidratação dos brotos novos.",
+        "resumo": "Montagem em placa com fixação suave do rizoma rastejante. A exposição das raízes favorece aeração, mas uma película de umidade junto ao suporte reduz a desidratação dos brotos novos. Confira essa umidade diariamente e evite locais abafados.",
         "metodos": [
             {
                 "nome": "Placa / tronco",
                 "asset": "placa-tronco",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Acompanha o crescimento horizontal e evita acúmulo de água na base dos pseudobulbos."
+                "texto": "Acompanha o crescimento horizontal e evita acúmulo de água na base dos pseudobulbos. Prefira uma peça com espaço à frente dos brotos. Fixe o rizoma com linha, sem apertar, e coloque pouco esfagno sob as raízes. Em tempo quente e seco, acompanhe a hidratação todos os dias."
             },
             {
                 "nome": "Cachepô de Madeira",
                 "asset": "cesto-madeira",
                 "estrelas": 4,
                 "status": "Muito recomendado",
-                "texto": "Permite expansão e secagem lateral, com substrato apenas no centro."
+                "texto": "Permite expansão e secagem lateral, com substrato apenas no centro. Escolha um modelo raso e fixe o rizoma com cuidado, mantendo os pseudobulbos sobre a superfície."
             },
             {
                 "nome": "Vaso plástico vasado",
                 "asset": "vaso-plastico-vasado",
                 "estrelas": 4,
                 "status": "Muito recomendado",
-                "texto": "Facilita manter umidade estável, desde que o rizoma fique sobre a superfície."
+                "texto": "Facilita manter umidade estável, desde que o rizoma fique sobre a superfície. Use recipiente baixo e largo, com furos livres para todo o excesso de água escorrer."
             },
             {
                 "nome": "Vaso de Barro",
                 "asset": "vaso-barro",
                 "estrelas": 3,
                 "status": "Alternativa",
-                "texto": "Drena bem, porém pode secar rapidamente em ambientes muito ventilados."
+                "texto": "Drena bem, porém pode secar rapidamente em ambientes muito ventilados. Prefira um modelo largo, verifique a umidade com frequência e regue mais vezes em dias secos."
             }
         ]
     },
@@ -88,6 +88,7 @@ export const bulbophyllumAmbrosia = {
             "Base exposta",
             "Secagem suave"
         ],
+        "modeloComportamento": "MACS-1.2",
         "comportamento": [
             {
                 "nome": "Retenção",
@@ -116,28 +117,28 @@ export const bulbophyllumAmbrosia = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "base porosa",
-                "finalidade": "Dá suporte ao rizoma superficial e conserva alguma umidade."
+                "finalidade": "Dá suporte ao rizoma superficial e conserva alguma umidade. Escolha pedaços sem pó e renove quando começarem a se decompor."
             },
             {
                 "asset": "chips-coco",
                 "nome": "Chips de coco médios lavados",
                 "proporcao": "25%",
                 "nota": "retenção moderada",
-                "finalidade": "Protegem raízes jovens entre regas, sem usar fibras compactadas."
+                "finalidade": "Protegem raízes jovens entre regas, sem usar fibras compactadas. Use material lavado e troque quando começar a amolecer, decompor ou compactar."
             },
             {
                 "asset": "perlita",
                 "nome": "Perlita de granulometria adequada",
                 "proporcao": "25%",
                 "nota": "macroporos",
-                "finalidade": "Favorece a renovação de ar na zona radicular."
+                "finalidade": "Favorece a renovação de ar na zona radicular. Em grãos sem pó, também ajuda a água a escoar, evitando acúmulo junto ao rizoma."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno de fibra longa solto",
                 "proporcao": "15%",
                 "nota": "reserva hídrica",
-                "finalidade": "Reduz secagem excessiva, mas deve permanecer em pequenas porções."
+                "finalidade": "Reduz secagem excessiva, mas deve permanecer em pequenas porções. Use-o solto, sem cobrir os pseudobulbos, e troque-o quando se degradar."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
@@ -150,7 +151,7 @@ export const bulbophyllumAmbrosia = {
     "Usar substrato fino e compactado.",
     "Deixar raízes secarem por vários dias.",
     "Manter raízes saturadas em noites quentes.",
-    "Cultivar em sombra profunda.",
+    "Cultivar a planta em sombra profunda.",
     "Aplicar adubo concentrado nas raízes finas.",
     "Manter substrato decomposto e sem ventilação."
 ],
@@ -292,8 +293,8 @@ export const bulbophyllumAmbrosia = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "A espécie possui populações de baixa a média altitude e pode crescer bem no litoral, mas exige ventilação intensa e meio aberto para compensar noites quentes." },
-        montanhaFrio: { texto: "Muito boa em condições intermediárias a frescas, desde que protegida de frio extremo e de secagem prolongada." }
+        litoralQuente: { texto: "A espécie possui populações de baixa a média altitude e pode crescer bem no litoral, mas exige ventilação intensa e meio aberto para compensar noites quentes. Mantenha luz filtrada e regue pela manhã, conferindo a umidade da montagem nos dias secos." },
+        montanhaFrio: { texto: "Muito boa em condições intermediárias a frescas, desde que protegida de frio extremo e de secagem prolongada. Mantenha claridade filtrada e ventilação suave, abrigando a planta de geadas e de vento gelado, e ajuste as regas à secagem do suporte durante o inverno." }
     },
     mesesFloracao: [9, 10, 11],
     "selosCultivo": {
