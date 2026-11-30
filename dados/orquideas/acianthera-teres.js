@@ -25,6 +25,309 @@ export const aciantheraTeres = {
     "seloLuz": "vermelho"
   },
   "floracao": "Floresce principalmente de dezembro a fevereiro. As hastes eretas apresentam geralmente de sete a dez flores pequenas, em tons vináceos, alaranjados ou avermelhados, com sépalas de cerca de 5 a 6 mm. As sépalas laterais unidas lembram um pequeno barquinho, com labelo discreto no centro. Não costuma apresentar perfume perceptível. A duração das flores pode variar.",
-  "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,25 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias; evite sais nas fendas rochosas.\n🌱 🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente."
+  "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,25 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias; evite sais nas fendas rochosas.\n🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.",
+  "rega": "Regue abundantemente durante a emissão de brotos e raízes, deixando a água escorrer por completo. Em placa ou suporte mineral, as raízes podem secar rápido, especialmente em dias quentes e ventilados; observe a planta antes de repetir a rega. Em vaso com brita e carvão, espere a mistura perder boa parte da umidade. Não confunda drenagem rápida com necessidade de deixar a planta vários dias sem água. Evite água parada entre as folhas e calor acumulado no suporte.",
+  "suporte": "Montagem principal em placa de madeira: mantenha a base descoberta, amarre sem comprimir os ramicaules e acompanhe a secagem rápida das raízes. Como a espécie é predominantemente rupícola, a placa é uma adaptação prática, não uma reprodução do habitat. Em vaso baixo de barro, use mistura mineral muito aberta e proteja a brita do superaquecimento. Cesto de madeira exige regas mais frequentes; árvore viva exige casca rugosa, posição clara e fixação estável. A decisão entre os quatro suportes depende sobretudo da temperatura radicular e da frequência real de rega.",
+  "substrato": [
+    "Brita fina lavada e sem pó + carvão vegetal pequeno + perlita grossa",
+    "Brita fina lavada e sem pó + casca de pinus média + carvão vegetal pequeno"
+  ],
+  "errosComuns": [
+    "Cultivar em sombra profunda e reduzir a floração.",
+    "Manter raízes rupícolas permanentemente encharcadas.",
+    "Usar substrato fino que impede drenagem rápida.",
+    "Deixar as raízes secarem por tempo excessivo.",
+    "Expor raízes ao calor intenso de superfícies superaquecidas.",
+    "Cultivar em local abafado e sem circulação de ar.",
+    "Aplicar adubo concentrado nas raízes.",
+    "Confundir folhas carnosas com tolerância à seca prolongada."
+  ],
+  "dica": "🏆 Nesta espécie de folhas espessas, o segredo não é provocar seca prolongada, mas impedir que o suporte superaqueça. Em cultivo sobre madeira ou pedra, toque a superfície nas horas quentes: se estiver muito quente, aumente a proteção contra o sol forte. Ofereça boa claridade, ventilação e regas quando as raízes estiverem se aproximando da secagem. As folhas carnosas ajudam a suportar oscilações, mas não justificam abandonar a hidratação. Brotações firmes e raízes ativas indicam melhor equilíbrio que um calendário rígido.",
+  "revisaoCientificaIAR": {
+    "nome": "Acianthera teres",
+    "statusTaxonomico": "Nome aceito por Plants of the World Online (Kew); a identidade de exemplares comerciais ainda depende de confirmação.",
+    "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
+    "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
+    "fontes": [
+      "https://new.scielo.br/j/rod/a/F7w6Stqr8Q7ktJD6g7mJqdK/",
+      "https://proflora.jbrj.gov.br/html/Acianthera%20teres_2012.html",
+      "https://powo.science.kew.org/taxon/77068365-1",
+      "https://orquidarioaparecida.com.br/produtos/acianthera-teres/"
+    ],
+    "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: IOSPE — Pleurothallis teres. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
+    "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
+    "distribuicaoGeografica": "Sudeste do Brasil; afloramentos rochosos e campos rupestres, com ocorrências documentadas em formações abertas.",
+    "habitatAltitudeClima": "Predominantemente rupícola em afloramentos rochosos com raízes aderidas a fendas e superfícies muito drenantes; vegetação xeromórfica não equivale a tolerância ilimitada ao sol quente. Quente a intermediário, com alta circulação de ar e forte variação microclimática sobre rochas."
+  },
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 32.5,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 4,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 3,
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 4,
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 4,
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 4,
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "facil": "0–25",
+      "moderada": "26–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "estimativa ponderada com ênfase em temperatura, habitat e floração; sem interpretar pontuação como probabilidade",
+    "litoralQuente": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": "Em clima quente, a sobrevivência pode ser boa se o suporte não superaquecer; para florescer, priorize maturação dos brotos e luminosidade filtrada alta. Sombra excessiva pode favorecer folhas sem indução floral, enquanto sol forte sobre rocha ou madeira seca pode danificar raízes. O IAR 80/100 não é probabilidade de florescer.",
+    "montanhaFrio": "A maior amplitude térmica pode reduzir o aquecimento radicular e facilitar aclimatação à luz, mas não substitui rega ajustada ao suporte. Em períodos frios e chuvosos, prolongue o intervalo de secagem sem criar repouso seco obrigatório.",
+    "montanhaFria": ""
+  },
+  "mesesFloracao": [
+    12,
+    1,
+    2
+  ],
+  "selosCultivo": {
+    "rega": {
+      "nivel": "moderada",
+      "evitarEncharcamento": true
+    },
+    "climaFloracao": {
+      "faixa": "intermediario"
+    }
+  },
+  "avaliacoes": {
+    "cultivo": 4,
+    "floracao": 4,
+    "perfume": 1,
+    "luminosidade": 4,
+    "agua": 3,
+    "raridade": 3
+  },
+  "statusRevisao": "V4.06 — integridade estrutural auditada; galeria incompleta e validação externa pendente",
+  "sinonimo": "Pleurothallis teres (combinação histórica; autoria a verificar)",
+  "caracteristicas": [
+    "Folhas carnosas quase cilíndricas",
+    "Hábito rupícola documentado",
+    "Touceira compacta",
+    "Raízes de secagem rápida",
+    "Flores a conferir na planta adquirida",
+    "Sensível a superaquecimento do suporte"
+  ],
+  "formasCultivo": {
+    "perfilVisual": "epifita-ventilada",
+    "destaque": "Placa / tronco",
+    "resumo": "Por ser predominantemente rupícola, a prioridade é manter raízes firmemente aderidas, ventiladas e com secagem rápida após a rega. A placa é uma solução de cultivo, não uma afirmação de que a espécie seja naturalmente epífita. Para quem não consegue regar suportes diariamente, um vaso baixo e muito drenante pode ser mais seguro.",
+    "metodos": [
+      {
+        "nome": "Placa / tronco",
+        "asset": "acianthera-teres-cultivo-ideal",
+        "estrelas": 5,
+        "status": "Ideal",
+        "texto": "Montagem sobre madeira firme, com raízes presas superficialmente e sem envolver o rizoma em massa orgânica. É uma alternativa prática ao hábito rupícola porque permite secagem rápida, desde que a rega seja ajustada ao calor e ao vento. Evite placa pequena sob sol forte, que aquece mais que o ambiente."
+      },
+      {
+        "nome": "Vaso de Barro",
+        "asset": "vaso-barro",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "Vaso de barro baixo com partículas minerais e orgânicas grossas: fornece lastro e estabilidade à touceira, com evaporação pelas paredes. Não pressione as raízes contra brita pontiaguda; observe o centro do vaso, que seca mais devagar que a borda."
+      },
+      {
+        "nome": "Cachepô de Madeira",
+        "asset": "cesto-madeira",
+        "estrelas": 4,
+        "status": "Recomendado",
+        "texto": "Cesto de madeira com pequena quantidade de mistura grosseira permite circulação lateral intensa. Útil quando a planta precisa de fixação, mas exige acompanhamento em dias secos, pois o cesto pode perder umidade antes de um vaso convencional."
+      },
+      {
+        "nome": "Árvore viva",
+        "asset": "arvore-viva",
+        "estrelas": 3,
+        "status": "Alternativa",
+        "texto": "Em árvore viva, escolha casca rugosa e posição clara, protegida do sol mais quente. A fixação deve permitir raízes aderirem à casca sem estrangular a planta; a exposição à chuva e a dificuldade de mudar de lugar tornam o método menos controlável."
+      }
+    ]
+  },
+  "substratoVisual": {
+    "titulo": "Substrato ideal",
+    "contexto": "Mistura para vaso — 100% em volume",
+    "resumo": "45% brita fina + 25% carvão vegetal + 20% casca de pinus + 10% perlita grossa — proporções em volume, para vaso ventilado.",
+    "justificativa": "Acianthera teres se beneficia de suporte muito ventilado e de uma mistura mineral e orgânica que não compacte as raízes. Em vaso, a brita fina e a perlita favorecem a drenagem, o carvão preserva espaços de ar e a casca de pinus oferece apoio. Aumente a claridade gradualmente e observe a consistência das folhas, evitando superaquecimento. Ajuste a granulometria e as regas à velocidade de secagem do recipiente; para favorecer a floração, evite sombra excessiva sem expor a planta abruptamente ao sol quente.",
+    "receitaTexto": "45% brita fina + 25% carvão vegetal + 20% casca de pinus + 10% perlita grossa",
+    "perfil": [
+      "Alta aeração",
+      "Drenagem funcional",
+      "Retenção ajustada",
+      "Base da planta exposta",
+      "Baixa compactação"
+    ],
+    "comportamento": [
+      {
+        "nome": "Retenção",
+        "valor": 2,
+        "icone": "💧"
+      },
+      {
+        "nome": "Aeração",
+        "valor": 5,
+        "icone": "💨"
+      },
+      {
+        "nome": "Secagem",
+        "valor": 4,
+        "icone": "⚡"
+      },
+      {
+        "nome": "Compactação",
+        "valor": 1,
+        "icone": "🧱"
+      }
+    ],
+    "itens": [
+      {
+        "asset": "brita-pura",
+        "nome": "Brita fina",
+        "proporcao": "45%",
+        "nota": "drenagem mineral",
+        "finalidade": "Forma a maior parte do volume sem acumular água entre as raízes; usar granulometria compatível com vaso pequeno."
+      },
+      {
+        "asset": "carvao-vegetal",
+        "nome": "Carvão vegetal",
+        "proporcao": "25%",
+        "nota": "estrutura e macroporos",
+        "finalidade": "Reduz fechamento da mistura e cria canais de circulação de ar."
+      },
+      {
+        "asset": "casca-pinus",
+        "nome": "Casca de pinus",
+        "proporcao": "20%",
+        "nota": "reserva hídrica moderada",
+        "finalidade": "Mantém uma fração orgânica para suavizar a secagem, sem sufocar as raízes rupícolas."
+      },
+      {
+        "asset": "perlita",
+        "nome": "Perlita grossa",
+        "proporcao": "10%",
+        "nota": "leveza e porosidade",
+        "finalidade": "Diminui densidade e favorece drenagem; não substituir por pedra-pomes."
+      }
+    ],
+    "alerta": "Não usar pedra-pomes. Não enterrar a base da planta; preservar drenagem e circulação de ar. A receita é para vaso, não para revestir integralmente placas ou troncos.",
+    "notaEvidencia": "MACS 1.0 — primeira passagem documental: Acianthera teres, predominantemente rupícola em rochas expostas; a placa/tronco é adaptação prática, não reprodução literal do habitat. Suportes placa/tronco 5 estrelas, barro e cachepô madeira 4, árvore viva 3; não homologados. Receita visual alternativa PARA VASO: 45% brita fina + 25% carvão vegetal + 20% pinus + 10% perlita grossa = 100% em volume; resumo, receitaTexto e itens concordam. Qualitativas registradas: primeira brita fina + carvão + perlita (sem pinus); segunda brita fina + pinus grosso + carvão (sem perlita). A receita visual combina as duas, não coincide integralmente com nenhuma; justificativa já identifica receita como proposta provisória distinta da montagem principal. Verificar experimentalmente 45% brita: peso, aquecimento em clima quente, granulometria/pontas e contato com raízes; secagem do vaso versus placa e disponibilidade hídrica, sem confundir folhas carnosas com tolerância a seca prolongada. Meta até 25 produtores brasileiros específicos não atingida; percentuais e estrelas NÃO HOMOLOGADOS."
+  },
+  "fotoReferencia": {
+    "origem": "IOSPE — Pleurothallis teres",
+    "url": "https://www.orchidspecies.com/orphotdir/pleurotteres.jpg",
+    "licenca": "não verificada — imagem vinculada externamente, sem redistribuição"
+  },
+  "observacoesAuditoriaV405": {
+    "galeria": "1 de 4 fotografias cadastradas; faltam 3 imagens com identificação e direitos de uso verificados",
+    "taxonomia": "revisão cruzada POWO/WFO/IPNI/GBIF/Tropicos ainda pendente",
+    "cultivo": "fórmulas são propostas horticulturais, não consenso de 25 produtores brasileiros",
+    "fenologia": "meses são registros reportados, não garantia de floração"
   }
 };
