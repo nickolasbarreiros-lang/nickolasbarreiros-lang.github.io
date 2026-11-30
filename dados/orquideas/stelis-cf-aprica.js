@@ -44,5 +44,216 @@ export const stelisCfAprica = {
         seloLuz: "azul"
     },
     floracao: "Há registro de floração em junho no Brasil. As inflorescências formam racemos delicados, geralmente com numerosas flores minúsculas, amarelo-esverdeadas, que se destacam quando várias hastes aparecem juntas. As sépalas medem cerca de 1 a 1,5 mm, com pétalas e labelo ainda menores. O perfume e a duração das flores são pouco conhecidos. Como a identificação do exemplar permanece como Stelis cf. aprica, a época indicada é uma referência para a espécie comparada.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Se não houver novos brotos nem pontas radiculares em expansão, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente)."
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Se não houver novos brotos nem pontas radiculares em expansão, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "A meta não é “molhar muito”, mas impedir que as raízes finas atravessem ciclos extremos. No vaso plástico vasado, regue completamente até a água sair livremente e repita quando a superfície estiver começando a perder umidade, enquanto o interior ainda conserva leve frescor. Em dias quentes e ventilados isso pode ocorrer rapidamente; em períodos úmidos, o intervalo aumenta. Nunca estabeleça frequência fixa sem observar o vaso. Se o esfagno permanece pesado e frio por vários dias, há retenção excessiva; se raízes e pontas novas desidratam entre regas, falta reserva hídrica. Água de baixa salinidade é especialmente vantajosa.",
+    suporte: [
+    "Vaso plástico pequeno e bem vasado é a melhor escolha para manter umidade mais estável sem perder aeração.",
+    "Placa ou tronco funciona bem, mas seca mais rápido e exige maior frequência de rega.",
+    "Cesto de madeira é uma alternativa muito aerada para ambientes de umidade elevada."
+],
+    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Vaso plástico vasado", resumo: "Para esta Stelis, o vaso plástico pequeno e muito perfurado oferece o melhor equilíbrio entre umidade constante e aeração das raízes finas. A montagem em madeira continua adequada, mas no cultivo diário tende a secar mais rapidamente.", metodos: [
+    {
+        "nome": "Vaso plástico vasado",
+        "asset": "stelis-aprica-vaso-plastico",
+        "estrelas": null,
+        "status": "Preferência provisória",
+        "texto": "Melhor escolha para manter umidade radicular mais uniforme. Use vaso pequeno e muito perfurado, com mistura leve e bastante aerada; nunca compacte o substrato ao redor da base."
+    },
+    {
+        "nome": "Placa / tronco",
+        "asset": "placa-madeira",
+        "estrelas": null,
+        "status": "Alternativa provisória",
+        "texto": "Compatível com o hábito epífito e excelente em aeração, porém seca mais depressa e exige regas mais frequentes, sobretudo no litoral quente."
+    },
+    {
+        "nome": "Cachepô de Madeira",
+        "asset": "cesto-madeira",
+        "estrelas": null,
+        "status": "Alternativa provisória",
+        "texto": "Boa alternativa quando a umidade ambiental é alta; permite excelente circulação de ar e espaço para as raízes."
+    },
+    {
+        "nome": "Árvore viva",
+        "asset": "arvore-viva",
+        "estrelas": null,
+        "status": "Alternativa provisória",
+        "texto": "Pode funcionar em jardim úmido e sombreado, mas oferece menos controle de hidratação que o vaso plástico."
+    }
+] },
+    substrato: ["Casca de pinus fina/média + carvão vegetal pequeno + esfagno de fibra longa solto","Chips de coco pequenos preparados + carvão vegetal pequeno + perlita de granulometria adequada a raízes finas"],
+    substratoVisual: {
+      titulo: "Substrato ideal", contexto: "Receita para cultivo em vaso",
+      resumo: "Como o vaso plástico é a forma preferencial nesta ficha, a mistura abaixo foi pensada para manter umidade regular sem sacrificar a aeração das raízes finas.",
+      justificativa: "A planta identificada como Stelis cf. aprica é uma microepífita de raízes finas que precisa de umidade frequente, sombra luminosa e circulação de ar sem encharcamento. Em vaso plástico pequeno e muito perfurado, a casca de pinus, a casca de arroz carbonizada e o carvão mantêm a mistura aberta; o esfagno solto ajuda a conservar umidade junto às raízes. Observe a secagem no centro do vaso, especialmente em dias quentes, e ajuste as regas para evitar tanto a desidratação quanto a saturação. A identificação botânica permanece indicada como cf. até confirmação morfológica.", receitaTexto: "35% casca de pinus fina/média + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 20% esfagno de fibra longa solto.",
+      perfil: [
+    "Raízes finas",
+    "Aeração alta",
+    "Umidade frequente",
+    "Baixa compactação",
+    "Secagem controlada"
+],
+      comportamento: [{nome:'Retenção',valor:3,icone:'💧'},{nome:'Aeração',valor:5,icone:'💨'},{nome:'Secagem',valor:3,icone:'⚡'},{nome:'Compactação',valor:1,icone:'🧱'}],
+      itens: [
+    {
+        "asset": "casca-pinus",
+        "nome": "Casca de pinus fina/média",
+        "proporcao": "35%",
+        "nota": "estrutura + retenção moderada",
+        "finalidade": "Forma a estrutura principal sem compactar rapidamente; substituir quando começar a fragmentar."
+    },
+    {
+        "asset": "casca-arroz-carbonizada",
+        "nome": "Casca de arroz carbonizada",
+        "proporcao": "25%",
+        "nota": "macroporos + leveza",
+        "finalidade": "Mantém espaços de ar e reduz compactação ao redor das raízes finas."
+    },
+    {
+        "asset": "carvao-vegetal",
+        "nome": "Carvão vegetal pequeno",
+        "proporcao": "20%",
+        "nota": "aeração + estabilidade",
+        "finalidade": "Ajuda a manter a mistura aberta; faça lavagem periódica para evitar acúmulo de sais."
+    },
+    {
+        "asset": "esfagno",
+        "nome": "Esfagno de fibra longa solto",
+        "proporcao": "20%",
+        "nota": "reserva hídrica controlada",
+        "finalidade": "Retém umidade entre regas sem formar uma massa compacta quando usado solto e em baixa proporção."
+    }
+], alerta: "Replante antes que a mistura compacte ou permaneça molhada por tempo muito maior que quando nova; preserve a base dos ramicaules arejada.", notaEvidencia: "MACS 1.1 — revisão documental: Stelis cf. aprica, microepífita de raízes finas, identificação ainda prudencial (cf.), umidade frequente sem saturação, alta aeração e sombra luminosa. Vaso plástico pequeno e muito perfurado é suporte principal; placa/tronco e cachepô de madeira são alternativas de cultivo. Receita visual e textual PARA VASO: 35% pinus fino/médio + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 20% esfagno de fibra longa solto = 100% em volume. Exatamente duas outras misturas qualitativas: pinus/carvão/esfagno e chips de coco pequenos preparados/carvão/perlita de granulometria adequada a raízes finas. Alternativas não comprovam percentuais da receita principal. Monitorar retenção do esfagno, secagem do centro do vaso, granulometria e identificação taxonômica. Duas referências de orquidários citadas não constituem levantamento individualizado de até 25 produtores brasileiros. Sem ensaio quantitativo específico; percentuais e estrelas NÃO HOMOLOGADOS."
+    },
+    errosComuns: [
+    "Expor folhas ao sol direto forte.",
+    "Deixar raízes finas secarem por vários dias.",
+    "Compactar esfagno ao redor dos caules.",
+    "Manter o vaso constantemente encharcado.",
+    "Cultivar em calor abafado.",
+    "Aplicar fertilizante concentrado.",
+    "Usar vaso grande para a touceira pequena.",
+    "Cultivar em sombra excessiva e reduzir hastes."
+],
+    revisaoCientificaIAR: {
+    "nome": "Stelis cf. aprica",
+    "statusTaxonomico": "Stelis aprica Lindl. é aceita por POWO/IPNI; o cf. pertence à identificação da planta do catálogo, não ao nome da espécie.",
+    "sinonimosPrincipais": "POWO lista, entre outros, S. catharinensis, S. crassifolia, S. microglossa e S. rodriguesii.",
+    "morfologiaDimensoes": "Flores amarelo-esverdeadas diminutas; literatura brasileira descreve sépalas de aproximadamente 1–1,5 mm.",
+    "habitatAltitudeClima": "Epífita de floresta tropical úmida; IOSPE indica ampla faixa altitudinal e cultivo de quente a frio, enquanto literatura brasileira ressalta ocorrência em porções úmidas.",
+    "distribuicaoGeografica": "América do Sul tropical; POWO confirma Brasil Nordeste, Sudeste e Sul. Literatura brasileira cita Espírito Santo.",
+    "cultivoPremiacao": "Orquidários Mantovani e 4 Estações consultados; 4 Estações recomenda 70–80% de sombra e classifica cultivo como fácil.",
+    "confianca": "media",
+    "fontes": [
+        "POWO/Kew",
+        "IPNI",
+        "IOSPE/OrchidSpecies",
+        "Orchidaceae da Reserva do Poço Escuro",
+        "Orquidário Mantovani",
+        "Orquidário 4 Estações"
+    ]
+},
+    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:11, classificacao:"Fácil", cultivoEstrelas:5, criterios:{
+    "temperatura": {
+        "notaDificuldade": 1,
+        "peso": 15
+    },
+    "rega": {
+        "notaDificuldade": 2,
+        "peso": 15
+    },
+    "umidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+    },
+    "ventilacao": {
+        "notaDificuldade": 2,
+        "peso": 10
+    },
+    "luminosidade": {
+        "notaDificuldade": 1,
+        "peso": 10
+    },
+    "raizesSubstrato": {
+        "notaDificuldade": 2,
+        "peso": 10
+    },
+    "sazonalidade": {
+        "notaDificuldade": 1,
+        "peso": 10
+    },
+    "floracao": {
+        "notaDificuldade": 1,
+        "peso": 20
+    }
+}, faixas:{cincoEstrelas:'0–25',quatroEstrelas:'26–35',tresEstrelas:'36–50',duasEstrelas:'51–89',umaEstrela:'90–100'} },
+    indiceAdaptacaoRegional: { versao:'IAR 2.0 — revisão científica', escala:'compatibilidade regional', metodo:'notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha', litoralQuente:{
+    "indice": 80,
+    "estrelas": 4,
+    "fatores": {
+        "habitatNatural": {
+            "nota": 4,
+            "peso": 30
+        },
+        "temperatura": {
+            "nota": 4,
+            "peso": 30
+        },
+        "aguaUmidade": {
+            "nota": 4,
+            "peso": 5
+        },
+        "ventilacao": {
+            "nota": 4,
+            "peso": 5
+        },
+        "luminosidade": {
+            "nota": 4,
+            "peso": 5
+        },
+        "sazonalidade": {
+            "nota": 4,
+            "peso": 5
+        },
+        "floracao": {
+            "nota": 4,
+            "peso": 20
+        }
+    }
+}, montanhaFrio:{
+    "indice": 80,
+    "estrelas": 4,
+    "fatores": {
+        "habitatNatural": {
+            "nota": 4,
+            "peso": 30
+        },
+        "temperatura": {
+            "nota": 4,
+            "peso": 30
+        },
+        "aguaUmidade": {
+            "nota": 4,
+            "peso": 5
+        },
+        "ventilacao": {
+            "nota": 4,
+            "peso": 5
+        },
+        "luminosidade": {
+            "nota": 4,
+            "peso": 5
+        },
+        "sazonalidade": {
+            "nota": 4,
+            "peso": 5
+        },
+        "floracao": {
+            "nota": 4,
+            "peso": 20
+        }
+    }
+} },
+    adaptacaoRegional: { tituloMontanha:'Regiões de montanha e noites frescas', litoral:{texto:"Boa adaptação potencial ao litoral quente se mantida em sombra clara, alta umidade e ventilação constante. A própria horticultura brasileira trata a espécie como tropical; o maior risco é calor associado a abafamento e saturação radicular."}, montanha:{texto:"Também se adapta bem a regiões serranas e noites frescas; reduza a frequência de rega quando a evaporação cair para evitar raízes constantemente saturadas."} },
+    dica: "🏆 Nesta Stelis de flores minúsculas, o equilíbrio entre umidade e aeração é mais importante que aumentar a frequência das regas indiscriminadamente. Use vaso pequeno e perfurado ou montagem ventilada, com pouco esfagno solto. Observe o peso do recipiente após molhar: regue novamente quando estiver mais leve, sem deixar as raízes ressecarem completamente. Ofereça luz filtrada e proteção contra vento quente. Preserve as hastes delicadas e evite divisões frequentes; touceiras estáveis tendem a sustentar mais racemos."
 };
