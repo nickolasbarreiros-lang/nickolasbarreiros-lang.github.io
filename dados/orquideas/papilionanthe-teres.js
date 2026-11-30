@@ -132,7 +132,259 @@ export const papilionantheTeres = {
     2
   ],
   "mesesFloracaoIndicativos": true,
-  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,5 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 7 dias; prefira líquido nas raízes aéreas.\n🌱 🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente."
+  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,5 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 7 dias; prefira líquido nas raízes aéreas.\n🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.",
+  "suporte": "Placa / tronco",
+  "substrato": [
+    "Casca de pinus + carvão vegetal + argila expandida",
+    "Chips de coco grossos + carvão vegetal + casca de pinus"
+  ],
+  "formasCultivo": {
+    "destaque": "Placa / tronco",
+    "resumo": "O caule ascendente e as raízes aéreas pedem apoio vertical resistente, com espaço para expansão. A montagem permite aproveitar luminosidade elevada sem aprisionar água junto à base. Em locais secos, um recipiente aberto pode oferecer reserva hídrica complementar sem substituir a ventilação.",
+    "metodos": [
+      {
+        "nome": "Placa / tronco",
+        "asset": "placa-tronco",
+        "estrelas": 5,
+        "status": "Ideal",
+        "texto": "Prenda o caule a um tronco firme com amarrações que não estrangulem o crescimento. Deixe as raízes aderirem naturalmente e mantenha o ápice livre. A montagem facilita a hidratação direta e a secagem rápida, mas exige regas mais frequentes quando o ar está quente e seco."
+      },
+      {
+        "nome": "Cachepô de Madeira",
+        "asset": "cesto-madeira",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "Use cachepô aberto com tutor vertical bem fixado. As raízes podem atravessar as laterais sem restrição; coloque pouca mistura grossa apenas junto à base se a secagem for excessivamente rápida."
+      },
+      {
+        "nome": "Vaso plástico vasado",
+        "asset": "vaso-plastico-vasado-v2",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "Prefira recipiente perfurado com tutor independente e componentes grossos. A reserva de umidade ajuda plantas jovens, mas o caule deve ficar acima da mistura e as raízes aéreas não devem ser forçadas para dentro."
+      },
+      {
+        "nome": "Vaso de Barro",
+        "asset": "vaso-barro",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "O peso do barro ajuda a estabilizar plantas altas e tutores. Escolha vaso com boa drenagem e evite excesso de substrato; observe a evaporação rápida em dias quentes e a secagem mais lenta em períodos chuvosos."
+      }
+    ],
+    "perfilVisual": "epifita-monopodial"
+  },
+  "avaliacoes": {
+    "cultivo": 5,
+    "raridade": 1,
+    "perfume": null,
+    "floracao": 3,
+    "luminosidade": 5,
+    "agua": 4
+  },
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2",
+    "indice": 22.5,
+    "cultivoEstrelas": 5,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 2,
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 1,
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 1,
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "peso": 20
+      }
+    },
+    "escala": "dificuldade",
+    "classificacao": "Muito fácil"
+  },
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0",
+    "litoralQuente": {
+      "indice": 76,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      },
+      "justificativa": "Bioma úmido e relatos brasileiros favoráveis; noites quentes podem limitar procedências himalaias."
+    },
+    "montanhaFrio": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      },
+      "justificativa": "Noites amenas favoráveis; evitar geada e secagem lenta no frio."
+    },
+    "metodo": "Avaliação técnica revisada independentemente, sem ensaio regional.",
+    "escala": "compatibilidade regional"
+  },
+  "indiceRaridadeRelativa": {
+    "versao": "IRR 1.0",
+    "indice": 17.86,
+    "estrelas": 1,
+    "cobertura": 70,
+    "status": "Preliminar",
+    "criterios": {
+      "disponibilidadeComercial": {
+        "nota": 2,
+        "peso": 35
+      },
+      "distribuicaoGeografica": {
+        "nota": 1,
+        "peso": 20
+      },
+      "abundanciaNatural": {
+        "nota": null,
+        "peso": 15
+      },
+      "conservacao": {
+        "nota": null,
+        "peso": 15
+      },
+      "escassezInformacoes": {
+        "nota": 2,
+        "peso": 15
+      }
+    },
+    "fontes": [
+      "https://www.orquidario4e.com.br/orquidea-papilionanthe-teres-40cm",
+      "https://orquidariosantaclara.com.br/home/725-vanda-teres-ad.html",
+      "https://www.orquidariomaripa.com.br/produtos/corte-de-orquidea-papilionanthe-teres/",
+      "https://www.orquidariomogimirim.com.br/papilionanthe-teres"
+    ],
+    "justificativas": {
+      "disponibilidadeComercial": "Quatro produtores brasileiros com páginas específicas; oferta efetiva não testada em todos.",
+      "distribuicaoGeografica": "Ampla distribuição asiática segundo POWO.",
+      "abundanciaNatural": "Sem dados.",
+      "conservacao": "Sem avaliação confirmada.",
+      "escassezInformacoes": "Informação de cultivo disponível, limites térmicos e fenologia brasileira incompletos."
+    },
+    "classificacao": "Muito comum",
+    "documentacao": "documentacao/IRR-1.0-INDICE-RARIDADE-RELATIVA.md"
+  },
+  "dica": "Instale a planta junto a um suporte vertical resistente, deixando espaço para os caules e as raízes aéreas. Aumente a exposição solar progressivamente, acompanhando o aquecimento das folhas e a velocidade de secagem. Em dias quentes, molhe bem as raízes pela manhã e repita somente se necessário. Caso a planta cresça vigorosamente sem florescer, avalie a luminosidade e a temperatura noturna antes de aumentar a adubação.",
+  "errosComuns": [
+    "Manter em sombra profunda",
+    "Expor ao sol sem aclimatação",
+    "Enterrar o caule",
+    "Usar suporte instável",
+    "Deixar raízes secas por dias",
+    "Encharcar a base",
+    "Cortar raízes aéreas saudáveis",
+    "Ignorar diferenças de procedência"
+  ],
+  "revisaoCientificaIAR": {
+    "fontes": [
+      "https://www.orchidspecies.com/papiteres.htm",
+      "https://powo.science.kew.org/taxon/649872-1",
+      "https://www.aos.org/explore/papilionanthe",
+      "https://www.orquidario4e.com.br/orquidea-papilionanthe-teres-40cm",
+      "https://orquidariosantaclara.com.br/home/725-vanda-teres-ad.html",
+      "https://www.orquidariomaripa.com.br/produtos/corte-de-orquidea-papilionanthe-teres/",
+      "https://www.orquidariomogimirim.com.br/papilionanthe-teres",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30249-1/general-information"
+    ],
+    "confianca": "Moderada para manejo geral; baixa para limites térmicos e calendário brasileiro.",
+    "nome": "Papilionanthe teres (Roxb.) Schltr., 1915",
+    "statusTaxonomico": "Aceito no POWO",
+    "habitatAltitudeClima": "POWO: bioma tropical úmido. AOS: luz plena, rega frequente e preferência intermediária a intermediária-fria para espécies himalaias como P. teres."
+  },
+  "regiao": "Nepal, Índia, Bangladesh, sul da China e Indochina",
+  "clima": "Tropical a intermediário, conforme procedência.",
+  "selosCultivo": {
+    "rega": {
+      "nivel": "frequente"
+    },
+    "climaFloracao": {
+      "faixa": "quente",
+      "floraNoCalor": true
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "O litoral oferece calor favorável ao crescimento, especialmente em local com luz intensa e circulação de ar. A maior atenção deve recair sobre o aquecimento das raízes e a desidratação pelo vento. Aclimate ao sol gradualmente e mantenha hidratação regular; procedências de altitude podem responder menos bem a noites constantemente quentes."
+    },
+    "montanhaFrio": {
+      "texto": "Noites amenas podem beneficiar plantas de procedência montana, desde que os dias ofereçam luz suficiente. Proteja de geadas, ventos frios e chuva persistente em períodos de baixa temperatura. Diminua a rega quando a montagem secar lentamente, sem deixar as raízes desidratarem por vários dias."
     }
   }
 };
