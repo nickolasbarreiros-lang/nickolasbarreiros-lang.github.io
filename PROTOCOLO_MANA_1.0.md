@@ -61,3 +61,14 @@ Explicitar a diluição em gramas ou mililitros por litro de água e a ação de
 - Não transformar hipótese em recomendação definitiva: quando produto, dose ou intervalo não estiverem verificados, omitir a prescrição numérica e indicar que não há recomendação específica estabelecida.
 - Explicitar diluição, via de aplicação e intervalo; verificar o rótulo da variante comercial antes de publicar dose.
 - Evitar 'se compatível com o rótulo' como substituto da verificação técnica. Manter alertas práticos de segurança e restrições observáveis.
+
+
+## Diretriz editorial revisada — Bioestimulantes / Raízes (30/11/2026)
+A modalidade Bioestimulantes / Raízes deve oferecer orientação prática de cultivo para apoiar o desenvolvimento e a manutenção do sistema radicular. Não usar “uso opcional”, “não há recomendação específica” ou “não use enraizadores como rotina” como texto-padrão apenas porque não há estudo individual para cada espécie. Ausência de ensaio específico não equivale a contraindicação nem justifica apagar a orientação prática.
+
+Referência editorial geral já utilizada no projeto: **SeaCrop: 1 mL por litro de água, aplicação nas raízes, repetir a cada 15 dias; ou Rootex: 0,5 g por litro de água, aplicação nas raízes, repetir a cada 30 dias.** Apresentar como alternativas: orientar a escolha de um produto por vez e não recomendar aplicação simultânea dos dois. Ajustar somente quando houver particularidade real da espécie, do produto, do suporte ou da condição radicular, com justificativa técnica registrada internamente.
+
+Não chamar essas orientações de tratamento médico, medicamento ou cura. São recomendações de manejo horticultural. Não inventar formulações, concentrações ou periodicidades diferentes; confirmar a variante comercial e respeitar incompatibilidades e restrições de rótulo. A validação científica global permanece etapa separada e não deve ser confundida com a revisão editorial.
+
+### Correção da diretriz anterior
+A frase “quando produto, dose ou intervalo não estiverem verificados, omitir a prescrição numérica e indicar que não há recomendação específica estabelecida” não deve ser aplicada automaticamente ao campo Bioestimulantes / Raízes, pois conflita com a referência prática geral acima. Para esta modalidade, manter SeaCrop ou Rootex com as doses e intervalos padronizados, salvo contraindicação ou ajuste específico fundamentado.
