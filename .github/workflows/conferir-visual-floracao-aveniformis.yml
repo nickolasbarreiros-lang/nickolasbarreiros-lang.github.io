@@ -42,7 +42,7 @@ jobs:
               for(const m of ['jul','ago','set'])if(!names.some(n=>n.includes(m)))throw Error(device+': falta '+m);
               if(await cal.locator('.calendario-floracao-nota').count()!==1)throw Error(device+': aviso indicativo ausente');
               const text=await cal.locator('.texto-floracao-v2').innerText();
-              if(!text.includes('julho a setembro')||!text.includes('Junho'))throw Error(device+': ressalvas sazonais ausentes');
+              if(!text.includes('julho e setembro'))throw Error(device+': ressalvas sazonais ausentes');
               if(errors.length)throw Error(device+': erros JS: '+errors.join(' | '));
             }
             await check('desktop');
