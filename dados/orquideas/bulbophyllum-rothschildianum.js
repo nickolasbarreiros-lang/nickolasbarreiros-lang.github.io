@@ -65,7 +65,7 @@ export const bulbophyllumRothschildianum = {
         "notaEvidencia": "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). Receita 35% pinus + 20% carvão + 25% chips de coco + 20% esfagno = 100%, sem ensaio quantitativo. Quatro suportes sem estrelas comparativas. POWO/Flora of China fundamentam taxonomia e morfologia; AOS fornece recomendações genéricas, sem validar ranking. Não comprovado confronto individualizado com 25 produtores brasileiros.",
         "titulo": "Substrato recomendado (provisório)",
         "contexto": "Receita para cultivo em vaso ou recipiente",
-        "resumo": "Composição técnica provisória para recipiente; ajustar granulometria, rega e ventilação.",
+        "resumo": "Composição para recipiente; ajustar granulometria, rega e ventilação.",
         "justificativa": "Bulbophyllum rothschildianum precisa de espaço para o crescimento lateral do rizoma e umidade regular com boa circulação de ar. Em cachepô largo, a casca de pinus oferece apoio, o carvão mantém a mistura aberta e os chips de coco e o esfagno solto ajudam a conservar umidade. Evite compactar os componentes e observe a secagem no centro do recipiente para ajustar as regas.",
         "receitaTexto": "35% pinus médio + 20% carvão vegetal + 25% chips de coco + 20% esfagno solto.",
         "perfil": ["Rizoma rasteiro", "Raízes epífitas", "Umidade regular", "Base exposta", "Boa aeração", "Secagem suave"],
@@ -121,7 +121,7 @@ export const bulbophyllumRothschildianum = {
                             "finalidade": "Mantém umidade local sem cobrir o rizoma."
             }
         ],
-        "alerta": "Receita provisória MACS 1.1, sem ensaio comparativo. Ajustar rega e ventilação conforme resposta das raízes, evitando secagem completa prolongada ou saturação persistente."
+        "alerta": "Ajustar rega e ventilação conforme resposta das raízes, evitando secagem completa prolongada ou saturação persistente."
     },
     substrato: ["Esfagno de fibra longa solto + perlita grossa","Chips de coco preparados + perlita grossa + carvão vegetal miúdo + esfagno de fibra longa solto"],
     errosComuns: [
@@ -154,7 +154,7 @@ export const bulbophyllumRothschildianum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
+        "indice": 31,
         "classificacao": "Moderada",
         "cultivoEstrelas": 3,
         "criterios": {
@@ -191,13 +191,7 @@ export const bulbophyllumRothschildianum = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

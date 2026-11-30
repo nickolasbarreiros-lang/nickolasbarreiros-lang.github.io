@@ -6,7 +6,7 @@ export const cattleyaLueddemannianaTipo = {
     genero: "Cattleya",
     sinonimo: "Cattleya roezlii",
     tipo: "Espécie botânica — forma tipo",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Unifoliada venezuelana",
         "Flores muito grandes",
@@ -24,7 +24,7 @@ export const cattleyaLueddemannianaTipo = {
     regiao: "Cordilheira da Costa · norte da Venezuela",
     habitat: "Florestas tropicais úmidas · epífita.",
     clima: "Quente a intermediário · ventilado.",
-    climaFloracao: "Gosta de clima quente a intermediário, com bastante luz filtrada e boa ventilação. O litoral é favorável; na montanha, proteja do frio prolongado. A floração aparece depois que os pseudobulbos amadurecem. Mesmo quando a espata fica amarelada ou seca, ainda pode guardar botões. Após o crescimento, espaçe um pouco as regas, sem impor seca extrema. Raízes saudáveis e boa claridade fazem diferença.",
+    climaFloracao: "Gosta de clima quente a intermediário, com bastante luz filtrada e boa ventilação. O litoral é favorável; na montanha, proteja do frio prolongado. A floração aparece depois que os pseudobulbos amadurecem. Mesmo quando a espata fica amarelada ou seca, ainda pode guardar botões. Após o crescimento, espace um pouco as regas, sem impor seca extrema. Raízes saudáveis e boa claridade fazem diferença.",
     iluminacao: {
         sombrite: "40% a 60%; cerca de 50% como referência inicial",
         solDireto: "Permitido com restrição",
@@ -122,9 +122,9 @@ export const cattleyaLueddemannianaTipo = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 36,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 20,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -159,12 +159,7 @@ export const cattleyaLueddemannianaTipo = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -249,7 +244,7 @@ export const cattleyaLueddemannianaTipo = {
         "climaFloracao": { "faixa": "quente" }
     },
         avaliacoes: {
-        cultivo: 3,
+        cultivo: 4,
         floracao: 5,
         perfume: 4,
         luminosidade: 4,

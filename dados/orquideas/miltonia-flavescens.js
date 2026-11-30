@@ -111,7 +111,7 @@ export const miltoniaFlavescens = {
     ],
     "alerta": "Não enterre o rizoma nem utilize partículas pulverizadas."
   },
-  "dificuldade": "Muito fácil",
+  "dificuldade": "Fácil",
   "caracteristicas": [
     "Epífita simpodial",
     "Pseudobulbos achatados",
@@ -171,7 +171,7 @@ export const miltoniaFlavescens = {
     "perfilVisual": "epifita-rizomatosa"
   },
   "avaliacoes": {
-    "cultivo": 5,
+    "cultivo": 4,
     "raridade": 1,
     "perfume": 3,
     "floracao": 3,
@@ -180,8 +180,8 @@ export const miltoniaFlavescens = {
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
-    "indice": 16.25,
-    "cultivoEstrelas": 5,
+    "indice": 16,
+    "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 1,
@@ -217,8 +217,9 @@ export const miltoniaFlavescens = {
       }
     },
     "escala": "dificuldade",
-    "classificacao": "Muito fácil"
-  },
+    "classificacao": "Fácil",
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
     "litoralQuente": {

@@ -924,13 +924,7 @@ export const huntleyaMeleagris = {
             "justificativa": "Floração depende de crescimento regular e condições térmicas favoráveis, ainda pouco quantificadas."
         }
     },
-    "faixas": {
-        "facil": "0–25",
-        "relativamenteFacil": "26–35",
-        "moderada": "36–50",
-        "dificil": "51–89",
-        "extrema": "90–100"
-    },
+    "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"},
     "status": "estimativa técnica provisória"
 },
     indiceAdaptacaoRegional: {

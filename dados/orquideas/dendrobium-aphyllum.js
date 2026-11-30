@@ -112,7 +112,7 @@ export const dendrobiumAphyllum = {
     ],
     "alerta": "Evite saturação durante o repouso."
   },
-  "dificuldade": "Fácil",
+  "dificuldade": "Moderada",
   "caracteristicas": [
     "Canas pendentes de 20–200 cm",
     "Folhas decíduas",
@@ -169,7 +169,7 @@ export const dendrobiumAphyllum = {
     "perfilVisual": "epifita-pendente"
   },
   "avaliacoes": {
-    "cultivo": 4,
+    "cultivo": 3,
     "raridade": 1,
     "perfume": 3,
     "floracao": 3,
@@ -177,9 +177,10 @@ export const dendrobiumAphyllum = {
     "agua": 3
   },
   "indiceDificuldadeCultivo": {
+        "classificacao": "Moderada",
     "versao": "IDC 3.2",
-    "indice": 33.75,
-    "cultivoEstrelas": 4,
+    "indice": 34,
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -213,8 +214,9 @@ export const dendrobiumAphyllum = {
         "notaDificuldade": 3,
         "peso": 20
       }
-    }
-  },
+    },
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
     "litoralQuente": {

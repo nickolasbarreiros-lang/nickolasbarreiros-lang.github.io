@@ -6,7 +6,7 @@ export const encycliaGallopavina = {
     genero: "Encyclia",
     sinonimo: "Encyclia purpurachyla",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Espécie brasileira",
         "Sudeste do Brasil",
@@ -28,7 +28,7 @@ export const encycliaGallopavina = {
     regiao: "Sudeste brasileiro",
     habitat: "Mata Atlântica úmida · epífita.",
     clima: "Quente a intermediário · ventilado.",
-    climaFloracao: "Prefere clima quente a intermediário, bastante luz filtrada e boa ventilação. O litoral oferece condições favoráveis; na montanha, proteja do frio intenso. A floração costuma acompanhar o amadurecimento dos pseudobulbos. Regue durante o crescimento e espaçe um pouco as regas quando a atividade diminuir, sem deixar a planta passar por seca prolongada. Raízes saudáveis e boa claridade ajudam a produzir hastes.",
+    climaFloracao: "Prefere clima quente a intermediário, bastante luz filtrada e boa ventilação. O litoral oferece condições favoráveis; na montanha, proteja do frio intenso. A floração costuma acompanhar o amadurecimento dos pseudobulbos. Regue durante o crescimento e espace um pouco as regas quando a atividade diminuir, sem deixar a planta passar por seca prolongada. Raízes saudáveis e boa claridade ajudam a produzir hastes.",
         iluminacao: {
         sombrite: "40% a 50%",
         solDireto: "Permitido com restrição",
@@ -104,9 +104,9 @@ export const encycliaGallopavina = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 40,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 25,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -141,12 +141,7 @@ export const encycliaGallopavina = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -231,7 +226,7 @@ export const encycliaGallopavina = {
         "climaFloracao": { "faixa": "quente" }
     },
         avaliacoes: {
-        cultivo: 3,
+        cultivo: 4,
         floracao: 4,
         perfume: 3,
         luminosidade: 4,

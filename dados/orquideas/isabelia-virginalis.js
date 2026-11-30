@@ -5,7 +5,7 @@ export const isabeliaVirginalis = {
     nome: "Isabelia virginalis",
     genero: "Isabelia",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: ["Miniatura brasileira", "Hábito rastejante", "Bainhas fibrosas", "Folhas finas como agulhas", "Flores claras com labelo branco"],
     fotos: [
         "imagens/Isabelia virginalis/Isabelia virginalis1.jpg",
@@ -18,7 +18,7 @@ export const isabeliaVirginalis = {
     regiao: "Sul e Sudeste do Brasil · Paraguai · Argentina (Misiones)",
     habitat: "Epífita ou rupícola · ambientes sazonais claros.",
     clima: "Intermediário · ventilado, com secagem rápida.",
-    climaFloracao: "Gosta de clima intermediário, bastante claridade filtrada e raízes que sequem rapidamente após as regas. Pode florescer no litoral e na montanha, desde que não enfrente frio intenso ou abafamento constante. Os pequenos pseudobulbos precisam amadurecer em um ambiente bem ventilado. Quando o crescimento diminuir, espaçe um pouco as regas conforme a secagem. Não é necessário impor uma longa seca para estimular flores.",
+    climaFloracao: "Gosta de clima intermediário, bastante claridade filtrada e raízes que sequem rapidamente após as regas. Pode florescer no litoral e na montanha, desde que não enfrente frio intenso ou abafamento constante. Os pequenos pseudobulbos precisam amadurecer em um ambiente bem ventilado. Quando o crescimento diminuir, espace um pouco as regas conforme a secagem. Não é necessário impor uma longa seca para estimular flores.",
     iluminacao: {
         sombrite: "40% a 60%",
         solDireto: "Não permitido",
@@ -93,8 +93,8 @@ export const isabeliaVirginalis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 32,
-        "classificacao": "Moderada",
+        "indice": 15,
+        "classificacao": "Fácil",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -130,12 +130,7 @@ export const isabeliaVirginalis = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

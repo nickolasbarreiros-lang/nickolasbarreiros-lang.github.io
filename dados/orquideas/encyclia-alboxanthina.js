@@ -5,7 +5,7 @@ export const encycliaAlboxanthina = {
     nome: "Encyclia alboxanthina",
     genero: "Encyclia",
     tipo: "Espécie botânica brasileira",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Espécie brasileira",
         "Bahia e Sergipe",
@@ -109,8 +109,8 @@ export const encycliaAlboxanthina = {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
         "indice": 23,
-        "classificacao": "Muito fácil",
-        "cultivoEstrelas": 5,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -145,13 +145,7 @@ export const encycliaAlboxanthina = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -235,5 +229,5 @@ export const encycliaAlboxanthina = {
         "rega": { "nivel": "moderada", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente" }
     },
-        avaliacoes: { cultivo: 5, floracao: 4, perfume: 4, luminosidade: 4, agua: 2, raridade: 5 }
+        avaliacoes: { cultivo: 4, floracao: 4, perfume: 4, luminosidade: 4, agua: 2, raridade: 5 }
 };

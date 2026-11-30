@@ -1,6 +1,6 @@
 # IDC 3.2 — análise de equilíbrio (30/11/2026)
 
-Somente análise. Nenhum índice foi alterado por este documento.
+Registro da análise. A opção C foi aprovada depois e aplicada (ver IDC-3.2-APLICACAO-FAIXAS.md).
 
 ## Situação
 - 156 fichas; 141 têm as oito notas; 15 não têm.

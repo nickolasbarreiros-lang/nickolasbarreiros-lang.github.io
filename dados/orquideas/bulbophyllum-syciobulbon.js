@@ -7,7 +7,7 @@ export const bulbophyllumSyciobulbon = {
     genero: "Bulbophyllum",
     sinonimo: "Phyllorkis sicyobulbon",
     tipo: "Espécie botânica epífita montana",
-    dificuldade: "Moderada",
+    dificuldade: "Muito fácil",
     caracteristicas: [
         "Indochina",
         "Rizoma muito espaçado",
@@ -38,11 +38,11 @@ export const bulbophyllumSyciobulbon = {
     floracao: "Há registros de floração em janeiro e março em coleções internacionais, mas a época pode variar no cultivo brasileiro. As hastes produzem cachos densos e pendentes, semelhantes a pequenos cachos de uvas, com numerosas flores de aproximadamente 6 mm. A coloração varia do branco com listras púrpuras ao amarelo-pálido com pintas vináceas. Plantas vigorosas podem produzir muitas inflorescências. O perfume e a duração das flores ainda são pouco conhecidos.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Intercale regas com água pura para evitar depósitos de sais nas raízes finas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha umidade leve e relativamente constante enquanto houver crescimento, mas com drenagem imediata e muito ar nas raízes. O material junto ao rizoma pode permanecer ligeiramente úmido, nunca encharcado. Evite tanto a secagem total por vários dias quanto a saturação contínua. Em períodos frios ou muito nublados, ajuste a frequência à velocidade real de secagem e regue preferencialmente pela manhã.",
-    suporte: "🥇 Vaso plástico vasado, baixo e largo, com rizoma superficial e bordas livres.\n🥈 Cachepô de Madeira amplo, com retenção moderada.\n🥉 Placa / tronco comprida, com irrigação frequente.\nA escolha é provisória: priorize espaço para o crescimento lateral e avalie a secagem real.",
+    suporte: "🥇 Vaso plástico vasado, baixo e largo, com rizoma superficial e bordas livres.\n🥈 Cachepô de Madeira amplo, com retenção moderada.\n🥉 Placa / tronco comprida, com irrigação frequente.\nPriorize espaço para o crescimento lateral e avalie a secagem real.",
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Vaso plástico vasado",
-        "resumo": "Cultivo provisório em vaso vasado, com rizoma sobre a superfície e umidade moderada; a identificação e o hábito radicular precisam de fontes específicas antes de validar a escolha.",
+        "resumo": "Cultivo em vaso vasado, com rizoma sobre a superfície e umidade moderada.",
         "metodos": [
             {
                 "nome": "Vaso plástico vasado",
@@ -133,7 +133,7 @@ export const bulbophyllumSyciobulbon = {
                             "finalidade": "Pequena reserva hídrica para brotos novos."
             }
         ],
-        "alerta": "MACS 1.1 provisória: manter rizoma e pseudobulbos expostos, deixar espaço para crescimento lateral e ajustar regas pela secagem real. Evitar esfagno compactado, ar parado e calor noturno excessivo.",
+        "alerta": "Mantenha rizoma e pseudobulbos expostos, deixe espaço para o crescimento lateral e ajuste as regas pela secagem real. Evite esfagno compactado, ar parado e calor noturno excessivo.",
         "notaEvidencia": "MACS 1.1 — revisão documental: nome exibido Bulbophyllum sicyobulbon; grafia histórica syciobulbon mantida no identificador e arquivo por compatibilidade. Epífita montana com rizoma muito espaçado, raízes que requerem aeração, umidade moderada e noites frescas. Vaso plástico vasado amplo e raso é proposta provisória; cachepô amplo ou placa longa podem favorecer expansão lateral. Estrelas dos suportes permanecem sem atribuição por ausência de avaliação individual fundamentada. Receita visual e textual coincidem: 40% pinus médio + 20% chips coco médios preparados + 25% perlita de granulometria compatível com raízes finas + 15% esfagno de fibra longa solto = 100%. Duas alternativas qualitativas sem percentuais; somente a receita principal é quantificada. Sem demonstração de superioridade. Monitorar temperatura noturna, retenção, secagem e avanço lateral do rizoma. Não há ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS ERRATA MACS 1.1 (2026-11-04): duas alternativas sem percentuais; somente a receita principal totaliza 100%. Material não deve ser trocado por falta de asset. Revalidação Chromium corretiva aprovada na execução 41836190344; alterações posteriores exigem nova validação."
     },
     substrato: ["Esfagno de fibra longa solto + perlita de granulometria compatível com raízes finas","Casca de macadâmia média + casca de pinus média + perlita de granulometria compatível com raízes finas + pequena fração de esfagno de fibra longa solto"],
@@ -168,9 +168,9 @@ export const bulbophyllumSyciobulbon = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -205,12 +205,7 @@ export const bulbophyllumSyciobulbon = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -295,7 +290,7 @@ export const bulbophyllumSyciobulbon = {
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
         avaliacoes: {
-        cultivo: 4,
+        cultivo: 5,
         floracao: 2,
         perfume: 1,
         luminosidade: 3,

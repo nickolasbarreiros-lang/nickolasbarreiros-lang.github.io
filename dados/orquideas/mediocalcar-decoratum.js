@@ -5,7 +5,7 @@ export const mediocalcarDecoratum = {
     "nome": "Mediocalcar decoratum",
     "genero": "Mediocalcar",
     "tipo": "Espécie botânica",
-    "dificuldade": "Difícil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Miniatura epífita rasteira",
         "Flores em forma de pequenas lanternas",
@@ -95,9 +95,9 @@ export const mediocalcarDecoratum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 52,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 40,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -132,13 +132,7 @@ export const mediocalcarDecoratum = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -223,7 +217,7 @@ export const mediocalcarDecoratum = {
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
         "avaliacoes": {
-        "cultivo": 2,
+        "cultivo": 3,
         "floracao": 3,
         "perfume": 1,
         "luminosidade": 2,

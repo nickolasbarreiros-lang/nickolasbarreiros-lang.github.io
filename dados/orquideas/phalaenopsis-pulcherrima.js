@@ -145,13 +145,7 @@ export const phalaenopsisPulcherrima = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

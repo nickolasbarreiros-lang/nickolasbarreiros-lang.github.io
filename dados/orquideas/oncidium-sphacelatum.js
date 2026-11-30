@@ -33,7 +33,7 @@ export const oncidiumSphacelatum = {
     }
   },
   "avaliacoes": {
-    "cultivo": 4,
+    "cultivo": 3,
     "floracao": 5,
     "perfume": 2,
     "luminosidade": 4,
@@ -202,7 +202,7 @@ export const oncidiumSphacelatum = {
     "escala": "dificuldade",
     "indice": 31,
     "classificacao": "Moderada",
-    "cultivoEstrelas": 4,
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -236,8 +236,9 @@ export const oncidiumSphacelatum = {
         "notaDificuldade": 2,
         "peso": 20
       }
-    }
-  },
+    },
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

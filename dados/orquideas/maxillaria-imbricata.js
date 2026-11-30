@@ -14,7 +14,7 @@ export const maxillariaImbricata = {
     "solDireto": "Somente suave após aclimatação",
     "horario": "Início da manhã"
   },
-  "rega": "Hidrate completamente as raízes e deixe o excesso escorrer. Em placa, acompanhe diariamente a velocidade de secagem no calor; se a madeira secar depressa demais, ajuste a frequência ou use uma pequena reserva de esfagno solto. Em recipiente, examine a umidade interna antes de regar novamente, evitando saturação prolongada. No frio, espaçe as regas conforme a evaporação. Pseudobulbos progressivamente enrugados podem indicar falta de água ou raízes danificadas, portanto confira ambas as condições. Não imponha um período de seca prolongada, pois não existe evidência suficiente de que ele seja necessário para esta espécie.",
+  "rega": "Hidrate completamente as raízes e deixe o excesso escorrer. Em placa, acompanhe diariamente a velocidade de secagem no calor; se a madeira secar depressa demais, ajuste a frequência ou use uma pequena reserva de esfagno solto. Em recipiente, examine a umidade interna antes de regar novamente, evitando saturação prolongada. No frio, espace as regas conforme a evaporação. Pseudobulbos progressivamente enrugados podem indicar falta de água ou raízes danificadas, portanto confira ambas as condições. Não imponha um período de seca prolongada, pois não existe evidência suficiente de que ele seja necessário para esta espécie.",
   "floracao": "Pode florescer em diferentes estações, com registros brasileiros em março, julho e dezembro e registro equatoriano em outubro, sob um sinônimo taxonômico. Não há pico anual comprovado. As flores creme a amarelas, de aproximadamente 3 cm, apresentam labelo trilobado e surgem individualmente em hastes basais de cerca de 4–5 cm. Há relato de néctar e odor desagradável, de intensidade não quantificada. Duração floral e reflorescência na mesma haste permanecem desconhecidas.",
   "fotos": [
     "https://www.orchidspecies.com/orphotdir/maxiimbricata.jpg",
@@ -111,7 +111,7 @@ export const maxillariaImbricata = {
     ],
     "alerta": "Não enterre o rizoma nem compacte a mistura."
   },
-  "dificuldade": "Muito fácil",
+  "dificuldade": "Fácil",
   "caracteristicas": [
     "Epífita simpodial",
     "Rizoma alongado",
@@ -170,7 +170,7 @@ export const maxillariaImbricata = {
     "perfilVisual": "epifita-rizomatosa"
   },
   "avaliacoes": {
-    "cultivo": 5,
+    "cultivo": 4,
     "raridade": 3,
     "perfume": null,
     "floracao": 3,
@@ -178,9 +178,10 @@ export const maxillariaImbricata = {
     "agua": 4
   },
   "indiceDificuldadeCultivo": {
+        "classificacao": "Fácil",
     "versao": "IDC 3.2",
-    "indice": 23.75,
-    "cultivoEstrelas": 5,
+    "indice": 24,
+    "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 1,
@@ -214,8 +215,9 @@ export const maxillariaImbricata = {
         "notaDificuldade": 2,
         "peso": 20
       }
-    }
-  },
+    },
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
     "litoralQuente": {

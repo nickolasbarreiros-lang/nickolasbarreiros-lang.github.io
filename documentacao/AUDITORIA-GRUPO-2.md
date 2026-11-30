@@ -43,3 +43,5 @@ O levantamento acima registra a situação anterior. Depois dele:
 - **Teste automático da ficha 024:** atualizado para o novo texto de rega e de floração.
 
 Continuam pendentes: IDC, IAR de B. harrisoniae, fotos, nomes aceitos e conferência científica. Os selos "Preferência técnica provisória" / "Alternativa provisória" continuam visíveis (padrão presente em várias fichas).
+
+- Depois: faixas C do IDC aplicadas; nota de água da Brassavola ajustada de 2 para 4; "espaçe" corrigido no catálogo; selos "provisória" substituídos na exibição.

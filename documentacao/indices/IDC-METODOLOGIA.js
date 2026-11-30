@@ -5,10 +5,10 @@
 // Arredondar ao inteiro mais próximo (0,5 para cima) antes de classificar.
 //
 // O índice mede DIFICULDADE; as estrelas de cultivo medem FACILIDADE:
-// 0–25   Muito fácil    ★★★★★
-// 26–35  Fácil          ★★★★☆
-// 36–50  Moderada       ★★★☆☆
-// 51–89  Difícil        ★★☆☆☆
+// 0–14   Muito fácil    ★★★★★
+// 15–28  Fácil          ★★★★☆
+// 29–40  Moderada       ★★★☆☆
+// 41–89  Difícil        ★★☆☆☆
 // 90–100 Muito difícil  ★☆☆☆☆
 //
 // Pesos:
@@ -25,17 +25,17 @@ export const idcMetodologia = {
   formula: "(soma(nota × peso) - 100) / 4",
   arredondamento: "inteiro mais próximo, 0,5 para cima",
   faixas: [
-    {min:0,max:25,nivel:"Muito fácil"},
-    {min:26,max:35,nivel:"Fácil"},
-    {min:36,max:50,nivel:"Moderada"},
-    {min:51,max:89,nivel:"Difícil"},
+    {min:0,max:14,nivel:"Muito fácil"},
+    {min:15,max:28,nivel:"Fácil"},
+    {min:29,max:40,nivel:"Moderada"},
+    {min:41,max:89,nivel:"Difícil"},
     {min:90,max:100,nivel:"Muito difícil"}
   ],
   seloCultivo: [
-    {min:0,max:25,estrelas:5},
-    {min:26,max:35,estrelas:4},
-    {min:36,max:50,estrelas:3},
-    {min:51,max:89,estrelas:2},
+    {min:0,max:14,estrelas:5},
+    {min:15,max:28,estrelas:4},
+    {min:29,max:40,estrelas:3},
+    {min:41,max:89,estrelas:2},
     {min:90,max:100,estrelas:1}
   ]
 };

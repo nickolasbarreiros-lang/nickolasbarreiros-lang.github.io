@@ -174,7 +174,7 @@ export const bulbophyllumFalcatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 44,
+        "indice": 30,
         "classificacao": "Moderada",
         "cultivoEstrelas": 3,
         "criterios": {
@@ -211,12 +211,7 @@ export const bulbophyllumFalcatum = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

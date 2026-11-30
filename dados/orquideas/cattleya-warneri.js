@@ -28,7 +28,7 @@ export const cattleyaWarneri = {
     "regiao": "Leste do Brasil · Nordeste e Sudeste",
     "habitat": "Mata Atlântica · epífita · ~100–800 m.",
     "clima": "Quente a intermediário · noites mais amenas.",
-    "climaFloracao": "Prefere clima quente a intermediário, com noites um pouco mais amenas e muita claridade. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Após a maturação dos pseudobulbos, espaçe as regas e mantenha boa luminosidade durante a fase menos ativa. Os botões podem aparecer dentro de espatas aparentemente secas. Não é necessário deixar a planta completamente sem água.",
+    "climaFloracao": "Prefere clima quente a intermediário, com noites um pouco mais amenas e muita claridade. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Após a maturação dos pseudobulbos, espace as regas e mantenha boa luminosidade durante a fase menos ativa. Os botões podem aparecer dentro de espatas aparentemente secas. Não é necessário deixar a planta completamente sem água.",
     "iluminacao": {
         "sombrite": "40% a 50%",
         "solDireto": "Permitido com restrição",
@@ -104,7 +104,7 @@ export const cattleyaWarneri = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 44,
+        "indice": 30,
         "classificacao": "Moderada",
         "cultivoEstrelas": 3,
         "criterios": {
@@ -141,12 +141,7 @@ export const cattleyaWarneri = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

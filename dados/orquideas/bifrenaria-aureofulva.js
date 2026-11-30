@@ -6,7 +6,7 @@ export const bifrenariaAureofulva = {
     genero: "Bifrenaria",
     sinonimo: "Maxillaria aureofulva",
     tipo: "Espécie botânica",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     caracteristicas: [
         "Brasileira",
         "Flores amarelo-alaranjadas",
@@ -102,9 +102,9 @@ export const bifrenariaAureofulva = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 27,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 9,
+        "classificacao": "Muito fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -139,13 +139,7 @@ export const bifrenariaAureofulva = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -221,7 +215,7 @@ export const bifrenariaAureofulva = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo moderadamente exigente. No litoral quente, use vaso de barro, substrato aberto, 50% a 60% de sombra e forte ventilação. Evite aquecimento excessivo das raízes e seca prolongada. Regue pela manhã e acompanhe os pseudobulbos, aumentando a frequência se começarem a enrugar." },
+        litoralQuente: { texto: "No litoral quente, use vaso de barro, substrato aberto, 50% a 60% de sombra e forte ventilação. Evite aquecimento excessivo das raízes e seca prolongada. Regue pela manhã e acompanhe os pseudobulbos, aumentando a frequência se começarem a enrugar." },
         montanhaFrio: { texto: "Condições muito favoráveis. Noites frescas ajudam a maturação e a floração; no inverno, apenas reduza as regas conforme a evaporação cair. Proteja a planta de geadas e de chuva fria prolongada, mantendo boa claridade filtrada e ventilação para o substrato não ficar encharcado." }
     },
     mesesFloracao: [1, 2, 3, 5, 6, 7],
@@ -230,7 +224,7 @@ export const bifrenariaAureofulva = {
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
         avaliacoes: {
-        cultivo: 4,
+        cultivo: 5,
         floracao: 3,
         perfume: 3,
         luminosidade: 3,

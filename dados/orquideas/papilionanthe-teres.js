@@ -14,7 +14,7 @@ export const papilionantheTeres = {
     "solDireto": "Permitido após aclimatação",
     "horario": "Começar antes das 9h; ampliar progressivamente"
   },
-  "rega": "Molhe completamente as raízes aéreas pela manhã, permitindo que o excesso escorra. Em montagem exposta ao vento, confira novamente a hidratação durante dias quentes; uma segunda rega pode ser útil se as raízes secarem rapidamente. Em recipiente, examine a mistura antes de repetir, pois a superfície pode secar antes do interior. No frio ou em tempo nublado, espaçe as regas conforme a evaporação. Raízes ativas e folhas cilíndricas firmes ajudam a avaliar o equilíbrio, enquanto enrugamento persistente pede investigação da hidratação e da saúde radicular. Não mantenha a base saturada nem imponha seca prolongada para estimular flores.",
+  "rega": "Molhe completamente as raízes aéreas pela manhã, permitindo que o excesso escorra. Em montagem exposta ao vento, confira novamente a hidratação durante dias quentes; uma segunda rega pode ser útil se as raízes secarem rapidamente. Em recipiente, examine a mistura antes de repetir, pois a superfície pode secar antes do interior. No frio ou em tempo nublado, espace as regas conforme a evaporação. Raízes ativas e folhas cilíndricas firmes ajudam a avaliar o equilíbrio, enquanto enrugamento persistente pede investigação da hidratação e da saúde radicular. Não mantenha a base saturada nem imponha seca prolongada para estimular flores.",
   "floracao": "As flores abertas e vistosas, geralmente rosadas ou lilases com labelo mais intenso, surgem em inflorescências laterais ao longo do caule maduro. A primavera e o verão são referências de cultivo, podendo ocorrer antecipação no fim do inverno. Há relatos de perfume, mas intensidade, duração individual e eventual repetição de floração na mesma haste não estão suficientemente estabelecidas.",
   "fotos": [
     "https://commons.wikimedia.org/wiki/Special:FilePath/Stellenbosch%20University%20Botanical%20Garden%20-%20Vanda%20teres.jpg",
@@ -112,7 +112,7 @@ export const papilionantheTeres = {
     ],
     "alerta": "Não enterrar o caule ou compactar a mistura."
   },
-  "dificuldade": "Muito fácil",
+  "dificuldade": "Fácil",
   "caracteristicas": [
     "Crescimento monopodial ascendente",
     "Folhas cilíndricas",
@@ -174,7 +174,7 @@ export const papilionantheTeres = {
     "perfilVisual": "epifita-monopodial"
   },
   "avaliacoes": {
-    "cultivo": 5,
+    "cultivo": 4,
     "raridade": 1,
     "perfume": null,
     "floracao": 3,
@@ -183,8 +183,8 @@ export const papilionantheTeres = {
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
-    "indice": 22.5,
-    "cultivoEstrelas": 5,
+    "indice": 23,
+    "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -220,8 +220,9 @@ export const papilionantheTeres = {
       }
     },
     "escala": "dificuldade",
-    "classificacao": "Muito fácil"
-  },
+    "classificacao": "Fácil",
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
     "litoralQuente": {

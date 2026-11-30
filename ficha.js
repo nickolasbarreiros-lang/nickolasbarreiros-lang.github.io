@@ -465,6 +465,14 @@ function criarImagemAssetCultivoV4(id, nomeFallback = "Item de cultivo", classe 
     `;
 }
 
+// Selos de auditoria ("provisória") ficam nos dados; o visitante vê apenas a recomendação.
+function rotuloFormaCultivo(status, principal = false) {
+    const texto = String(status || "");
+    if (!/provis/i.test(texto)) return texto;
+    if (/condicional/i.test(texto)) return "Uso condicional";
+    return principal ? "Forma de cultivo mais recomendada" : "Alternativa recomendada";
+}
+
 function criarFormasCultivoV4(config, perfilRadicular = []) {
     if (!config || !Array.isArray(config.metodos) || !config.metodos.length) return "";
 
@@ -489,7 +497,7 @@ function criarFormasCultivoV4(config, perfilRadicular = []) {
                 <article class="forma-cultivo-v4 forma-principal-v4">
                     ${criarImagemAssetCultivoV4(principal.asset, principal.nome, "imagem-forma-v4", config.perfilVisual || "")}
                     <div class="corpo-forma-v4">
-                        <div class="topo-forma-v4"><h5>${principal.nome}</h5><span class="status-forma-v4">${principal.status || ""}</span></div>
+                        <div class="topo-forma-v4"><h5>${principal.nome}</h5><span class="status-forma-v4">${rotuloFormaCultivo(principal.status, true)}</span></div>
                         ${Number.isFinite(principal.estrelas) ? estrelas(principal.estrelas) : ""}
                         <p>${principal.texto || ""}</p>
                         ${Array.isArray(perfilRadicular) && perfilRadicular.length ? `
@@ -534,7 +542,7 @@ function criarFormasCultivoV4(config, perfilRadicular = []) {
                                 <div class="resumo-alternativa-forma-v413">
                                     <strong class="nome-alternativa-forma-v48">${metodo.nome}</strong>
                                     <div class="avaliacao-alternativa-forma-v413">
-                                        <span class="status-forma-v4">${metodo.status || ""}</span>
+                                        <span class="status-forma-v4">${rotuloFormaCultivo(metodo.status)}</span>
                                         <span class="estrelas-alternativa-forma-v48">${Number.isFinite(metodo.estrelas) ? estrelas(metodo.estrelas) : ""}</span>
                                     </div>
                                 </div>

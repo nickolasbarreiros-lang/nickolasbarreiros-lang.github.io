@@ -5,7 +5,7 @@ export const aciantheraAuriculata = {
     genero: "Acianthera",
     tipo: "Espécie botânica",
     sinonimo: "Pleurothallis auriculata Lindl.",
-    dificuldade: "Muito fácil",
+    dificuldade: "Fácil",
     origem: "Brasil e Bolívia",
     regiao: "Brasil — Nordeste, Sudeste e Sul; também registrada na Bolívia",
     habitat: "Epífita de florestas estacionais e outros ambientes florestais tropicais. Há registros brasileiros em floresta mesófila semidecidual e em capões de mata montanos; na Serra do Ouro Branco foi coletada em torno de 1.400 m, e no Paraná há registro ecológico próximo de 1.169 m.",
@@ -21,7 +21,7 @@ export const aciantheraAuriculata = {
         rega: { nivel: "frequente" },
         climaFloracao: { faixa: "intermediario" }
     },
-    avaliacoes: { cultivo: 5, floracao: 4, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
+    avaliacoes: { cultivo: 4, floracao: 4, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
     mesesFloracao: [11, 12, 1, 2],
     mesesFloracaoIndicativos: true,
     clima: "Intermediário, úmido a moderadamente úmido e muito ventilado.",
@@ -97,8 +97,8 @@ export const aciantheraAuriculata = {
         versao: "IDC 3.2 — selo por facilidade",
         escala: "dificuldade",
         indice: 15,
-        classificacao: "Muito fácil",
-        cultivoEstrelas: 5,
+        classificacao: "Fácil",
+        cultivoEstrelas: 4,
         criterios: {
             temperatura: { notaDificuldade: 2, peso: 15 },
             rega: { notaDificuldade: 2, peso: 15 },
@@ -109,7 +109,7 @@ export const aciantheraAuriculata = {
             sazonalidade: { notaDificuldade: 1, peso: 10 },
             floracao: { notaDificuldade: 1, peso: 20 }
         },
-        faixas: { muitoFacil: "0–25", facil: "26–35", moderada: "36–50", dificil: "51–89", muitoDificil: "90–100" }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         versao: "IAR 2.0 — revisão científica",

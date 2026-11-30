@@ -1,7 +1,7 @@
 // Epidendrum secundum Jacq. — quatro URLs originais verificadas no Wikimedia Commons em 2026-11-08; identificação botânica independente e teste de renderização no site permanecem pendentes.
 export const epidendrumSecundum = {
  id:"epidendrum-secundum", nome:"Epidendrum secundum", genero:"Epidendrum", tipo:"Espécie botânica",
- sinonimo:"", dificuldade:"Fácil",
+ sinonimo:"", dificuldade:"Muito fácil",
  origem:"América tropical", regiao:"Brasil, Caribe e outras regiões tropicais da América do Sul.",
  habitat:"Terrestre ou rupícola, em áreas abertas e afloramentos rochosos; também há registros de hábito epífito.",
  descricao:"Epidendrum secundum é uma orquídea de crescimento ereto, com caules semelhantes a pequenas canas e folhas distribuídas ao longo das hastes. Na extremidade surgem inflorescências com diversas flores geralmente róseas ou lilases, marcadas pelo labelo recortado e detalhes amarelados. Em ambientes favoráveis, a planta forma touceiras vistosas e pode alcançar porte elevado. Ocorre em áreas tropicais, inclusive sobre solos rasos e superfícies rochosas, o que explica sua versatilidade no cultivo. Algumas hastes podem produzir brotações conhecidas como keikis. Seu labelo possui um calo central carnoso e recortado, característica útil para distingui-la de espécies semelhantes, como Epidendrum denticulatum.",
@@ -52,8 +52,10 @@ export const epidendrumSecundum = {
   auditoriaIndices:"IDC 3.2: soma ponderada 110/100 = nota média 1,10 em escala 1–5; conversão para dificuldade 22/100 e faixa de 5 estrelas (0–25). IAR 2.0 litoral: soma ponderada 410/100 = 4,10/5 = 82/100, 5 estrelas. Montanha: soma ponderada 490/100 = 4,90/5 = 98/100, 5 estrelas. Pesos de cada índice somam 100%. Notas são juízos técnicos editoriais, não medições experimentais; classificação sujeita a revisão diante de dados regionais.",
   fontes:["POWO/Kew","World Flora Online","CNCFlora/JBRJ","Pansarin & Amaral (2008), Plant Biology 10:211–219","Pinheiro & Barros (2007), delimitação de E. secundum e E. denticulatum","Hoehnea (2020), Epidendrum no Parque Nacional da Chapada dos Veadeiros: E. secundum com flores/frutos sobretudo de novembro a julho, além de registros em outros meses; sazonalidade local não equivale a regra nacional","American Orchid Society, Reedstem Epidendrum Culture: luz elevada, mistura aberta, rega ajustada ao clima; orientação para grupo, não ensaio específico da espécie"]
  },
- indiceDificuldadeCultivo:{versao:"IDC 3.2 — selo por facilidade",escala:"dificuldade",indice:22,classificacao:"Fácil",cultivoEstrelas:5,criterios:{
- temperatura:{notaDificuldade:1,peso:15},rega:{notaDificuldade:1,peso:15},umidade:{notaDificuldade:1,peso:10},ventilacao:{notaDificuldade:1,peso:10},luminosidade:{notaDificuldade:2,peso:10},raizesSubstrato:{notaDificuldade:1,peso:10},sazonalidade:{notaDificuldade:1,peso:10},floracao:{notaDificuldade:1,peso:20}}},
+ indiceDificuldadeCultivo:{versao:"IDC 3.2 — selo por facilidade",escala:"dificuldade",indice:3,classificacao:"Muito fácil",cultivoEstrelas:5,criterios:{
+ temperatura:{notaDificuldade:1,peso:15},rega:{notaDificuldade:1,peso:15},umidade:{notaDificuldade:1,peso:10},ventilacao:{notaDificuldade:1,peso:10},luminosidade:{notaDificuldade:2,peso:10},raizesSubstrato:{notaDificuldade:1,peso:10},sazonalidade:{notaDificuldade:1,peso:10},floracao:{notaDificuldade:1,peso:20}},
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
  indiceAdaptacaoRegional:{versao:"IAR 2.0 — revisão científica",escala:"compatibilidade regional",litoralQuente:{indice:82,estrelas:5,fatores:{
  habitatNatural:{nota:4,peso:30},temperatura:{nota:4,peso:30},aguaUmidade:{nota:4,peso:5},ventilacao:{nota:5,peso:5},luminosidade:{nota:5,peso:5},sazonalidade:{nota:4,peso:5},floracao:{nota:4,peso:20}}},
  montanhaFrio:{indice:98,estrelas:5,fatores:{

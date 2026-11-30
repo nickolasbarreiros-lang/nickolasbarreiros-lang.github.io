@@ -6,7 +6,7 @@ export const cattleyaAclandiaeTipo = {
     genero: "Cattleya",
     sinonimo: "Epidendrum aclandiae",
     tipo: "Espécie botânica — forma tipo",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Endêmica da Bahia",
         "Miniatura bifoliada",
@@ -123,8 +123,8 @@ export const cattleyaAclandiaeTipo = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 32,
-        "classificacao": "Moderada",
+        "indice": 15,
+        "classificacao": "Fácil",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -160,12 +160,7 @@ export const cattleyaAclandiaeTipo = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

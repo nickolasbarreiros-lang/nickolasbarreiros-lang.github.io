@@ -50,8 +50,8 @@ Os limites são **metas de padronização novas**, não regras que já estavam i
 ### IDC 3.2 — dificuldade (0–100)
 Ler `documentacao/indices/IDC-METODOLOGIA.js`. Pesos: temperatura 15, rega 15, umidade 10, ventilação 10, luminosidade 10, raízes/substrato 10, sazonalidade/repouso 10, exigência para florescer 20. A soma é 100.
 Registrar **notaDificuldade** por critério e escala utilizada, justificando cada nota com evidência; calcular o índice conforme `documentacao/indices/IDC-3.2-METODOLOGIA.txt`: (soma ponderada − 100) / 4, arredondado ao inteiro mais próximo (0,5 para cima).
-Faixas de dificuldade: 0–25 Fácil; 26–50 Moderada; 51–89 Difícil; 90–100 Extrema.
-**Estrelas de facilidade de cultivo (inversas ao IDC):** 0–25 ★★★★★; 26–35 ★★★★☆; 36–50 ★★★☆☆; 51–89 ★★☆☆☆; 90–100 ★☆☆☆☆.
+Faixas de dificuldade: 0–14 Muito fácil; 15–28 Fácil; 29–40 Moderada; 41–89 Difícil; 90–100 Muito difícil.
+**Estrelas de facilidade de cultivo (inversas ao IDC):** 0–14 ★★★★★; 15–28 ★★★★☆; 29–40 ★★★☆☆; 41–89 ★★☆☆☆; 90–100 ★☆☆☆☆.
 Não confundir dificuldade e facilidade, nem converter estrelas MACS em IDC.
 
 ### IAR 2.0 — adaptação regional (dois cenários independentes)

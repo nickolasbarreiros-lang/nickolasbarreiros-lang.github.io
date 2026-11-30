@@ -5,7 +5,7 @@ export const encycliaMineirinha = {
     nome: "Encyclia ‘Mineirinha’",
     genero: "Encyclia",
     tipo: "Híbrido primário interespecífico",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: ["Híbrido brasileiro", "Hastes multiflorais", "Flores perfumadas", "Boa adaptação"],
     fotos: [
         "imagens/encyclia-mineirinha/encyclia-mineirinha-1.jpg",
@@ -92,9 +92,9 @@ export const encycliaMineirinha = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -129,13 +129,7 @@ export const encycliaMineirinha = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -216,5 +210,5 @@ export const encycliaMineirinha = {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }
     },
-        avaliacoes: { cultivo: 3, floracao: 4, perfume: 3, luminosidade: 4, agua: 3, raridade: 3 }
+        avaliacoes: { cultivo: 4, floracao: 4, perfume: 3, luminosidade: 4, agua: 3, raridade: 3 }
 };

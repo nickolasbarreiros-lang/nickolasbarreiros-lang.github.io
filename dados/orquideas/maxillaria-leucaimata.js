@@ -6,7 +6,7 @@ export const maxillariaLeucaimata = {
     genero: "Maxillaria",
     sinonimo: "Maxillaria leucaimata var. angustilabia",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Epífita ou rupícola sul-americana",
         "Flores solitárias de 3 a 4 cm",
@@ -100,9 +100,9 @@ export const maxillariaLeucaimata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 40,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 25,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -137,12 +137,7 @@ export const maxillariaLeucaimata = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -227,7 +222,7 @@ export const maxillariaLeucaimata = {
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }
     },
         avaliacoes: {
-        cultivo: 3,
+        cultivo: 4,
         floracao: 3,
         perfume: 2,
         luminosidade: 4,

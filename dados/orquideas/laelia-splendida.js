@@ -6,7 +6,7 @@ export const laeliaSplendida = {
     nome: "Laelia splendida",
     genero: "Laelia",
     tipo: "Espécie botânica epífita ou rupícola sul-americana",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Sin. Schomburgkia splendida",
         "Flores grandes e vistosas",
@@ -109,8 +109,8 @@ export const laeliaSplendida = {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
         "indice": 20,
-        "classificacao": "Muito fácil",
-        "cultivoEstrelas": 5,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -145,13 +145,7 @@ export const laeliaSplendida = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -235,5 +229,5 @@ export const laeliaSplendida = {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }
     },
-        avaliacoes: { cultivo: 5, floracao: 4, perfume: 2, luminosidade: 4, agua: 3, raridade: 4 }
+        avaliacoes: { cultivo: 4, floracao: 4, perfume: 2, luminosidade: 4, agua: 3, raridade: 4 }
 };

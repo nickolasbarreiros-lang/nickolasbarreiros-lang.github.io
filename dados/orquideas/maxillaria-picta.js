@@ -6,7 +6,7 @@ export const maxillariaPicta = {
     "genero": "Maxillaria",
     "sinonimo": "Brasiliorchis picta",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Epífita ou litófita",
         "Touceiras densas",
@@ -25,7 +25,7 @@ export const maxillariaPicta = {
     "regiao": "Sul e Sudeste do Brasil · Paraguai · nordeste da Argentina",
     "habitat": "Epífita/rupícola · matas sazonais e úmidas.",
     "clima": "Quente a fresco · noites amenas favorecem.",
-    "climaFloracao": "Prefere clima intermediário a ameno, com boa luminosidade filtrada e noites mais frescas. A montanha costuma favorecer a floração; no litoral, escolha um local ventilado e protegido do calor noturno. Pseudobulbos maduros e uma redução moderada das temperaturas podem estimular os botões. Espaçe levemente as regas após o crescimento, mas não provoque seca intensa para compensar a falta de noites amenas.",
+    "climaFloracao": "Prefere clima intermediário a ameno, com boa luminosidade filtrada e noites mais frescas. A montanha costuma favorecer a floração; no litoral, escolha um local ventilado e protegido do calor noturno. Pseudobulbos maduros e uma redução moderada das temperaturas podem estimular os botões. Espace levemente as regas após o crescimento, mas não provoque seca intensa para compensar a falta de noites amenas.",
     "iluminacao": {
         "sombrite": "50% a 60%",
         "solDireto": "Não permitido",
@@ -99,9 +99,9 @@ export const maxillariaPicta = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -136,12 +136,7 @@ export const maxillariaPicta = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -226,7 +221,7 @@ export const maxillariaPicta = {
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
         "avaliacoes": {
-        "cultivo": 3,
+        "cultivo": 4,
         "floracao": 3,
         "perfume": 2,
         "luminosidade": 3,

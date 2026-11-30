@@ -233,8 +233,9 @@ export const maxillariaJohannis = {
         "notaDificuldade": 3,
         "peso": 20
       }
-    }
-  },
+    },
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "adaptacaoRegional": {
     "litoralQuente": {
       "texto": "Proteja do calor intenso com sombra filtrada, ventilação e regas ajustadas à secagem."

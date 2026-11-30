@@ -6,7 +6,7 @@ export const cattleyaSchilleriana = {
     "genero": "Cattleya",
     "sinonimo": "Epidendrum schillerianum",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Espécie botânica brasileira rara",
         "Bifoliada compacta e de crescimento lento",
@@ -27,7 +27,7 @@ export const cattleyaSchilleriana = {
     "regiao": "Leste da Bahia ao Espírito Santo",
     "habitat": "Matas e paredões úmidos · 0–800 m.",
     "clima": "Quente a intermediário · muito ventilado.",
-    "climaFloracao": "Muito adequada ao clima quente do litoral, prefere bastante claridade e raízes sempre bem ventiladas. Na montanha, pode florescer se protegida de frio prolongado. A floração depende de pseudobulbos maduros e raízes saudáveis. Após o crescimento, espaçe um pouco as regas, permitindo secagem rápida sem desidratação severa. Evite sombra excessiva e substrato constantemente molhado, que prejudicam a formação das flores.",
+    "climaFloracao": "Muito adequada ao clima quente do litoral, prefere bastante claridade e raízes sempre bem ventiladas. Na montanha, pode florescer se protegida de frio prolongado. A floração depende de pseudobulbos maduros e raízes saudáveis. Após o crescimento, espace um pouco as regas, permitindo secagem rápida sem desidratação severa. Evite sombra excessiva e substrato constantemente molhado, que prejudicam a formação das flores.",
     "iluminacao": {
         "sombrite": "50% a 60%",
         "solDireto": "Permitido com restrição",
@@ -104,9 +104,9 @@ export const cattleyaSchilleriana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 23,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -141,13 +141,7 @@ export const cattleyaSchilleriana = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "muitoFacil": "0–25",
-            "facil": "26–35",
-            "moderada": "36–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -236,7 +230,7 @@ export const cattleyaSchilleriana = {
         "climaFloracao": { "faixa": "quente" }
     },
         "avaliacoes": {
-        "cultivo": 3,
+        "cultivo": 4,
         "floracao": 3,
         "perfume": 4,
         "luminosidade": 4,

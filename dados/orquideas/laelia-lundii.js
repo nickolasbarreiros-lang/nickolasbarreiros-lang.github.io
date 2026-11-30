@@ -7,7 +7,7 @@ export const laeliaLundii = {
     genero: "Cattleya",
     sinonimo: "Laelia lundii",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Miniatura predominantemente epífita",
         "Duas folhas estreitas por pseudobulbo",
@@ -25,7 +25,7 @@ export const laeliaLundii = {
     regiao: "Brasil, Bolívia, Paraguai e N da Argentina",
     habitat: "Cerrado e florestas sazonais · epífita; altitude variável.",
     clima: "Quente a intermediário · bem ventilado.",
-    climaFloracao: "Prefere clima quente a intermediário, bastante luz filtrada e ventilação. Pode florescer no litoral e na montanha, desde que não enfrente temperaturas extremas. Deixe os novos pseudobulbos amadurecerem com regas regulares e raízes saudáveis. Quando o crescimento desacelerar, espaçe um pouco as regas, sem impor seca rigorosa. Touceiras adultas e pouco divididas costumam ter mais reservas para florescer.",
+    climaFloracao: "Prefere clima quente a intermediário, bastante luz filtrada e ventilação. Pode florescer no litoral e na montanha, desde que não enfrente temperaturas extremas. Deixe os novos pseudobulbos amadurecerem com regas regulares e raízes saudáveis. Quando o crescimento desacelerar, espace um pouco as regas, sem impor seca rigorosa. Touceiras adultas e pouco divididas costumam ter mais reservas para florescer.",
     iluminacao: {
         sombrite: "50% a 60%",
         solDireto: "Permitido com restrição",
@@ -101,9 +101,9 @@ export const laeliaLundii = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 36,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 20,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -138,12 +138,7 @@ export const laeliaLundii = {
                 "peso": 20
             }
         },
-        "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
-            "dificil": "51–89",
-            "extrema": "90–100"
-        }
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -228,7 +223,7 @@ export const laeliaLundii = {
         "climaFloracao": { "faixa": "quente" }
     },
         avaliacoes: {
-        cultivo: 3,
+        cultivo: 4,
         floracao: 3,
         perfume: 2,
         luminosidade: 4,

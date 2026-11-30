@@ -5,7 +5,7 @@ export const cattleyaAmethystoglossaVarAurea = {
   "genero": "Cattleya",
   "tipo": "Forma de cor cultivada",
   "sinonimo": "Cattleya amethystoglossa (espécie aceita; 'aurea' é designação horticultural)",
-  "dificuldade": "Moderada",
+  "dificuldade": "Fácil",
   "origem": "Brasil",
   "regiao": "Brasil, em áreas tropicais de ocorrência natural.",
   "habitat": "Epífita de ambientes tropicais sazonalmente secos; prefere boa luminosidade, ventilação e secagem das raízes entre regas.",
@@ -32,7 +32,7 @@ export const cattleyaAmethystoglossaVarAurea = {
     }
   },
   "avaliacoes": {
-    "cultivo": 3,
+    "cultivo": 4,
     "floracao": 4,
     "perfume": 3,
     "luminosidade": 4,
@@ -198,9 +198,9 @@ export const cattleyaAmethystoglossaVarAurea = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 42,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
+    "indice": 28,
+    "classificacao": "Fácil",
+    "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -234,8 +234,9 @@ export const cattleyaAmethystoglossaVarAurea = {
         "notaDificuldade": 2,
         "peso": 20
       }
-    }
-  },
+    },
+        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–40", "dificil": "41–89", "muitoDificil": "90–100"}
+    },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

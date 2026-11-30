@@ -40,7 +40,7 @@ export const phalaenopsisMannii = {
     "regiao": "Nepal · Assam · Myanmar · Vietnã · Yunnan",
     "habitat": "Florestas úmidas junto a rios · 500–1.500 m.",
     "clima": "Quente a ameno · úmido · inverno mais seco.",
-    "climaFloracao": "Prefere clima quente a intermediário, boa umidade e ventilação. Pode florescer no litoral e na montanha, mas plantas de regiões mais altas podem preferir noites amenas. No período de crescimento, mantenha raízes ativas e regas regulares. Quando a atividade diminuir, espaçe moderadamente as regas para acompanhar a estação mais seca, sem desidratar a planta. Noites um pouco mais frescas podem favorecer as hastes.",
+    "climaFloracao": "Prefere clima quente a intermediário, boa umidade e ventilação. Pode florescer no litoral e na montanha, mas plantas de regiões mais altas podem preferir noites amenas. No período de crescimento, mantenha raízes ativas e regas regulares. Quando a atividade diminuir, espace moderadamente as regas para acompanhar a estação mais seca, sem desidratar a planta. Noites um pouco mais frescas podem favorecer as hastes.",
     "iluminacao": {
         "sombrite": "65% a 80%",
         "solDireto": "Não permitido",
