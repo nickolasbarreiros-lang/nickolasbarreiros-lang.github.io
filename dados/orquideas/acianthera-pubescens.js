@@ -5,7 +5,7 @@ export const aciantheraPubescens = {
     genero: "Acianthera",
     tipo: "Espécie botânica",
     sinonimo: "Pleurothallis pubescens",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     origem: "América Tropical",
     regiao: "México · América Central · Caribe · América do Sul (incl. Brasil, Paraguai, Uruguai e NE da Argentina)",
     habitat: "Epífita de florestas densas e úmidas, com registros aproximadamente entre 500 e 1.900 m. A distribuição vai do México à América do Sul tropical, incluindo o Sul e o Sudeste do Brasil. Há referências a temperaturas de cultivo quentes a frescas, conforme a procedência.",
@@ -21,7 +21,7 @@ export const aciantheraPubescens = {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "intermediario" }
     },
-        avaliacoes: { cultivo: 4, floracao: 4, perfume: 2, luminosidade: 2, agua: 4, raridade: 3 },
+        avaliacoes: { cultivo: 5, floracao: 4, perfume: 2, luminosidade: 2, agua: 4, raridade: 3 },
     mesesFloracao: [12, 1, 2, 3, 6],
     clima: "Quente a fresco conforme procedência; preferencialmente úmido e ventilado.",
     climaFloracao: "Adapta-se a diferentes altitudes, mas a origem da planta influencia sua tolerância ao calor. Na montanha, a floração tende a ser mais fácil; no litoral, escolha um local fresco, sombreado e bem ventilado. Mantenha umidade regular e boa circulação de ar nas raízes. Não é necessário provocar seca ou frio intenso: o importante é evitar noites abafadas por longos períodos.",
@@ -101,9 +101,9 @@ export const aciantheraPubescens = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 29,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 11,
+        "classificacao": "Muito fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 1,

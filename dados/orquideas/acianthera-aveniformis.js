@@ -5,7 +5,7 @@ export const aciantheraAveniformis = {
     genero: "Acianthera",
     tipo: "Espécie botânica — nome atualmente tratado por Kew como Pabstiella aveniformis",
     sinonimo: "Pleurothallis aveniformis",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     origem: "Brasil",
     regiao: "Mata Atlântica do Sul do Brasil, em ambientes florestais úmidos",
     habitat: "Micro-orquídea epífita de crescimento reptante, registrada em floresta tropical úmida. Há referência de ocorrência em baixa altitude, em torno de 400 metros, em condições quentes. Para o cultivo, isso indica sombra luminosa, ar úmido, ventilação suave e proteção contra o ressecamento das raízes finas.",
@@ -21,7 +21,7 @@ export const aciantheraAveniformis = {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }
     },
-        avaliacoes: { cultivo: 4, floracao: 3, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
+        avaliacoes: { cultivo: 5, floracao: 3, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
     mesesFloracao: [7, 8, 9],
     mesesFloracaoIndicativos: true,
     clima: "Quente a intermediário, úmido e muito ventilado.",
@@ -101,9 +101,9 @@ export const aciantheraAveniformis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 29,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 11,
+        "classificacao": "Muito fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 1,

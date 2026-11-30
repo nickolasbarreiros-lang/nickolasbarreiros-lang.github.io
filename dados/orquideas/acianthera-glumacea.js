@@ -5,7 +5,7 @@ export const aciantheraGlumacea = {
     genero: "Acianthera",
     tipo: "Espécie botânica",
     sinonimo: "Pleurothallis glumacea",
-    dificuldade: "Difícil",
+    dificuldade: "Moderada",
     origem: "Brasil",
     regiao: "Mata Atlântica serrana do Sudeste e Sul do Brasil",
     habitat: "Epífita de floresta primária úmida. Cresce principalmente sobre cascas ásperas e cobertas de musgo em florestas primárias úmidas do Sudeste e do Sul do Brasil, com referência de ocorrência em torno de 1.300 metros de altitude, em ambiente de temperaturas frescas.",
@@ -21,7 +21,7 @@ export const aciantheraGlumacea = {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
-        avaliacoes: { cultivo: 2, floracao: 4, perfume: 2, luminosidade: 2, agua: 4, raridade: 3 },
+        avaliacoes: { cultivo: 3, floracao: 4, perfume: 2, luminosidade: 2, agua: 4, raridade: 3 },
     mesesFloracao: [7, 8, 9, 10, 11, 12, 1],
     mesesFloracaoIndicativos: true,
     clima: "Intermediário a fresco, úmido e muito ventilado.",
@@ -101,9 +101,9 @@ export const aciantheraGlumacea = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 52,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 40,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,

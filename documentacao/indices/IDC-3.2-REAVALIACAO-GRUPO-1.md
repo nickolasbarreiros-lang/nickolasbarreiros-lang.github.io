@@ -4,7 +4,19 @@ Data: 30/11/2026. Cenário adotado: planta adulta, cultivador médio no Brasil.
 
 **Evidência:** consulta online feita em 30/11/2026. As notas são interpretação editorial; nenhuma fonte pontua os critérios do IDC. Não constituem homologação. Só as fichas teres e bragae receberam novos índices nesta branch.
 
-Depois, o responsável aprovou alinhar rótulos e estrelas à tabela de classes, mantendo os números: auriculata, aveniformis, pubescens e Aerides como Fácil (4 estrelas); sclerophylla como Muito fácil (5 estrelas). Os números mantidos de auriculata, aveniformis, pubescens, glumacea e modestissima não correspondem à fórmula aprovada aplicada às notas gravadas (resultados: 15; 11,25; 11,25; 40; 26,25). Alteradas após a consulta: teres, bragae e glumacea.
+Depois, o responsável aprovou alinhar rótulos e estrelas à tabela de classes, mantendo os números: auriculata, aveniformis, pubescens e Aerides como Fácil (4 estrelas); sclerophylla como Muito fácil (5 estrelas). Os números mantidos de auriculata, aveniformis, pubescens, glumacea e modestissima não correspondem à fórmula aprovada aplicada às notas gravadas (resultados: 15; 11,25; 11,25; 40; 26,25).
+
+## Decisão final do Grupo 1 (substitui as anteriores sobre os números)
+
+O responsável determinou aplicar a fórmula aprovada às notas gravadas. As notas de 1 a 5 não foram alteradas nesta etapa e continuam sem homologação.
+
+| Ficha | Antes | Fórmula aprovada | Classe | Estrelas |
+|---|---:|---:|---|---:|
+| auriculata | 33 | 15 | Muito fácil | 5 |
+| aveniformis | 29 | 11 | Muito fácil | 5 |
+| pubescens | 29 | 11 | Muito fácil | 5 |
+| glumacea | 52 | 40 | Moderada | 3 |
+| modestissima | 41 | 26 | Fácil | 4 | Alteradas após a consulta: teres, bragae e glumacea.
 
 ## Fontes consultadas
 

@@ -7,7 +7,7 @@ export const pleurothallisModestissima = {
     "genero": "Acianthera",
     "sinonimo": "Pleurothallis modestissima",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Micro-orquídea brasileira",
         "Endêmica de Minas Gerais",
@@ -112,9 +112,9 @@ export const pleurothallisModestissima = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 41,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 26,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -240,7 +240,7 @@ export const pleurothallisModestissima = {
         "climaFloracao": { "faixa": "quente" }
     },
         "avaliacoes": {
-        "cultivo": 3,
+        "cultivo": 4,
         "floracao": 3,
         "perfume": 1,
         "luminosidade": 2,
