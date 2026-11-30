@@ -11,9 +11,10 @@ export const aciantheraSonderiana = {
     origem: "América do Sul",
     regiao: "Brasil (ES · MG · RJ · SP · PR · SC · RS) · Paraguai · Uruguai · Argentina (Misiones)",
     habitat: "Micro-orquídea principalmente epífita, ocasionalmente registrada como rupícola, associada a florestas úmidas, montanas, ombrófilas e matas ribeirinhas. Cresce sobre troncos e ramos em microambientes úmidos, ventilados e protegidos do sol forte.",
-    descricao: "Acianthera sonderiana é uma miniatura epífita que forma pequenas touceiras de ramicaules curtos, cada um com uma folha estreita, carnosa e levemente sulcada. As inflorescências eretas apresentam geralmente duas a quatro flores diminutas, amarelo-alaranjadas, com sépalas parcialmente unidas e labelo trilobado. O conjunto pode passar despercebido à distância, mas revela detalhes delicados quando observado de perto. Encontrada em florestas úmidas da América do Sul, vive principalmente sobre troncos e galhos protegidos do sol intenso. Suas raízes finas e superficiais acompanham o suporte, característica que favorece montagens abertas, desde que a umidade ambiental não falte por períodos prolongados.",
+    descricao: "Acianthera sonderiana é uma miniatura epífita que forma pequenas touceiras de ramicaules curtos, cada um com uma folha estreita, carnosa e levemente sulcada. As inflorescências eretas apresentam geralmente três a sete flores diminutas, amarelo-alaranjadas, com sépalas parcialmente unidas e labelo trilobado. O conjunto pode passar despercebido à distância, mas revela detalhes delicados quando observado de perto. Encontrada em florestas úmidas da América do Sul, vive principalmente sobre troncos e galhos protegidos do sol intenso. Suas raízes finas e superficiais acompanham o suporte, característica que favorece montagens abertas, desde que a umidade ambiental não falte por períodos prolongados.",
     caracteristicas: [
         "Micro-orquídea",
+        "Até cerca de 8 cm",
         "Epífita cespitosa",
         "Folhas lineares e carnosas",
         "Flores de 4–7 mm",
@@ -39,7 +40,7 @@ export const aciantheraSonderiana = {
         agua: 5,
         raridade: 2
     },
-    mesesFloracao: [2, 3, 4, 5],
+    mesesFloracao: [2, 3, 4, 5, 6, 7],
     clima: "Intermediário a fresco, úmido e bem ventilado; evitar calor abafado prolongado.",
     climaFloracao: "Gosta de clima úmido e temperaturas amenas, com boa ventilação. A montanha oferece condições favoráveis à floração; no litoral, procure o local mais fresco e protegido do calor noturno. Mantenha luz filtrada e umidade regular, principalmente enquanto surgem novos crescimentos. Não precisa de repouso seco nem de uma queda brusca de temperatura para florescer. Mude de local sempre aos poucos.",
     iluminacao: {
@@ -49,7 +50,7 @@ export const aciantheraSonderiana = {
         observacoes: "Prefere claridade filtrada e boa ventilação, sem sol direto sobre as folhas. Um sombrite de 60% a 70% é um ponto de partida para ambientes quentes; ajuste a proteção conforme a resposta da planta. A luz que atravessa a copa das árvores não equivale à exposição direta. Folhas firmes e crescimento regular indicam equilíbrio; folhas muito escuras e desenvolvimento fraco podem sugerir pouca luz, enquanto amarelecimento rápido ou manchas secas indicam excesso. Faça mudanças graduais.",
         seloLuz: "amarelo"
     },
-    floracao: "Floresce principalmente de fevereiro a maio, podendo variar conforme o cultivo. As pequenas hastes formam cachos de flores que se abrem sucessivamente, de baixo para cima. Com pouco mais de 5 mm, apresentam tons amarelo-claros a alaranjados e sépalas laterais quase unidas. O perfume é muito suave, quando perceptível. Cada flor pode durar cerca de 15 dias, e a abertura sequencial prolonga a apresentação da haste.",
+    floracao: "Floresce principalmente de fevereiro a julho, podendo variar conforme o cultivo. As pequenas hastes formam cachos de flores que se abrem sucessivamente, de baixo para cima. Com pouco mais de 5 mm, apresentam tons amarelo-claros a alaranjados e sépalas laterais quase unidas. O perfume é muito suave, quando perceptível. A abertura sequencial prolonga a apresentação da haste.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Use água de baixa salinidade e enxágue as raízes entre aplicações. Prefira sempre aplicar cedo, pela manhã, com boa ventilação.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Manter as raízes regularmente úmidas, sem permitir secagem prolongada. Em placas ou pequenas montagens, pode exigir rega diária no período quente e seco; em vasos com esfagno, regar novamente quando o material começar a perder umidade superficial, sem deixá-lo compactado ou permanentemente encharcado. A combinação correta é muita disponibilidade de água com excelente oxigenação das raízes. Prefira regar pela manhã e deixe o excesso escorrer por completo. Em dias frios ou chuvosos, aumente o intervalo conforme o suporte permanecer úmido. Folhas enrugadas ou bases escurecidas pedem revisão das regas e da ventilação.",
     suporte: [

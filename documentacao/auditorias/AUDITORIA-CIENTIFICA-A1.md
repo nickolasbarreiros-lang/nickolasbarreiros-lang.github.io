@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A1 (10 primeiras fichas em ordem alfabética)
 
-Data: 30/11/2026. **Nenhuma ficha foi alterada.** Índices (IDC/IAR) fora do escopo.
+Data: 30/11/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** após aprovação, as propostas foram aplicadas na branch de trabalho em modestissima, teres, sonderiana, glumacea, bragae, auriculata, Aerides odorata e Anathallis sclerophylla. Pubescens e aveniformis não foram alteradas. As tabelas abaixo descrevem o texto **anterior** às correções.
 
 ## Como ler
 

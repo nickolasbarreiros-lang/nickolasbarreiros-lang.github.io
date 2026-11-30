@@ -10,13 +10,13 @@ export const pleurothallisModestissima = {
     "dificuldade": "Fácil",
     "caracteristicas": [
         "Micro-orquídea brasileira",
-        "Endêmica de Minas Gerais",
-        "Epífita de porte reduzido",
+        "Endêmica do Brasil",
+        "Rupícola ou epífita",
         "Crescimento compacto",
         "Flores pequenas e discretas",
         "Raízes finas",
         "Prefere boa ventilação",
-        "Ambiente sazonalmente seco"
+        "Planta de 1,5–4,5 cm"
     ],
     "fotos": [
         "imagens/Pleurothallis modestissima/Pleurothallis modestissima1.jpg",
@@ -24,10 +24,10 @@ export const pleurothallisModestissima = {
         "imagens/Pleurothallis modestissima/Pleurothallis modestissima3.jpg",
         "imagens/Pleurothallis modestissima/Pleurothallis modestissima4.jpg"
     ],
-    "descricao": "Pequena, discreta e tipicamente brasileira, a Acianthera modestissima é uma micro-orquídea endêmica de Minas Gerais. Seu porte reduzido faz com que as flores pareçam detalhes escondidos entre as folhas, recompensando quem observa a planta de perto. Diferentemente de muitas micro-orquídeas associadas apenas a florestas frias e encharcadas, Kew a relaciona a ambientes tropicais sazonalmente secos, exigindo interpretação cuidadosa da rega e da ventilação. Ela aprecia umidade e raízes protegidas, mas também precisa de circulação de ar e de alguma secagem entre regas, especialmente quando o crescimento desacelera. Observe-a de perto.",
+    "descricao": "Pequena, discreta e brasileira, a Acianthera modestissima é uma micro-orquídea com registros na Bahia, em Minas Gerais, no Paraná, no Rio de Janeiro e em São Paulo. Com cerca de 1,5 a 4,5 cm de altura, cresce sobre rochas de quartzito e canga em campos rupestres, havendo também registro como epífita. Seu porte reduzido faz com que as flores vináceas pareçam detalhes escondidos entre as folhas, recompensando quem observa a planta de perto. Em cultivo, aprecia raízes protegidas, boa circulação de ar e alguma secagem entre as regas, especialmente quando o crescimento desacelera. Observe-a de perto.",
     "origem": "Brasil",
-    "regiao": "Sudeste brasileiro · Minas Gerais",
-    "habitat": "Epífita · floresta tropical sazonalmente seca. Micro-orquídea endêmica de Minas Gerais, associada a ambientes tropicais com estação seca marcada. No cultivo, essa sazonalidade sugere regas atentas, boa ventilação e intervalos um pouco maiores quando o crescimento desacelera, sem provocar desidratação.",
+    "regiao": "Brasil · Bahia · Minas Gerais · Paraná · Rio de Janeiro · São Paulo",
+    "habitat": "Planta brasileira registrada na Bahia, em Minas Gerais, no Paraná, no Rio de Janeiro e em São Paulo. Cresce sobre rochas de quartzito e canga em áreas abertas de campo rupestre, havendo também registro como epífita entre 1.300 e 1.400 metros de altitude.",
     "clima": "Intermediário a quente · ventilado · sazonal.",
     "climaFloracao": "Prefere clima intermediário a quente, sombra luminosa e boa ventilação. Pode florescer no litoral e na montanha, desde que não enfrente temperaturas extremas. Mantenha umidade no ambiente, mas permita que o suporte perca parte da água entre regas. Na fase menos ativa, aumente moderadamente os intervalos, sem deixar a planta desidratar. Não precisa de frio intenso nem de repouso seco rigoroso.",
     "iluminacao": {
@@ -37,7 +37,7 @@ export const pleurothallisModestissima = {
         "observacoes": "Prefere baixa luminosidade, com sombra clara e ventilada, sem sol direto. Um sombrite de 65% a 80% é uma referência inicial. Pode tolerar um pouco mais de claridade indireta que algumas micro-orquídeas de mata úmida, desde que folhas e suportes não aqueçam. Crescimento compacto e folhas firmes sugerem equilíbrio; crescimento muito alongado pode indicar pouca luz. Amarelecimento e manchas secas pedem mais proteção. Ajuste a claridade gradualmente.",
         "seloLuz": "azul"
     },
-    "floracao": "Floresce principalmente no verão, entre dezembro e março. As inflorescências muito curtas surgem junto às folhas e reúnem geralmente quatro ou cinco flores pequenas, de aproximadamente 0,5 cm. As flores são vináceas, com sépalas laterais parcialmente unidas e labelo diminuto, cujos detalhes se destacam quando observados de perto. O perfume é pouco conhecido. A floração costuma durar cerca de duas semanas.",
+    "floracao": "A floração concentra-se entre a primavera e o outono, com observações de novembro a abril em Minas Gerais e registros de flores em quase todo o ano. As inflorescências curtas reúnem cerca de cinco flores vináceas, com sépalas de aproximadamente 5 mm. O odor é muito leve, lembra material vegetal em decomposição e é mais notado perto do meio-dia. Cada flor dura cerca de nove dias.",
     "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais nas raízes finas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Regue bem e deixe o suporte perder parte da umidade antes da próxima rega. Não deixe a planta desidratar por longos períodos, mas evite esfagno permanentemente saturado. No calor, aumente a frequência sem sacrificar aeração; na fase menos ativa, aumente discretamente o intervalo. Molhe toda a mistura e deixe o excesso sair pelos furos, sem manter prato com água. Prefira regar pela manhã. Em dias frios, úmidos ou chuvosos, espere mais tempo. Folhas enrugadas ou raízes escurecidas indicam que é preciso rever as regas e a drenagem.",
      "suporte": "Vaso plástico baixo e largo, com drenagem abundante, é a opção prática preferencial. O crescimento rasteiro precisa de espaço lateral e pouca profundidade de substrato.",
@@ -53,7 +53,7 @@ export const pleurothallisModestissima = {
                 "asset": "arvore-viva",
                 "estrelas": null,
                 "status": "Muito recomendado",
-                "texto": "Alternativa naturalista para cultivo epífito, desde que fixada em casca rugosa, com boa ventilação e umidade regular sem encharcamento. Observe a secagem nos períodos quentes."
+                "texto": "Alternativa naturalista para cultivo como epífita, desde que fixada em casca rugosa, com boa ventilação e umidade regular sem encharcamento. Observe a secagem nos períodos quentes."
             },
             { "nome": "Vaso de Barro", "asset": "vaso-barro", "estrelas": null, "status": "Adequado", "texto": "Pode funcionar com mistura aberta, mas acelera a secagem e exige maior controle das regas em clima quente. Confira a umidade com mais frequência que no plástico." },
             { "nome": "Placa / tronco", "asset": "placa-tronco", "estrelas": null, "status": "Adequado", "texto": "É possível, mas exige regas mais frequentes e oferece menos espaço horizontal controlado que um vaso baixo. Use pequena superfície rugosa e amarre sem comprimir o rizoma." }
@@ -63,7 +63,7 @@ export const pleurothallisModestissima = {
         "titulo": "Substrato ideal",
         "contexto": "Para vaso plástico baixo",
         "resumo": "Mistura rasa, muito drenante e mineralizada, com pequena reserva de umidade e bastante ar entre as partículas.",
-        "justificativa": "Acianthera modestissima é uma micro-orquídea epífita de crescimento rasteiro, com raízes finas. O vaso plástico baixo e largo favorece a expansão lateral das raízes sem exigir uma camada profunda de substrato. A combinação de casca de pinus fina, brita pequena limpa e sem pó, carvão vegetal pequeno e esfagno de fibra longa solto busca oferecer boa aeração e retenção moderada de umidade. Como a brita favorece a drenagem e reduz a retenção de água, acompanhe a velocidade de secagem da mistura e ajuste a frequência das regas às condições de cultivo. Mantenha o rizoma próximo à superfície e evite compactar os materiais.",
+        "justificativa": "Acianthera modestissima é uma micro-orquídea rupícola ou epífita, de crescimento rasteiro e raízes finas. O vaso plástico baixo e largo favorece a expansão lateral das raízes sem exigir uma camada profunda de substrato. A combinação de casca de pinus fina, brita pequena limpa e sem pó, carvão vegetal pequeno e esfagno de fibra longa solto busca oferecer boa aeração e retenção moderada de umidade. Como a brita favorece a drenagem e reduz a retenção de água, acompanhe a velocidade de secagem da mistura e ajuste a frequência das regas às condições de cultivo. Mantenha o rizoma próximo à superfície e evite compactar os materiais.",
         "receitaTexto": "35% casca de pinus fina + 30% brita pequena limpa e sem pó + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
         "perfil": ["Raízes finas", "Alta drenagem", "Umidade moderada", "Secagem rápida", "Baixa compactação", "Crescimento rasteiro"],
         "modeloComportamento": "MACS-1.2",
@@ -80,7 +80,7 @@ export const pleurothallisModestissima = {
             { "asset": "esfagno", "nome": "Esfagno de fibra longa solto", "proporcao": "15%", "nota": "reserva hídrica localizada", "finalidade": "Evita secagem abrupta das raízes finas sem manter o vaso encharcado. Mantenha-o solto e em pequena quantidade, conferindo a umidade antes de regar." }
         ],
         "alerta": "Use camada rasa de substrato e mantenha o rizoma sobre a superfície. O vaso deve permitir expansão lateral; evite recipientes fundos.",
-        "notaEvidencia": "MACS 1.1 — revisão documental: Acianthera modestissima (sin. Pleurothallis modestissima), micro-orquídea epífita de floresta sazonalmente seca, com raízes finas e crescimento rasteiro. Vaso plástico baixo e largo é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e receitaTexto agora coincidem: 35% pinus fino + 30% brita pequena limpa e sem pó + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/casca de arroz carbonizada/carvão e pinus/perlita para miniaturas/pouco esfagno solto. Elas não originam os percentuais visuais. Afirmação anterior de ocorrência saxícola em afloramentos quartzíticos foi retirada por falta de confirmação específica; brita é proposta de drenagem, não evidência de habitat. Monitorar granulometria, retenção do esfagno, secagem e rizoma superficial. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas de suporte omitidas. Classe D — não homologada quantitativamente"
+        "notaEvidencia": "MACS 1.1 — revisão documental: Acianthera modestissima (sin. Pleurothallis modestissima), micro-orquídea rupícola ou epífita, com raízes finas e crescimento rasteiro. Vaso plástico baixo e largo é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e receitaTexto agora coincidem: 35% pinus fino + 30% brita pequena limpa e sem pó + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/casca de arroz carbonizada/carvão e pinus/perlita para miniaturas/pouco esfagno solto. Elas não originam os percentuais visuais. Ocorrência sobre quartzito e canga documentada (Rodriguésia, Serra do Ouro Branco; Melo, Taucce e Borba, 2011); a brita é proposta de drenagem. Monitorar granulometria, retenção do esfagno, secagem e rizoma superficial. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas de suporte omitidas. Classe D — não homologada quantitativamente"
     },
     "errosComuns": [
     "Manter o esfagno sempre encharcado.",
@@ -92,17 +92,17 @@ export const pleurothallisModestissima = {
     "Replantar com frequência sem real necessidade.",
     "Usar água com muitos sais dissolvidos."
 ],
-    "dica": "🏆 Nesta micro-orquídea de ambientes sazonalmente secos, o segredo é combinar regas cuidadosas com raízes permanentemente arejadas. Prefira suporte pequeno e rugoso, em local de luz filtrada e ventilação suave. Durante o crescimento, hidrate conforme a secagem, evitando tanto encharcamento quanto longos períodos de desidratação. Não cubra os caules com esfagno compacto nem faça divisões frequentes. Observe folhas e raízes novas para ajustar a frequência das regas; a sazonalidade deve ser respeitada sem impor seca extrema.",
+    "dica": "🏆 Nesta micro-orquídea de campos rupestres, o segredo é combinar regas cuidadosas com raízes permanentemente arejadas. Prefira suporte pequeno e rugoso, em local de luz filtrada e ventilação suave. Durante o crescimento, hidrate conforme a secagem, evitando tanto encharcamento quanto longos períodos de desidratação. Não cubra os caules com esfagno compacto nem faça divisões frequentes. Observe folhas e raízes novas para ajustar a frequência das regas; respeite o ritmo da planta sem impor seca extrema.",
     revisaoCientificaIAR: {
         "nome": "Acianthera modestissima",
         "statusTaxonomico": "Nome aceito usado na ficha: Acianthera modestissima.",
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
-        "morfologiaDimensoes": "Pequena, discreta e tipicamente brasileira, a Acianthera modestissima é uma micro-orquídea endêmica de Minas Gerais. Seu porte reduzido faz com que as flores pareçam detalhes escondidos entre as folhas, recompensando quem observa a planta de perto. Diferentemente de muitas micro-orquídeas associadas apenas a florestas frias e encharcadas, Kew a relaciona a ambientes tropicais s",
-        "habitatAltitudeClima": "Epífita · floresta tropical sazonalmente seca. | Intermediário a quente · ventilado · sazonal.",
-        "distribuicaoGeografica": "Sudeste brasileiro · Minas Gerais.",
+        "morfologiaDimensoes": "Plantas de 1,5 a 4,5 cm; flores vináceas com sépalas de cerca de 5 mm.",
+        "habitatAltitudeClima": "Rupícola em quartzito e canga de campo rupestre; também registrada como epífita a 1.300–1.400 m. | Intermediário a quente · ventilado · sazonal.",
+        "distribuicaoGeografica": "Brasil: Bahia, Minas Gerais, Paraná, Rio de Janeiro e São Paulo.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://www.scielo.br/j/rod/a/F7w6Stqr8Q7ktJD6g7mJqdK/", "https://labesta.org/assets/pdf/Melo_et_al_2011.pdf", "https://orchidspecies.com/pleurmodestissima.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -228,7 +228,7 @@ export const pleurothallisModestissima = {
         "litoralQuente": "Adaptação moderada a boa se cultivada em sombra clara, forte ventilação e suporte pequeno que não retenha calor. Evite assumir que ela precisa de frio apenas por ser uma micro-orquídea. Escolha o ponto mais fresco, regue cedo e confira a umidade antes de repetir, evitando água parada durante as noites quentes e abafadas.",
         "montanhaFrio": "Boa adaptação, desde que o frio não venha acompanhado de substrato permanentemente molhado e pouca circulação de ar. Mantenha claridade filtrada, proteja de geadas e vento frio e aumente o intervalo entre regas conforme a mistura continuar úmida. Regue pela manhã."
     },
-    "mesesFloracao": [12, 1, 2, 3],
+    "mesesFloracao": [11, 12, 1, 2, 3, 4],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente" }
