@@ -41,7 +41,7 @@ export const aciantheraSonderiana = {
     },
     mesesFloracao: [2, 3, 4, 5],
     clima: "Intermediário a fresco, úmido e bem ventilado; evitar calor abafado prolongado.",
-    climaFloracao: "Gosta de clima úmido e temperaturas amenas, com boa ventilação. A montanha oferece condições favoráveis à floração; no litoral, procure o local mais fresco e protegido do calor noturno. Mantenha luz filtrada e umidade regular, principalmente enquanto surgem novos crescimentos. Não precisa de repouso seco nem de uma queda brusca de temperatura para florescer.",
+    climaFloracao: "Gosta de clima úmido e temperaturas amenas, com boa ventilação. A montanha oferece condições favoráveis à floração; no litoral, procure o local mais fresco e protegido do calor noturno. Mantenha luz filtrada e umidade regular, principalmente enquanto surgem novos crescimentos. Não precisa de repouso seco nem de uma queda brusca de temperatura para florescer. Mude de local sempre aos poucos.",
     iluminacao: {
         sombrite: "60% a 70%; em locais muito quentes, comece próximo de 70%",
         solDireto: "Não permitido",
@@ -50,8 +50,8 @@ export const aciantheraSonderiana = {
         seloLuz: "amarelo"
     },
     floracao: "Floresce principalmente de fevereiro a maio, podendo variar conforme o cultivo. As pequenas hastes formam cachos de flores que se abrem sucessivamente, de baixo para cima. Com pouco mais de 5 mm, apresentam tons amarelo-claros a alaranjados e sépalas laterais quase unidas. O perfume é muito suave, quando perceptível. Cada flor pode durar cerca de 15 dias, e a abertura sequencial prolonga a apresentação da haste.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Use água de baixa salinidade e enxágue as raízes entre aplicações.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    rega: "Manter as raízes regularmente úmidas, sem permitir secagem prolongada. Em placas ou pequenas montagens, pode exigir rega diária no período quente e seco; em vasos com esfagno, regar novamente quando o material começar a perder umidade superficial, sem deixá-lo compactado ou permanentemente encharcado. A combinação correta é muita disponibilidade de água com excelente oxigenação das raízes.",
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Use água de baixa salinidade e enxágue as raízes entre aplicações. Prefira sempre aplicar cedo, pela manhã, com boa ventilação.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Manter as raízes regularmente úmidas, sem permitir secagem prolongada. Em placas ou pequenas montagens, pode exigir rega diária no período quente e seco; em vasos com esfagno, regar novamente quando o material começar a perder umidade superficial, sem deixá-lo compactado ou permanentemente encharcado. A combinação correta é muita disponibilidade de água com excelente oxigenação das raízes. Prefira regar pela manhã e deixe o excesso escorrer por completo. Em dias frios ou chuvosos, aumente o intervalo conforme o suporte permanecer úmido. Folhas enrugadas ou bases escurecidas pedem revisão das regas e da ventilação.",
     suporte: [
         "🥇 Pequena placa de cortiça, madeira ou nó de pinho com fina camada de esfagno.",
         "🥈 Vaso pequeno e muito ventilado com esfagno solto.",
@@ -61,12 +61,12 @@ export const aciantheraSonderiana = {
     formasCultivo: {
         perfilVisual: "micro-pleurothalidina",
         destaque: "Placa / tronco",
-        resumo: "Miniatura predominantemente epífita, encontrada sobre troncos e galhos em ambientes úmidos. As raízes finas se beneficiam de muita aeração, mas a espécie não deve sofrer secagem prolongada, sobretudo no litoral quente.",
+        resumo: "Miniatura predominantemente epífita, encontrada sobre troncos e galhos em ambientes úmidos. As raízes finas se beneficiam de muita aeração, mas a espécie não deve sofrer secagem prolongada, sobretudo no litoral quente. Escolha conforme a umidade do seu ambiente.",
         metodos: [
-            { nome: "Placa / tronco", asset: "acianthera-sonderiana-placa", estrelas: 5, status: "Ideal", texto: "Reproduz bem o hábito epífito natural, mantendo as raízes muito aeradas. No litoral quente, exige atenção à frequência de rega e à umidade para evitar desidratação excessiva." },
+            { nome: "Placa / tronco", asset: "acianthera-sonderiana-placa", estrelas: 5, status: "Ideal", texto: "Reproduz bem o hábito epífito natural, mantendo as raízes muito aeradas. No litoral quente, exige atenção à frequência de rega e à umidade para evitar desidratação excessiva. Use superfície rugosa, amarre sem apertar o rizoma e confira a umidade diariamente nos períodos quentes." },
             { nome: "Árvore viva", asset: "arvore-viva", estrelas: 4, status: "Muito recomendado", texto: "Excelente alternativa em casca rugosa e local protegido, com umidade ambiental elevada e ventilação constante. Evite posições muito expostas ao sol e ao vento seco." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 4, status: "Muito recomendado", texto: "É uma alternativa especialmente útil no litoral quente porque desacelera a perda de água. Use vaso pequeno, mistura muito aberta e controle rigoroso para que a umidade não se transforme em encharcamento." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 3, status: "Adequado", texto: "Oferece excelente ventilação, mas seca mais rapidamente. Funciona melhor em ambiente úmido ou com regas frequentes e proteção contra vento quente." }
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 3, status: "Adequado", texto: "Oferece excelente ventilação, mas seca mais rapidamente. Funciona melhor em ambiente úmido ou com regas frequentes e proteção contra vento quente. Observe a secagem nos dias secos." }
         ]
     },
 
@@ -85,10 +85,10 @@ export const aciantheraSonderiana = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura + umidade moderada", finalidade: "Mantém a estrutura principal do vaso sem formar uma massa compacta." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "aeração + estabilidade", finalidade: "Aumenta macroporos, drenagem e estabilidade física da mistura." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "reserva hídrica", finalidade: "Protege as raízes finas contra secagem abrupta, especialmente em clima quente." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "15%", nota: "porosidade + durabilidade", finalidade: "Ajuda a preservar a estrutura aberta e a circulação de ar entre os componentes." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura + umidade moderada", finalidade: "Mantém a estrutura principal do vaso sem formar uma massa compacta. Quando os pedaços se esfarelarem e retiverem água demais, programe a troca." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "aeração + estabilidade", finalidade: "Aumenta macroporos, drenagem e estabilidade física da mistura. Ajuda o excesso de água a escorrer entre as raízes finas após cada rega, reduzindo o abafamento." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "reserva hídrica", finalidade: "Protege as raízes finas contra secagem abrupta, especialmente em clima quente. Mantenha-o solto e confira a umidade, pois compactado pode abafar as raízes." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "15%", nota: "porosidade + durabilidade", finalidade: "Ajuda a preservar a estrutura aberta e a circulação de ar entre os componentes. Use pedaços limpos e sem pó, lavando periodicamente." }
         ],
         alerta: "Não compacte o esfagno. Em clima quente, mantenha umidade regular, mas permita boa oxigenação e drenagem; raízes finas sofrem tanto com secagem prolongada quanto com substrato abafado.",
         notaEvidencia: "MACS 1.1 — revisão documental: Acianthera sonderiana é miniatura epífita cespitosa de raízes finas, com necessidade de umidade regular e boa ventilação. Cultivo principal em placa/tronco com mínima lâmina de esfagno solto e rizoma exposto; mistura visual alternativa para vaso pequeno e perfurado: 35% pinus fino/médio + 30% casca de arroz carbonizada + 20% esfagno de fibra longa solto + 15% carvão vegetal pequeno = 100%. Receita textual e itens visuais correspondem. Exatamente duas alternativas qualitativas distintas, sem percentuais; estimativas antigas de 55/25/20 e 45/30/25 não integram as receitas exibidas. Em clima quente monitorar secagem e evitar esfagno compactado. Classificações de suportes são heurísticas, não resultados experimentais. Não foram documentados ensaios quantitativos específicos nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
@@ -103,6 +103,14 @@ export const aciantheraSonderiana = {
     "Usar vaso profundo para uma planta pequena.",
     "Acumular sais sem lavar o suporte."
 ],
+
+    adaptacaoRegional: {
+
+        litoral: { texto: "Cultivo possível com atenção ao calor noturno. Escolha o ponto mais fresco e sombreado, com sombrite de 60% a 70% e ventilação constante. Regue cedo e confira a umidade, pois raízes finas secam depressa. Evite água parada junto à base durante noites quentes e abafadas." },
+
+        montanha: { texto: "As noites amenas tendem a favorecer esta miniatura de florestas montanas úmidas. Mantenha claridade filtrada, umidade regular e ventilação suave. Em períodos frios e chuvosos, aumente o intervalo entre regas conforme o suporte continuar molhado. Proteja de geadas e de vento frio e seco." }
+
+    },
 
     dica: "🏆 O diferencial desta miniatura é manter umidade ao redor das raízes finas sem cobrir o rizoma rastejante. Uma placa rugosa com uma película solta de esfagno pode funcionar bem, desde que receba ventilação e regas ajustadas à secagem real. Em ambientes quentes, observe o suporte, pois raízes pequenas perdem água depressa. Evite adubação concentrada e lave periodicamente o suporte para reduzir o acúmulo de sais. A estabilidade do enraizamento costuma ser mais valiosa que mudanças frequentes de vaso ou posição.",
 };

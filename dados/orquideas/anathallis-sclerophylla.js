@@ -8,7 +8,7 @@ export const anathallisSclerophylla = {
     dificuldade: "Fácil",
     origem: "América do Sul tropical e Antilhas venezuelanas",
     regiao: "Antilhas venezuelanas · América do Sul tropical (incl. Brasil)",
-    habitat: "Epífita de florestas úmidas e nebulosas, cerca de 480–3.100 m.",
+    habitat: "Epífita de florestas úmidas e nebulosas, cerca de 480–3.100 m. Também há registro no Brasil em mata de galeria associada a campo rupestre. Para o cultivo, isso reforça a importância de umidade frequente, ar renovado e proteção contra sol direto intenso.",
     clima: "Intermediário a fresco, úmido e muito ventilado.",
     descricao: "Anathallis sclerophylla é uma pequena orquídea epífita de florestas úmidas, atualmente reconhecida por Kew como Stelis sclerophylla. Forma touceiras de folhas carnosas e alongadas, sustentadas por ramicaules eretos, e emite racemos que podem reunir dezenas de flores branco-amareladas. As sépalas são estreitas e compridas, contrastando com as pétalas discretas e o pequeno labelo. Estudos de exemplares brasileiros descrevem plantas de 8 a 23 cm e até cerca de 40 flores por inflorescência. A espécie ocorre em diferentes altitudes da América do Sul tropical. Suas raízes finas e seu hábito epífito ajudam a explicar a importância de umidade frequente, boa ventilação e proteção contra sol direto intenso.",
     caracteristicas: [
@@ -39,7 +39,7 @@ export const anathallisSclerophylla = {
         raridade: 3
     },
     mesesFloracao: [10, 11, 12, 1, 2, 3, 4, 6],
-    climaFloracao: "Prefere umidade elevada, luz filtrada e noites mais amenas. Floresce com mais facilidade na montanha, mas pode se adaptar ao litoral se ficar longe do calor abafado. A ventilação ajuda a manter as raízes saudáveis sem ressecá-las. Não imponha seca para estimular flores: preserve a umidade durante o crescimento e proteja a planta dos extremos de temperatura.",
+    climaFloracao: "Prefere umidade elevada, luz filtrada e noites mais amenas. Floresce com mais facilidade na montanha, mas pode se adaptar ao litoral se ficar longe do calor abafado. A ventilação ajuda a manter as raízes saudáveis sem ressecá-las. Não imponha seca para estimular flores: preserve a umidade durante o crescimento e proteja a planta dos extremos de temperatura. Mude de local aos poucos.",
     iluminacao: {
         sombrite: "70% a 80%",
         solDireto: "Não permitido",
@@ -48,8 +48,8 @@ export const anathallisSclerophylla = {
         seloLuz: "azul"
     },
     floracao: "Pode florescer de outubro a abril e também em junho, conforme as condições de cultivo. As hastes longas apresentam numerosas flores delicadas, branco-amareladas, com sépalas finas e alongadas que se destacam das pétalas pequenas. Cada flor pode durar aproximadamente seis a sete dias, enquanto a haste permanece florida por mais tempo. Pode apresentar fragrância suave, ainda pouco caracterizada.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    rega: "Mantenha umidade frequente durante todo o crescimento, evitando que as raízes permaneçam completamente secas por períodos prolongados. Molhe bem e permita drenagem e renovação de ar após cada irrigação. Em montagens, a frequência pode ser alta no calor; em vaso, ajuste sempre pela velocidade real de secagem.",
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais. Prefira sempre aplicar cedo, pela manhã.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    rega: "Mantenha umidade frequente durante todo o crescimento, evitando que as raízes permaneçam completamente secas por períodos prolongados. Molhe bem e permita drenagem e renovação de ar após cada irrigação. Em montagens, a frequência pode ser alta no calor; em vaso, ajuste sempre pela velocidade real de secagem. Prefira regar pela manhã e deixe o excesso escorrer por completo. Em dias frios ou chuvosos, aumente o intervalo conforme o suporte permanecer úmido. Folhas enrugadas ou bases escurecidas indicam que as regas e a ventilação precisam ser revistas.",
     suporte: [
         "🥇 Placa de cortiça, madeira ou casca rugosa com pequena reserva de esfagno junto às raízes.",
         "🥈 Cachepô pequeno e muito ventilado.",
@@ -58,12 +58,12 @@ export const anathallisSclerophylla = {
     formasCultivo: {
         perfilVisual: "anathallis",
         destaque: "Placa / tronco",
-        resumo: "Espécie epífita de floresta tropical úmida, atualmente tratada por Kew como Stelis sclerophylla; é cultivada provisoriamente com umidade frequente e substrato bem aerado; as exigências exatas não foram medidas em ensaio específico.",
+        resumo: "Espécie epífita de floresta tropical úmida, atualmente tratada por Kew como Stelis sclerophylla; é cultivada provisoriamente com umidade frequente e substrato bem aerado; as exigências exatas não foram medidas em ensaio específico. Observe a secagem do seu ambiente.",
         metodos: [
-            { nome: "Placa / tronco", asset: "anathallis-sclerophylla-placa", estrelas: null, status: "Preferencial (provisório)", texto: "A montagem reproduz o hábito epífito e favorece aeração das raízes, mas sua superioridade sobre recipientes não foi demonstrada especificamente para esta espécie. Exige umidade frequente e proteção contra ressecamento prolongado." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Oferece excelente ventilação e espaço para a touceira e para as inflorescências, mantendo pequena reserva de umidade junto às raízes." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Boa alternativa prática com mistura leve e muito aerada. As aberturas laterais favorecem oxigenação e reduzem o risco de compactação." },
-            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: null, status: "Uso condicional", texto: "Pode ser usado em recipiente pequeno, com drenagem eficiente e substrato aberto, exigindo maior controle da umidade para preservar a aeração das raízes." }
+            { nome: "Placa / tronco", asset: "anathallis-sclerophylla-placa", estrelas: null, status: "Preferencial (provisório)", texto: "A montagem reproduz o hábito epífito e favorece aeração das raízes, mas sua superioridade sobre recipientes não foi demonstrada especificamente para esta espécie. Exige umidade frequente e proteção contra ressecamento prolongado. Fixe a planta sem apertar a base e confira diariamente nos períodos quentes." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Oferece excelente ventilação e espaço para a touceira e para as inflorescências, mantendo pequena reserva de umidade junto às raízes. Acompanhe a secagem nos dias secos." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Boa alternativa prática com mistura leve e muito aerada. As aberturas laterais favorecem oxigenação e reduzem o risco de compactação. Evite recipiente grande, que demora mais a secar." },
+            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: null, status: "Uso condicional", texto: "Pode ser usado em recipiente pequeno, com drenagem eficiente e substrato aberto, exigindo maior controle da umidade para preservar a aeração das raízes. Renove a mistura quando se desfizer." }
         ]
     },
     substrato: ["Chips de coco pequenos preparados + casca de arroz carbonizada + carvão vegetal pequeno","Casca de pinus fina/média + perlita adequada a miniaturas + esfagno de fibra longa solto"],
@@ -82,10 +82,10 @@ export const anathallisSclerophylla = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura", finalidade: "Mantém espaço para as raízes sem compactar a mistura." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "porosidade", finalidade: "Ajuda a manter o substrato leve e aerado." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "reserva hídrica", finalidade: "Reduz a secagem excessiva das raízes finas." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "15%", nota: "aeração", finalidade: "Complementa a estrutura drenante da mistura." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura", finalidade: "Mantém espaço para as raízes sem compactar a mistura. Troque a mistura quando os pedaços se esfarelarem e passarem a reter água demais." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "porosidade", finalidade: "Ajuda a manter o substrato leve e aerado. Também favorece o escoamento do excesso de água entre as raízes depois de cada rega." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "reserva hídrica", finalidade: "Reduz a secagem excessiva das raízes finas. Use em pequena quantidade e sem compactar, conferindo a umidade antes de regar, pois degradado pode abafar a base." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "15%", nota: "aeração", finalidade: "Complementa a estrutura drenante da mistura. Use pedaços limpos e sem pó, com lavagens periódicas para evitar o acúmulo de sais junto às raízes." }
         ],
         alerta: "A receita de 100% em volume destina-se apenas ao vaso pequeno. Na placa / tronco, manter raízes expostas e esfagno em camada fina. Não enterrar a base nem compactar o esfagno.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). A conclusão é documental, não quantitativa: sem validação experimental de percentuais nem classificação por estrelas. MACS 1.1 — estrutura visual alinhada à receita anteriormente cadastrada, preservando percentuais e duas alternativas qualitativas. Suporte principal: placa / tronco. Receita opcional para vaso: 35% pinus + 30% casca de arroz carbonizada + 20% esfagno + 15% carvão = 100%. Não há levantamento quantitativo individualizado de produtores nem ensaio comparativo específico; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente. Todos os métodos de cultivo exibem status qualitativo provisório ou condicional; não existe comparação direta documentada entre os quatro suportes para esta espécie. Evidências botânicas: POWO/Kew (https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77142174-1) e revisão taxonômica Santos, Toscano de Brito e Smidt (2019, Rodriguésia 70, e02722017, DOI 10.1590/2175-7860201970031). Essas fontes não comprovam a superioridade do suporte nem os percentuais da mistura."
@@ -246,8 +246,8 @@ export const anathallisSclerophylla = {
         }
     },
         adaptacaoRegional: {
-        litoral: { texto: "A ampla distribuição mostra tolerância térmica considerável, mas em clima quente é importante manter sombra clara, umidade atmosférica alta e ventilação constante. Noites muito quentes associadas a ar parado são o principal ponto de atenção." },
-        montanha: { texto: "Noites frescas, alta umidade e boa circulação de ar se aproximam bastante das condições montanas e de floresta nebulosa registradas para a espécie." }
+        litoral: { texto: "A ampla distribuição mostra tolerância térmica considerável, mas em clima quente é importante manter sombra clara, umidade atmosférica alta e ventilação constante. Noites muito quentes associadas a ar parado são o principal ponto de atenção. Regue cedo e confira a hidratação." },
+        montanha: { texto: "Noites frescas, alta umidade e boa circulação de ar se aproximam bastante das condições montanas e de floresta nebulosa registradas para a espécie. Proteja de geadas e de vento frio e seco. Em períodos frios e chuvosos, aumente o intervalo entre regas conforme o suporte continuar molhado." }
     },
     dica: "🏆 O principal desafio desta espécie é conservar a hidratação das raízes sem criar um ambiente parado e encharcado. Prefira um suporte pequeno ou recipiente arejado, com material que retenha apenas a umidade necessária entre regas. Observe a resposta da planta antes de aumentar o esfagno: folhas firmes e raízes ativas indicam equilíbrio, enquanto bases escurecidas exigem rever a ventilação. Em períodos quentes, proteja-a do aquecimento excessivo e mantenha a umidade do ar. Não imponha repouso seco apenas para estimular flores.",
 

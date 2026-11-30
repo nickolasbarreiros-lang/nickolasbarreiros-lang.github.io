@@ -25,8 +25,8 @@ export const aciantheraTeres = {
     "seloLuz": "vermelho"
   },
   "floracao": "Floresce principalmente de dezembro a fevereiro. As hastes eretas apresentam geralmente de sete a dez flores pequenas, em tons vináceos, alaranjados ou avermelhados, com sépalas de cerca de 5 a 6 mm. As sépalas laterais unidas lembram um pequeno barquinho, com labelo discreto no centro. Não costuma apresentar perfume perceptível. A duração das flores pode variar.",
-  "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais nas fendas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-  "rega": "Regue abundantemente durante a emissão de brotos e raízes, deixando a água escorrer por completo. Em placa ou suporte mineral, as raízes podem secar rápido, especialmente em dias quentes e ventilados; observe a planta antes de repetir a rega. Em vaso com brita e carvão, espere a mistura perder boa parte da umidade. Não confunda drenagem rápida com necessidade de deixar a planta vários dias sem água. Evite água parada entre as folhas e calor acumulado no suporte.",
+  "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais nas fendas. Prefira aplicar pela manhã.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+  "rega": "Regue abundantemente durante a emissão de brotos e raízes, deixando a água escorrer por completo. Em placa ou suporte mineral, as raízes podem secar rápido, especialmente em dias quentes e ventilados; observe a planta antes de repetir a rega. Em vaso com brita e carvão, espere a mistura perder boa parte da umidade. Não confunda drenagem rápida com necessidade de deixar a planta vários dias sem água. Evite água parada entre as folhas e calor acumulado no suporte. Prefira o período da manhã.",
   "suporte": "Montagem principal em placa de madeira: mantenha a base descoberta, amarre sem comprimir os ramicaules e acompanhe a secagem rápida das raízes. Como a espécie é predominantemente rupícola, a placa é uma adaptação prática, não uma reprodução do habitat. Em vaso baixo de barro, use mistura mineral muito aberta e proteja a brita do superaquecimento. Cesto de madeira exige regas mais frequentes; árvore viva exige casca rugosa, posição clara e fixação estável. A decisão entre os quatro suportes depende sobretudo da temperatura radicular e da frequência real de rega.",
   "substrato": [
     "Brita fina lavada e sem pó + carvão vegetal pequeno + perlita grossa",
@@ -190,7 +190,7 @@ export const aciantheraTeres = {
   },
   "adaptacaoRegional": {
     "litoralQuente": "Em clima quente, a sobrevivência pode ser boa se o suporte não superaquecer; para florescer, priorize maturação dos brotos e luminosidade filtrada alta. Sombra excessiva pode favorecer folhas sem indução floral, enquanto sol forte sobre rocha ou madeira seca pode danificar raízes. O IAR 80/100 não é probabilidade de florescer.",
-    "montanhaFrio": "A maior amplitude térmica pode reduzir o aquecimento radicular e facilitar aclimatação à luz, mas não substitui rega ajustada ao suporte. Em períodos frios e chuvosos, prolongue o intervalo de secagem sem criar repouso seco obrigatório.",
+    "montanhaFrio": "A maior amplitude térmica pode reduzir o aquecimento radicular e facilitar aclimatação à luz, mas não substitui rega ajustada ao suporte. Em períodos frios e chuvosos, prolongue o intervalo de secagem sem criar repouso seco obrigatório. Regue de preferência pela manhã.",
     "montanhaFria": ""
   },
   "mesesFloracao": [
@@ -302,28 +302,28 @@ export const aciantheraTeres = {
         "nome": "Brita fina",
         "proporcao": "45%",
         "nota": "drenagem mineral",
-        "finalidade": "Forma a maior parte do volume sem acumular água entre as raízes; usar granulometria compatível com vaso pequeno."
+        "finalidade": "Forma a maior parte do volume sem acumular água entre as raízes; usar granulometria compatível com vaso pequeno. Lave antes do uso."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal",
         "proporcao": "25%",
         "nota": "estrutura e macroporos",
-        "finalidade": "Reduz fechamento da mistura e cria canais de circulação de ar."
+        "finalidade": "Reduz fechamento da mistura e cria canais de circulação de ar. Use pedaços limpos e sem pó, com lavagens periódicas contra o acúmulo de sais."
       },
       {
         "asset": "casca-pinus",
         "nome": "Casca de pinus",
         "proporcao": "20%",
         "nota": "reserva hídrica moderada",
-        "finalidade": "Mantém uma fração orgânica para suavizar a secagem, sem sufocar as raízes rupícolas."
+        "finalidade": "Mantém uma fração orgânica para suavizar a secagem, sem sufocar as raízes rupícolas. Renove a mistura quando os pedaços se esfarelarem e passarem a reter água demais."
       },
       {
         "asset": "perlita",
         "nome": "Perlita grossa",
         "proporcao": "10%",
         "nota": "leveza e porosidade",
-        "finalidade": "Diminui densidade e favorece drenagem; não substituir por pedra-pomes."
+        "finalidade": "Diminui densidade e favorece drenagem; não substituir por pedra-pomes. Umedeça antes de manusear e misture bem aos componentes minerais, evitando levantar pó."
       }
     ],
     "alerta": "Não usar pedra-pomes. Não enterrar a base da planta; preservar drenagem e circulação de ar. A receita é para vaso, não para revestir integralmente placas ou troncos.",
