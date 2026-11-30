@@ -55,7 +55,299 @@ export const oncidiumSphacelatum = {
     "seloLuz": "amarelo"
   },
   "floracao": "Em cultivo no Brasil, há registros de floração em outubro e novembro. Produz hastes longas, arqueadas e ramificadas, com numerosas flores amarelas marcadas de castanho, de aproximadamente 2,5 cm. O perfume é suave ou discreto. As flores abrem progressivamente ao longo dos ramos; a haste pode manter a apresentação ornamental por várias semanas, mas não há dado brasileiro consistente sobre a duração de cada flor.",
-  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,5 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias.\n🌱 🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.": false
+  "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,5 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.",
+  "rega": "Regue abundantemente durante o desenvolvimento de brotos e raízes, deixando a mistura drenar e perder boa parte da umidade antes de repetir. Quando o crescimento desacelerar, aumente os intervalos: a espécie tolera períodos mais secos nessa fase. Durante o crescimento ativo, confira a umidade no centro do vaso antes de regar novamente. Não deixe água acumulada no recipiente.",
+  "suporte": [
+    "Vaso de barro",
+    "Vaso plástico vasado",
+    "Cachepô de madeira",
+    "Placa / Tronco"
+  ],
+  "formasCultivo": {
+    "perfilVisual": "oncidium",
+    "destaque": "Cachepô de Madeira",
+    "resumo": "Prefere raízes muito ventiladas; cachepô vazado ou suporte de madeira favorece esse hábito, desde que a hidratação acompanhe a secagem.",
+    "metodos": [
+      {
+        "nome": "Vaso de Barro",
+        "asset": "vaso-barro",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "Boa opção em recipiente quando a mistura é aberta, estável e seca adequadamente."
+      },
+      {
+        "nome": "Vaso plástico vasado",
+        "asset": "vaso-plastico-vasado",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "Alternativa prática para controlar a secagem; fixe a planta e mantenha os furos desobstruídos."
+      },
+      {
+        "nome": "Cachepô de Madeira",
+        "asset": "cesto-madeira",
+        "estrelas": 5,
+        "status": "Ideal",
+        "texto": "Favorece raízes expostas ao ar, respeitando o hábito epífito; pode exigir regas mais frequentes."
+      },
+      {
+        "nome": "Placa / tronco",
+        "asset": "placa-tronco",
+        "estrelas": 5,
+        "status": "Ideal",
+        "texto": "Respeita o hábito epífito e favorece aeração; escolha placa grande e ajuste a hidratação ao calor."
+      }
+    ]
+  },
+  "substrato": [
+    "Casca de pínus média + carvão vegetal granulado + esfagno picado",
+    "Casca de macadâmia média + chips de coco lavados + perlita grossa"
+  ],
+  "substratoVisual": {
+    "titulo": "Substrato ideal",
+    "contexto": "",
+    "resumo": "Raízes aeradas, retenção moderada e boa estabilidade.",
+    "justificativa": "Casca de pínus média sustenta a estrutura da mistura; chips de coco lavados ajudam a moderar a secagem. Carvão granulado e perlita compõem a fração de partículas mais abertas, sem dispensar a avaliação da umidade no centro do recipiente.",
+    "receitaTexto": "45% casca de pínus média + 25% chips de coco lavados + 20% carvão vegetal granulado + 10% perlita grossa.",
+    "perfil": [
+      "Raízes finas a médias",
+      "Aeração elevada",
+      "Retenção moderada",
+      "Drenagem eficiente",
+      "Baixa compactação"
+    ],
+    "comportamento": [
+      {
+        "nome": "Retenção",
+        "valor": 3,
+        "icone": "💧"
+      },
+      {
+        "nome": "Aeração",
+        "valor": 5,
+        "icone": "💨"
+      },
+      {
+        "nome": "Secagem",
+        "valor": 4,
+        "icone": "⚡"
+      },
+      {
+        "nome": "Compactação",
+        "valor": 1,
+        "icone": "🧱"
+      }
+    ],
+    "itens": [
+      {
+        "asset": "casca-pinus",
+        "nome": "Casca de pínus média",
+        "proporcao": "45%",
+        "nota": "estrutura",
+        "finalidade": "Forma a base drenante e preserva espaços de ar."
+      },
+      {
+        "asset": "chips-coco",
+        "nome": "Chips de coco lavados",
+        "proporcao": "25%",
+        "nota": "umidade",
+        "finalidade": "Ajuda a manter umidade moderada no crescimento."
+      },
+      {
+        "asset": "carvao-vegetal",
+        "nome": "Carvão vegetal granulado",
+        "proporcao": "20%",
+        "nota": "aeração",
+        "finalidade": "Integra a fração granulada da mistura, sem substituir a drenagem do recipiente."
+      },
+      {
+        "asset": "perlita",
+        "nome": "Perlita grossa",
+        "proporcao": "10%",
+        "nota": "porosidade",
+        "finalidade": "Favorece aeração sem compactação."
+      }
+    ],
+    "alerta": "Evite encharcamento prolongado, especialmente no centro de recipientes grandes."
+  },
+  "errosComuns": [
+    "Expor ao sol forte sem aclimatação.",
+    "Manter o centro do vaso encharcado.",
+    "Cultivar em ambiente abafado.",
+    "Usar vaso instável para touceira grande.",
+    "Replantar fora da emissão de raízes novas.",
+    "Cultivar em sombra profunda e reduzir flores.",
+    "Deixar brotos novos sem água no crescimento.",
+    "Dividir touceiras com poucas reservas."
+  ],
+  "revisaoCientificaIAR": {
+    "nome": "Oncidium sphacelatum",
+    "statusTaxonomico": "Espécie aceita segundo POWO/Kew.",
+    "sinonimosPrincipais": "Oncidium schrautianum; Oncidium stenostalix.",
+    "morfologiaDimensoes": "Epífita pseudobulbosa vigorosa, folhas longas, inflorescências ramificadas até cerca de 1,8 m, flores amarelas e castanhas.",
+    "habitatAltitudeClima": "Florestas tropicais, predominantemente epífita, ocasionalmente rupícola; clima quente a intermediário.",
+    "distribuicaoGeografica": "México, América Central e sudeste da Venezuela.",
+    "cultivoPremiacao": "Registros brasileiros de floração em outubro e novembro; demais meses não confirmados.",
+    "confianca": "moderada",
+    "fontes": [
+      "POWO/Kew",
+      "NC State Extension",
+      "Smithsonian Gardens",
+      "American Orchid Society",
+      "Merten Orquídeas",
+      "Orquídeas no Apê"
+    ]
+  },
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 31,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 4,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 2,
+        "peso": 20
+      }
+    }
+  },
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "litoralQuente": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 74,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "tituloMontanha": "Regiões de montanha e noites frescas",
+    "litoral": {
+      "texto": "Adapta-se ao calor com ventilação constante e umidade ambiente elevada. Regue conforme a secagem das raízes e proteja as folhas do sol mais forte."
+    },
+    "montanha": {
+      "texto": "Aproveite a luminosidade abundante e as noites mais frescas, protegendo de frio intenso. No período de crescimento lento, reduza as regas e evite substrato encharcado."
+    }
+  },
+  "dica": "Ao perceber novos brotos, observe também o surgimento das pontas das raízes: esse é o momento mais favorável para trocar o recipiente ou dividir a touceira. Escolha um suporte firme, com espaço para os próximos pseudobulbos, pois as hastes podem ficar muito longas e pesadas. Evite divisões pequenas e não deixe a planta balançar após o replante. Durante o crescimento, regue bem, mas confira a secagem interna antes de repetir a rega.",
+  "creditosFotos": [
+    {
+      "autor": "Dalton Holland Baptista",
+      "origem": "https://commons.wikimedia.org/wiki/File:Oncidium_sphacelatum_2.jpg",
+      "licenca": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "nomeLicenca": "CC BY-SA 3.0",
+      "alteracoes": false
+    },
+    {
+      "autor": "Rhododendrites",
+      "origem": "https://commons.wikimedia.org/wiki/File:Oncidium_sphacelatum_(42110).jpg",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "nomeLicenca": "CC BY-SA 4.0",
+      "alteracoes": false
+    },
+    {
+      "autor": "Rhododendrites",
+      "origem": "https://commons.wikimedia.org/wiki/File:Oncidium_sphacelatum_(42115).jpg",
+      "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "nomeLicenca": "CC BY-SA 4.0",
+      "alteracoes": false
+    },
+    {
+      "autor": "Fotografia do catálogo do fornecedor (autoria não identificada)",
+      "origem": "https://images.tcdn.com.br/img/img_prod/1106264/oncidium_sphacelatum_com_haste_floral_851_1_029002a0c6cbbc9f313ff963fa6a2f41.jpg",
+      "licenca": "Direitos reservados — autorização de reprodução não verificada",
+      "nomeLicenca": "Direitos reservados",
+      "alteracoes": false
     }
   ]
 };
