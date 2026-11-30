@@ -1,16 +1,28 @@
-# Auditoria MANA 1.0 — implementação 08 (continuação)
+# MANA 1.0 — Implementação editorial, lote 08 (10 fichas)
 
-Data: 29/11/2026. Branch: main. Base anterior: commit 5c671b21434b38d21f56634441250de68ab98db5 (Laelia fournieri).
+Data: 29/11/2026 | Branch: main
 
-## Laelia gloriosa
-- Arquivo: dados/orquideas/laelia-gloriosa.js
-- Correção editorial aplicada: removida a prescrição experimental pública de SeaCrop 1 mL/L a cada 15 dias (não verificada especificamente para a espécie), substituída por orientação sem dose ou periodicidade inventadas.
-- Retiradas advertências genéricas duplicadas sobre soma de adubos dos cartões, pois a regra global é exibida ao lado do título.
-- Preservadas recomendações e concentrações anteriormente cadastradas de bokashi 1 g/vaso de 1 L, mineral 1 g/L, fertilizante líquido 0,5 g/L; estas **não** foram homologadas cientificamente nesta passagem e exigem confirmação de rótulos e comparação das matrizes MANA.
-- Revisão do texto público: parcial; MANA, rótulos comerciais, 25 produtores, justificativas de notas, compatibilidade, testes de tela e homologação científica: **pendentes**.
-- Situação: **edição editorial confirmada, ficha não homologada**. Não elevar contador de 71 fichas revisadas integralmente.
+Este relatório complementa a nota preliminar já existente neste caminho. A revisão dos menus de **Adubação** abaixo foi gravada na branch main, com releitura de cada arquivo, sem alteração dos outros campos. Não equivale à homologação científica das formulações, doses, periodicidade ou matrizes MANA.
 
-## Controle de integridade
-- A leitura inicial de main confirmou 159 entradas no diretório dados/orquideas (incluindo arquivos auxiliares), sem equivalência automática com as 156 fichas do índice.
-- Relatórios MANA-1.0-LOTE-08 até MANA-1.0-LOTE-14 registram triagens textuais, não conclusão editorial ou científica.
-- Próximo passo: concluir a análise integral de Laelia gloriosa conforme PROTOCOLO_MANA_1.0.md e protocolo V4.9, antes de elevar o progresso oficial.
+## Fichas do lote 08
+1. `dados/orquideas/lockhartia-lunifera.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Modalidades orgânica/mineral anteriormente não recomendadas preservadas onde aplicável.
+2. `dados/orquideas/jacquiniella-globosa.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Modalidades orgânica/mineral anteriormente não recomendadas preservadas onde aplicável.
+3. `dados/orquideas/camaridium-carinatum.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Alerta de toxicidade da torta de mamona incluído.
+4. `dados/orquideas/acianthera-pubescens.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Modalidades orgânica/mineral anteriormente não recomendadas preservadas onde aplicável.
+5. `dados/orquideas/maxillaria-leucaimata.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Alerta de toxicidade da torta de mamona incluído.
+6. `dados/orquideas/coelogyne-asperata.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Alerta de toxicidade da torta de mamona incluído.
+7. `dados/orquideas/coelogyne-flaccida.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Alerta de toxicidade da torta de mamona incluído.
+8. `dados/orquideas/howeara-lava-burst.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Modalidades orgânica/mineral anteriormente não recomendadas preservadas onde aplicável.
+9. `dados/orquideas/epicattleya-rene-marques.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Alerta de toxicidade da torta de mamona incluído.
+10. `dados/orquideas/coelogyne-fimbriata.js` — revisão editorial do menu aplicada; prescrição experimental pública de SeaCrop removida; dose/intervalo de bioestimulante tratados como não estabelecidos. Alerta de toxicidade da torta de mamona incluído.
+
+## Critérios e limitações
+- As dez fichas **não** estavam relacionadas nos arquivos MANA-1.0-IMPLEMENTACAO-01.md a 07.md (checagem anterior às edições).
+- Preservados os demais menus, fotografias, índices e estrutura das fichas. A atualização foi feita exclusivamente no valor da propriedade `adubacao`.
+- Mantidas, por enquanto, as concentrações preexistentes das modalidades orgânica, mineral e líquida. Sua validade depende de confronto com rótulos, estudos, matrizes e práticas de produtores; não foram revalidadas neste lote.
+- Em bioestimulantes, retirada prescrição quantitativa pública não fundamentada, sem substituir por outra hipótese numérica.
+- Parte das orientações sazonais preexistentes exige investigação técnica posterior. A conclusão **editorial desta passagem não significa homologação científica definitiva**.
+- A ficha Laelia gloriosa fora da lista foi editada no início de uma passagem anterior e permanece fora deste conjunto de dez.
+
+## Próximas verificações
+Rótulos comerciais (inclusive NPK e temperatura de liberação), matriz MANA, evidência individual, sazonalidade, alertas globais e inspeção visual desktop/mobile/impressão. Não declarar homologação até concluir estes itens.
