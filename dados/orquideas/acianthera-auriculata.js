@@ -56,11 +56,12 @@ export const aciantheraAuriculata = {
         justificativa: "Acianthera auriculata é uma microepífita de raízes finas que precisa de umidade regular e boa oxigenação. A montagem principal em placa ou tronco mantém as raízes expostas, com apenas uma fina camada de esfagno solto. Em vaso pequeno e muito perfurado, a casca de pinus dá apoio, a casca de arroz carbonizada e o carvão favorecem a aeração e o esfagno ajuda a conservar umidade. Não compacte o substrato nem deixe as raízes ressecarem por períodos prolongados.",
         receitaTexto: "Placa / tronco: raízes expostas e fina camada de esfagno de fibra longa solto. Para vaso pequeno muito perfurado: 40% casca de pinus fina/média + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
         perfil: ["Raízes epífitas finas", "Aeração muito alta", "Umidade regular", "Secagem controlada", "Baixa compactação", "Base da planta exposta"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
-            { nome: "Retenção", valor: 2, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
+            { nome: "Retenção", valor: 3, icone: "💧" },
+            { nome: "Aeração", valor: 4, icone: "💨" },
             { nome: "Secagem", valor: 4, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "40%", nota: "estrutura + retenção moderada", finalidade: "Cria a estrutura principal e alguma reserva hídrica sem fechar os espaços de ar. Quando começa a fragmentar, a mistura passa a reter água por mais tempo e deve ser renovada." },

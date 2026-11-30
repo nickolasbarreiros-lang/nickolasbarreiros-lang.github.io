@@ -34,7 +34,7 @@ export const aeridesOdorata = {
         seloLuz: "vermelho"
     },
     floracao: "Floresce principalmente na primavera e no início do verão, podendo variar conforme o exemplar. Os cachos pendentes, semelhantes a caudas de raposa, carregam numerosas flores cerosas brancas ou rosadas, com detalhes púrpura e cerca de 3 cm. O perfume é intenso e adocicado, lembrando erva-cidreira ou especiarias. Cada flor pode permanecer aberta por aproximadamente 14 dias, enquanto o cacho pode continuar vistoso por várias semanas.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Intercale regas com água pura para evitar depósitos de sais. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante períodos quentes e de crescimento ativo, regue abundantemente e com frequência, molhando completamente as raízes e permitindo secagem rápida em seguida. Plantas em cestos podem precisar de regas muito frequentes no verão. No período mais fresco, reduza conforme a evaporação diminuir, mas não imponha repouso seco.",
     suporte: [
         "🥇 Cesto vazado de madeira ou plástico, permitindo raízes livres e ótima circulação de ar.",
@@ -61,11 +61,12 @@ export const aeridesOdorata = {
         justificativa: "Aerides odorata é uma vandácea monopodial epífita de raízes aéreas grossas. O cultivo principal mantém as raízes soltas e expostas, sem substrato, para receber água e secar com boa circulação de ar. Em cesto ou vaso muito vazado, uma pequena quantidade de casca de pinus grossa, carvão, casca de arroz carbonizada e esfagno solto pode dar apoio à planta sem envolver ou comprimir as raízes. Observe a secagem e evite deixar água acumulada na base.",
         receitaTexto: "Cultivo principal Raízes Soltas: sem substrato. Mistura opcional de apoio para cesto ou vaso muito vazado: 45% casca de pinus grossa + 35% carvão vegetal grosso + 10% casca de arroz carbonizada + 10% esfagno de fibra longa solto.",
         perfil: ["Raízes grossas", "Aeração máxima", "Raízes expostas", "Secagem rápida", "Baixa compactação", "Pouco substrato"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
             { nome: "Retenção", valor: 2, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
+            { nome: "Aeração", valor: 4, icone: "💨" },
             { nome: "Secagem", valor: 4, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura + macroporos", finalidade: "Mantém grandes espaços de ar e serve de apoio às raízes sem formar uma massa compacta." },

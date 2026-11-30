@@ -34,7 +34,7 @@ export const aciantheraAveniformis = {
         seloLuz: "azul"
     },
     floracao: "Floresce principalmente entre julho e setembro. As flores são minúsculas, com cerca de 3 mm, geralmente solitárias em cada brotação, amarelo-alaranjadas com linhas avermelhadas ou castanhas. Surgem discretamente entre as folhas carnosas da planta rastejante e não apresentam aroma perceptível. A duração das flores pode variar.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias; intercale regas com água pura e evite depósitos brancos no rizoma.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais no rizoma.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha hidratação frequente sem saturação permanente. Em montagem, pode exigir regas muito frequentes no calor porque a pequena massa radicular seca rapidamente; em vaso, permita leve perda de umidade superficial antes da nova irrigação. O objetivo é um ciclo de molhar bem, renovar o ar e voltar a regar antes de ocorrer desidratação prolongada.",
     suporte: ["Placa pequena de madeira, cortiça ou casca rugosa, acompanhando o crescimento reptante.", "Cachepô pequeno e bem ripado.", "Vaso pequeno, raso e muito perfurado."],
     formasCultivo: {
@@ -56,11 +56,12 @@ export const aciantheraAveniformis = {
         justificativa: "Acianthera aveniformis é uma epífita pequena, de raízes muito finas, que precisa de umidade frequente sem perder a circulação de ar. Em vaso pequeno, raso e perfurado, a casca de pinus sustenta a mistura, a casca de arroz carbonizada e o carvão ajudam a manter espaços de ar e o esfagno solto conserva uma pequena reserva de umidade. Deixe o rizoma exposto e observe a velocidade de secagem para ajustar as regas, evitando tanto o encharcamento quanto a desidratação prolongada.",
         receitaTexto: "Mistura-base sugerida para vaso pequeno, raso e muito perfurado: 40% casca de pinus fina/média + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno solto.",
         perfil: ["Raízes epífitas muito finas", "Aeração muito alta", "Umidade frequente", "Secagem relativamente rápida", "Baixa compactação", "Rizoma sempre exposto"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
-            { nome: "Retenção", valor: 2, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
+            { nome: "Retenção", valor: 3, icone: "💧" },
+            { nome: "Aeração", valor: 4, icone: "💨" },
             { nome: "Secagem", valor: 4, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "40%", nota: "estrutura + retenção moderada", finalidade: "Forma a estrutura principal sem criar uma massa fina. À medida que envelhece e fragmenta, aumenta a retenção e reduz a aeração; esse é o principal sinal para antecipar o replante." },

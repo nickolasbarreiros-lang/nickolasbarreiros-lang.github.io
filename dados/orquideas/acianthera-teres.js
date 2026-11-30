@@ -4,7 +4,7 @@ export const aciantheraTeres = {
   "nome": "Acianthera teres",
   "genero": "Acianthera",
   "tipo": "Espécie botânica",
-  "dificuldade": "Moderada",
+  "dificuldade": "Fácil",
   "fotos": [
     "https://upload.wikimedia.org/wikipedia/commons/3/3f/Acianthera_teres_02.jpg",
     "https://acdn-us.mitiendanube.com/stores/002/752/705/products/fb_img_16932753868851-5df709cb99a7e5922a16932770003337-1024-1024.webp",
@@ -25,7 +25,7 @@ export const aciantheraTeres = {
     "seloLuz": "vermelho"
   },
   "floracao": "Floresce principalmente de dezembro a fevereiro. As hastes eretas apresentam geralmente de sete a dez flores pequenas, em tons vináceos, alaranjados ou avermelhados, com sépalas de cerca de 5 a 6 mm. As sépalas laterais unidas lembram um pequeno barquinho, com labelo discreto no centro. Não costuma apresentar perfume perceptível. A duração das flores pode variar.",
-  "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias; evite sais nas fendas rochosas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+  "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais nas fendas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
   "rega": "Regue abundantemente durante a emissão de brotos e raízes, deixando a água escorrer por completo. Em placa ou suporte mineral, as raízes podem secar rápido, especialmente em dias quentes e ventilados; observe a planta antes de repetir a rega. Em vaso com brita e carvão, espere a mistura perder boa parte da umidade. Não confunda drenagem rápida com necessidade de deixar a planta vários dias sem água. Evite água parada entre as folhas e calor acumulado no suporte.",
   "suporte": "Montagem principal em placa de madeira: mantenha a base descoberta, amarre sem comprimir os ramicaules e acompanhe a secagem rápida das raízes. Como a espécie é predominantemente rupícola, a placa é uma adaptação prática, não uma reprodução do habitat. Em vaso baixo de barro, use mistura mineral muito aberta e proteja a brita do superaquecimento. Cesto de madeira exige regas mais frequentes; árvore viva exige casca rugosa, posição clara e fixação estável. A decisão entre os quatro suportes depende sobretudo da temperatura radicular e da frequência real de rega.",
   "substrato": [
@@ -62,48 +62,57 @@ export const aciantheraTeres = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 32.5,
-    "classificacao": "Moderada",
+    "indice": 28,
+    "classificacao": "Fácil",
     "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
-        "notaDificuldade": 3,
+        "notaDificuldade": 2,
+        "justificativa": "Origem em áreas quentes (IOSPE).",
         "peso": 15
       },
       "rega": {
-        "notaDificuldade": 4,
+        "notaDificuldade": 2,
+        "justificativa": "Aceita secar um a dois dias entre regas (IOSPE).",
         "peso": 15
       },
       "umidade": {
         "notaDificuldade": 3,
+        "justificativa": "Boa umidade ambiente (Orquidário Aparecida).",
         "peso": 10
       },
       "ventilacao": {
         "notaDificuldade": 3,
+        "justificativa": "Boa ventilação, regular.",
         "peso": 10
       },
       "luminosidade": {
         "notaDificuldade": 2,
+        "justificativa": "Relatos de sombrite 70% (Aparecida) a muito sol (IOSPE).",
         "peso": 10
       },
       "raizesSubstrato": {
-        "notaDificuldade": 4,
+        "notaDificuldade": 2,
+        "justificativa": "Montada em ripa; drenagem é o cuidado principal.",
         "peso": 10
       },
       "sazonalidade": {
-        "notaDificuldade": 2,
+        "notaDificuldade": 1,
+        "justificativa": "Sem repouso obrigatório relatado (inferência).",
         "peso": 10
       },
       "floracao": {
-        "notaDificuldade": 4,
+        "notaDificuldade": 2,
+        "justificativa": "Fontes descrevem como fácil, sem indução especial (inferência).",
         "peso": 20
       }
     },
     "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
       "dificil": "51–89",
-      "extrema": "90–100"
+      "muitoDificil": "90–100"
     }
   },
   "indiceAdaptacaoRegional": {
@@ -264,6 +273,7 @@ export const aciantheraTeres = {
       "Base da planta exposta",
       "Baixa compactação"
     ],
+    "modeloComportamento": "MACS-1.2",
     "comportamento": [
       {
         "nome": "Retenção",
@@ -277,7 +287,7 @@ export const aciantheraTeres = {
       },
       {
         "nome": "Secagem",
-        "valor": 4,
+        "valor": 5,
         "icone": "⚡"
       },
       {
@@ -288,7 +298,7 @@ export const aciantheraTeres = {
     ],
     "itens": [
       {
-        "asset": "brita-pura",
+        "asset": "brita",
         "nome": "Brita fina",
         "proporcao": "45%",
         "nota": "drenagem mineral",

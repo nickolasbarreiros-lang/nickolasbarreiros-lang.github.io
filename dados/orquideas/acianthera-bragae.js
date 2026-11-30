@@ -5,7 +5,7 @@ export const aciantheraBragae = {
     genero: "Acianthera",
     tipo: "Espécie botânica",
     sinonimo: "Pleurothallis sarracenia; Physosiphon bragae",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     origem: "Brasil",
     regiao: "Mata Atlântica do Sudeste e Sul do Brasil",
     habitat: "Epífita ou litófita de floresta tropical úmida.",
@@ -56,11 +56,12 @@ export const aciantheraBragae = {
         justificativa: "A receita 45/25/20/10 é proposta horticultural não homologada quantitativamente para Acianthera bragae; o cultivo principal em placa/tronco não utiliza percentuais volumétricos. Acianthera bragae é uma miniatura epífita ou litófita de crescimento rasteiro. A montagem em placa ou tronco mantém o rizoma exposto e as raízes ventiladas, sem necessidade de uma camada volumosa de substrato. Em vaso raso e muito perfurado, a casca de pinus e a casca de arroz carbonizada mantêm a mistura aberta, o carvão favorece a drenagem e uma pequena porção de esfagno solto ajuda a conservar umidade. Mantenha regas frequentes conforme a secagem, sem compactar o esfagno nem cobrir o rizoma.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para vaso pequeno e muito perfurado (não se aplica à montagem principal em placa/tronco): 45% Casca de pinus — fina/média + 25% Casca de arroz carbonizada + 20% Carvão vegetal — pequeno + 10% Esfagno — fibra longa (solto).",
         perfil: ["Raízes finas", "Alta aeração", "Umidade frequente", "Secagem rápida", "Baixa compactação", "Rizoma exposto"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
-            { nome: "Retenção", valor: 2, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
+            { nome: "Retenção", valor: 3, icone: "💧" },
+            { nome: "Aeração", valor: 4, icone: "💨" },
             { nome: "Secagem", valor: 4, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus — fina/média", proporcao: "45%", nota: "estrutura + retenção moderada", finalidade: "Forma a estrutura principal sem fechar excessivamente os espaços de ar." },
@@ -100,48 +101,57 @@ export const aciantheraBragae = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 29,
-        "classificacao": "Moderada",
+        "indice": 28,
+        "classificacao": "Fácil",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
-                "notaDificuldade": 1,
+                "notaDificuldade": 2,
+                "justificativa": "Intermediária a quente (Currlin).",
                 "peso": 15
             },
             "rega": {
                 "notaDificuldade": 2,
+                "justificativa": "Regar após secar (Currlin); substrato bem drenado (4 Estações).",
                 "peso": 15
             },
             "umidade": {
                 "notaDificuldade": 2,
+                "justificativa": "Umidade ambiente média é adequada (4 Estações).",
                 "peso": 10
             },
             "ventilacao": {
-                "notaDificuldade": 2,
+                "notaDificuldade": 3,
+                "justificativa": "Sem dado externo; mantida boa ventilação (inferência).",
                 "peso": 10
             },
             "luminosidade": {
-                "notaDificuldade": 1,
+                "notaDificuldade": 3,
+                "justificativa": "Meia-sombra, sombrite 70%.",
                 "peso": 10
             },
             "raizesSubstrato": {
                 "notaDificuldade": 2,
+                "justificativa": "Placa, barro ou cachepô (4 Estações).",
                 "peso": 10
             },
             "sazonalidade": {
                 "notaDificuldade": 1,
+                "justificativa": "Sem repouso relatado (inferência).",
                 "peso": 10
             },
             "floracao": {
-                "notaDificuldade": 1,
+                "notaDificuldade": 2,
+                "justificativa": "Cultivo classificado como fácil (4 Estações); floração sem nota própria (inferência).",
                 "peso": 20
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
-            "extrema": "90–100"
+            "muitoDificil": "90–100"
         }
     },
     indiceAdaptacaoRegional: {

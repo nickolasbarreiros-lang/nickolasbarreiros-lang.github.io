@@ -48,7 +48,7 @@ export const anathallisSclerophylla = {
         seloLuz: "azul"
     },
     floracao: "Pode florescer de outubro a abril e também em junho, conforme as condições de cultivo. As hastes longas apresentam numerosas flores delicadas, branco-amareladas, com sépalas finas e alongadas que se destacam das pétalas pequenas. Cada flor pode durar aproximadamente seis a sete dias, enquanto a haste permanece florida por mais tempo. Pode apresentar fragrância suave, ainda pouco caracterizada.",
-    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Intercale regas com água pura para evitar depósitos de sais. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha umidade frequente durante todo o crescimento, evitando que as raízes permaneçam completamente secas por períodos prolongados. Molhe bem e permita drenagem e renovação de ar após cada irrigação. Em montagens, a frequência pode ser alta no calor; em vaso, ajuste sempre pela velocidade real de secagem.",
     suporte: [
         "🥇 Placa de cortiça, madeira ou casca rugosa com pequena reserva de esfagno junto às raízes.",
@@ -74,11 +74,12 @@ export const anathallisSclerophylla = {
         justificativa: "Anathallis sclerophylla é uma epífita de ambientes úmidos, com raízes finas que precisam de hidratação frequente e boa circulação de ar. A montagem em placa ou tronco, com uma camada fina de esfagno solto, pode favorecer a aeração das raízes, mas não foi comparada experimentalmente com os recipientes nesta espécie. Em vaso pequeno e perfurado, a casca de pinus oferece apoio, a casca de arroz carbonizada e o carvão preservam espaços de ar e o esfagno ajuda a conservar umidade. Evite compactar a mistura e ajuste as regas à secagem observada.",
         receitaTexto: "Placa / tronco: raízes expostas e fina camada de esfagno de fibra longa solto. Para vaso pequeno: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% esfagno de fibra longa solto + 15% carvão vegetal pequeno.",
         perfil: ["Epífita de ambiente úmido", "Raízes oxigenadas", "Umidade frequente", "Boa ventilação", "Evitar compactação"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
             { nome: "Retenção", valor: 3, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
-            { nome: "Secagem", valor: 3, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Aeração", valor: 4, icone: "💨" },
+            { nome: "Secagem", valor: 4, icone: "⚡" },
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura", finalidade: "Mantém espaço para as raízes sem compactar a mistura." },

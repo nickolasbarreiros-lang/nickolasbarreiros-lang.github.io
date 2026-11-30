@@ -77,11 +77,12 @@ export const aciantheraSonderiana = {
         justificativa: "A mistura 35/30/20/15 é proposta horticultural não homologada quantitativamente para Acianthera sonderiana; as orientações de produtores são qualitativas. A montagem principal em placa/tronco não emprega percentuais volumétricos. Acianthera sonderiana é uma epífita de raízes finas que precisa de umidade regular e boa circulação de ar. A montagem principal em placa ou tronco utiliza apenas uma camada muito fina de esfagno solto, mantendo as raízes ventiladas. Em vaso pequeno e perfurado, a casca de pinus, a casca de arroz carbonizada e o carvão preservam espaços de ar, enquanto o esfagno ajuda a conservar umidade. Em dias quentes, observe a secagem e ajuste a frequência das regas, sem compactar a mistura.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA, somente para vaso pequeno e perfurado: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% esfagno de fibra longa solto + 15% carvão vegetal pequeno. Ajustar granulometria e rega conforme secagem observada.",
         perfil: ["Raízes finas", "Alta aeração", "Umidade constante", "Secagem moderada", "Baixa compactação", "Vaso pequeno"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
             { nome: "Retenção", valor: 3, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
-            { nome: "Secagem", valor: 3, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Aeração", valor: 4, icone: "💨" },
+            { nome: "Secagem", valor: 4, icone: "⚡" },
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura + umidade moderada", finalidade: "Mantém a estrutura principal do vaso sem formar uma massa compacta." },

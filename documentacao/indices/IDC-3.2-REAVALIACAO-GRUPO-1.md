@@ -2,7 +2,7 @@
 
 Data: 30/11/2026. Cenário adotado: planta adulta, cultivador médio no Brasil.
 
-**Evidência:** consulta online feita em 30/11/2026. As notas são interpretação editorial; nenhuma fonte pontua os critérios do IDC. Não constituem homologação. Nenhuma ficha foi alterada. Alteradas após a consulta: teres, bragae e glumacea.
+**Evidência:** consulta online feita em 30/11/2026. As notas são interpretação editorial; nenhuma fonte pontua os critérios do IDC. Não constituem homologação. Só as fichas teres e bragae receberam novos índices nesta branch. Alteradas após a consulta: teres, bragae e glumacea.
 
 ## Fontes consultadas
 
@@ -25,22 +25,24 @@ Data: 30/11/2026. Cenário adotado: planta adulta, cultivador médio no Brasil.
 
 ## Decisão de 30/11/2026
 
-Manter como estão nas fichas: *A. pubescens* (29, Moderada, 4 estrelas), *A. sonderiana* (sem índice, Moderada, 4 estrelas), *Aerides odorata* (35, Moderada, 4 estrelas) e *A. glumacea* (52, Difícil, 2 estrelas). As outras seis fichas continuam como proposta, aguardando aprovação.
+Manter como estão nas fichas: *A. pubescens* (29, Moderada, 4 estrelas), *A. sonderiana* (sem índice, Moderada, 4 estrelas), *Aerides odorata* (35, Moderada, 4 estrelas) e *A. glumacea* (52, Difícil, 2 estrelas). Aprovado depois: aplicar 28 (Fácil, 4 estrelas) em *A. teres* e *A. bragae*; manter como estão *A. auriculata*, *A. aveniformis*, *A. modestissima* e *Anathallis sclerophylla*.
 
 | Ficha | Site hoje (índice · classe · estrelas de cultivo) | Proposta |
 |---|---|---|
-| *Acianthera auriculata* | 33 · Moderada · 4★ | 40 · Moderada · 3★ |
-| *Acianthera aveniformis* | 29 · Moderada · 4★ | 36 · Moderada · 3★ |
+| *Acianthera auriculata* | 33 · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
+| *Acianthera aveniformis* | 29 · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
 | *Acianthera bragae* | 29 · Moderada · 4★ | 28 · Fácil · 4★ |
 | *Acianthera glumacea* | 52 · Difícil · 2★ | Mantido como na ficha (decisão do responsável) |
-| *Acianthera modestissima* | 41 · Moderada · 3★ | 39 · Moderada · 3★ |
+| *Acianthera modestissima* | 41 · Moderada · 3★ | Mantido como na ficha (decisão do responsável) |
 | *Acianthera pubescens* | 29 · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
 | *Acianthera sonderiana* | — · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
 | *Acianthera teres* | 32.5 · Moderada · 4★ | 28 · Fácil · 4★ |
 | *Aerides odorata* | 35 · Moderada · 4★ | Mantido como na ficha (decisão do responsável) |
-| *Anathallis sclerophylla* | 18 · Fácil · 4★ | 39 · Moderada · 3★ |
+| *Anathallis sclerophylla* | 18 · Fácil · 4★ | Mantido como na ficha (decisão do responsável) |
 
 ## Acianthera auriculata
+
+> **Proposta não adotada.** Mantidos os valores atuais da ficha; a análise abaixo fica como registro.
 
 Soma 260; IDC 40,0 → **40** (Moderada, 3 estrelas).
 
@@ -56,6 +58,8 @@ Soma 260; IDC 40,0 → **40** (Moderada, 3 estrelas).
 | Floração | 20 | 1 | 2 | Floresce na montanha e também no litoral com proteção. |
 
 ## Acianthera aveniformis
+
+> **Proposta não adotada.** Mantidos os valores atuais da ficha; a análise abaixo fica como registro.
 
 Soma 245; IDC 36,25 → **36** (Moderada, 3 estrelas).
 
@@ -103,6 +107,8 @@ Soma 240; IDC 35,0 → **35** (Fácil, 4 estrelas).
 | Floração | 20 | 3 | 2 | Fácil floração (Orquídeas Gaúchas). |
 
 ## Acianthera modestissima
+
+> **Proposta não adotada.** Mantidos os valores atuais da ficha; a análise abaixo fica como registro.
 
 Soma 255; IDC 38,75 → **39** (Moderada, 3 estrelas).
 
@@ -184,6 +190,8 @@ Soma 265; IDC 41,25 → **41** (Moderada, 3 estrelas).
 | Floração | 20 | 3 | 3 | Exige boa luz e raízes vigorosas. |
 
 ## Anathallis sclerophylla
+
+> **Proposta não adotada.** Mantidos os valores atuais da ficha; a análise abaixo fica como registro.
 
 Soma 255; IDC 38,75 → **39** (Moderada, 3 estrelas).
 

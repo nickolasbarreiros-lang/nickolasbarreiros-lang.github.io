@@ -56,11 +56,12 @@ export const aciantheraPubescens = {
         justificativa: "Acianthera pubescens é uma epífita de crescimento rasteiro, sem pseudobulbos verdadeiros, cujas raízes precisam de umidade regular e boa oxigenação. Em vaso pequeno, a casca de pinus oferece apoio, a casca de arroz carbonizada e o carvão preservam espaços de ar e o esfagno solto mantém uma pequena reserva de umidade. Evite compactação e ajuste as regas para que a mistura seque parcialmente sem desidratar de forma abrupta.",
         receitaTexto: "Mistura técnica NÃO HOMOLOGADA para vaso pequeno e drenante: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
         perfil: ["Raízes finas", "Alta aeração", "Umidade frequente", "Secagem moderada", "Baixa compactação", "Rizoma livre"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
             { nome: "Retenção", valor: 3, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
-            { nome: "Secagem", valor: 3, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Aeração", valor: 4, icone: "💨" },
+            { nome: "Secagem", valor: 4, icone: "⚡" },
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura + umidade moderada", finalidade: "Forma a estrutura orgânica principal mantendo espaços de ar entre as raízes." },

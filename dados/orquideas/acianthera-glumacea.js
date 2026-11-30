@@ -56,11 +56,12 @@ export const aciantheraGlumacea = {
         justificativa: "Acianthera glumacea é principalmente epífita e também pode ocorrer sobre rochas, com raízes que precisam de boa oxigenação e umidade moderada. Em vaso, a casca de pinus oferece estrutura, a casca de arroz carbonizada e o carvão mantêm espaços de ar e o esfagno ajuda a conservar umidade junto às raízes. Evite compactar a mistura e ajuste as regas conforme a secagem do recipiente, sem deixar as raízes permanentemente encharcadas.",
         receitaTexto: "45% Casca de pinus + 20% Casca de arroz carbonizada + 20% Carvão vegetal + 15% Esfagno. Percentuais por volume.",
         perfil: ["Raízes finas", "Boa aeração", "Umidade moderada", "Secagem moderada", "Baixa compactação", "Rizoma livre"],
+        modeloComportamento: "MACS-1.2",
         comportamento: [
             { nome: "Retenção", valor: 3, icone: "💧" },
             { nome: "Aeração", valor: 4, icone: "💨" },
-            { nome: "Secagem", valor: 3, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
+            { nome: "Secagem", valor: 4, icone: "⚡" },
+            { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
             { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "45%", nota: "estrutura + retenção moderada", finalidade: "Utilizar granulometria média; mantém a mistura aberta e cria base lenhosa sem compactação." },

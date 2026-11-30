@@ -38,7 +38,7 @@ export const pleurothallisModestissima = {
         "seloLuz": "azul"
     },
     "floracao": "Floresce principalmente no verão, entre dezembro e março. As inflorescências muito curtas surgem junto às folhas e reúnem geralmente quatro ou cinco flores pequenas, de aproximadamente 0,5 cm. As flores são vináceas, com sépalas laterais parcialmente unidas e labelo diminuto, cujos detalhes se destacam quando observados de perto. O perfume é pouco conhecido. A floração costuma durar cerca de duas semanas.",
-    "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Intercale regas com água pura para proteger as raízes finas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
+    "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para evitar depósitos de sais nas raízes finas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Regue bem e deixe o suporte perder parte da umidade antes da próxima rega. Não deixe a planta desidratar por longos períodos, mas evite esfagno permanentemente saturado. No calor, aumente a frequência sem sacrificar aeração; na fase menos ativa, aumente discretamente o intervalo.",
      "suporte": "Vaso plástico baixo e largo, com drenagem abundante, é a opção prática preferencial. O crescimento rasteiro precisa de espaço lateral e pouca profundidade de substrato.",
     substrato: ["Casca de pinus fina + casca de arroz carbonizada + carvão vegetal pequeno","Casca de pinus fina + perlita de granulometria adequada a miniaturas + pequena fração de esfagno de fibra longa solto"],
@@ -66,15 +66,16 @@ export const pleurothallisModestissima = {
         "justificativa": "Acianthera modestissima é uma micro-orquídea epífita de crescimento rasteiro, com raízes finas. O vaso plástico baixo e largo favorece a expansão lateral das raízes sem exigir uma camada profunda de substrato. A combinação de casca de pinus fina, brita pequena limpa e sem pó, carvão vegetal pequeno e esfagno de fibra longa solto busca oferecer boa aeração e retenção moderada de umidade. Como a brita favorece a drenagem e reduz a retenção de água, acompanhe a velocidade de secagem da mistura e ajuste a frequência das regas às condições de cultivo. Mantenha o rizoma próximo à superfície e evite compactar os materiais.",
         "receitaTexto": "35% casca de pinus fina + 30% brita pequena limpa e sem pó + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
         "perfil": ["Raízes finas", "Alta drenagem", "Umidade moderada", "Secagem rápida", "Baixa compactação", "Crescimento rasteiro"],
+        "modeloComportamento": "MACS-1.2",
         "comportamento": [
             { "nome": "Retenção", "valor": 2, "icone": "💧" },
-            { "nome": "Aeração", "valor": 5, "icone": "💨" },
+            { "nome": "Aeração", "valor": 4, "icone": "💨" },
             { "nome": "Secagem", "valor": 4, "icone": "⚡" },
-            { "nome": "Compactação", "valor": 1, "icone": "🧱" }
+            { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
             { "asset": "casca-pinus", "nome": "Casca de pinus fina", "proporcao": "35%", "nota": "estrutura + retenção moderada", "finalidade": "Forma uma base orgânica leve sem compactação excessiva." },
-            { "asset": "brita-pura", "nome": "Brita pequena limpa e sem pó", "proporcao": "30%", "nota": "drenagem + estabilidade", "finalidade": "Aumenta macroporos e aproxima a mistura do comportamento de um suporte mineral." },
+            { "asset": "brita", "nome": "Brita pequena limpa e sem pó", "proporcao": "30%", "nota": "drenagem + estabilidade", "finalidade": "Aumenta macroporos e aproxima a mistura do comportamento de um suporte mineral." },
             { "asset": "carvao-vegetal", "nome": "Carvão vegetal pequeno", "proporcao": "20%", "nota": "aeração + durabilidade", "finalidade": "Mantém porosidade e estabilidade física por mais tempo." },
             { "asset": "esfagno", "nome": "Esfagno de fibra longa solto", "proporcao": "15%", "nota": "reserva hídrica localizada", "finalidade": "Evita secagem abrupta das raízes finas sem manter o vaso encharcado." }
         ],
