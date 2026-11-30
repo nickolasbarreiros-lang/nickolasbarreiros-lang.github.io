@@ -44,7 +44,7 @@ jobs:
               const note=cal.locator('.calendario-floracao-nota');
               if(await note.count()!==1||!(await note.innerText()).includes('Meses indicativos'))throw Error(device+': aviso indicativo ausente');
               const t=(await cal.locator('.texto-floracao-v2').innerText()).toLowerCase();
-              for(const term of ['primavera','4 a 12','perfume','hastes antigas'])if(!t.includes(term))throw Error(device+': falta informação '+term);
+              for(const term of ['primavera','4 a 9','perfume','hastes antigas'])if(!t.includes(term))throw Error(device+': falta informação '+term);
               if(errors.length)throw Error(device+': erros JS '+errors.join(' | '));
             }
             await check('desktop');

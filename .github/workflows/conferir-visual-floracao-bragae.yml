@@ -45,7 +45,7 @@ jobs:
               const note=calendar.locator('.calendario-floracao-nota');
               if(await note.count()!==1||!(await note.innerText()).includes('Meses indicativos'))throw Error(label+': falta aviso indicativo');
               const t=(await calendar.locator('.texto-floracao-v2').innerText()).toLowerCase();
-              for(const term of ['outubro a janeiro','agosto','15 dias','aroma'])if(!t.includes(term))throw Error(label+': falta '+term);
+              for(const term of ['outubro a janeiro','agosto','amarelo ao púrpura','aroma'])if(!t.includes(term))throw Error(label+': falta '+term);
               if(errors.length)throw Error(label+': erros JavaScript '+errors.join(' | '));
             }
             await check('desktop');
