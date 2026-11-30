@@ -30,3 +30,12 @@ Consultar este arquivo antes de criar, revisar ou auditar qualquer ficha. Comple
 - Revisar retroativamente todas as 156 fichas, inclusive as já contabilizadas.
 - Conferir os quatro campos e o layout; preservar demais dados; registrar commits, reler arquivos e verificar testes automáticos.
 - Não declarar homologação científica ou visual sem verificação efetiva.
+
+## Novo padrão de redação — exemplos editoriais
+Os valores abaixo são exemplos, não doses universais. Preservar a individualização por espécie e os quatro campos, inclusive Mineral / Liberação lenta.
+
+- 🌿 Orgânica: Bokashi (2 g por vaso de 1 L), em porta-adubo. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. **Período:** substitua o adubo antigo por uma nova dose a cada 90 dias.
+- 💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. **Período:** a cada 10 dias.
+- 🌱 Bioestimulantes / Raízes: **SeaCrop** (1 mL por litro de água, a cada 15 dias) ou **Rootex** (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando **apenas um** dos produtos (nunca simultaneamente).
+
+Preferir doses entre parênteses e frases diretas. Não acrescentar frases redundantes ao padrão de bioestimulantes; manter restrições específicas justificadas.
