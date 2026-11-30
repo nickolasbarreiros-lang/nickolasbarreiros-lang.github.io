@@ -2,18 +2,37 @@
 
 Data: 30/11/2026. Cenário adotado: planta adulta, cultivador médio no Brasil.
 
-**Evidência:** todas as notas são inferência editorial feita a partir do texto atual de cada ficha, ainda não confirmado integralmente em fontes externas. Não constituem homologação. Nenhuma ficha foi alterada.
+**Evidência:** consulta online feita em 30/11/2026. As notas são interpretação editorial; nenhuma fonte pontua os critérios do IDC. Não constituem homologação. Nenhuma ficha foi alterada. Alteradas após a consulta: teres, bragae e glumacea.
+
+## Fontes consultadas
+
+| Espécie | O que a fonte informa | Fonte |
+|---|---|---|
+| teres | Fácil; sombrite 70% | https://orquidarioaparecida.com.br/produtos/acianthera-teres/ |
+| teres | Não é difícil; sol e calor | https://www.orchidspecies.com/pleurteres.htm |
+| bragae | Fácil; sombrite 70% | https://www.orquidario4e.com.br/orquidea-pleurothallis-sarracenia |
+| bragae | Meia-sombra; intermediária a quente | https://www.currlin.com/en/component/hikashop/produkt/3335-acianthera-bragae.html |
+| glumacea | Fácil cultivo e floração | http://orquideasgauchas.net/P_desc_especie.php?cod_especie=10&especie=Acianthera%20glumacea |
+| glumacea | Cultivo fresco, meia-sombra | https://www.orchidspecies.com/pleurglumacea.htm |
+| auriculata | 12–18 °C, sempre úmida (uma fonte) | https://www.spicesoticplants.co.uk/product-page/pleurothallis-auriculata |
+| aveniformis | Quente; sem outros dados | https://myorchidjournal.blog/2017/02/04/pleurothallis-aveniformi/ |
+| modestissima | Sem dados de cultivo na página lida | https://www.orquideasmantovani.com.br/acianthera-modestissima-19/p |
+| pubescens | Ampla faixa térmica | https://orchidspecies.com/pleurothapubescens.htm |
+| sonderiana | Sempre úmida, meia-sombra | https://www.orchidspecies.com/pleurosonderana.htm |
+| sonderiana | Relativamente fácil; 14–22 °C, umidade 80% | https://www.araflora.com/product/pleurothallis-sonderiana-orchid-starter-care/ |
+| Aerides odorata | Meia-sombra, muita água; sem grau de dificuldade | https://www.nparks.gov.sg/florafaunaweb/flora/5/9/5995 |
+| sclerophylla | Noites frescas, umidade 80–85%, repouso no inverno (uma fonte) | https://travaldo.blogspot.com/2018/01/pleurothallis-sclerophylla-care-and-culture.html |
 
 | Ficha | Site hoje (índice · classe · estrelas de cultivo) | Proposta |
 |---|---|---|
 | *Acianthera auriculata* | 33 · Moderada · 4★ | 40 · Moderada · 3★ |
 | *Acianthera aveniformis* | 29 · Moderada · 4★ | 36 · Moderada · 3★ |
-| *Acianthera bragae* | 29 · Moderada · 4★ | 40 · Moderada · 3★ |
-| *Acianthera glumacea* | 52 · Difícil · 2★ | 51 · Difícil · 2★ |
+| *Acianthera bragae* | 29 · Moderada · 4★ | 28 · Fácil · 4★ |
+| *Acianthera glumacea* | 52 · Difícil · 2★ | 35 · Fácil · 4★ |
 | *Acianthera modestissima* | 41 · Moderada · 3★ | 39 · Moderada · 3★ |
 | *Acianthera pubescens* | 29 · Moderada · 4★ | 36 · Moderada · 3★ |
 | *Acianthera sonderiana* | — · Moderada · 4★ | 46 · Moderada · 3★ |
-| *Acianthera teres* | 32.5 · Moderada · 4★ | 53 · Difícil · 2★ |
+| *Acianthera teres* | 32.5 · Moderada · 4★ | 28 · Fácil · 4★ |
 | *Aerides odorata* | 35 · Moderada · 4★ | 41 · Moderada · 3★ |
 | *Anathallis sclerophylla* | 18 · Fácil · 4★ | 39 · Moderada · 3★ |
 
@@ -49,33 +68,33 @@ Soma 245; IDC 36,25 → **36** (Moderada, 3 estrelas).
 
 ## Acianthera bragae
 
-Soma 260; IDC 40,0 → **40** (Moderada, 3 estrelas).
+Soma 210; IDC 27,5 → **28** (Fácil, 4 estrelas).
 
 | Critério | Peso | Nota anterior | Nota proposta | Justificativa |
 |---|---|---|---|---|
-| Temperatura | 15 | 1 | 3 | No litoral depende de noites não abafadas. |
-| Rega | 15 | 2 | 3 | Frequente, com troca de ar entre regas. |
-| Umidade | 10 | 2 | 3 | Ambiente úmido. |
-| Ventilação | 10 | 2 | 3 | Boa ventilação. |
-| Luminosidade | 10 | 1 | 3 | Sombra luminosa, sem sol direto. |
-| Raízes e substrato | 10 | 2 | 3 | Rizoma exposto; madeira com umidade mantida. |
-| Sazonalidade e repouso | 10 | 1 | 1 | Sem repouso seco. |
-| Floração | 20 | 1 | 2 | Floresce na montanha e pode florir no litoral. |
+| Temperatura | 15 | 1 | 2 | Intermediária a quente (Currlin). |
+| Rega | 15 | 2 | 2 | Regar após secar (Currlin); substrato bem drenado (4 Estações). |
+| Umidade | 10 | 2 | 2 | Umidade ambiente média é adequada (4 Estações). |
+| Ventilação | 10 | 2 | 3 | Sem dado externo; mantida boa ventilação. |
+| Luminosidade | 10 | 1 | 3 | Meia-sombra, sombrite 70%. |
+| Raízes e substrato | 10 | 2 | 2 | Placa, barro ou cachepô (4 Estações). |
+| Sazonalidade e repouso | 10 | 1 | 1 | Sem repouso relatado (inferência). |
+| Floração | 20 | 1 | 2 | Cultivo classificado como fácil (4 Estações); floração sem nota própria. |
 
 ## Acianthera glumacea
 
-Soma 305; IDC 51,25 → **51** (Difícil, 2 estrelas).
+Soma 240; IDC 35,0 → **35** (Fácil, 4 estrelas).
 
 | Critério | Peso | Nota anterior | Nota proposta | Justificativa |
 |---|---|---|---|---|
-| Temperatura | 15 | 3 | 4 | Intermediário a fresco; sensível ao calor abafado. |
-| Rega | 15 | 3 | 3 | Hidratação regular com leve secagem superficial. |
-| Umidade | 10 | 2 | 4 | Umidade atmosférica elevada. |
-| Ventilação | 10 | 2 | 3 | Circulação para secar a base das touceiras. |
-| Luminosidade | 10 | 3 | 2 | 60–70% de sombra; aceita sol suave cedo. |
-| Raízes e substrato | 10 | 2 | 3 | Placa ventilada, sem saturação. |
-| Sazonalidade e repouso | 10 | 2 | 2 | Redução de rega no inverno frio, sem repouso definido. |
-| Floração | 20 | 3 | 3 | Montanha favorece; litoral exige condições. |
+| Temperatura | 15 | 3 | 3 | Divergência: IOSPE indica cultivo fresco; ocorre de PE ao RS (Orquídeas Gaúchas). |
+| Rega | 15 | 3 | 3 | Hidratação regular (texto da ficha). |
+| Umidade | 10 | 2 | 3 | Reduzida de 4: sem exigência externa de umidade elevada (inferência). |
+| Ventilação | 10 | 2 | 3 | Boa ventilação (texto da ficha). |
+| Luminosidade | 10 | 3 | 2 | Pleno sol na natureza (Gaúchas) e meia-sombra em cultivo (IOSPE). |
+| Raízes e substrato | 10 | 2 | 2 | Descrita como resistente (Gaúchas). |
+| Sazonalidade e repouso | 10 | 2 | 1 | Sem repouso relatado (inferência). |
+| Floração | 20 | 3 | 2 | Fácil floração (Orquídeas Gaúchas). |
 
 ## Acianthera modestissima
 
@@ -124,18 +143,18 @@ Soma 285; IDC 46,25 → **46** (Moderada, 3 estrelas).
 
 ## Acianthera teres
 
-Soma 310; IDC 52,5 → **53** (Difícil, 2 estrelas).
+Soma 210; IDC 27,5 → **28** (Fácil, 4 estrelas).
 
 | Critério | Peso | Nota anterior | Nota proposta | Justificativa |
 |---|---|---|---|---|
-| Temperatura | 15 | 3 | 2 | Quente a intermediário; evitar superaquecimento. |
-| Rega | 15 | 4 | 4 | Rega abundante com drenagem rápida; erro prejudica. |
-| Umidade | 10 | 3 | 3 | Umidade variável do habitat rochoso (menor evidência). |
-| Ventilação | 10 | 3 | 4 | Alta circulação de ar. |
-| Luminosidade | 10 | 2 | 3 | Claridade alta, com aclimatação. |
-| Raízes e substrato | 10 | 4 | 4 | Rupícola; suporte muito drenante e sensível ao calor. |
-| Sazonalidade e repouso | 10 | 2 | 2 | Rega acompanha brotação, sem repouso longo. |
-| Floração | 20 | 4 | 3 | Depende de luz e maturação dos brotos. |
+| Temperatura | 15 | 3 | 2 | Origem em áreas quentes (IOSPE). |
+| Rega | 15 | 4 | 2 | Aceita secar um a dois dias entre regas (IOSPE). |
+| Umidade | 10 | 3 | 3 | Boa umidade ambiente (Orquidário Aparecida). |
+| Ventilação | 10 | 3 | 3 | Boa ventilação, regular. |
+| Luminosidade | 10 | 2 | 2 | Relatos de sombrite 70% (Aparecida) a muito sol (IOSPE). |
+| Raízes e substrato | 10 | 4 | 2 | Montada em ripa; drenagem é o cuidado principal. |
+| Sazonalidade e repouso | 10 | 2 | 1 | Sem repouso obrigatório relatado (inferência). |
+| Floração | 20 | 4 | 2 | Fontes descrevem como fácil, sem indução especial (inferência). |
 
 ## Aerides odorata
 
