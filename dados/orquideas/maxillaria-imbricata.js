@@ -128,5 +128,263 @@ export const maxillariaImbricata = {
     12
   ],
   "mesesFloracaoIndicativos": true,
-  "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,5 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias; rizoma alongado; prefira líquido em placa.\n🌱 🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.": true
+  "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,5 g em 1 litro de água. Aplique somente depois de hidratar as raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias; rizoma alongado; prefira líquido em placa.\n🌱 Bioestimulantes / Raízes: SeaCrop: dilua 1 mL em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 15 dias. Alternativa: Rootex, dilua 0,5 g em 1 litro de água e aplique nas raízes. <strong>Período:</strong> repita a aplicação a cada 30 dias. Escolha um dos produtos; não aplique os dois simultaneamente.",
+  "suporte": "Placa / tronco",
+  "substrato": [
+    "Casca de pinus + carvão vegetal + esfagno",
+    "Casca de pinus + pedra-pomes + chips de coco"
+  ],
+  "formasCultivo": {
+    "destaque": "Placa / tronco",
+    "resumo": "O crescimento alongado requer uma superfície que permita a expansão dos novos segmentos sem enterrar o rizoma. A montagem em madeira facilita acompanhar raízes e brotos. Um cesto ou vaso raso pode ser mais conveniente quando a umidade ambiental não sustenta a hidratação entre regas.",
+    "metodos": [
+      {
+        "nome": "Placa / tronco",
+        "asset": "placa-tronco",
+        "estrelas": 5,
+        "status": "Ideal",
+        "texto": "Fixe os segmentos antigos superficialmente em madeira firme, deixando a frente de crescimento livre. Em ambiente seco, uma pequena reserva de esfagno solto junto às raízes pode retardar a desidratação. Evite cobrir os pseudobulbos ou apertar os novos brotos com amarrações."
+      },
+      {
+        "nome": "Cachepô de Madeira",
+        "asset": "cesto-madeira",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "O cesto aberto permite que os segmentos ultrapassem as bordas e recebam ventilação. Use pouca mistura porosa onde houver raízes, evitando preencher todo o recipiente apenas para acomodar o comprimento da planta."
+      },
+      {
+        "nome": "Vaso plástico vasado",
+        "asset": "vaso-plastico-vasado-v2",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "Escolha vaso raso e perfurado, deixando a frente do rizoma voltada para o espaço livre. A reserva de água facilita o manejo em clima seco, mas não deve manter a base saturada."
+      },
+      {
+        "nome": "Vaso de Barro",
+        "asset": "vaso-barro",
+        "estrelas": 4,
+        "status": "Muito recomendado",
+        "texto": "O barro poroso ajuda a controlar a retenção em locais úmidos. Use recipiente largo e raso, permitindo que o rizoma ultrapasse a borda naturalmente; acompanhe a secagem em dias de vento."
+      }
+    ],
+    "perfilVisual": "epifita-rizomatosa"
+  },
+  "avaliacoes": {
+    "cultivo": 5,
+    "raridade": 3,
+    "perfume": null,
+    "floracao": 3,
+    "luminosidade": 3,
+    "agua": 4
+  },
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2",
+    "indice": 23.75,
+    "cultivoEstrelas": 5,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 1,
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 2,
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 2,
+        "peso": 20
+      }
+    }
+  },
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0",
+    "litoralQuente": {
+      "indice": 93,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 5,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 75,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "indiceRaridadeRelativa": {
+    "versao": "IRR 1.0",
+    "indice": 46.43,
+    "estrelas": 3,
+    "cobertura": 35,
+    "status": "Preliminar — baixa cobertura",
+    "criterios": {
+      "disponibilidadeComercial": {
+        "nota": null,
+        "peso": 35
+      },
+      "distribuicaoGeografica": {
+        "nota": 2,
+        "peso": 20
+      },
+      "abundanciaNatural": {
+        "nota": null,
+        "peso": 15
+      },
+      "conservacao": {
+        "nota": null,
+        "peso": 15
+      },
+      "escassezInformacoes": {
+        "nota": 4,
+        "peso": 15
+      }
+    },
+    "fontes": [
+      "https://www.orchidspecies.com/maximbricata.htm",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155104-2",
+      "https://repositorio.ufc.br/bitstream/riufc/76253/5/2024_dis_dcfarias.pdf",
+      "https://www.ipni.org/n/155104-2"
+    ],
+    "justificativas": {
+      "disponibilidadeComercial": "Não confirmada",
+      "distribuicaoGeografica": "Ampla distribuição sul-americana segundo POWO",
+      "abundanciaNatural": "Sem dados",
+      "conservacao": "Predição de baixo risco no Kew não equivale a avaliação IUCN",
+      "escassezInformacoes": "Dados botânicos disponíveis; cultivo específico pouco documentado"
+    },
+    "documentacao": "documentacao/IRR-1.0-INDICE-RARIDADE-RELATIVA.md"
+  },
+  "dica": "Instale a planta em uma placa suspensa ou outro suporte que permita aos crescimentos se alongarem sem obstáculos. Evite dobrar os rizomas ou cobrir os pseudobulbos com substrato. Em ambientes quentes, acompanhe diariamente a velocidade de secagem e ajuste a rega à umidade real das raízes. Registre a época de abertura das flores, a temperatura e sua duração, pois essas observações ajudam a aperfeiçoar o cultivo de uma espécie pouco documentada.",
+  "errosComuns": [
+    "Enterrar pseudobulbos",
+    "Dobrar rizomas pendentes",
+    "Usar recipiente que bloqueie crescimento",
+    "Expor ao sol intenso",
+    "Impor seca prolongada",
+    "Compactar esfagno",
+    "Manter raízes saturadas",
+    "Cortar crescimentos saudáveis"
+  ],
+  "revisaoCientificaIAR": {
+    "nome": "Maxillaria imbricata Barb.Rodr.",
+    "statusTaxonomico": "Aceito no POWO",
+    "confianca": "Preliminar para cultivo; taxonomia documentada",
+    "fontes": [
+      "https://www.orchidspecies.com/maximbricata.htm",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155104-2",
+      "https://repositorio.ufc.br/bitstream/riufc/76253/5/2024_dis_dcfarias.pdf",
+      "https://www.ipni.org/n/155104-2",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155104-2/general-information",
+      "https://commons.wikimedia.org/wiki/Camaridium_hoehnei",
+      "https://www.ipni.org/n/43697-2",
+      "https://www.ipni.org/n/310603-2",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Genera_et_species_orchidearum_novarum_%28I%29.pdf",
+      "https://orchidspecies.com/maximbricata.htm",
+      "https://www.researchgate.net/publication/232675147_On_Maxillaria_bomboizensis_and_Camaridium_carinatum_Orchidaceae",
+      "https://www.academia.edu/28204838/Molecular_phylogenetics_of_Maxillaria_and_related_genera_Orchidaceae_Cymbidieae_based_on_combined_molecular_data_sets",
+      "https://www.portaldoorquidofilo.com/mes-de-floracao",
+      "https://doi.org/10.3100/1043-4534-13.2.241"
+    ],
+    "habitatAltitudeClima": "IOSPE registra 100–1000 m, florestas tropicais úmidas nebulares; Kew confirma bioma tropical úmido. Distribuição geográfica diverge entre fontes; priorizar Kew para taxonomia.",
+    "morfologia": "UFC: pseudobulbos fusiformes imbricados 3,5 × 0,8–1 cm; folha coriácea 10–18,3 × 1,1–1,3 cm. IOSPE: flor de cerca de 3 cm, haste uniflora de até 3,75 cm.",
+    "alertaTaxonomico": "Camaridium imbricatum (Barb.Rodr.) Hoehne, 1947, é homônimo posterior ilegítimo e não deve ser confundido com Camaridium imbricatum Schltr., 1918, de Costa Rica.",
+    "fenologia": "UFC 2024 pp. 74–75: Lima-Verde 3498 (EAC), 08.VII.2008, flores e frutos; coleta 08.X.2008 sem indicação floral. Barbosa Rodrigues 1877: dezembro, Petrópolis, corroborado Blanco 2008. IOSPE indica quatro estações. Abril Instagram não confirmado; excluir fevereiro colombiano por divergência taxonômica. Revisão bibliográfica anterior: Blanco (2008), DOI 10.3100/1043-4534-13.2.241, registra março no Brasil sob M. carinata e outubro no Equador sob M. bomboizensis. Outubro é indicativo para cultivo brasileiro; abril permanece não confirmado. Texto integral não reconferido nesta edição.",
+    "auditoriaGaleria": "Quatro links fornecidos pelo usuário; identidade, licença individual e carregamento ainda pendentes. IOSPE alerta que registros do Equador podem representar M. ferruginea. Galeria provisória."
+  },
+  "regiao": "América do Sul tropical; ocorrência no Brasil e Bolívia documentada nas referências consultadas.",
+  "clima": "Tropical úmido, quente",
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Ambientes quentes e úmidos são compatíveis com o hábito epifítico conhecido, desde que exista circulação de ar. Mantenha luz filtrada e acompanhe a hidratação dos segmentos em crescimento. O maior cuidado é evitar a combinação de calor, mistura saturada e pouca ventilação; a facilidade de floração local ainda precisa de confirmação."
+    },
+    "montanhaFrio": {
+      "texto": "Em regiões de noites frescas, utilize local protegido do frio persistente e de geadas. Como a secagem pode ser lenta no inverno, mantenha a montagem ventilada e ajuste a água pela umidade real. Não há evidência suficiente para afirmar que a altitude seja indispensável à floração."
+    }
+  },
+  "selosCultivo": {
+    "rega": {
+      "nivel": "frequente"
+    },
+    "climaFloracao": {
+      "faixa": "quente",
+      "floraNoCalor": true
+    }
+  },
+  "galeriaPendente": true
 };
