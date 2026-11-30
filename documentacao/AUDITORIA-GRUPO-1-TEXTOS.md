@@ -22,5 +22,6 @@ Os campos abaixo do mínimo do protocolo foram completados por acréscimo ao tex
 
 - A. sonderiana: a ficha indica floração de fevereiro a maio; o IOSPE cita verão e inverno. Calendário não alterado.
 - A. pubescens: o IOSPE cita floração em quase qualquer época; a ficha indica verão. Calendário não alterado.
-- A. bragae: a faixa de 700–1.000 m citada na adaptação regional e o tamanho floral de 1,5–2 cm seguem sem confirmação.
+- A. bragae: altitude de 700–1.000 m e flores de 1,5–2 cm de altura apoiadas por https://en.wikipedia.org/wiki/Acianthera_bragae (indicada pelo responsável), que cita Parsons e Gerritsen (2021), obra não conferida.
+- A. bragae: a mesma página cita floração do verão ao início do outono no habitat; a ficha indica outubro a janeiro e agosto. Calendário não alterado.
 - A. teres: o texto do litoral cita "IAR 80/100", linguagem interna que o padrão editorial desaconselha.
