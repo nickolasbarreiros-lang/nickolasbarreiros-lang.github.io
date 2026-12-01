@@ -12,7 +12,7 @@ export const cattleyaWarneri = {
         "Grande porte e pseudobulbos clavados",
         "Flores primaveris muito grandes",
         "Labelo amplo, ondulado e franjado",
-        "Perfume adocicado intenso",
+        "Flores perfumadas",
         "Espata pode secar antes da floração",
         "Maturação prolongada no inverno",
         "Excelente adaptação ao Espírito Santo"
@@ -25,8 +25,8 @@ export const cattleyaWarneri = {
     ],
     "descricao": "Cattleya warneri é uma das grandes orquídeas unifoliadas da Mata Atlântica brasileira. Seus pseudobulbos altos e robustos terminam em uma única folha coriácea, formando touceiras de presença marcante. Na primavera, as espatas podem revelar flores muito grandes, geralmente rosadas ou lilases, com labelo amplo, ondulado e de cores mais intensas. O perfume adocicado completa o espetáculo, especialmente quando várias hastes florescem juntas. Uma curiosidade é que a espata pode parecer seca antes da abertura dos botões. Nativa do leste do Brasil, cresce como epífita em ambientes florestais com sazonalidade de chuvas e luminosidade relativamente elevada.",
     "origem": "Brasil",
-    "regiao": "Leste do Brasil · Nordeste e Sudeste",
-    "habitat": "Mata Atlântica · epífita · ~100–800 m.",
+    "regiao": "Brasil: sul da Bahia, Espírito Santo, Minas Gerais e norte do Rio de Janeiro",
+    "habitat": "Epífita da Mata Atlântica do leste do Brasil, registrada entre cerca de 100 e 800 metros de altitude, muitas vezes em árvores próximas a córregos, em ambientes com chuvas sazonais, boa claridade e ventilação entre as copas.",
     "clima": "Quente a intermediário · noites mais amenas.",
     "climaFloracao": "Prefere clima quente a intermediário, com noites um pouco mais amenas e muita claridade. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Após a maturação dos pseudobulbos, espace as regas e mantenha boa luminosidade durante a fase menos ativa. Os botões podem aparecer dentro de espatas aparentemente secas. Não é necessário deixar a planta completamente sem água.",
     "iluminacao": {
@@ -94,7 +94,7 @@ export const cattleyaWarneri = {
         "distribuicaoGeografica": "Leste do Brasil, regiões Nordeste e Sudeste, conforme POWO/Kew.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://chadwickorchids.com/content/cattleya-warneri", "https://delfinadearaujo.com/generos/cattleya/cat01eng.htm", "https://si.gardenexplorer.org/taxon-21372.aspx",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

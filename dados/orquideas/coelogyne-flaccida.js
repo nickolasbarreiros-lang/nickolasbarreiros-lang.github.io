@@ -26,8 +26,8 @@ export const coelogyneFlaccida = {
     ],
     "descricao": "Coelogyne flaccida forma touceiras de pseudobulbos oblongos, geralmente com duas folhas alongadas e plissadas. Na floração, hastes arqueadas ou pendentes carregam cerca de cinco a doze flores cerosas, brancas a creme, com manchas amareladas ou castanhas no labelo. O perfume é marcante e pode ser considerado desagradável por algumas pessoas. Originária de florestas montanas do Himalaia ao sul da China e à Indochina, vive sobre árvores e ocasionalmente rochas, em locais úmidos com noites mais amenas. O contraste entre folhas elegantes e cachos delicados faz desta espécie uma presença especialmente vistosa em coleções.",
     "origem": "Himalaia e Sudeste Asiático",
-    "regiao": "Nepal · Índia · sul da China · Indochina",
-    "habitat": "Florestas montanas úmidas · epífita/litófita.",
+    "regiao": "Nepal · Butão · Índia · Mianmar · sul da China · Indochina",
+    "habitat": "Florestas montanas úmidas do Himalaia ao sul da China, entre cerca de 900 e 2.000 metros de altitude, como epífita ou ocasionalmente litófita, em locais sombreados e ventilados, com noites amenas e chuvas sazonais.",
     "clima": "Intermediário a fresco · noites amenas.",
     "climaFloracao": "Prefere clima intermediário a fresco, com noites amenas e boa ventilação. A montanha favorece a floração; no litoral quente, procure o local mais fresco do orquidário. Os pseudobulbos precisam amadurecer com luz filtrada e umidade equilibrada. Depois do crescimento, reduza moderadamente as regas, principalmente no inverno, sem deixar a planta secar por completo. Mantenha espaço livre para suas hastes pendentes.",
     "iluminacao": {
@@ -37,7 +37,7 @@ export const coelogyneFlaccida = {
         "observacoes": "Prefere luminosidade moderada e filtrada, sem sol direto sobre as folhas, que podem sofrer queimaduras. Um sombrite de 60% a 70% é uma referência inicial conservadora para ambientes quentes; mantenha boa ventilação e claridade indireta abundante. Folhas firmes, de verde médio a verde-claro, indicam bom equilíbrio. Folhas muito escuras e crescimento fraco podem sugerir pouca luz; amarelecimento rápido, manchas secas ou desidratação pedem mais proteção. Ajuste a luminosidade gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente na primavera, entre setembro e dezembro. As hastes arqueadas ou pendentes apresentam de cinco a doze flores cerosas, geralmente abertas ao mesmo tempo, com aproximadamente 4 a 5 cm. As flores são brancas a creme, com marcas amarelas e castanhas no labelo. O perfume varia entre exemplares, podendo ser suave e agradável ou forte e desagradável. A inflorescência pode permanecer vistosa por algumas semanas.",
+    "floracao": "Floresce principalmente do fim da primavera ao verão, de novembro a fevereiro. As hastes arqueadas ou pendentes apresentam de cinco a doze flores cerosas, geralmente abertas ao mesmo tempo, com aproximadamente 4 a 5 cm. As flores são brancas a creme, com marcas amarelas e castanhas no labelo. O perfume é intenso, e muitas pessoas o consideram pouco agradável. As flores são de curta duração.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas totalmente expandidas, passe para 30 dias. \n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante a formação dos novos pseudobulbos, regue com frequência e deixe apenas a superfície secar levemente. Após a maturação, reduza moderadamente. No inverno, mantenha leve umidade sem deixar a mistura fria e saturada. Não permita desidratação severa dos pseudobulbos. Regue pela manhã e mantenha ventilação constante.",
     "suporte": "🥇 Cesto de madeira ou plástico vazado — favorece aeração e saída das hastes.\n🥈 Vaso largo e raso — oferece superfície e estabilidade sem excesso de substrato profundo.\n🥉 Placa grande — indicada somente em ambientes úmidos e frescos.\nMantenha o conjunto suspenso e com espaço vertical livre.",
@@ -93,7 +93,7 @@ export const coelogyneFlaccida = {
         "distribuicaoGeografica": "Nepal, Índia, sul da China e Indochina.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/coelflaccida.htm", "https://en.wikipedia.org/wiki/Coelogyne_flaccida",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -224,12 +224,8 @@ export const coelogyneFlaccida = {
         "litoralQuente": "No litoral quente, use o ponto mais fresco, sombreado e ventilado. Noites quentes contínuas podem reduzir a floração. Mantenha elevada, longe de telhas quentes e com regas matinais.",
         "montanhaFrio": "Apresenta excelente adaptação. Proteja de geadas e de chuva fria persistente, mantendo leve redução de água no inverno."
     },
-    "mesesFloracao": [
-        9,
-        10,
-        11,
-        12
-    ],
+    "mesesFloracao": [11,12,1,2],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

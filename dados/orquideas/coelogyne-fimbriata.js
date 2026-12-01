@@ -26,8 +26,8 @@ export const coelogyneFimbriata = {
     ],
     "descricao": "Coelogyne fimbriata é uma pequena orquídea asiática que se espalha por um rizoma longo e rastejante, formando colônias sobre troncos e rochas cobertos de musgo. Os pseudobulbos compactos sustentam duas folhas, enquanto hastes delicadas exibem flores verde-amareladas com marcas castanhas no labelo e bordas finamente franjadas. O contraste entre a flor pequena e a extensão da touceira torna a espécie especialmente curiosa. Nativa de regiões do Himalaia ao sul da China e à Indochina, habita florestas tropicais úmidas, principalmente como epífita. Seu crescimento lateral dá à planta uma silhueta muito diferente das coelogines de pseudobulbos densamente agrupados.",
     "origem": "Himalaia e Sudeste Asiático",
-    "regiao": "Nepal · sul da China · Indochina",
-    "habitat": "Florestas úmidas · troncos e rochas musgosas.",
+    "regiao": "Nepal · Butão · nordeste da Índia · sul da China · Mianmar · Tailândia · Indochina · Malásia",
+    "habitat": "Florestas perenes úmidas do Himalaia ao Sudeste Asiático, até cerca de 2.300 metros de altitude, como epífita em troncos ou sobre rochas calcárias musgosas, muitas vezes ao longo de rios, onde forma colônias.",
     "clima": "Intermediário · úmido e ventilado.",
     "climaFloracao": "Gosta de clima intermediário, umidade regular e boa ventilação. A montanha costuma favorecer sua floração, mas também pode florescer no litoral se ficar protegida do calor abafado. Ofereça luz filtrada e deixe os pseudobulbos amadurecerem. Na fase menos ativa, diminua um pouco as regas sem secar completamente a planta. Não precisa do inverno rigoroso exigido por algumas outras Coelogynes.",
     "iluminacao": {
@@ -37,7 +37,7 @@ export const coelogyneFimbriata = {
         "observacoes": "Prefere sombra luminosa, com claridade filtrada suficiente para manter o crescimento vigoroso e favorecer a floração, sem sol direto sobre as folhas. Um sombrite de 50% a 60% é uma referência inicial, com boa ventilação; em ambientes muito quentes, aumente a proteção contra o calor. Folhas firmes, de verde médio, indicam bom equilíbrio. Folhas muito escuras e floração escassa podem sugerir pouca luz; amarelecimento rápido e manchas secas pedem mais proteção. Ajuste a luminosidade gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente no outono, entre março e maio. As hastes delicadas produzem uma ou duas flores de aproximadamente 3 cm, às vezes com abertura sucessiva. Sépalas e pétalas verde-amareladas ou creme contrastam com o labelo marcado de castanho-avermelhado e bordas finamente franjadas. O perfume costuma ser discreto, podendo lembrar peras maduras e grama recém-cortada. Cada flor dura em média cerca de oito dias.",
+    "floracao": "Floresce principalmente no outono, entre março e maio. As hastes delicadas produzem de uma a três flores de aproximadamente 3 a 4 cm, às vezes com abertura sucessiva. Sépalas e pétalas verde-amareladas ou creme contrastam com o labelo marcado de castanho-avermelhado e bordas finamente franjadas. O perfume é leve, com um toque almiscarado que algumas descrições comparam a levedura. As flores são de longa duração, com registros de duas a quatro semanas.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Se no frio não houver novos brotos nem pontas radiculares em expansão, passe para 30 dias. \n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante crescimento ativo, mantenha o suporte ou substrato levemente úmido, deixando apenas a superfície secar. Em placas, regas mais frequentes podem ser necessárias. No inverno, reduza moderadamente conforme a evaporação, sem impor seca total. O rizoma e as raízes finas não toleram desidratação prolongada nem água estagnada.",
     "suporte": "🥇 Placa larga de cortiça ou madeira dura — acompanha o hábito rastejante e permite expansão lateral.\n🥈 Cestinho raso de madeira — deixa o rizoma ultrapassar as bordas livremente.\n🥉 Vaso largo e baixo — oferece superfície sem excesso de profundidade.\nPriorize largura e durabilidade; o suporte deve permitir crescimento por vários anos.",
@@ -93,7 +93,7 @@ export const coelogyneFimbriata = {
         "distribuicaoGeografica": "Nepal, sul da China e Indochina.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/coelfimbrata.htm", "https://www.monaconatureencyclopedia.com/coelogyne-fimbriata/?lang=en", "https://en.wikipedia.org/wiki/Coelogyne_fimbriata",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

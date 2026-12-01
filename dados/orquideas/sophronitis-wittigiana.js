@@ -27,8 +27,8 @@ export const sophronitisWittigiana = {
     ],
     "descricao": "Uma joia das montanhas do Sudeste brasileiro! Cattleya wittigiana é uma miniatura que surpreende pelo contraste entre a planta compacta e suas flores grandes, em tons de rosa a magenta. Cresce sobre galhos cobertos de musgo em florestas serranas úmidas, onde recebe muita umidade, ar em movimento e noites mais frescas. No litoral quente ela exige atenção extra, sobretudo para manter as raízes frescas e oxigenadas sem transformar o cultivo em um ambiente constantemente molhado. Os pseudobulbos pequenos sustentam folhas firmes e realçam a dimensão das flores, que se destacam mesmo em touceiras pouco volumosas.",
     "origem": "Brasil",
-    "regiao": "Serras úmidas do Sudeste brasileiro",
-    "habitat": "Mata Atlântica montana · epífita · ~700–2.000 m.",
+    "regiao": "Espírito Santo, Sudeste do Brasil",
+    "habitat": "Mata Atlântica montana do Espírito Santo, como epífita entre cerca de 700 e 2.000 metros de altitude, em ravinas úmidas e brejosas, sobre cascas rugosas cobertas de musgo, com ar em movimento e muita umidade.",
     "clima": "Intermediário a fresco · úmido e ventilado.",
     "climaFloracao": "Prefere clima intermediário a fresco, boa claridade filtrada e noites amenas. A montanha oferece condições mais favoráveis à floração; no litoral quente, o calor noturno persistente pode dificultar a formação dos botões. Mantenha raízes hidratadas e bem ventiladas durante o crescimento. Pseudobulbos maduros e temperaturas moderadas favorecem as flores. Não precisa de repouso seco rigoroso.",
     "iluminacao": {
@@ -38,7 +38,7 @@ export const sophronitisWittigiana = {
         "observacoes": "Prefere luminosidade alta e filtrada para florescer, com ventilação constante para evitar o aquecimento das folhas. Um sombrite de 50% a 60% é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte. Folhas firmes, verde-médias a verde-claras, e pseudobulbos compactos sugerem equilíbrio; folhagem muito escura pode indicar pouca luz. Avermelhamento intenso, amarelecimento e manchas secas pedem maior proteção. Ajuste gradualmente.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente de abril a julho. As hastes curtas produzem geralmente uma flor, muito grande em relação ao porte da planta, com aproximadamente 4 a 6,5 cm. Sépalas e pétalas apresentam tons de rosa-claro, rosa intenso ou magenta, com possíveis variações avermelhadas e alaranjadas. O labelo acompanha a coloração da flor e envolve parcialmente a coluna. O perfume é pouco conhecido. Em boas condições, a floração pode durar até cerca de 30 dias.",
+    "floracao": "Floresce principalmente no inverno, de junho a agosto. As hastes curtas produzem geralmente de uma a três flores, às vezes mais, muito grandes em relação ao porte da planta, com aproximadamente 4 a 6,5 cm. Sépalas e pétalas apresentam tons de rosa-claro, rosa intenso ou magenta, com possíveis variações avermelhadas e alaranjadas. O labelo acompanha a coloração da flor e envolve parcialmente a coluna. O perfume é pouco conhecido. Em boas condições, a floração pode durar até cerca de 30 dias.",
     "rega": "Durante brotação e enraizamento, regue com frequência pela manhã e permita secagem superficial rápida. Mantenha umidade ambiental alta sem deixar o suporte saturado. No inverno, reduza ligeiramente conforme a evaporação, sem deixar a miniatura seca por muitos dias. Em ondas de calor, borrife o ambiente e o suporte cedo, mas a planta deve chegar seca à noite. Pseudobulbos enrugados podem indicar falta de água ou perda de raízes; examine antes de aumentar regas.",
     "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; use água de baixa salinidade.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "dica": "🏆 Nesta Cattleya de origem montana, a prioridade em clima quente é reduzir o aquecimento da planta, especialmente à noite. Escolha local sombreado e ventilado, afastado de telhas e superfícies que irradiam calor. Prefira placa pequena com esfagno solto em quantidade mínima, mantendo raízes hidratadas sem abafamento. Regue pela manhã e observe a secagem do suporte. Evite sol direto forte e adubação concentrada. Um microclima fresco e estável importa mais que aumentar indiscriminadamente a quantidade de água.",
@@ -89,7 +89,7 @@ export const sophronitisWittigiana = {
         "distribuicaoGeografica": "Brasil: Minas Gerais e Espírito Santo, segundo POWO/Kew. Flora do Brasil destaca a descrição original em floresta úmida do Espírito Santo.",
         "cultivoPremiacao": "IOSPE recomenda montagem em cortiça, luz clara, água abundante ao longo do ano e redução no período mais frio; Colibri Orquídeas, produtor brasileiro identificado, descreve necessidade de boa luz, ambiente ventilado, umidade atmosférica alta e ausência de encharcamento. Esse confronto é qualitativo, não valida preferência experimental por placa/tronco nem percentuais da mistura 45% pinus, 25% carvão, 20% brita e 10% esfagno. A CAOB registra Cattleya wittigiana em segundo lugar na categoria I de exposição nacional de 2024; classificação de exposição não é premiação AOS nem prova de método de cultivo. Não foram entrevistados 25 orquidários.",
         "confianca": "Taxonomia e distribuição: alta (POWO e Flora do Brasil). Morfologia: alta (Flora do Brasil; IOSPE complementar). Altitude: regional e variável entre fontes. Recomendações de cultivo: qualitativas, corroboradas por um produtor brasileiro. MACS 1.1: Classe D, sem validação quantitativa.",
-        "fontes": [
+        "fontes": ["https://cattleyaorchidsource.blogspot.com/2009/12/sophronitis-wittigiana.html", "https://orchids.org/grexes/4276",
             "POWO/Kew, Cattleya wittigiana — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60448130-2",
             "POWO/Kew, Sophronitis wittigiana (sinônimo) — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322410-2",
             "Flora do Brasil 2020, Cattleya wittigiana — https://monografiasfloradobrasil.jbrj.gov.br/cattleya.pdf",
@@ -223,7 +223,7 @@ export const sophronitisWittigiana = {
         "litoralQuente": "Cultivo difícil, especialmente no verão. Use o setor mais fresco e ventilado, longe do teto quente e do sol da tarde. Molhe o ambiente pela manhã, use água de baixa salinidade e não mantenha a planta molhada à noite.",
         "montanhaFrio": "É o ambiente mais favorável. Proteja apenas de geadas, vento seco e encharcamento prolongado."
     },
-    "mesesFloracao": [4, 5, 6, 7],
+    "mesesFloracao": [6,7,8],
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

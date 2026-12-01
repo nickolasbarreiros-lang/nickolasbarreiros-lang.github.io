@@ -179,7 +179,7 @@ export const prosthecheaVespa = {
     }
   },
   "adaptacaoRegional": {
-    "litoralQuente": "Boa compatibilidade estimada com ambiente quente, desde que haja ventilação, luz filtrada suficiente e raízes saudáveis. A formação de pseudobulbos completos é indicador mais útil do que apenas o número de brotos. IAR 97/100 expressa compatibilidade, não chance de florescer.",
+    "litoralQuente": "Boa compatibilidade estimada com ambiente quente, desde que haja ventilação, luz filtrada suficiente e raízes saudáveis. A formação de pseudobulbos completos é indicador mais útil do que apenas o número de brotos.",
     "montanhaFrio": "Em períodos mais frios, a evaporação diminui; mantenha o substrato ventilado e reduza regas conforme a secagem. Não trate qualquer pausa de crescimento como necessidade de repouso seco rigoroso.",
     "montanhaFria": ""
   },

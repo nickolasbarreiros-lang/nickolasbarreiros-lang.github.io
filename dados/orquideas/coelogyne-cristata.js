@@ -26,8 +26,8 @@ export const coelogyneCristata = {
     ],
     "descricao": "Uma das Coelogynes mais espetaculares — e também uma das que mais sentem o calor! Coelogyne cristata forma touceiras de pseudobulbos arredondados e produz elegantes cachos pendentes de grandes flores brancas, destacadas pelas cristas amarelo-ouro do labelo. É uma orquídea das montanhas do Himalaia, onde passa por verões úmidos e amenos e depois por um inverno muito mais frio e seco. Esse contraste explica seu principal desafio no litoral quente: a planta pode crescer bem, mas a floração depende de noites realmente mais frescas e de uma redução natural das regas após a maturação dos pseudobulbos.",
     "origem": "Himalaia",
-    "regiao": "Nepal · Índia · Tibete · Bangladesh",
-    "habitat": "Montanhas úmidas · inverno frio e seco.",
+    "regiao": "Nepal · Butão · Índia · Tibete · Bangladesh",
+    "habitat": "Montanhas do Himalaia, entre cerca de 1.000 e 2.600 metros de altitude, com verões úmidos e amenos e um inverno marcadamente mais frio e seco, que antecede a floração e orienta o repouso em cultivo.",
     "clima": "Fresco a frio · noites frias essenciais.",
     "climaFloracao": "Prefere clima frio a ameno de montanha, com noites frias e inverno mais seco. No litoral quente, a floração costuma ser muito difícil sem resfriamento adequado. Após a maturação dos pseudobulbos, aumente a luz e reduza bastante as regas durante o inverno, mantendo apenas água suficiente para evitar murcha excessiva. A combinação de frio e repouso é importante para formar botões; retome as regas gradualmente quando surgirem.",
     "iluminacao": {
@@ -37,7 +37,7 @@ export const coelogyneCristata = {
         "observacoes": "Prefere luminosidade moderada e filtrada, com proteção especial contra o calor do verão. Um sombrite próximo de 50% na estação quente é uma referência inicial; no inverno, pode receber mais claridade para favorecer a maturação dos pseudobulbos e a formação de botões, sem exposição ao sol intenso. Depois de aclimatada, admite sol direto suave somente no início da manhã. Folhas firmes, de verde médio, e pseudobulbos cheios indicam bom equilíbrio. Folhas muito escuras e crescimento fraco podem sugerir pouca luz; amarelecimento repentino e manchas secas pedem mais proteção. Mantenha boa ventilação e ajuste a exposição gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente no inverno e na transição para a primavera, com setembro destacado no calendário. As hastes arqueadas ou pendentes surgem junto aos pseudobulbos maduros e carregam geralmente de cinco a oito flores brancas, com cerca de 7 a 13 cm e cristas amarelo-douradas no labelo. O perfume pode ser doce, lembrando banana ou frutas cítricas, ou pouco perceptível. Em ambiente fresco, as flores podem durar quatro a cinco semanas.",
+    "floracao": "Floresce principalmente no inverno e na transição para a primavera, com setembro destacado no calendário. As hastes arqueadas ou pendentes surgem junto aos pseudobulbos maduros e carregam geralmente de cinco a oito flores brancas, com cerca de 7 a 10 cm e cristas amarelo-douradas no labelo. O perfume é doce, comparado a banana ou a balas, e sua intensidade pode variar. Em ambiente fresco, as flores podem durar quatro a cinco semanas.",
     "rega": "Na primavera e no verão, regue abundantemente enquanto houver brotos e raízes ativas, deixando o substrato arejado. No outono, reduza de forma progressiva. Durante o inverno, mantenha quase seca, com irrigações mínimas apenas se os pseudobulbos começarem a enrugar excessivamente. Não deixe a mistura fria e molhada. Retome a rega de modo gradual com o aparecimento de botões ou novos crescimentos.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe das raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior. Retire o porta-adubo quando os pseudobulbos estiverem maduros e não houver novos brotos ou pontas radiculares em expansão.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; suspenda quando os pseudobulbos estiverem maduros e não houver novos brotos ou pontas radiculares em expansão; retome com novas raízes.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente). Suspenda quando os pseudobulbos estiverem maduros e não houver novos brotos ou pontas radiculares em expansão; retome com novas raízes.",
     "substrato": ["Casca de pinus média + esfagno de fibra longa solto + carvão vegetal médio","Casca de pinus média + chips de coco lavados + carvão vegetal médio"],
@@ -92,7 +92,7 @@ export const coelogyneCristata = {
         "distribuicaoGeografica": "Nepal, Índia, Tibet e Bangladesh.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/coelocristat.htm", "https://efloraofindia.com/efi/coelogyne-cristata/", "https://www.rhs.org.uk/Plants/4112/Coelogyne-cristata/Details",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

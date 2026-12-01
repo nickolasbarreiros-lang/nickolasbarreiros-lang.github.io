@@ -26,8 +26,8 @@ export const coelogyneAsperata = {
     ],
     "descricao": "Uma orquídea de presença imponente, Coelogyne asperata forma pseudobulbos robustos e espaçados ao longo de um rizoma rastejante, cada um com folhas grandes, alongadas e plissadas. As inflorescências surgem junto aos brotos novos e podem reunir numerosas flores cerosas, creme a amarelo-pálido, geralmente perfumadas. O labelo ornamentado com tons amarelos e castanhos dá um contraste marcante ao conjunto. Nativa das florestas úmidas do Sudeste Asiático e de ilhas do Pacífico ocidental, ocorre sobretudo como epífita, inclusive em ambientes próximos a rios. Com o tempo, suas touceiras ocupam bastante espaço e as hastes florais podem se arquear elegantemente.",
     "origem": "Malesia e Pacífico ocidental",
-    "regiao": "Bornéu · Nova Guiné · Ilhas Salomão",
-    "habitat": "Florestas tropicais úmidas · epífita.",
+    "regiao": "Península Malaia · Sumatra · Java · Bornéu · Sulawesi · Molucas · Filipinas · Nova Guiné · Ilhas Salomão",
+    "habitat": "Florestas tropicais úmidas do Sudeste Asiático e do Pacífico ocidental, inclusive matas pantanosas e margens de rios, do nível do mar a cerca de 1.900 metros, como epífita em locais sombreados e, ocasionalmente, sobre rochas.",
     "clima": "Quente e úmido · sem repouso seco.",
     "climaFloracao": "Prefere clima quente e úmido, sendo mais adequada ao litoral. Na montanha, pode florescer se ficar protegida do frio prolongado. Precisa de luz filtrada, raízes regularmente úmidas e pseudobulbos maduros. Touceiras grandes costumam produzir mais hastes. Não faça repouso seco nem provoque noites frias para estimular flores: mantenha o calor e ajuste as regas apenas quando a evaporação diminuir.",
     "iluminacao": {
@@ -37,7 +37,7 @@ export const coelogyneAsperata = {
         "observacoes": "Prefere luminosidade moderada, brilhante e filtrada, sem sol direto sobre as folhas. Um sombrite de 50% a 60% é uma referência inicial; em ambientes muito quentes, aumente a proteção e mantenha boa ventilação. Folhas firmes e verde-médias indicam bom equilíbrio. Folhas muito escuras e crescimento fraco podem sugerir pouca luz; amarelecimento, manchas secas e desidratação rápida pedem mais proteção. Ajuste a luminosidade gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente de dezembro a fevereiro. As hastes arqueadas surgem junto aos novos brotos e produzem cachos vistosos, frequentemente com 15 a 40 flores cerosas de aproximadamente 5 a 8 cm. As flores são creme, amarelo-pálidas ou branco-esverdeadas, com detalhes alaranjados e castanhos no labelo. O perfume é perceptível, mas varia entre exemplares. Embora cada flor dure pouco, o cacho pode permanecer vistoso por duas a quatro semanas.",
+    "floracao": "Floresce principalmente na primavera e no verão, de setembro a fevereiro, podendo ocorrer em outras épocas. As hastes arqueadas surgem junto aos novos brotos e produzem cachos vistosos, frequentemente com 15 a 40 flores cerosas de aproximadamente 5 a 8 cm. As flores são creme, amarelo-pálidas ou branco-esverdeadas, com detalhes alaranjados e castanhos no labelo. O perfume é perceptível. Embora cada flor dure pouco, o cacho pode permanecer vistoso por duas a quatro semanas.",
     "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo, longe dos brotos; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g por litro de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; em clima quente, confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias; mantenha o intervalo enquanto houver raízes novas ou pseudobulbos em formação; quando as folhas novas estiverem expandidas e os pseudobulbos firmes, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Mantenha umidade regular durante a formação dos brotos e pseudobulbos, sem permitir água estagnada. O substrato deve permanecer levemente úmido, mas com circulação de ar. Após a maturação, reduza apenas de forma moderada. No inverno quente do litoral, a planta continua consumindo água. Regue pela manhã e ajuste a frequência conforme o tamanho do recipiente, a ventilação e a evaporação.",
     "suporte": "🥇 Vaso largo e estável — suporta o peso da touceira e acompanha o avanço do rizoma.\n🥈 Cesto amplo de madeira — oferece aeração e espaço para hastes pendentes.\n🥉 Cachepô muito drenante — útil em ambientes úmidos.\nEscolha recipiente definitivo ou de longa duração, pois a espécie cresce rápido e ressente-se de divisões frequentes.",
@@ -92,10 +92,10 @@ export const coelogyneAsperata = {
         "sinonimosPrincipais": "Pleione asperata (sinônimo homotípico).",
         "morfologiaDimensoes": "Uma orquídea de presença imponente, Coelogyne asperata forma pseudobulbos robustos e espaçados ao longo de um rizoma rastejante, cada um com folhas grandes, alongadas e plissadas. As inflorescências surgem junto aos brotos novos e podem reunir numerosas flores cerosas, creme a amarelo-pálido, geralmente perfumadas. O labelo ornamentado com tons amarelos e castanhos dá um contraste marcante ao conjunto. Nativa das florestas úmidas do Sudeste Asiático e de ilhas do Pacífico ocidental, ocorre sobretudo como epífita, inclusive em ambientes próximos a rios. Com o tempo, suas touceiras ocupam bastante espaço e as hastes florais podem se arquear elegantemente.",
         "habitatAltitudeClima": "Florestas tropicais úmidas · epífita. | Quente e úmido · sem repouso seco.",
-        "distribuicaoGeografica": "Bornéu à Nova Guiné e Ilhas Salomão.",
+        "distribuicaoGeografica": "Península Malaia, Sumatra, Java, Bornéu, Sulawesi, Molucas, Filipinas, Nova Guiné e Ilhas Salomão.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/coelasperta.htm", "https://www.orchidsnewguinea.com/orchid-information/species/speciescode/1815", "https://www.orchidweb.com/orchids/other-orchids/species/coelogyne-asperata",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -226,7 +226,8 @@ export const coelogyneAsperata = {
         "litoralQuente": "No litoral quente, a adaptação é excelente. Mantenha sombra clara, ventilação, umidade regular e recipiente amplo. Evite apenas abafamento, água parada e sol forte nas folhas largas.",
         "montanhaFrio": "Precisa de proteção térmica. Temperaturas persistentes abaixo de 14 °C reduzem a atividade e podem danificar brotos."
     },
-    "mesesFloracao": [12, 1, 2],
+    "mesesFloracao": [9,10,11,12,1,2],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }

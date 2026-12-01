@@ -18,9 +18,9 @@ export const lcTrickOrTreat = {
         "imagens/Cattlianthe Trick or Treat/Cattlianthe Trick or Treat3.jpg",
         "imagens/Cattlianthe Trick or Treat/Cattlianthe Trick or Treat4.jpg"
     ],
-    descricao: "Um clássico laranja que nunca passa despercebido! Cattlianthe Trick or Treat é um híbrido vigoroso, registrado em 1973, famoso pelas hastes altas carregadas de flores em tons de laranja vivo. Forma touceiras de pseudobulbos próximos, com folhas firmes, e costuma recompensar boa luminosidade com florações abundantes. As inflorescências eretas a arqueadas podem reunir numerosas flores de cores quentes, criando um efeito marcante acima da folhagem. Como todo grex, pode variar bastante entre clones em porte, formato e número de flores; cultivares como 'Orange Magic' e 'Orange Beauty' ajudaram a torná-lo popular. Em cultivo, aprecia calor com ventilação e raízes bem arejadas.",
+    descricao: "Um clássico laranja que nunca passa despercebido! Cattlianthe Trick or Treat é um híbrido vigoroso de Lc. Icarus × Lc. Chit Chat, registrado em 1973, famoso pelas hastes altas carregadas de flores em tons de laranja vivo. Forma touceiras de pseudobulbos próximos, com folhas firmes, e costuma recompensar boa luminosidade com florações abundantes. As inflorescências eretas a arqueadas podem reunir numerosas flores de cores quentes, criando um efeito marcante acima da folhagem. Como todo grex, pode variar bastante entre clones em porte, formato e número de flores; cultivares como 'Orange Magic' e 'Orange Beauty' ajudaram a torná-lo popular. Em cultivo, aprecia calor com ventilação e raízes bem arejadas.",
     origem: "Híbrido horticultural",
-    regiao: "Sem distribuição natural · grex registrado em 1973",
+    regiao: "Sem distribuição natural · Lc. Icarus × Lc. Chit Chat, grex registrado em 1973",
     habitat: "Sem habitat natural · grex híbrido.",
     clima: "Intermediário a quente · luminoso.",
     climaFloracao: "Este híbrido gosta de clima quente a intermediário, muita claridade filtrada e boa ventilação. Pode florescer no litoral e na montanha, com proteção contra frio intenso. Cada novo pseudobulbo bem amadurecido pode produzir uma haste floral. Regue e adube durante o crescimento, reduzindo o nitrogênio depois da maturação. Pouca luz costuma dificultar mais a floração do que a falta de noites frias.",
@@ -31,7 +31,7 @@ export const lcTrickOrTreat = {
         observacoes: "Prefere luminosidade alta e filtrada, semelhante à de muitas Cattleyas, para formar pseudobulbos compactos e favorecer a floração. Um sombrite de 40% a 50% é uma referência inicial, com boa ventilação. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte e o superaquecimento. Folhas firmes, de verde médio a verde-claro, sugerem equilíbrio; folhas muito escuras e crescimento alongado podem indicar pouca luz. Manchas secas e amarelecimento brusco pedem maior proteção. Ajuste gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "O inverno e o início da primavera (junho a setembro) são períodos prováveis no Brasil, estimados a partir de registros do cultivar ‘Orange Magic’; outros clones podem variar. As hastes eretas ou arqueadas sustentam normalmente de uma a três flores vistosas, com cerca de 5 a 8 cm. Sépalas, pétalas e labelo apresentam tons intensos de amarelo, laranja ou vermelho-alaranjado, com variações entre clones. O perfume costuma ser pouco perceptível. As flores podem durar aproximadamente duas a três semanas.",
+    floracao: "O inverno e o início da primavera, de julho a setembro, são um período provável no Brasil, com base na época descrita para o cultivar ‘Orange Magic’; outros clones podem variar. As hastes eretas ou arqueadas reúnem várias flores vistosas, chegando a 15 por haste em plantas adultas e bem cultivadas de ‘Orange Magic’, com cerca de 5 a 8 cm. Sépalas, pétalas e labelo apresentam tons intensos de amarelo, laranja ou vermelho-alaranjado, com variações entre clones. O perfume costuma ser pouco perceptível. As flores podem durar aproximadamente três a quatro semanas.",
     rega: "Durante a emissão de brotos e raízes novas, regue abundantemente e deixe o substrato secar de forma clara antes da próxima irrigação. Na fase de enchimento dos pseudobulbos, evite secas longas que produzam frentes menores. Após a maturação, aumente moderadamente o intervalo. Em períodos frios ou chuvosos, ajuste pela evaporação real e regue preferencialmente pela manhã.",
     adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; em clima quente, confira a duração na tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias; quando os pseudobulbos novos estiverem cheios e firmes, passe para 20 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de pinus média + perlita grossa + carvão vegetal + chips de coco lavados","Casca de macadâmia média + argila expandida + carvão vegetal + casca de pinus grossa"],
@@ -81,12 +81,12 @@ export const lcTrickOrTreat = {
         "nome": "Cattlianthe Trick or Treat",
         "statusTaxonomico": "Híbrido horticultural; taxonomia botânica de espécie não se aplica diretamente.",
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
-        "morfologiaDimensoes": "Um clássico laranja que nunca passa despercebido! Cattlianthe Trick or Treat é um híbrido vigoroso, registrado em 1973, famoso pelas hastes altas carregadas de flores em tons de laranja vivo. Forma touceiras rapidamente, tolera bem condições quentes e costuma recompensar boa luminosidade com florações abundantes. Como todo grex, pode variar bastante entre clones em porte, forma",
+        "morfologiaDimensoes": "Um clássico laranja que nunca passa despercebido! Cattlianthe Trick or Treat é um híbrido vigoroso de Lc. Icarus × Lc. Chit Chat, registrado em 1973, famoso pelas hastes altas carregadas de flores em tons de laranja vivo. Forma touceiras rapidamente, tolera bem condições quentes e costuma recompensar boa luminosidade com florações abundantes. Como todo grex, pode variar bastante entre clones em porte, forma",
         "habitatAltitudeClima": "Sem habitat natural · grex híbrido. | Intermediário a quente · luminoso.",
         "distribuicaoGeografica": "Origem de cultivo · amplamente cultivado.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://patents.google.com/patent/USPP6196", "https://southcoastorchidsociety.com/KFgallery/Flowers/Orchids/Cattleya/LcTrickOrTreat.html",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -218,7 +218,8 @@ export const lcTrickOrTreat = {
         litoralQuente: { texto: "Use luz alta filtrada, ventilação constante, substrato aberto e rega matinal. Em períodos de chuva contínua, aumente o intervalo entre irrigações e mantenha bainhas e botões arejados." },
         montanhaFrio: { texto: "Desenvolve-se bem com noites frescas. Proteja de geadas e reduza a água em semanas frias e chuvosas." }
     },
-    mesesFloracao: [6, 7, 8, 9],
+    mesesFloracao: [7,8,9],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente" }

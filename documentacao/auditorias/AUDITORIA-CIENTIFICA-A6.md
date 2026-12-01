@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A6 (51ª à 60ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as propostas foram aprovadas e aplicadas nas 10 fichas no branch de trabalho em 01/12/2026. Na *Jewel Box*, o perfume passou a “discreto ou variável entre cultivares”. Em *Dichaea pendula* e *Prosthechea vespa*, saíram as frases com notas do IAR no texto público; os índices não mudaram. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

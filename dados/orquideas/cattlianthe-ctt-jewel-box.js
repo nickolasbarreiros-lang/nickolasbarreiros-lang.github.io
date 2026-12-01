@@ -37,7 +37,7 @@ export const cattliantheCttJewelBox = {
         "observacoes": "Este híbrido aprecia luminosidade alta, geralmente mais intensa que a de muitas Cattleyas de flores grandes, para formar pseudobulbos firmes e favorecer boas florações. Um sombrite de 40% a 50% é uma referência inicial, com boa ventilação e proteção contra calor excessivo. Depois de aclimatada, pode receber sol direto suave no início da manhã ou no final da tarde, evitando as horas mais quentes. Folhas eretas, firmes e verde-claras indicam bom equilíbrio. Folhas muito escuras, crescimento alongado e poucas flores podem sugerir falta de luz; amarelecimento brusco e manchas secas pedem mais proteção. Aumente a exposição gradualmente.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Há registros brasileiros de floração entre abril e setembro, com variações conforme o cultivar e o vigor da planta. As hastes surgem no alto dos pseudobulbos maduros e produzem várias flores cerosas e brilhantes, geralmente vermelhas ou escarlates, com labelo mais escuro; algumas seleções são alaranjadas. No cultivar Dark Waters, as flores medem cerca de 6 a 9 cm. O perfume costuma ser agradável, e a inflorescência pode permanecer vistosa por várias semanas.",
+    "floracao": "Pode florescer mais de uma vez ao ano, com registros na primavera e no outono; os meses do calendário são uma referência e variam conforme o cultivar e o vigor da planta. As hastes surgem no alto dos pseudobulbos maduros e produzem várias flores cerosas e brilhantes, geralmente vermelhas ou escarlates, com labelo mais escuro; algumas seleções são alaranjadas. No cultivar Dark Waters, as flores medem cerca de 6 a 9 cm. O perfume é discreto ou variável entre cultivares, e a inflorescência pode permanecer vistosa por várias semanas.",
     "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os pseudobulbos novos estiverem cheios e firmes e as folhas expandidas, passe para 20 dias e retome o intervalo de 10 dias quando surgirem novos brotos. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante brotação e enraizamento, regue abundantemente quando o substrato estiver próximo da secagem. Após a maturação, aumente levemente o intervalo, sem desidratar os pseudobulbos. No inverno ou em semanas frias e chuvosas, reduza a frequência conforme a evaporação. Evite água acumulada nas bainhas e espatas, sobretudo à noite, pois isso favorece fungos e podridão dos botões.",
     "suporte": "🥇 Vaso de barro ou plástico muito furado — oferece estabilidade, boa drenagem e espaço controlado para novas frentes.\n🥈 Cestinho de madeira — excelente para formação de touceiras, raízes arejadas e expansão do rizoma.\n🥉 Placa de madeira — indicada para exemplares compactos e ambientes com umidade atmosférica elevada.\nUse recipiente apenas um pouco maior que a touceira, deixando espaço para duas ou três novas frentes.",
@@ -95,7 +95,7 @@ export const cattliantheCttJewelBox = {
         "distribuicaoGeografica": "Híbrido hortícola sem distribuição natural própria; parentais Guarianthe aurantiaca × Cattleya Anzac.",
         "cultivoPremiacao": "Orientações de cultivo extrapoladas da arquitetura epífita e de manuais gerais; nenhuma homologação quantitativa específica da grex demonstrada. Não atribuir premiações sem registro verificável.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://www.rhs.org.uk/plants/332092/x-cattlianthe-jewel-box-gx-scheherazade/details", "https://www.chicagobotanic.org/plant-information/plant-finder/cattleya-jewel-box-dark-waters-dark-waters-cattleya-orchid",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -228,7 +228,8 @@ export const cattliantheCttJewelBox = {
         "litoralQuente": "No litoral quente, adapta-se muito bem ao calor. Mantenha sob luz alta filtrada, ventilação constante e substrato de secagem rápida. Durante períodos de chuva contínua, aumente o intervalo entre regas e proteja as bainhas florais.",
         "montanhaFrio": "Também apresenta bom desenvolvimento. Proteja apenas contra geadas e reduza a água em semanas frias e chuvosas."
     },
-    "mesesFloracao": [4, 5, 6, 7, 8, 9],
+    "mesesFloracao": [3,4,5,9,10,11],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente" }

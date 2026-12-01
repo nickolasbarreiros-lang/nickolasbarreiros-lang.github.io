@@ -221,8 +221,8 @@ export const dichaeaPendula = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Boa compatibilidade potencial com litoral quente e úmido, conforme o IAR 95/100; mantenha sombra clara, umidade regular e ventilação, evitando calor noturno abafado e secagem das raízes." },
-        montanhaFrio: { texto: "Boa adaptação potencial em condições intermediárias e frescas, conforme o IAR 80/100, desde que não haja geada, vento seco ou secagem prolongada." }
+        litoralQuente: { texto: "Boa compatibilidade potencial com litoral quente e úmido; mantenha sombra clara, umidade regular e ventilação, evitando calor noturno abafado e secagem das raízes." },
+        montanhaFrio: { texto: "Boa adaptação potencial em condições intermediárias e frescas, desde que não haja geada, vento seco ou secagem prolongada." }
     },
     mesesFloracao: [1, 4, 11, 12],
     "selosCultivo": {
