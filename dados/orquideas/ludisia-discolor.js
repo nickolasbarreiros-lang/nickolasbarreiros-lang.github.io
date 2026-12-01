@@ -19,10 +19,10 @@ export const ludisiaDiscolor = {
         "imagens/Ludisia discolor/Ludisia discolor3.webp",
         "imagens/Ludisia discolor/Ludisia discolor4.webp"
     ],
-    descricao: "Ludisia discolor é uma orquídea-joia terrestre da Ásia tropical, famosa pelas folhas aveludadas, escuras e marcadas por nervuras douradas, rosadas ou avermelhadas. Seus caules carnosos crescem horizontalmente sobre a serapilheira das florestas, formando pequenos tapetes. As folhas ovais exibem tons que vão do verde profundo ao vinho, com o verso frequentemente avermelhado. Quando floresce, surgem hastes eretas com numerosas flores brancas delicadas, geralmente com detalhes amarelados no labelo. O contraste entre a folhagem e as inflorescências explica seu grande valor ornamental. É uma espécie apreciada tanto em coleções de orquídeas quanto no cultivo doméstico.",
+    descricao: "Ludisia discolor, conhecida no Brasil como orquídea-pipoca, é uma orquídea-joia terrestre da Ásia tropical, famosa pelas folhas aveludadas, escuras e marcadas por nervuras douradas, rosadas ou avermelhadas. Seus caules carnosos crescem horizontalmente sobre a serapilheira das florestas, formando pequenos tapetes. As folhas ovais exibem tons que vão do verde profundo ao vinho, com o verso frequentemente avermelhado. Quando floresce, surgem hastes eretas com numerosas flores brancas delicadas, geralmente com detalhes amarelados no labelo. O contraste entre a folhagem e as inflorescências explica seu grande valor ornamental. É uma espécie apreciada tanto em coleções de orquídeas quanto no cultivo doméstico.",
     origem: "Sul da China e Sudeste Asiático",
     regiao: "China · Indochina · Malesia · Filipinas",
-    habitat: "Chão de florestas úmidas · serapilheira e húmus.",
+    habitat: "Terrestre ou rupícola em florestas úmidas e sombreadas da Ásia tropical, sobre serapilheira, húmus ou rochas e às margens de rios, onde os caules rastejantes formam tapetes sobre o chão.",
     clima: "Quente a intermediário · úmido e sombreado.",
     climaFloracao: "Prefere clima quente a intermediário, sombra luminosa e umidade constante, sendo bem adaptada ao litoral. Na montanha, proteja do frio intenso. As hastes florais costumam surgir depois que os caules amadurecem, muitas vezes com noites um pouco mais amenas. Mantenha o substrato levemente úmido e arejado, sem encharcar. Não precisa de seca nem de choque térmico para florescer.",
     iluminacao: {
@@ -32,7 +32,7 @@ export const ludisiaDiscolor = {
         observacoes: "Prefere baixa luminosidade, mas não escuridão: ofereça luz indireta suave e constante, sem sol direto. Um sombrite de 70% a 80% é uma referência inicial; dentro de casa, mantenha perto de uma janela clara, protegida dos raios solares. Folhas firmes, aveludadas e com coloração característica sugerem equilíbrio; caules alongados e espaçados podem indicar pouca luz. Desbotamento, manchas claras e bordas queimadas pedem maior proteção. Ajuste a claridade gradualmente e mantenha ventilação suave.",
         seloLuz: "azul"
     },
-    floracao: "Floresce principalmente no inverno e na primavera, entre junho e setembro, podendo variar conforme o cultivo. As hastes eretas, de aproximadamente 10 a 30 cm, carregam numerosas flores pequenas e brancas, com centro amarelado, que se abrem em sequência acima das folhas escuras e brilhantes. O perfume pode ser suave ou imperceptível, dependendo da planta. A floração costuma permanecer vistosa por duas a três semanas.",
+    floracao: "Floresce principalmente do fim do inverno à primavera, entre julho e outubro, podendo variar conforme o cultivo. As hastes eretas, de aproximadamente 10 a 30 cm, carregam numerosas flores pequenas e brancas, com centro amarelado, que se abrem em sequência acima das folhas escuras e brilhantes. O perfume ainda é pouco documentado. A floração costuma permanecer vistosa por duas a três semanas.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20. Dilua 0,25 g em 1 litro de água. Aplique a solução diluída no substrato previamente umedecido, sem encharcar; esta é uma aplicação radicular, não foliar. <strong>Período:</strong> repita a aplicação a cada 15 dias. Lave o substrato mensalmente com água sem fertilizante para remover sais acumulados. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha umidade regular e uniforme, regando quando a superfície começar a perder umidade. O substrato não deve secar totalmente por longos períodos nem permanecer encharcado. Como os caules caminham sobre a superfície, água parada junto aos nós favorece podridões. No inverno, apenas ajuste a frequência à menor evaporação, sem impor repouso seco.",
     suporte: "🥇 Vaso plástico largo e raso, permitindo expansão horizontal dos caules.\n🥈 Bacia ou jardineira baixa com boa drenagem.\n🥉 Terrário ventilado ou parcialmente aberto; recipientes herméticos e constantemente condensados aumentam o risco de fungos e podridões.",
@@ -90,7 +90,7 @@ export const ludisiaDiscolor = {
         "distribuicaoGeografica": "Sul e sudeste da China, Myanmar, Tailândia, Camboja, Laos, Vietnã, Península Malaia, Bornéu, Sumatra e Filipinas (POWO).",
         "cultivoPremiacao": "AOS e NCSU recomendam substrato terrestre arejado, úmido sem encharcamento, e vasos largos e rasos; nenhuma validação específica de 35/25/20/20 foi identificada.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2016/08/30/ludisia-discolor/", "https://www.jardineiro.net/plantas/ludisia-ludisia-discolor.html",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -221,7 +221,7 @@ export const ludisiaDiscolor = {
         litoralQuente: { texto: "Em clima quente, mantenha a planta em local sombreado, claro e ventilado. Use vaso largo, substrato humícola porém arejado e evite ambientes abafados e saturados durante noites quentes." },
         montanhaFrio: { texto: "Em clima mais frio, proteja de temperaturas excessivamente baixas e reduza a rega apenas quando a evaporação cair, sem deixar o substrato secar completamente." }
     },
-    mesesFloracao: [6, 7, 8, 9],
+    mesesFloracao: [7,8,9,10],
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "intermediario" }

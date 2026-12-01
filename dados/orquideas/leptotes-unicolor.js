@@ -19,10 +19,10 @@ export const leptotesUnicolor = {
         "imagens/Leptotes unicolor/Leptotes unicolor3.webp",
         "imagens/Leptotes unicolor/Leptotes unicolor4.jpeg"
     ],
-    descricao: "Uma pequena cascata de flores perfumadas! Leptotes unicolor é uma miniatura epífita de crescimento pendente, com folhas finas, quase cilíndricas e carnosas, capazes de armazenar alguma água. As flores surgem em hastes curtas, geralmente uma ou duas por inflorescência, e apresentam tons suaves de rosa a lilás, com cerca de 2 a 2,4 cm. A espécie ocorre no Brasil, Paraguai e nordeste da Argentina, associada a árvores e ambientes de luminosidade filtrada. Seu porte delicado combina com placas pequenas, nas quais as raízes permanecem ventiladas. Em cultivo, aprecia regas frequentes seguidas de secagem, sem manter o suporte permanentemente encharcado.",
+    descricao: "Uma pequena cascata de flores perfumadas! Leptotes unicolor é uma miniatura epífita de crescimento pendente, com folhas finas, quase cilíndricas e carnosas, capazes de armazenar alguma água. As flores surgem em hastes curtas, geralmente de uma a três por inflorescência, e apresentam tons suaves de rosa a lilás, com cerca de 2 a 2,4 cm. A espécie ocorre no Brasil, Paraguai e nordeste da Argentina, associada a árvores e ambientes de luminosidade filtrada. Seu porte delicado combina com placas pequenas, nas quais as raízes permanecem ventiladas. Em cultivo, aprecia regas frequentes seguidas de secagem, sem manter o suporte permanentemente encharcado.",
     origem: "América do Sul",
-    regiao: "Brasil · Argentina",
-    habitat: "Ramos de árvores · luz filtrada · epífita.",
+    regiao: "Brasil · Paraguai · Argentina",
+    habitat: "Epífita de matas da Mata Atlântica, inclusive sobre araucárias, e de campos com árvores, no Sul e Sudeste do Brasil, Paraguai e nordeste da Argentina, em luz filtrada, até cerca de 1.000 metros de altitude.",
     clima: "Quente a fresco · muito ventilado.",
     climaFloracao: "Prefere clima quente a intermediário, boa claridade filtrada e raízes muito arejadas. Pode florescer no litoral e na montanha, desde que não enfrente frio intenso ou calor abafado. A montagem deve permitir secagem rápida após as regas, sem deixar a planta desidratar por muitos dias. Crescimentos maduros e ventilação favorecem as flores. Não precisa de repouso seco rigoroso nem de choque térmico.",
     iluminacao: {
@@ -32,7 +32,7 @@ export const leptotesUnicolor = {
         observacoes: "Prefere luminosidade alta e filtrada, com ventilação constante e proteção contra calor excessivo. Um sombrite de 50% a 60% é uma referência inicial. Depois de aclimatada, admite sol direto muito suave somente no início da manhã; evite exposição prolongada. Folhas firmes e verde-oliva sugerem bom equilíbrio; folhas muito escuras e floração escassa podem indicar pouca luz. Clareamento excessivo, textura áspera e manchas secas pedem mais proteção. Ajuste a luminosidade gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente no outono e no início do inverno, em maio e junho, com variações conforme o cultivo. As inflorescências curtas e pendentes surgem junto à base das folhas e carregam geralmente uma ou duas flores delicadas, de aproximadamente 2 a 2,5 cm. Sépalas, pétalas e labelo apresentam tons rosa-claros a branco-rosados. O perfume é floral e adocicado. A floração pode durar cerca de 20 dias.",
+    floracao: "Floresce principalmente no outono e no início do inverno, de abril a junho, com variações conforme o cultivo. As inflorescências curtas e pendentes surgem junto à base das folhas e carregam geralmente de uma a três flores delicadas, de aproximadamente 2 a 2,5 cm. Sépalas, pétalas e labelo apresentam tons rosa-claros a branco-rosados. O perfume é floral e adocicado. A floração pode durar de uma a três semanas.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Molhe abundantemente e deixe as raízes secarem antes da próxima irrigação. Em placas de madeira, pode precisar de rega diária no verão; em vasos ou cestos pequenos, regue quando o material estiver quase seco. A espécie tolera melhor uma breve secagem do que permanecer continuamente úmida. No inverno, aumente o intervalo sem permitir enrugamento persistente das folhas.",
     suporte: "🥇 Placa de cortiça, peroba ou galho rugoso.\n🥈 Pequena cesta de madeira ou plástico vazado.\n🥉 Vaso de barro muito pequeno, apenas onde a secagem seja rápida.\nUse amarração leve, sem apertar o rizoma.",
@@ -90,7 +90,7 @@ export const leptotesUnicolor = {
         "distribuicaoGeografica": "Brasil e Argentina.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2020/05/10/leptotes-unicolor/", "https://floradigital.ufsc.br/open_sp.php?img=26480",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -221,7 +221,7 @@ export const leptotesUnicolor = {
         litoralQuente: { texto: "Quando montada em local muito ventilado, com regas matinais frequentes e proteção contra sol forte após o início da manhã. Evite retenção de água junto ao rizoma e aumente a circulação de ar em noites quentes." },
         montanhaFrio: { texto: "Em noites frescas. Reduza as regas em períodos frios e úmidos, mantendo boa luminosidade e circulação de ar." }
     },
-    mesesFloracao: [5, 6],
+    mesesFloracao: [4,5,6],
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "intermediario" }
