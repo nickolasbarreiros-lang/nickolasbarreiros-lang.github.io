@@ -83,7 +83,7 @@ export const mediocalcarDecoratum = {
         "distribuicaoGeografica": "Nova Guiné: porções indonésia e papua-nova-guineense da ilha, conforme POWO e a revisão de Schuiteman. Não extrapolar a distribuição desta espécie para todo o alcance geográfico do gênero Mediocalcar.",
         "cultivoPremiacao": "AOS recomenda vasos ou cestos com mistura epífita média acrescida de material retentor de umidade, ou placa com camada generosa de material úmido junto às raízes; portanto a preferência editorial por placa/tronco não constitui superioridade comprovada. OrchidWeb relata cultivo bem-sucedido em esfagno, com rega antes de secagem total, como experiência comercial qualitativa. AOS SITF confirmou a identidade de um exemplar premiado (registro 20141422), com 90 flores e quatro botões, montado em placa de xaxim; premiação de exemplar não valida uma receita específica. A mistura 40% pinus + 25% esfagno + 20% carvão + 15% macadâmia é hipótese técnica não ensaiada, sem confronto individualizado comprovado com 25 produtores brasileiros.",
         "confianca": "Taxonomia e distribuição: alta (POWO e monografia de Schuiteman). Morfologia e altitude: alta para descrições documentadas, com ressalva sobre registros acima de 2.000 m. Necessidade de umidade: alta, com concordância AOS/Orchids of New Guinea. Receita e ranking de suportes: MACS 1.1 Classe D, sem homologação quantitativa.",
-        "fontes": [
+        "fontes": ["https://www.orchidspecies.com/mediocalcdecoratum.htm",
             "POWO/Kew, Mediocalcar decoratum — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:937232-1",
             "Orchids of New Guinea, descrição da espécie — https://www.orchidsnewguinea.com/orchid-information/species/speciescode/1336",
             "Schuiteman (1997), Revision of the genus Mediocalcar, Orchid Monographs 8 — https://repository.naturalis.nl/pub/509471/OM1997008001002.pdf",
@@ -218,6 +218,7 @@ export const mediocalcarDecoratum = {
         "montanhaFrio": "Adaptação muito superior. Mantenha umidade regular, proteja de geadas e de ventos frios que ressequem rapidamente a montagem."
     },
     "mesesFloracao": [5, 6, 7, 8, 9, 10, 11],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

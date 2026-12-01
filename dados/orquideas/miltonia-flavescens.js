@@ -6,7 +6,7 @@ export const miltoniaFlavescens = {
   "sinonimo": "Cyrtochilum flavescens; Oncidium flavescens; Irenea flavescens; Miltonia stellata",
   "tipo": "Espécie botânica",
   "origem": "Brasil, Paraguai e Argentina",
-  "habitat": "Epífita de ampla distribuição sul-americana, também registrada como litófita. Ocupa florestas estacionais, matas ciliares e ambientes da Mata Atlântica, inclusive formações relativamente secas. Ocorre em diferentes altitudes; há referência horticultural em torno de 800 m, sem que essa elevação represente uma exigência exclusiva.",
+  "habitat": "Epífita ou, às vezes, sobre rochas, na Mata Atlântica e em matas ciliares, do nível do mar até cerca de 1.200 metros de altitude. Gosta de florestas úmidas e bem iluminadas, onde forma grandes touceiras.",
   "iluminacao": {
     "observacoes": "Ofereça claridade filtrada, protegendo as folhas do sol forte, sobretudo durante as horas mais quentes. Plantas aclimatadas podem aproveitar luz suave no início da manhã, mas o aquecimento das folhas deve ser observado. Folhas muito escuras associadas a brotos fracos sugerem revisar a iluminação; manchas secas e amarelecimento repentino podem indicar excesso. No inverno, ajuste a proteção conforme a redução natural da intensidade solar, sem transferir bruscamente a planta para exposição intensa.",
     "sombrite": "50–60% no litoral; 40–50% na montanha como referência",
@@ -15,7 +15,7 @@ export const miltoniaFlavescens = {
     "horario": "Antes das 9h ou ao fim da tarde"
   },
   "rega": "Regue completamente durante a emissão de raízes e pseudobulbos, deixando a água sair livremente. Em placa, confira a hidratação diariamente no calor; em vaso, espere a mistura aproximar-se da secagem sem prolongar a desidratação durante o crescimento. Brotos com folhas pregueadas podem indicar irregularidade hídrica ou raízes comprometidas, por isso confira o sistema radicular antes de aumentar a rega. No inverno, reduza a frequência conforme a evaporação real, principalmente em recipientes que permanecem úmidos por mais tempo. A adaptação natural a ambientes sazonais não exige interromper completamente a água em cultivo.",
-  "floracao": "As hastes simples surgem junto à base dos pseudobulbos, eretas ou arqueadas, e podem carregar várias flores abertas simultaneamente. As sépalas e pétalas estreitas, amarelas a bege, contrastam com o labelo branco marcado de castanho avermelhado. Há relatos de flores perfumadas de até cerca de 7,5 cm. A primavera e o verão são referências; duração individual e pico mensal local permanecem variáveis.",
+  "floracao": "Floresce da primavera ao começo do verão, geralmente de setembro a janeiro. As hastes eretas ou arqueadas, de 40 a 50 cm ou mais, carregam geralmente de 6 a 12 flores de cerca de 6 cm. Sépalas e pétalas estreitas, amarelo-claras, contrastam com o labelo branco marcado de castanho-avermelhado. O perfume é suave e a floração dura de 20 a 30 dias.",
   "fotos": [
     "https://commons.wikimedia.org/wiki/Special:FilePath/Miltonia%20flavescens%20Lindl..jpg?width=960",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Orchidaceae%20Miltonia%20flavescens%201.jpg?width=960",
@@ -120,15 +120,7 @@ export const miltoniaFlavescens = {
   ],
   "descricao": "Miltonia flavescens é uma orquídea sul-americana que se destaca pelas inflorescências longas, carregadas de flores estreladas em tons de amarelo claro ou bege. O labelo branco apresenta marcas castanhas próximas à base, criando contraste com as pétalas e sépalas estreitas. Seus pseudobulbos achatados, geralmente verde-amarelados, apresentam duas folhas apicais. A espécie ocorre em diferentes formações vegetais brasileiras, incluindo florestas estacionais e ciliares, demonstrando ampla distribuição natural. Em cultivo, pode formar touceiras ornamentais quando dispõe de espaço para o avanço do rizoma. Prefere luminosidade filtrada e raízes ventiladas, com hidratação regular e intervalos de secagem ajustados ao ambiente.",
   "climaFloracao": "A maturação dos pseudobulbos e a iluminação adequada favorecem a formação de hastes. Dias de 22–30 °C e noites de 15–22 °C são referências iniciais de manejo, não exigências rígidas. Sua distribuição inclui ambientes sazonais e diferentes altitudes, o que favorece certa flexibilidade climática. No litoral, proteja as folhas do calor excessivo; na montanha, reduza a rega quando a secagem desacelerar. Não imponha repouso seco rigoroso nem frio intenso para induzir flores.",
-  "mesesFloracao": [
-    9,
-    10,
-    11,
-    12,
-    1,
-    2
-  ],
-  "mesesFloracaoIndicativos": true,
+  "mesesFloracao": [9,10,11,12,1],
   "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
   "suporte": "Placa / tronco",
   "substrato": [
@@ -334,7 +326,7 @@ export const miltoniaFlavescens = {
     "Impor repouso seco rigoroso"
   ],
   "revisaoCientificaIAR": {
-    "fontes": [
+    "fontes": ["https://orquideasjph.wordpress.com/2017/01/30/miltonia-flavescens/", "https://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=276&especie=Miltonia+flavescens",
       "https://monografiasfloradobrasil.jbrj.gov.br/miltonia.pdf",
       "https://www.aos.org/orchid-care/care-sheets/miltonia-culture-sheet",
       "https://monografiasfloradobrasil.jbrj.gov.br/miltonia.pdf",
@@ -348,7 +340,7 @@ export const miltoniaFlavescens = {
     ],
     "confianca": "preliminar"
   },
-  "regiao": "Brasil, Paraguai e nordeste da Argentina",
+  "regiao": "Brasil, de Pernambuco ao Rio Grande do Sul · Paraguai · nordeste da Argentina",
   "clima": "Tropical a intermediário",
   "adaptacaoRegional": {
     "litoralQuente": {

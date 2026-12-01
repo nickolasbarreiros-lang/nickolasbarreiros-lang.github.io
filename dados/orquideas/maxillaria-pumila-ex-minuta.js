@@ -23,7 +23,7 @@ export const maxillariaPumilaExMinuta = {
     "descricao": "Maxillaria pumila é uma orquídea epífita diminuta, capaz de formar almofadas compactas sobre galhos e troncos. Seus pseudobulbos ovais, revestidos por bainhas, sustentam uma única folha pequena, levemente carnosa. As flores surgem em hastes basais muito curtas, quase escondidas entre as folhas, e medem cerca de oito milímetros. A coloração varia entre amarelo, castanho e vermelho-escuro, com diferenças perceptíveis entre exemplares. Encontrada na Guiana e em diversas regiões brasileiras, habita florestas tropicais úmidas. Sua aparência discreta esconde uma história botânica complexa: plantas antes chamadas Maxillaria minuta e Christensonella pumila são hoje reunidas sob o mesmo nome aceito.",
     "origem": "Guiana e Brasil",
     "regiao": "Guiana e regiões Norte, Sudeste e Sul do Brasil",
-    "habitat": "Epífita · florestas tropicais úmidas.",
+    "habitat": "Pequena epífita de florestas úmidas e de matas com uma estação mais seca, encontrada principalmente no Sudeste do Brasil e também nas Guianas. Forma touceiras compactas sobre troncos e galhos, geralmente em locais quentes.",
     "clima": "Quente · úmido e muito ventilado.",
     "climaFloracao": "Gosta de clima quente e úmido, sendo adequada ao litoral. Na montanha, proteja do frio prolongado. Precisa de luz filtrada, ventilação constante e raízes finas bem hidratadas, sem encharcamento. Touceiras estabelecidas e crescimentos maduros favorecem a floração. Não precisa de frio nem de repouso seco para produzir suas pequenas flores. Evite substrato compactado, que pode sufocar as raízes.",
     "iluminacao": {
@@ -91,7 +91,7 @@ export const maxillariaPumilaExMinuta = {
         "distribuicaoGeografica": "Guiana e regiões Norte, Sudeste e Sul do Brasil (POWO).",
         "cultivoPremiacao": "Revisão de Koehler et al. (2012) é taxonômica e não valida receitas; não identificada receita quantitativa específica brasileira.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/maxpumila.htm", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2701775/",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -223,6 +223,7 @@ export const maxillariaPumilaExMinuta = {
         "montanhaFrio": "Em ambiente de montanha, adapta-se às noites frescas. Reduza a frequência apenas em semanas frias e úmidas e proteja de geada."
     },
     "mesesFloracao": [9, 11, 12],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }

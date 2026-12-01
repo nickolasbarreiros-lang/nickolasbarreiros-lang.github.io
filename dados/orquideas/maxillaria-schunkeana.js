@@ -84,7 +84,7 @@ export const maxillariaSchunkeana = {
         "distribuicaoGeografica": "Endêmica do Espírito Santo, Brasil, conforme POWO/Kew, IPNI e estudo publicado na BMC Plant Biology em 2022. Não estender automaticamente a distribuição a outros estados com base em nomes de gêneros próximos.",
         "cultivoPremiacao": "Orquidário Mogi Mirim, produtor brasileiro, recomenda sombreamento de 70% e cita esfagno, casca de pinus, carvão, macadâmia e casca de arroz carbonizada como componentes possíveis; não fornece ensaio de percentuais. Diário do Orquidófilo relata experiência individual com vasos plásticos, musgo e rega regular, mas não representa comparação controlada. O estudo de 2022 trata de atraentes florais, não valida mistura ou suporte. A Deutsche Orchideen-Gesellschaft registra Maxillaria schunkeana 'Mischi' BM/D.O.G., distinção de cultivar, não premiação AOS universal. Receita 45% pinus + 25% carvão + 20% macadâmia + 10% esfagno permanece provisória; não houve confronto individualizado com 25 orquidários brasileiros.",
         "confianca": "Taxonomia e distribuição: alta (POWO/IPNI). Morfologia e coloração: alta (IOSPE e artigo científico de 2022). Habitat altitudinal: moderada, registro regional. Cultivo: qualitativo, com um produtor brasileiro e um relato independente. MACS 1.1: Classe D, sem validação quantitativa.",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/maxschunkeana.htm", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9737770",
             "POWO/Kew, Maxillaria schunkeana — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:975401-1",
             "IPNI, publicação original (1993) — https://www.ipni.org/n/975401-1",
             "IOSPE, Maxillaria schunkeana — https://www.orchidspecies.com/maxschunkeana.htm",
@@ -220,6 +220,7 @@ export const maxillariaSchunkeana = {
         "montanhaFrio": "Em Santa Teresa/ES, apresenta excelente adaptação às noites frescas. Reduza levemente a rega no inverno, sem secar completamente."
     },
     "mesesFloracao": [9, 10, 11, 12, 1, 2],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

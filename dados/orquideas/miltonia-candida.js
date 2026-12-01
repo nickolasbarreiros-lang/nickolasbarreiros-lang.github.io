@@ -91,7 +91,7 @@ export const miltoniaCandida = {
         "distribuicaoGeografica": "Sudeste brasileiro.",
         "cultivoPremiacao": "Ensaio brasileiro de Schnitzer et al. (2010) estudou Miltonia clowesii e Cattleya intermedia, não M. candida; nenhuma mistura específica da espécie foi quantitativamente homologada.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/miltcandida.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -223,6 +223,7 @@ export const miltoniaCandida = {
         "montanhaFrio": "Excelente desempenho. Reduza a água em semanas frias e nubladas, mas não suspenda a hidratação nem deixe os brotos ativos secarem."
     },
     "mesesFloracao": [10, 11],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "intermediario" }

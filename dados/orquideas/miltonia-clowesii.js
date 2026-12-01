@@ -20,10 +20,10 @@ export const miltoniaClowesii = {
         "imagens/Miltonia clowesii/Miltonia clowesii3.jpg",
         "imagens/Miltonia clowesii/Miltonia clowesii4.jpg"
     ],
-    "descricao": "Uma Miltonia brasileira de aparência marcante, com flores amarelas fortemente pintadas de castanho e um labelo claro com tons violáceos. As hastes altas e arqueadas se elevam acima da folhagem e dão à planta um aspecto muito ornamental quando vários botões abrem em sequência. Nativa do Sudeste do Brasil, é mais tolerante ao calor que as Miltoniopsis andinas, mas responde melhor quando recebe boa ventilação, raízes frescas e uma pequena queda de temperatura à noite. As inflorescências podem alcançar cerca de 60 cm e carregar sete a dez flores de aproximadamente 5 a 7,5 cm.",
+    "descricao": "Uma Miltonia brasileira de aparência marcante, com flores amarelas fortemente pintadas de castanho e um labelo claro com tons violáceos. As hastes altas e arqueadas se elevam acima da folhagem e dão à planta um aspecto muito ornamental quando vários botões abrem em sequência. Nativa do Sudeste do Brasil, é mais tolerante ao calor que as Miltoniopsis andinas, mas responde melhor quando recebe boa ventilação, raízes frescas e uma pequena queda de temperatura à noite. As inflorescências podem alcançar mais de 50 cm e carregar de três a oito flores de cerca de 7 cm.",
     "origem": "Brasil",
-    "regiao": "Sudeste brasileiro",
-    "habitat": "Mata Atlântica · epífita.",
+    "regiao": "Sudeste do Brasil, principalmente Espírito Santo e Rio de Janeiro",
+    "habitat": "Epífita da Mata Atlântica, em florestas de montanha entre cerca de 500 e 1.000 metros de altitude. Ocorre, por exemplo, na Serra dos Órgãos. Prefere locais úmidos e bem ventilados, protegidos do sol direto.",
     "clima": "Intermediário a quente · noites amenas.",
     "climaFloracao": "Prefere clima intermediário, com noites um pouco mais amenas e bastante luz filtrada. A montanha costuma favorecer a floração; no litoral quente, procure um local fresco e ventilado. A haste floral aparece depois que o pseudobulbo amadurece completamente. Mantenha regas regulares durante o crescimento e evite seca prolongada. Uma diferença moderada entre dia e noite pode ajudar, mas não é necessário frio intenso.",
     "iluminacao": {
@@ -33,7 +33,7 @@ export const miltoniaClowesii = {
         "observacoes": "Prefere luminosidade moderada a intensa e filtrada, com ventilação constante para evitar o superaquecimento. Um sombrite de 50% a 70% é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã, evitando o sol forte. Folhas firmes e verde-claras sugerem bom equilíbrio; folhas muito escuras, compridas e moles podem indicar sombra excessiva. Amarelecimento rápido e manchas secas pedem mais proteção. Faça mudanças gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Pode florescer em fevereiro e março, com variações conforme o cultivo. As hastes eretas ou arqueadas podem alcançar cerca de 60 cm e carregar de sete a dez flores, que se abrem sucessivamente. Cada flor mede aproximadamente 5 a 7,5 cm, com sépalas e pétalas amarelo-esverdeadas atravessadas por largas faixas castanhas e labelo branco a rosado ou lilás. Geralmente não apresenta perfume perceptível. A floração pode durar cerca de 20 dias, prolongada pela abertura gradual dos botões.",
+    "floracao": "Floresce principalmente em fevereiro e março, no fim do verão. As hastes eretas ou arqueadas passam de 50 cm e carregam geralmente de três a oito flores de cerca de 7 cm, com sépalas e pétalas amarelo-esverdeadas, faixas castanhas e labelo branco a rosado ou lilás. Geralmente não tem perfume perceptível. A floração dura cerca de 20 dias.",
     "rega": "Durante a expansão do broto, mantenha umidade regular e deixe apenas a superfície começar a secar antes de regar novamente. Irregularidade hídrica nessa fase causa folhas sanfonadas, mas aumentar a rega não resolve se as raízes já estiverem danificadas. Examine-as: raízes claras e firmes sugerem seca ou baixa umidade; raízes castanhas, moles ou ocas indicam perda radicular por substrato velho ou excesso de retenção. Após a maturação, aumente discretamente o intervalo sem murchar fortemente os pseudobulbos.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe das raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a necessidade de reposição após cinco meses da aplicação; em clima quente, confira a duração indicada na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; suspenda se as pontas das raízes secarem ou os brotos murcharem sob calor excessivo; retome após recuperação.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).\n🥈 Vaso de barro: favorece evaporação e resfriamento radicular em ambientes úmidos.\n🥉 Cesto de madeira: indicado para touceiras grandes, com excelente ventilação e regas mais frequentes.",
     substrato: ["Casca de pinus média + fibra de coco grossa preparada + casca de arroz carbonizada","Fibra de coco grossa preparada + casca de arroz carbonizada + carvão vegetal pequeno"],
@@ -90,7 +90,7 @@ export const miltoniaClowesii = {
         "distribuicaoGeografica": "Sudeste brasileiro.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2020/03/29/miltonia-clowesii/",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

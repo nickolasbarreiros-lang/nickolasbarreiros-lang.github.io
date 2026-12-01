@@ -22,8 +22,8 @@ export const miltoniaSpectabilisVarMoreliana = {
     ],
     "descricao": "Miltonia moreliana é uma orquídea brasileira de flores exuberantes, conhecida durante muito tempo como Miltonia spectabilis var. moreliana. Seus pseudobulbos ovais e comprimidos sustentam duas folhas verdes e delicadas. Cada haste costuma exibir uma flor grande, com sépalas e pétalas roxo-vinho e labelo amplo, rosado a púrpura, marcado por nervuras mais escuras. Algumas flores apresentam fragrância suave, descrita como rosada ou condimentada. É uma epífita de florestas do leste brasileiro, em ambientes de baixa e média altitude. O contraste das cores e a elegância das flores fizeram dela uma espécie apreciada por colecionadores e melhoristas.",
     "origem": "Brasil",
-    "regiao": "Bahia a São Paulo",
-    "habitat": "Mata Atlântica · epífita.",
+    "regiao": "Pernambuco, Alagoas, Bahia e Espírito Santo",
+    "habitat": "Epífita de florestas úmidas da Mata Atlântica, entre cerca de 300 e 900 metros de altitude. Vive sobre as árvores, em locais úmidos e com muita claridade, mas protegidos do sol direto e forte.",
     "clima": "Intermediário a quente · ventilado.",
     "climaFloracao": "Prefere clima intermediário a quente, boa luminosidade filtrada e ventilação. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. A flor surge depois que o pseudobulbo amadurece, por isso mantenha regas e nutrição adequadas durante o crescimento. Não precisa de frio intenso nem de repouso seco. Evite raízes encharcadas e falta de luz, que prejudicam a formação das flores.",
     "iluminacao": {
@@ -33,7 +33,7 @@ export const miltoniaSpectabilisVarMoreliana = {
         "observacoes": "Prefere luminosidade moderada e filtrada, com boa ventilação e proteção contra o calor. Um sombrite de 50% a 70% é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã. Folhas firmes, de verde médio a verde-claro, sugerem equilíbrio; folhagem muito escura e mole pode indicar sombra excessiva. Amarelecimento intenso, manchas secas e folhas aquecidas pedem maior proteção. Ajuste a claridade gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente na primavera, entre setembro e novembro, com registros também em fevereiro. As hastes curtas surgem junto à base dos pseudobulbos maduros e geralmente produzem uma flor grande, de aproximadamente 10 cm. Sépalas e pétalas vinho a púrpura-escuras contrastam com o labelo amplo, rosa a púrpura, marcado por nervuras mais escuras. O perfume pode ser agradável e suave. A flor costuma permanecer vistosa por cerca de 25 a 30 dias.",
+    "floracao": "Floresce principalmente na primavera, entre setembro e novembro, com registros também em fevereiro. As hastes curtas surgem junto à base dos pseudobulbos maduros e geralmente produzem uma flor grande, com labelo de cerca de 5 cm. Sépalas e pétalas vinho a púrpura-escuras contrastam com o labelo amplo, rosa a púrpura, marcado por nervuras mais escuras. O perfume pode ser agradável e suave. A flor costuma permanecer vistosa por cerca de 25 a 30 dias.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando o pseudobulbo novo estiver firme e as folhas expandidas, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante a brotação, mantenha umidade regular e permita apenas que a superfície comece a secar. Secagem prolongada nessa fase gera folhas sanfonadas permanentes. Antes de aumentar a água, examine as raízes: firmes e claras indicam falta de umidade; escuras, ocas ou moles revelam perda radicular e excesso de retenção. Depois que o pseudobulbo amadurecer, aumente discretamente o intervalo sem causar murchamento profundo.",
     "suporte": "🥇 Vaso plástico raso tipo cuia, com muitos furos: oferece espaço horizontal ao rizoma sem grande coluna de substrato.\n🥈 Vaso de barro raso: excelente para regiões úmidas e regas frequentes.\n🥉 Cesto de madeira: indicado para touceiras grandes e ambientes com umidade elevada.",
@@ -88,10 +88,10 @@ export const miltoniaSpectabilisVarMoreliana = {
         "sinonimosPrincipais": "Miltonia spectabilis var. moreliana (homotípico); Miltonia rosea, Miltonia warneri e Miltonia spectabilis var. atrorubens (heterotípicos). Miltonia spectabilis é outra espécie aceita.",
         "morfologiaDimensoes": "Epífita com pseudobulbos ovais, comprimidos, bifoliados; haste basal geralmente uniflora; flores roxo-vinho com labelo amplo e nervuras escuras, cerca de 5 cm no IOSPE e 7–9 cm em outra fonte, conforme material observado.",
         "habitatAltitudeClima": "Mata Atlântica · epífita. | Intermediário a quente · ventilado.",
-        "distribuicaoGeografica": "Bahia a São Paulo.",
+        "distribuicaoGeografica": "Pernambuco, Alagoas, Bahia e Espírito Santo.",
         "cultivoPremiacao": "Orquidário 4 Estações recomenda musgo novo em vaso plástico; Orquidário Thomes aceita substratos diversos bem drenados. Ensaios de outras Miltonia e híbridos não validam percentuais desta espécie.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://diariodoorquidofilo.com.br/miltonia-moreliana/",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -223,6 +223,7 @@ export const miltoniaSpectabilisVarMoreliana = {
         "montanhaFrio": "Desenvolve-se muito bem. Aumente a luz no inverno e reduza regas em dias frios e nublados, sem deixar raízes ativas secarem totalmente."
     },
     "mesesFloracao": [2, 9, 10, 11],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "ameno" }

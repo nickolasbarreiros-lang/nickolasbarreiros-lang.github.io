@@ -23,7 +23,7 @@ export const miltoniaRegnellii = {
     "descricao": "Miltonia regnellii, conhecida como violetinha-das-árvores, é uma orquídea epífita brasileira que forma touceiras de pseudobulbos achatados, com folhas longas e estreitas. Suas hastes arqueadas podem alcançar cerca de 40 cm e reunir de três a dez flores perfumadas, geralmente com 5 a 7,5 cm de diâmetro. Na forma típica, as sépalas e pétalas são claras e o labelo largo apresenta tons rosados a púrpura; existem também formas inteiramente brancas e amarelas. Nativa de florestas do Sul e Sudeste do Brasil, destaca-se pela floração delicada, que lembra pequenas violetas suspensas entre as folhas.",
     "origem": "Brasil",
     "regiao": "Sul e Sudeste",
-    "habitat": "Mata Atlântica · epífita.",
+    "habitat": "Epífita da Mata Atlântica do Sul e do Sudeste, comum na Serra do Mar, do nível do mar até cerca de 1.200 metros. Gosta de boa claridade sem sol direto, umidade e noites frescas.",
     "clima": "Intermediário a quente · ventilado.",
     "climaFloracao": "Prefere clima intermediário a quente, com boa ventilação e luz filtrada abundante. Pode florescer no litoral e na montanha, desde que protegida de temperaturas extremas. Regue regularmente enquanto o novo pseudobulbo cresce. Depois que amadurecer, noites um pouco mais amenas e uma leve redução das regas podem favorecer as flores. Não faça repouso seco severo, pois as raízes finas podem desidratar.",
     "iluminacao": {
@@ -33,7 +33,7 @@ export const miltoniaRegnellii = {
         "observacoes": "Prefere luminosidade moderada e filtrada, com boa ventilação e proteção contra calor excessivo. Um sombrite de 50% a 70% é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã. Folhas firmes e verde-claras sugerem equilíbrio; folhas muito escuras e floração escassa podem indicar pouca luz. Amarelecimento rápido, manchas secas e folhas aquecidas pedem mais proteção. Ajuste gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Pode florescer de dezembro a maio e também entre agosto e outubro, conforme o ambiente. As hastes eretas ou arqueadas, de até cerca de 40 cm, apresentam de três a dez flores com aproximadamente 5 a 7,5 cm. Na forma típica, sépalas e pétalas são brancas ou muito claras, enquanto o labelo amplo varia do rosa ao púrpura; existem também formas brancas ou amareladas. O perfume pode lembrar coentro ou ser imperceptível. A floração costuma durar cerca de 30 a 40 dias.",
+    "floracao": "Floresce do verão ao começo do outono, geralmente de dezembro a abril. As hastes eretas ou arqueadas, de até cerca de 40 cm, apresentam de três a dez flores com aproximadamente 5 a 7,5 cm. Na forma típica, sépalas e pétalas são claras e o labelo vai do rosa ao púrpura; há também formas brancas ou amareladas. O perfume lembra coentro. A floração dura cerca de 30 a 40 dias.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando o pseudobulbo novo estiver cheio e firme, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos. Lave o substrato mensalmente com água pura. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Na fase de crescimento ativo, regue assim que a camada superficial do substrato começar a secar, mantendo umidade regular sem deixar o vaso continuamente encharcado. A falta de água durante a expansão das folhas pode causar o efeito sanfona, que é permanente. Porém, antes de aumentar a rega, examine as raízes: raízes claras, firmes e ativas sugerem deficiência hídrica ou baixa umidade; raízes escuras, moles ou ocas indicam perda radicular por abafamento, substrato velho ou excesso de água. Após a maturação do pseudobulbo, aumente apenas levemente o intervalo entre as regas.",
     "suporte": "🥇 Vaso plástico pequeno e muito perfurado: conserva umidade homogênea ao redor das raízes finas sem excesso de substrato.\n🥈 Vaso de barro: indicado para ambientes úmidos ou rotinas de rega frequente, pois acelera a secagem e refresca as raízes.\n🥉 Cesto de madeira: opção para touceiras grandes, desde que a umidade ambiente seja suficiente.\nUse sempre recipiente apenas ligeiramente maior que a touceira.",
@@ -90,7 +90,7 @@ export const miltoniaRegnellii = {
         "distribuicaoGeografica": "Sul e Sudeste do Brasil, conforme POWO/Kew.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["http://orquideasgauchas.net/P_desc_especie.php?cod_especie=277&especie=Miltonia+regnellii",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -221,7 +221,7 @@ export const miltoniaRegnellii = {
         "litoralQuente": "No litoral quente, use 60–70% de sombrite, recipiente pequeno, substrato muito aerado e ventilação contínua. O maior risco é a combinação de calor noturno, excesso de substrato e água parada nas bainhas. Regue pela manhã e evite manter folhas molhadas durante a noite.",
         "montanhaFrio": "Excelente adaptação. Ofereça boa luminosidade no inverno e reduza a frequência das regas em semanas frias e nubladas, sem impor seca total. Proteja de geadas e de chuvas frias prolongadas."
     },
-    "mesesFloracao": [1, 2, 3, 4, 5, 8, 9, 10, 12],
+    "mesesFloracao": [12,1,2,3,4],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente" }
