@@ -7,8 +7,8 @@ export const cattleyaAmethystoglossaVarAurea = {
   "sinonimo": "Cattleya amethystoglossa (espécie aceita; 'aurea' é designação horticultural)",
   "dificuldade": "Fácil",
   "origem": "Brasil",
-  "regiao": "Brasil, em áreas tropicais de ocorrência natural.",
-  "habitat": "Epífita de ambientes tropicais sazonalmente secos; prefere boa luminosidade, ventilação e secagem das raízes entre regas.",
+  "regiao": "Brasil, de Pernambuco ao Espírito Santo, com registros na Bahia e em Minas Gerais.",
+  "habitat": "Vive como epífita em troncos de palmeiras e galhos altos, ou sobre rochas, em locais próximos ao mar e até cerca de 600 metros de altitude, com muita claridade, umidade no ar e boa ventilação.",
   "descricao": "Cattleya amethystoglossa é uma orquídea brasileira de porte vigoroso, conhecida pelos pseudobulbos altos e pelas duas folhas firmes que normalmente aparecem no ápice de cada crescimento. Suas inflorescências podem reunir várias flores vistosas, com sépalas e pétalas pintalgadas e um labelo marcante. Na forma cultivada como aurea, predominam tons amarelados ou creme, que variam conforme a linhagem. Na natureza, a espécie cresce principalmente sobre árvores, em ambientes quentes e luminosos, onde as raízes recebem ar e secam entre períodos de umidade. Em cultivo, precisa de espaço para crescer, boa ventilação e luz suficiente para amadurecer os pseudobulbos e florescer.",
   "caracteristicas": [
     "Bifoliada de porte alto",
@@ -185,7 +185,7 @@ export const cattleyaAmethystoglossaVarAurea = {
     "cultivoPremiacao": "Floração predominantemente de agosto a dezembro, com pico em setembro e outubro, conforme a Flora do Brasil/JBRJ; há registros ocasionais em junho e registros brasileiros em agosto.",
     "confianca": "moderada",
     "auditoriaIndices": "IDC 42/100 = soma ponderada 210/100 em escala 1–5; IAR litoral 93/100 = 465/100; montanha 67/100 = 335/100. Pesos de cada conjunto somam 100%; notas são juízos editoriais.",
-    "fontes": [
+    "fontes": ["https://orchidspecies.com/cattamethystoglossa.htm", "https://en.wikipedia.org/wiki/Cattleya_amethystoglossa",
       "POWO/Kew",
       "AOS, The Bifoliate Cattleyas",
       "CNCFlora/JBRJ",

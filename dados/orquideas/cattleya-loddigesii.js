@@ -22,7 +22,7 @@ export const cattleyaLoddigesii = {
     ],
     descricao: "Cattleya loddigesii é uma das representantes clássicas das Cattleyas bifoliadas do Brasil. Seus pseudobulbos alongados sustentam normalmente duas folhas coriáceas, e as hastes surgem quando os novos crescimentos amadurecem. As flores, geralmente rosadas ou lilases, têm textura cerosa e labelo de coloração mais intensa, muitas vezes com detalhes amarelados no centro. Exemplares adultos podem formar touceiras grandes e florir em várias frentes, criando um conjunto elegante. Nativa das regiões Sudeste e Sul, ocorre como epífita ou rupícola em ambientes florestais com sazonalidade marcada. A combinação de porte vigoroso e flores delicadas tornou a espécie muito apreciada por colecionadores.",
     origem: "Brasil",
-    regiao: "Sudeste ao Paraná",
+    regiao: "Sudeste e Sul do Brasil",
     habitat: "Florestas sazonais · epífita ou rupícola",
     clima: "Quente a intermediário · sazonal",
     climaFloracao: "Prefere clima quente a intermediário e boa luminosidade, podendo florescer no litoral e na montanha, desde que não enfrente frio intenso. A floração vem de pseudobulbos maduros e bem nutridos. Durante a fase mais fresca ou de menor crescimento, aumente moderadamente os intervalos entre regas, sem deixar a planta desidratar. Touceiras adultas costumam produzir florações mais abundantes.",
@@ -112,7 +112,7 @@ export const cattleyaLoddigesii = {
         "distribuicaoGeografica": "Sudeste e Sul do Brasil, conforme POWO/Kew.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://colplanta.org/taxon/urn:lsid:ipni.org:names:622144-1/general-information",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

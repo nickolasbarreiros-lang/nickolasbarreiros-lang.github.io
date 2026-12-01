@@ -35,7 +35,7 @@ export const laeliaCaulencens = {
         observacoes: "Exige luminosidade muito alta para formar pseudobulbos fortes e favorecer a floração. Em ambientes quentes, inicie com sombrite de 40% a 50% e ajuste gradualmente dentro da faixa de 30% a 50%, conforme a resposta da planta. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte que aquece folhas, pedras e recipientes. Crescimento compacto e folhas rígidas indicam bom equilíbrio; pseudobulbos fracos podem sugerir pouca luz. Amarelecimento brusco e manchas secas pedem mais proteção.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente de abril a agosto, com destaque para o fim de abril e maio. As hastes eretas, de até cerca de 35 cm, apresentam geralmente de três a sete flores espaçadas, com aproximadamente 6 cm de diâmetro. Sépalas e pétalas variam do rosa-claro ao lilás, enquanto o labelo trilobado combina rosa mais intenso e centro claro, frequentemente branco. Geralmente não apresenta perfume perceptível. A duração das flores pode variar conforme o cultivo.",
+    floracao: "Floresce principalmente entre maio e setembro. As hastes eretas, de até cerca de 35 cm, apresentam geralmente de duas a cinco flores espaçadas, com cerca de 4 cm de diâmetro. Sépalas e pétalas variam do rosa-claro ao lilás, enquanto o labelo trilobado combina rosa mais intenso e centro claro, frequentemente branco. Geralmente não apresenta perfume perceptível. A duração das flores pode variar conforme o cultivo.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante crescimento ativo, regue abundantemente e permita drenagem imediata, forte oxigenação e secagem progressiva antes da próxima irrigação. No período de menor atividade, aumente significativamente o intervalo entre regas, sem deixar os pequenos pseudobulbos desidratarem em excesso.",
     suporte: "🥇 Vaso baixo de barro, pequeno e bem perfurado.\n🥈 Cesto raso e muito vazado.\n🥉 Pedra porosa ou montagem mineral firmemente fixada.\nO vaso pequeno é útil porque reduz o volume de material úmido, não porque as raízes precisem ficar comprimidas.",
@@ -93,7 +93,7 @@ export const laeliaCaulencens = {
         "distribuicaoGeografica": "Minas Gerais.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.orchids.org/grexes/4173",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -219,7 +219,7 @@ export const laeliaCaulencens = {
         litoralQuente: { texto: "Difícil a moderada de adaptação. O principal desafio é calor noturno combinado com umidade residual. Priorize o ponto mais ventilado e sem superfícies quentes ao redor." },
         montanhaFrio: { texto: "Com alta luminosidade e boa ventilação. Proteja apenas de geadas e de longos períodos frios com vaso encharcado." }
     },
-    mesesFloracao: [4, 5, 6, 7, 8],
+    mesesFloracao: [5, 6, 7, 8, 9],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "intermediario" }

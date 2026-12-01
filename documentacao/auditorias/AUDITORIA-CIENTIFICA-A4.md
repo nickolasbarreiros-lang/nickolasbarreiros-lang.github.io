@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A4 (31ª à 40ª ficha em ordem alfabética)
 
-Data: 30/11/2026. **Nenhuma ficha deste grupo foi alterada.** Índices (IDC/IAR) fora do escopo.
+Data: 30/11/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as correções foram aprovadas e aplicadas na branch (não publicadas) em 8 fichas; *fournieri* e *guttata* não mudaram. Na *lueddemanniana* os meses foram mantidos, com a ressalva de que são os registrados na origem. A época da *amethystoglossa* não mudou. Na região da *amethystoglossa* foi mantido também o Espírito Santo, já registrado na ficha a partir do POWO (“Brasil, de Pernambuco ao Espírito Santo, com registros na Bahia e em Minas Gerais”). A Bolívia, na *cernua*, vem de duas fontes secundárias e não consta do registro POWO anotado na ficha. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

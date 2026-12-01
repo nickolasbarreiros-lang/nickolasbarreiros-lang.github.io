@@ -33,7 +33,7 @@ export const laeliaLundii = {
         observacoes: "Necessita luminosidade alta e filtrada, maior que a de muitas orquídeas miniaturas, para formar pseudobulbos fortes e favorecer a floração. Um sombrite de 50% a 60% é uma referência inicial, com boa ventilação. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte e o superaquecimento. Folhas firmes e crescimento compacto indicam bom equilíbrio; folhas muito escuras e crescimento alongado podem sugerir sombra excessiva. Amarelecimento brusco e manchas secas pedem mais proteção. Ajuste gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente no inverno, entre maio e julho, podendo variar conforme o ambiente. As hastes curtas surgem entre as folhas estreitas e sustentam geralmente uma ou duas flores, raramente três, de aproximadamente 3 a 4 cm. Sépalas e pétalas são brancas a creme, enquanto o labelo claro apresenta estrias rosadas ou púrpuras e margens delicadamente onduladas. O perfume é agradável e suave. Cada flor costuma durar cerca de 10 a 15 dias.",
+    floracao: "Floresce principalmente no inverno e na primavera, entre maio e setembro, podendo variar conforme o ambiente. As hastes curtas surgem entre as folhas estreitas e sustentam geralmente uma ou duas flores, raramente três, de aproximadamente 3 a 4 cm. Sépalas e pétalas são brancas a creme, enquanto o labelo claro apresenta estrias rosadas ou púrpuras e margens delicadamente onduladas. O perfume é agradável e suave. Cada flor costuma durar cerca de 10 a 15 dias.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante brotação e emissão de raízes, molhe bem e permita secagem rápida. Em montagem, uma planta ativa no verão pode exigir rega diária ou quase diária, desde que as raízes não permaneçam molhadas por longos períodos. Quando o crescimento diminuir, aumente o intervalo entre irrigações. O inverno naturalmente mais seco deve ser reproduzido como redução, não como desidratação prolongada.",
     suporte: "🥇 Placa de cortiça ou madeira dura.\n🥈 Galho natural rugoso, permitindo expansão da touceira.\n🥉 Cachepô ou cestinho pequeno e muito vazado.\nVaso de barro pequeno também funciona quando preenchido com material grosseiro e muito aerado.",
@@ -91,7 +91,7 @@ export const laeliaLundii = {
         "distribuicaoGeografica": "Brasil, Bolívia, Paraguai e N da Argentina.",
         "cultivoPremiacao": "Basso e Faria (2002), citados em pesquisas brasileiras, relatam bons resultados com esfagno e fibra de coco; proporção não verificada. Não há premiação AOS específica comprovada.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/laelialundii.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -217,7 +217,7 @@ export const laeliaLundii = {
         litoralQuente: { texto: "Quando montada no ponto mais ventilado e luminoso do orquidário. No verão, regue conforme a secagem real; no inverno, reduza apenas se atividade e evaporação diminuírem. Evite abafamento noturno e substrato úmido por muitos dias." },
         montanhaFrio: { texto: "Adapta-se muito bem às noites frescas. Mantenha boa luz e diminua as regas em períodos frios e úmidos, protegendo contra geadas e chuva fria prolongada." }
     },
-    mesesFloracao: [5, 6, 7],
+    mesesFloracao: [5, 6, 7, 8, 9],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente" }

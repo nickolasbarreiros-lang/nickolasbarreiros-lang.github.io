@@ -24,7 +24,7 @@ export const cattleyaIntermedia = {
     ],
     descricao: "Uma das Cattleyas brasileiras mais queridas, Cattleya intermedia combina elegância, rusticidade e grande diversidade floral. De porte médio e crescimento bifoliado, forma touceiras vigorosas e produz hastes com várias flores perfumadas, geralmente brancas, rosadas ou lilases, com labelo de coloração mais intensa. Entre as formas selecionadas em cultivo estão alba, coerulea, orlata, vinicolor, flamea e aquinii, que evidenciam sua variabilidade. A espécie ocorre em ambientes costeiros, matas abertas e áreas sazonais, frequentemente sobre árvores. Sua arquitetura permite a formação de conjuntos volumosos, enquanto as raízes epífitas precisam de ventilação e umidade equilibrada. A boa adaptação a diferentes condições contribui para sua popularidade na orquidofilia.",
     origem: "América do Sul",
-    regiao: "Sudeste e Sul do Brasil · Paraguai",
+    regiao: "Sudeste e Sul do Brasil · Uruguai · Paraguai",
     habitat: "Restingas, matas abertas e ambientes sazonais",
     clima: "Quente a intermediário · muito adaptável",
     climaFloracao: "Adapta-se bem ao litoral e à montanha, preferindo clima quente a intermediário e muita claridade. A floração depende de pseudobulbos bem maduros e raízes vigorosas. Regue durante o crescimento e ajuste a frequência quando a planta desacelerar, sem impor repouso seco. Touceiras adultas e bem formadas costumam produzir mais hastes. Proteja apenas de frio intenso e de ambientes abafados.",
@@ -92,7 +92,7 @@ export const cattleyaIntermedia = {
         { "asset": "fibra-coco", "nome": "Fibra de coco preparada para cultivo", "proporcao": "50%", "nota": "retenção hídrica", "finalidade": "Componente do ensaio com plântulas; usar material apropriado, lavado e sem excesso de sais." }
     ],
     "alerta": "A fibra de coco pode reter mais água que misturas grossas; evitar saturação em cachepô e observar a secagem das raízes.",
-    "notaEvidencia": "MACS 1.1: Lone et al. (2008), DOI 10.4025/actasciagron.v30i4.5299, testaram especificamente Cattleya intermedia na ACLIMATIZAÇÃO de plântulas e identificaram fibra de coco e pinus + coco 1:1 como alternativas promissoras. Schnitzer et al. (2010), DOI 10.4025/actasciagron.v32i1.714, avaliaram plântulas com pinus, coco, arroz carbonizado e carvão submetido a tratamento experimental com extrato pirolenhoso; NÃO recomendar o tratamento como manejo doméstico. Dorneles e Trevelin também estudaram plântulas em esfagno e pinus. Receita 50/50 possui evidência experimental específica para a fase juvenil, mas sua recomendação para plantas adultas é extrapolação técnica, NÃO HOMOLOGAÇÃO experimental para adultos. Duas alternativas são qualitativas e não possuem percentuais validados para adultos. Escores de suportes 91/82/80 são heurísticos; meta de 25 produtores brasileiros não comprovada." 
+    "notaEvidencia": "MACS 1.1: Lone et al. (2008), DOI 10.4025/actasciagron.v30i4.5299, testaram especificamente Cattleya intermedia na ACLIMATIZAÇÃO de plântulas e identificaram fibra de coco e pinus + coco 1:1 como alternativas promissoras. Schnitzer et al. (2010), DOI 10.4025/actasciagron.v32i1.714, avaliaram plântulas com pinus, coco, arroz carbonizado e carvão submetido a tratamento experimental com extrato pirolenhoso; NÃO recomendar o tratamento como manejo doméstico. Dorneles e Trevelin também estudaram plântulas em esfagno e pinus. Receita 50/50 possui evidência experimental específica para a fase juvenil, mas sua recomendação para plantas adultas é extrapolação técnica, NÃO HOMOLOGAÇÃO experimental para adultos. Duas alternativas são qualitativas e não possuem percentuais validados para adultos. Escores de suportes 91/82/80 são heurísticos; meta de 25 produtores brasileiros não comprovada."
 },
     errosComuns: [
     "Enterrar o rizoma e as gemas de brotação.",
@@ -111,10 +111,10 @@ export const cattleyaIntermedia = {
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
         "morfologiaDimensoes": "Uma das Cattleyas brasileiras mais queridas e versáteis, Cattleya intermedia combina elegância, rusticidade e uma extraordinária variedade de flores. De porte médio e crescimento bifoliado, forma belas touceiras e produz hastes com várias flores perfumadas, geralmente em tons de branco, rosa ou lilás, realçadas por um labelo de coloração mais intensa. É também uma verdadeira ca",
         "habitatAltitudeClima": "Restingas, matas abertas e ambientes sazonais | Quente a intermediário · muito adaptável",
-        "distribuicaoGeografica": "Sudeste/Sul do Brasil ao Paraguai",
+        "distribuicaoGeografica": "Sudeste e Sul do Brasil, Uruguai e Paraguai",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.orchiddigest.org/cattleya-intermedia", "https://www.aos.org/explore-orchids/cattleya-alliance/cattleya-intermedia-graham-ex-hook",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
