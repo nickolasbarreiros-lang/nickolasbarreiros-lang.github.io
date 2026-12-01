@@ -1,6 +1,6 @@
 # Gomesa pubes — pesquisa pelo roteiro de 5 etapas
 
-Data: 01/12/2026. Ficha `oncidium-pubes`. Índices (IDC/IAR) fora do escopo. **A ficha não foi alterada.**
+Data: 01/12/2026. Ficha `oncidium-pubes`. Índices (IDC/IAR) fora do escopo. **Situação:** propostas aplicadas na ficha com aprovação em 01/12/2026 (calendário setembro a dezembro); o texto abaixo registra o estado anterior à correção.
 
 Regra aplicada: fontes brasileiras prevalecem. "Não acessada" significa que a página não abriu ou não foi localizada; não significa que a informação não exista.
 
