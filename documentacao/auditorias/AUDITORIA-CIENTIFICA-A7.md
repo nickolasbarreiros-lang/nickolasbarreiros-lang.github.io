@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A7 (61ª à 70ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as propostas foram aprovadas e aplicadas nas 10 fichas no branch de trabalho em 01/12/2026. Sem registro próprio informado, saíram as durações em dias sem fonte de *Coel. ovalis*, *polysema* e *spectabile*, além das de *loddigesii* e *saintlegerianum*. Na *polysema*, a distribuição passou a “Papua-Nova Guiné; outras fontes citam também Ilhas Salomão e Vanuatu”, porque os dados internos da ficha registram que o POWO adota uma circunscrição só com Papua-Nova Guiné (não conferido nesta rodada). As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

@@ -11,12 +11,12 @@ export const dendrobiumTenellum = {
     "caracteristicas": [
         "Espécie de Java",
         "Altitude de 1.500 a 2.200 m",
-        "Hastes finas e pendentes",
+        "Caules finos e eretos",
         "Flores pequenas e claras",
         "Repouso moderado",
         "Boa ventilação",
         "Não tolera seca extrema",
-        "Cultivo suspenso"
+        "Raízes arejadas"
     ],
     "fotos": [
         "imagens/Dendrobium tenellum/Dendrobium tenellum1.webp",
@@ -44,7 +44,7 @@ export const dendrobiumTenellum = {
     "formasCultivo": {
         "perfilVisual": "dendrobium-montano-pendente",
         "destaque": "Cachepô de Madeira",
-        "resumo": "Espécie montana de hastes finas e pendentes, exigente em noites amenas, boa ventilação e cultivo suspenso. O repouso é moderado: reduzir regas no período frio sem permitir desidratação extrema.",
+        "resumo": "Espécie montana de caules finos e eretos, exigente em noites amenas, boa ventilação e raízes arejadas. O repouso é moderado: reduzir regas no período frio sem permitir desidratação extrema.",
         "metodos": [
             { "nome": "Cachepô de Madeira", "asset": "cesto-madeira", "estrelas": 5, "status": "Mais recomendado na ficha", "texto": "Cachepô suspenso e ventilado, com espaço livre para as hastes e mistura de retenção moderada. Proteger do calor abafado." },
             { "nome": "Placa / tronco", "asset": "placa-tronco", "estrelas": 4, "status": "Muito recomendado em ambiente úmido", "texto": "Montagem em madeira com raízes aeradas, desde que o ambiente seja fresco e a secagem não provoque desidratação." },
@@ -58,7 +58,7 @@ export const dendrobiumTenellum = {
         "resumo": "Mistura de aeração elevada com retenção intermediária, evitando tanto saturação quanto seca extrema.",
         "justificativa": "Dendrobium tenellum se beneficia de cachepô suspenso e bem ventilado, com umidade moderada sem saturação das raízes. A casca de pinus média oferece apoio, os chips de coco lavados ajudam a conservar umidade e a perlita e o carvão mantêm espaços de ar. Observe a secagem no centro do cachepô e ajuste as regas conforme o clima e a atividade das raízes.",
         "receitaTexto": "50% casca de pinus média + 20% chips de coco lavados + 15% perlita grossa + 15% carvão vegetal pequeno.",
-        "perfil": ["Epífita montana", "Hastes finas pendentes", "Noites amenas", "Boa ventilação", "Repouso moderado"],
+        "perfil": ["Epífita montana", "Caules finos eretos", "Noites amenas", "Boa ventilação", "Repouso moderado"],
         "comportamento": [
             { "nome": "Retenção", "valor": 3, "icone": "💧" },
             { "nome": "Aeração", "valor": 4, "icone": "💨" },
@@ -94,7 +94,7 @@ export const dendrobiumTenellum = {
         "distribuicaoGeografica": "Montanhas de Java · 1.500–2.200 m.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/dentennelum.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

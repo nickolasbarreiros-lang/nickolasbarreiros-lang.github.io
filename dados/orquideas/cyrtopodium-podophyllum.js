@@ -24,8 +24,8 @@ export const cyrtopodiumPodophyllum = {
         "imagens/Cyrtopodium podophyllum/Cyrtopodium podophyllum4.jpg"
     ],
     "descricao": "Uma orquídea brasileira de presença marcante! Cyrtopodium flavum forma grandes pseudobulbos, perde as folhas naturalmente ao final do ciclo e, quando bem estabelecido, produz hastes ramificadas que podem chegar perto de 1,5 metro. Suas numerosas flores amarelas, perfumadas e duráveis medem em torno de 2,5–4 cm. É especialmente interessante por ocorrer desde ambientes costeiros arenosos e restingas próximas ao nível do mar até áreas mais elevadas, mostrando uma amplitude ecológica muito maior do que a ideia de uma planta exclusivamente de clima fresco. No cultivo, respeite a perda sazonal das folhas e ajuste a rega ao crescimento.",
-    "origem": "América do Sul",
-    "regiao": "Brasil (NE, Sudeste e Sul) · leste da Bolívia",
+    "origem": "Brasil",
+    "regiao": "Brasil, do Nordeste ao Sul",
     "habitat": "Restingas, areia e rochas · nível do mar a ~1.100 m.",
     "clima": "Quente a intermediário · sazonal e muito luminoso.",
     "climaFloracao": "Aprecia clima quente a intermediário, muita luz e raízes bem arejadas. Pode florescer no litoral e na montanha, desde que receba claridade suficiente. Durante o crescimento, regue bem para formar pseudobulbos fortes. Quando as folhas começarem a amarelar e cair, reduza gradualmente as regas para acompanhar o descanso sazonal. Não precisa de frio intenso; respeitar o ritmo da planta é mais importante.",
@@ -36,7 +36,7 @@ export const cyrtopodiumPodophyllum = {
         "observacoes": "É uma espécie de luminosidade muito alta, encontrada também em ambientes abertos e ensolarados. Plantas já adaptadas podem crescer sob sol pleno, desde que recebam ventilação e manejo hídrico compatíveis. O sombrite de 30% a 50% serve como proteção inicial para exemplares vindos de cultivo sombreado, não como exigência permanente. Aumente a exposição gradualmente, sobretudo em períodos muito quentes. Pseudobulbos grossos, folhas firmes e crescimento vigoroso indicam bom equilíbrio; brotações fracas e alongadas podem sugerir pouca luz. Amarelecimento brusco, manchas secas e desidratação intensa após uma mudança de local pedem adaptação mais lenta.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente de setembro a abril, com variações conforme o clima. As hastes altas e ramificadas surgem da base dos pseudobulbos, podendo alcançar cerca de um metro e reunir dezenas de flores. Cada flor mede aproximadamente 2,5 a 4 cm, em tons amarelos a amarelo-esverdeados, com labelo amarelo e detalhes alaranjados. O perfume é intenso e característico, podendo lembrar sabão. A inflorescência pode permanecer vistosa por várias semanas.",
+    "floracao": "Floresce principalmente de setembro a dezembro, com variações conforme o clima e a região. As hastes altas e ramificadas surgem da base dos pseudobulbos, podendo alcançar cerca de um metro e reunir dezenas de flores. Cada flor mede aproximadamente 2,5 a 4 cm, em tons amarelos a amarelo-esverdeados, com labelo amarelo e detalhes alaranjados. As flores são perfumadas, e a inflorescência pode permanecer vistosa por várias semanas.",
     "rega": "Com brotos, raízes e folhas ativas, regue fartamente e permita drenagem imediata. À medida que o crescimento amadurece e as folhas amarelecem, aumente gradualmente o intervalo. Na dormência, mantenha apenas água suficiente para evitar desidratação extrema, ajustando à temperatura e à umidade local. O comportamento da planta vale mais do que um calendário fixo.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior. Retire o porta-adubo quando as folhas começarem a amarelar naturalmente; recoloque quando surgirem novos brotos enraizados.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Suspenda após a queda sazonal das folhas e retome quando surgirem novos brotos.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente). Suspenda durante o repouso sazonal e retome com novos brotos enraizados.",
     substrato: ["Areia grossa + Carvão vegetal","Areia grossa + Casca de pinus"],
@@ -89,10 +89,10 @@ export const cyrtopodiumPodophyllum = {
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
         "morfologiaDimensoes": "Uma orquídea brasileira de presença marcante! Cyrtopodium flavum forma grandes pseudobulbos, perde as folhas naturalmente ao final do ciclo e, quando bem estabelecido, produz hastes ramificadas que podem chegar perto de 1,5 metro. Suas numerosas flores amarelas, perfumadas e duráveis medem em torno de 2,5–4 cm. É especialmente interessante por ocorrer desde ambientes costeiros ",
         "habitatAltitudeClima": "Restingas, areia e rochas · nível do mar a ~1.100 m. | Quente a intermediário · sazonal e muito luminoso.",
-        "distribuicaoGeografica": "NE, Sudeste e Sul do Brasil; leste da Bolívia.",
+        "distribuicaoGeografica": "Brasil, do Nordeste ao Sul.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://proflora.jbrj.gov.br/html/Cyrtopodium%20flavum_2012.html", "https://orchidspecies.com/cyrtpolyphyllum.htm", "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/190688/1/SP19653ID30960.pdf",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -223,7 +223,7 @@ export const cyrtopodiumPodophyllum = {
         "litoralQuente": "É particularmente promissor no litoral quente porque existem populações costeiras de Cyrtopodium flavum muito próximas ao nível do mar. Use alta luminosidade, ventilação e substrato predominantemente mineral; o maior cuidado é evitar excesso de chuva quando a planta estiver desfolhada.",
         "montanhaFrio": "Também se adapta a regiões mais elevadas. Proteja de geada e de frio úmido prolongado durante a dormência, mantendo excelente drenagem."
     },
-    "mesesFloracao": [9, 10, 11, 12, 1, 2, 3, 4],
+    "mesesFloracao": [9,10,11,12],
     "selosCultivo": {
         "rega": { "nivel": "sazonal", "regime": "repouso-seco" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

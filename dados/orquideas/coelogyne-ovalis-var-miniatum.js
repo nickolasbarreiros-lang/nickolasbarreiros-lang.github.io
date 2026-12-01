@@ -15,7 +15,7 @@ export const coelogyneOvalisVarMiniatum = {
         "Flores perfumadas",
         "Pode crescer como epífita ou rupícola",
         "Faixa altitudinal ampla: ~600–2.100 m",
-        "Rótulo ‘Miniatum’ não corresponde a variedade botânica formal"
+        "‘Miniatum’ é um rótulo de cultivo"
     ],
     "fotos": [
         "imagens/coelogyne-ovalis-miniatum/coelogyne-ovalis-miniatum-1.webp",
@@ -23,7 +23,7 @@ export const coelogyneOvalisVarMiniatum = {
         "imagens/coelogyne-ovalis-miniatum/coelogyne-ovalis-miniatum-3.webp",
         "imagens/coelogyne-ovalis-miniatum/coelogyne-ovalis-miniatum-4.jpeg"
     ],
-    "descricao": "Uma Coelogyne pequena e elegante, de crescimento rastejante, que vai avançando pelo suporte à medida que forma novos pseudobulbos. Quando corresponde à verdadeira Coelogyne ovalis, produz flores de cerca de 4–5 cm, com perfume discreto ou imperceptível, geralmente em tons amarelo-esverdeados a castanhos, com um labelo bem marcado. O nome ovalis faz referência ao formato ovalado da parte central do labelo. O rótulo ‘Miniatum’ usado nesta planta é horticultural e não representa uma variedade botânica reconhecida; por isso, a próxima floração é a melhor oportunidade para confirmar definitivamente sua identidade. A espécie ocorre em florestas montanas, sobre árvores e rochas, entre cerca de 600 e 2.100 m.",
+    "descricao": "Uma Coelogyne pequena e elegante, de crescimento rastejante, que vai avançando pelo suporte à medida que forma novos pseudobulbos. Coelogyne ovalis produz flores perfumadas de cerca de 3–4 cm, geralmente em tons amarelo-esverdeados a castanhos, com um labelo bem marcado. O nome ovalis faz referência ao formato ovalado da parte central do labelo. O nome ‘Miniatum’ é um rótulo de cultivo, não uma variedade botânica reconhecida; vale conferir a identificação na próxima floração. A espécie ocorre em florestas montanas, sobre árvores e rochas, entre cerca de 600 e 2.100 m.",
     "origem": "Himalaia e Sudeste Asiático",
     "regiao": "Nepal · NE da Índia · sul da China · Indochina",
     "habitat": "Florestas montanas · árvores/rochas · 600–2.100 m.",
@@ -36,7 +36,7 @@ export const coelogyneOvalisVarMiniatum = {
         "observacoes": "Prefere sombra luminosa, com bastante claridade difusa e proteção contra calor excessivo. Um sombrite de 60% a 70% é uma referência inicial, acompanhado de boa ventilação. Depois de aclimatada, pode receber sol direto muito suave somente no início da manhã, evitando o sol forte que aquece e desidrata folhas e rizoma. Folhas firmes, de verde médio, e pseudobulbos bem desenvolvidos indicam bom equilíbrio. Folhas muito escuras e floração escassa podem sugerir pouca luz; amarelecimento, manchas secas e desidratação rápida pedem mais proteção. Ajuste a exposição gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "A espécie costuma florescer no verão e no outono no Brasil, com dezembro a maio como referência provável para a seleção Miniatum, ainda sujeita a variações. As hastes curtas produzem de uma a quatro flores, às vezes com abertura sucessiva, medindo aproximadamente 4 a 5 cm. Sépalas e pétalas creme ou verde-amareladas contrastam com o labelo de marcas castanhas ou arroxeadas e bordas delicadamente franjadas. O perfume costuma ser discreto ou imperceptível. A floração pode durar cerca de 15 dias.",
+    "floracao": "O outono é o período de destaque provável no Brasil, com março a agosto como referência indicativa para a planta rotulada ‘Miniatum’, sujeita a variações. As hastes curtas produzem de uma a quatro flores, às vezes com abertura sucessiva, medindo aproximadamente 3 a 4 cm. Sépalas e pétalas creme ou verde-amareladas contrastam com o labelo de marcas castanhas ou arroxeadas e bordas delicadamente franjadas. As flores são perfumadas.",
     "rega": "Mantenha umidade regular durante o crescimento, mas permita boa entrada de ar no sistema radicular. A espécie ocorre tanto sobre árvores quanto rochas musgosas, indicando raízes acostumadas a umidade frequente sem compactação. No período mais fresco, reduza moderadamente se a planta desacelerar, sem impor seca severa nem deixar os pseudobulbos enrugarem de forma contínua.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe das raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a necessidade de reposição após cinco meses da aplicação; em clima quente, confira a duração indicada na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; se no frio os brotos deixarem de alongar e não houver pontas radiculares novas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "substrato": ["Casca de pinus média + chips de coco lavados + carvão vegetal médio","Casca de pinus média + esfagno de fibra longa solto + perlita grossa"],
@@ -86,12 +86,12 @@ export const coelogyneOvalisVarMiniatum = {
         "nome": "Coelogyne ovalis ‘Miniatum’",
         "statusTaxonomico": "Espécie/nome infraespecífico tratado como aceito na revisão taxonômica de referência.",
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
-        "morfologiaDimensoes": "Uma Coelogyne pequena e elegante, de crescimento rastejante, que vai avançando pelo suporte à medida que forma novos pseudobulbos. Quando corresponde à verdadeira Coelogyne ovalis, produz flores perfumadas de cerca de 3–4 cm, geralmente em tons amarelo-esverdeados a castanhos, com um labelo bem marcado. O nome ovalis faz referência ao formato ovalado da parte central do labelo.",
+        "morfologiaDimensoes": "Uma Coelogyne pequena e elegante, de crescimento rastejante, que vai avançando pelo suporte à medida que forma novos pseudobulbos. Coelogyne ovalis produz flores perfumadas de cerca de 3–4 cm, geralmente em tons amarelo-esverdeados a castanhos, com um labelo bem marcado. O nome ovalis faz referência ao formato ovalado da parte central do labelo.",
         "habitatAltitudeClima": "Florestas montanas · árvores/rochas · 600–2.100 m. | Intermediário a fresco · úmido e ventilado.",
         "distribuicaoGeografica": "Nepal, NE da Índia, sul da China e Indochina.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/coelovalis.htm", "https://si.gardenexplorer.org/taxon-30878.aspx",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,7 +222,8 @@ export const coelogyneOvalisVarMiniatum = {
         "litoralQuente": "No litoral quente, mantenha no setor mais fresco e ventilado do orquidário, com sombra luminosa e umidade do ar elevada. Evite vasos escuros, profundos e locais onde o calor fique represado à noite.",
         "montanhaFrio": "Adapta-se muito bem a noites mais frescas. Mantenha umidade regular e proteja apenas de geada, vento extremamente seco e encharcamento frio prolongado."
     },
-    "mesesFloracao": [1, 2, 3, 4, 5, 12],
+    "mesesFloracao": [3,4,5,6,7,8],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "sazonal" },
         "climaFloracao": { "faixa": "ameno" }

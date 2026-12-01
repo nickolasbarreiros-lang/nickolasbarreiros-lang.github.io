@@ -26,8 +26,8 @@ export const dendrobiumPolysema = {
     ],
     "descricao": "Uma orquídea de aparência quase exótica até entre os Dendrobium! Nativa da Nova Guiné, Dendrobium polysema chama atenção pelas flores claras densamente pintalgadas de verde, castanho e púrpura. A planta forma pseudobulbos robustos de aproximadamente 20 a 50 cm, normalmente com duas folhas coriáceas no ápice, e pode produzir inflorescências de até cerca de 45 cm. Sua origem em florestas úmidas montanas ajuda a explicar a preferência por ambiente fresco, úmido e muito ventilado — combinação que exige atenção especial quando cultivada no litoral quente. As inflorescências arqueadas destacam o desenho irregular das manchas e dão um aspecto escultórico à planta em flor.",
     "origem": "Nova Guiné",
-    "regiao": "Papua-Nova Guiné; há registros antigos também nas Ilhas Salomão e em Vanuatu",
-    "habitat": "Matas úmidas e musgosas de altitude.",
+    "regiao": "Papua-Nova Guiné; outras fontes citam também Ilhas Salomão e Vanuatu",
+    "habitat": "Epífita em troncos e galhos grossos de florestas úmidas e musgosas, registrada entre cerca de 1.200 e 1.900 metros de altitude na Nova Guiné; nas ilhas, há registros mais baixos, de cerca de 150 a 750 metros.",
     "clima": "Fresco · úmido · muito ventilado.",
     "climaFloracao": "Prefere clima fresco e úmido, com boa ventilação e noites amenas. A montanha oferece condições mais favoráveis para florescer. No litoral quente, o calor acumulado nas folhas e raízes pode dificultar a floração; mantenha a planta no ponto mais fresco do orquidário. Precisa de umidade regular e hastes maduras, sem repouso seco rigoroso. No período mais frio, diminua as regas apenas se a secagem ficar lenta.",
     "iluminacao": {
@@ -37,7 +37,7 @@ export const dendrobiumPolysema = {
         "observacoes": "Prefere luminosidade alta, porém difusa, sem incidência direta de sol sobre as folhas. Um sombrite de 50% a 60% é uma referência inicial, ajustável conforme a intensidade da claridade e o calor do ambiente. Mantenha ventilação constante para evitar superaquecimento. Folhas firmes e crescimento vigoroso indicam bom equilíbrio; crescimento fraco e pouca floração podem sugerir sombra excessiva. Amarelecimento rápido, manchas secas e folhas muito quentes pedem maior proteção. Ajuste a claridade gradualmente, sem expor a planta ao sol direto.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente do fim do inverno à primavera, entre agosto e novembro, podendo também florir em junho. As hastes eretas ou arqueadas surgem perto da ponta dos pseudobulbos maduros e podem carregar oito ou mais flores cerosas de aproximadamente 4 a 5 cm. Sépalas creme ou esverdeadas, com pintas castanhas ou púrpuras, contrastam com o labelo. Geralmente não apresenta perfume perceptível. As flores podem permanecer vistosas por 40 a 60 dias em boas condições.",
+    "floracao": "Floresce principalmente do outono à primavera, com março a novembro como referência indicativa para o Brasil. As hastes eretas ou arqueadas surgem perto da ponta dos pseudobulbos maduros e podem carregar oito ou mais flores cerosas de aproximadamente 4 a 5 cm. Sépalas creme ou esverdeadas, com pintas castanhas ou púrpuras, contrastam com o labelo. Geralmente não apresenta perfume perceptível.",
     "rega": "Mantenha umidade regular durante todo o ano, sem deixar o substrato encharcado. Em clima quente, regue pela manhã e aumente a umidade ambiental sem manter água parada. No frio, reduza discretamente conforme a evaporação, sem impor seca total.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Se não houver novos brotos nem pontas radiculares em expansão, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "dica": "🏆 Para esta espécie de florestas montanas úmidas, o maior desafio em clima quente é evitar o superaquecimento das folhas. Escolha um local claro, sem sol forte, com ventilação contínua e noites tão frescas quanto possível. Se a folhagem estiver muito quente ao toque, aumente o sombreamento e a circulação de ar. Mantenha umidade regular durante o crescimento, mas sem raízes abafadas. Não retire hastes antigas ainda firmes: elas contribuem com reservas enquanto novos brotos se desenvolvem.",
@@ -88,7 +88,7 @@ export const dendrobiumPolysema = {
         "distribuicaoGeografica": "POWO/Kew atualmente lista Papua-Nova Guiné como área nativa sob sua circunscrição. Cribb (1983)/Naturalis e IOSPE também citam Ilhas Salomão e Vanuatu, em conceito mais amplo. Manter explícita a divergência entre fontes em vez de fundi-las em uma distribuição taxonômica única.",
         "cultivoPremiacao": "Flora Malesiana/Naturalis classifica a espécie como epífita de cultivo intermediário; IOSPE recomenda rega e fertilização regulares ao longo do ano. Essas referências não fornecem ensaio específico para a receita 45% pinus, 20% carvão, 20% macadâmia e 15% esfagno, nem ranking experimental de cachepô, barro, plástico vasado e placa. Não há premiação AOS primária verificada nesta revisão. A adaptação a litoral quente e montanha é estimativa editorial IAR, não resultado de experimento com a espécie.",
         "confianca": "Taxonomia e ocorrência segundo POWO: alta. Morfologia e altitude das populações estudadas por Cribb: alta. Distribuição ampliada: dependente de circunscrição. Recomendação de cultivo: qualitativa. MACS 1.1: Classe D, sem validação quantitativa.",
-        "fontes": [
+        "fontes": ["https://www.orchidsnewguinea.com/orchid-information/species/speciescode/2574", "https://orchidspecies.com/denpolysema.htm",
             "POWO/Kew, Dendrobium polysema — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:628310-1",
             "Flora Malesiana/Naturalis, descrição de Cribb (1983) — https://orchids.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=10973",
             "Orchids of New Guinea, Dendrobium polysema — https://www.orchidsnewguinea.com/orchid-information/species/Dendrobium%2Bpolysema",
@@ -220,13 +220,8 @@ export const dendrobiumPolysema = {
         "litoralQuente": "Em Litoral de clima quente, o cultivo é desafiador. Use o ponto mais fresco e ventilado, sombra de 50% a 60%, vasos claros e umidade ambiental alta.",
         "montanhaFrio": "Adaptação excelente, desde que haja umidade regular, ventilação e proteção contra geadas."
     },
-    "mesesFloracao": [
-        6,
-        8,
-        9,
-        10,
-        11
-    ],
+    "mesesFloracao": [3,4,5,6,7,8,9,10,11],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "moderada" },
         "climaFloracao": { "faixa": "ameno" }

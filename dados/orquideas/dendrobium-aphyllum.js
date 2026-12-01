@@ -15,7 +15,7 @@ export const dendrobiumAphyllum = {
     "horario": "Antes das 9h ou fim da tarde"
   },
   "rega": "Durante a emissão de brotos e raízes, regue completamente e deixe o excesso escorrer. Em cachepô ou placa, a frequência pode aumentar no calor; em vaso, verifique também o interior da mistura antes de repetir a rega. Quando as canas terminarem de crescer e as folhas começarem a cair naturalmente, reduza a hidratação de forma gradual. No repouso, evite tanto a saturação prolongada quanto o enrugamento intenso dos caules. Não confunda a queda sazonal das folhas com morte da planta. Retome a rega progressivamente quando os novos brotos e raízes entrarem em atividade, sem encharcar a base ainda pouco enraizada.",
-  "floracao": "Flores perfumadas rosadas a lilases, aproximadamente 4 cm, uma a três por nó em canas maduras sem folhas. Floração ornamental por algumas semanas; duração individual curta, sem número de dias confirmado. Primavera indicativa no Brasil.",
+  "floracao": "O fim do inverno e a primavera, de agosto a novembro, são um período provável no Brasil, e a época pode variar conforme o clima e o cultivo. As flores rosadas a lilases, com cerca de 4 cm, surgem de uma a três por nó nas canas maduras, geralmente sem folhas. São perfumadas, com aroma que lembra violetas. Cada flor dura pouco, mas a abertura em vários nós torna o conjunto ornamental.",
   "fotos": [
     "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrobium%20aphyllum%203.jpg?width=960",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrobium%20aphyllum.jpg?width=960",
@@ -114,18 +114,14 @@ export const dendrobiumAphyllum = {
   },
   "dificuldade": "Fácil",
   "caracteristicas": [
-    "Canas pendentes de 20–200 cm",
+    "Canas pendentes, geralmente de 60–80 cm",
     "Folhas decíduas",
     "Flores perfumadas de cerca de 4 cm",
     "Floração nos nós das canas maduras"
   ],
-  "descricao": "Dendrobium aphyllum, tradicionalmente comercializado como Dendrobium pierardii, é uma orquídea asiática conhecida pelos longos caules pendentes que podem alcançar dois metros. Durante o crescimento, desenvolve folhas distribuídas ao longo dos caules, que normalmente caem na fase de repouso. As flores rosadas ou lilases, com labelo claro e perfume agradável, surgem lateralmente nos caules maduros, formando uma delicada cascata ornamental. Na natureza, ocupa árvores e também paredões calcários em florestas sujeitas à sazonalidade. O cultivo em recipientes suspensos favorece sua arquitetura. A alternância entre crescimento úmido e repouso mais seco, sem desidratação extrema, ajuda a preparar a planta para florescer.",
+  "descricao": "Dendrobium aphyllum, tradicionalmente comercializado como Dendrobium pierardii, é uma orquídea asiática conhecida pelos longos caules pendentes, geralmente de 60 a 80 cm, com variação entre plantas. Durante o crescimento, desenvolve folhas distribuídas ao longo dos caules, que normalmente caem na fase de repouso. As flores rosadas ou lilases, com labelo claro e perfume agradável, surgem lateralmente nos caules maduros, formando uma delicada cascata ornamental. Na natureza, ocupa árvores e também paredões calcários em florestas sujeitas à sazonalidade. O cultivo em recipientes suspensos favorece sua arquitetura. A alternância entre crescimento úmido e repouso mais seco, sem desidratação extrema, ajuda a preparar a planta para florescer.",
   "climaFloracao": "A alternância sazonal é mais importante que uma temperatura isolada. Após a maturação das canas, reduza a rega e suspenda a adubação; noites amenas, em torno de 12–18 °C como referência de cultivo, favorecem o repouso. Na montanha, essa transição costuma ocorrer naturalmente; no litoral, aproveite o período mais fresco e proteja a planta de chuvas persistentes. Não force frio intenso nem seca absoluta. Canas maduras, boa luminosidade e reservas acumuladas durante o crescimento são fundamentais para a floração.",
-  "mesesFloracao": [
-    9,
-    10,
-    11
-  ],
+  "mesesFloracao": [8,9,10,11],
   "mesesFloracaoIndicativos": true,
   "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior. Retire o porta-adubo após a queda sazonal das folhas e recoloque quando surgirem novos brotos enraizados.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Suspenda após a queda sazonal das folhas e retome quando os novos brotos emitirem raízes.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente). Suspenda durante o repouso sazonal das hastes sem folhas e retome quando os novos brotos emitirem raízes.",
   "suporte": "Cachepô de Madeira",
@@ -345,7 +341,7 @@ export const dendrobiumAphyllum = {
   "revisaoCientificaIAR": {
     "nome": "Dendrobium aphyllum (Roxb.) C.E.C.Fisch.",
     "statusTaxonomico": "Aceito; Dendrobium pierardii é sinônimo",
-    "fontes": [
+    "fontes": ["https://orchidspecies.com/dendaphyllum.htm", "https://www.nparks.gov.sg/florafaunaweb/flora/6/0/6005",
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626817-1/general-information",
       "https://www.rhs.org.uk/plants/5436/dendrobium-aphyllum/details",
       "https://www.aos.org/explore-orchids/dendrobium-alliance/den-sec-dendrobium",
