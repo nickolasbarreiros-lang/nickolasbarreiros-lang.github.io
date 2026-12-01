@@ -112,7 +112,7 @@ export const papilionantheTeres = {
     ],
     "alerta": "Não enterrar o caule ou compactar a mistura."
   },
-  "dificuldade": "Fácil",
+  "dificuldade": "Muito fácil",
   "caracteristicas": [
     "Crescimento monopodial ascendente",
     "Folhas cilíndricas",
@@ -174,7 +174,7 @@ export const papilionantheTeres = {
     "perfilVisual": "epifita-monopodial"
   },
   "avaliacoes": {
-    "cultivo": 4,
+    "cultivo": 5,
     "raridade": 1,
     "perfume": null,
     "floracao": 3,
@@ -183,8 +183,8 @@ export const papilionantheTeres = {
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
-    "indice": 23,
-    "cultivoEstrelas": 4,
+    "indice": 22.5,
+    "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -220,9 +220,8 @@ export const papilionantheTeres = {
       }
     },
     "escala": "dificuldade",
-    "classificacao": "Fácil",
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
-    },
+    "classificacao": "Muito fácil"
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
     "litoralQuente": {

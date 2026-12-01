@@ -6,7 +6,7 @@ export const stanhopeaAssidensis = {
     nome: "Stanhopea Assidensis",
     genero: "Stanhopea",
     tipo: "Híbrido primário artificial — Stanhopea tigrina × Stanhopea wardii",
-    dificuldade: "Moderada",
+    dificuldade: "Difícil",
     caracteristicas: ["Flores grandes e carnosas", "Perfume intenso", "Inflorescência pendente", "Cesto obrigatório"],
     fotos: [
         "imagens/Stanhopea Assidensis/Stanhopea Assidensis1.jpg",
@@ -95,9 +95,9 @@ export const stanhopeaAssidensis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 43,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 54,
+        "classificacao": "Difícil",
+        "cultivoEstrelas": 2,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -132,7 +132,12 @@ export const stanhopeaAssidensis = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -216,5 +221,5 @@ export const stanhopeaAssidensis = {
         "rega": { "nivel": "muito-frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
-        avaliacoes: { cultivo: 3, floracao: 4, perfume: 5, luminosidade: 3, agua: 5, raridade: 4 }
+        avaliacoes: { cultivo: 2, floracao: 4, perfume: 5, luminosidade: 3, agua: 5, raridade: 4 }
 };

@@ -6,7 +6,7 @@ export const encycliaOncidioides = {
     genero: "Encyclia",
     sinonimo: "Epidendrum oncidioides",
     tipo: "Espécie botânica",
-    dificuldade: "Fácil",
+    dificuldade: "Moderada",
     caracteristicas: ["Espécie brasileira", "Alta luminosidade", "Haste ramificada", "Flores perfumadas", "Porte médio a grande"],
     fotos: [
         "imagens/Encyclia oncidioides/Encyclia oncidioides1.jpg",
@@ -95,9 +95,9 @@ export const encycliaOncidioides = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 28,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 42,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -132,7 +132,12 @@ export const encycliaOncidioides = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -216,5 +221,5 @@ export const encycliaOncidioides = {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }
     },
-        avaliacoes: { cultivo: 4, floracao: 4, perfume: 4, luminosidade: 4, agua: 3, raridade: 3 }
+        avaliacoes: { cultivo: 3, floracao: 4, perfume: 4, luminosidade: 4, agua: 3, raridade: 3 }
 };

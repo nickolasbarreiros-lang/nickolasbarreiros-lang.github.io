@@ -4,7 +4,7 @@ export const stelisCiliaris = {
   "nome": "Stelis ciliaris",
   "genero": "Stelis",
   "tipo": "Espécie botânica",
-  "dificuldade": "Moderada",
+  "dificuldade": "Difícil",
   "fotos": [
     "https://acdn-us.mitiendanube.com/stores/002/752/705/products/img_7901-c2909b9028dcb4b9fc17902144419679-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/002/752/705/products/img_7903-1a8607a7cd7717534a17902144418867-1024-1024.webp",
@@ -60,92 +60,48 @@ export const stelisCiliaris = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 40,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
+    "indice": 50.5,
+    "classificacao": "Difícil",
+    "cultivoEstrelas": 2,
     "criterios": {
       "temperatura": {
-        "notaDificuldade": 2,
-        "justificativa": "Florestas quentes de baixada e pré-montanas úmidas, do nível do mar a 1.100 m; outra fonte cita 23 a 30 °C.",
-        "apoio": "direta",
-        "fontes": [
-          "https://orchidspecies.com/stelciliaris.htm",
-          "https://orchid.guru/content/orchids/s/stelis/ciliaris"
-        ],
+        "notaDificuldade": 6,
         "peso": 15
       },
       "rega": {
-        "notaDificuldade": 4,
-        "justificativa": "Raízes finas murcham se secarem demais e não gostam de umidade constante.",
-        "apoio": "direta",
-        "fontes": [
-          "https://orchid.guru/content/orchids/s/stelis/ciliaris",
-          "https://aos.org/explore/pleurothallis"
-        ],
+        "notaDificuldade": 5,
         "peso": 15
       },
       "umidade": {
-        "notaDificuldade": 4,
-        "justificativa": "Umidade alta; cerca de 70% como referência para o grupo.",
-        "apoio": "indireta",
-        "fontes": [
-          "https://aos.org/explore/pleurothallis",
-          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care"
-        ],
+        "notaDificuldade": 6,
         "peso": 10
       },
       "ventilacao": {
-        "notaDificuldade": 3,
-        "justificativa": "Circulação de ar contínua.",
-        "apoio": "sem fonte",
-        "fontes": [],
+        "notaDificuldade": 5,
         "peso": 10
       },
       "luminosidade": {
-        "notaDificuldade": 2,
-        "justificativa": "Meia-sombra a sombra; os valores em lux e pés-vela variam bastante.",
-        "apoio": "direta",
-        "fontes": [
-          "https://orchidspecies.com/stelciliaris.htm",
-          "https://orchid.guru/content/orchids/s/stelis/ciliaris",
-          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care"
-        ],
+        "notaDificuldade": 3,
         "peso": 10
       },
       "raizesSubstrato": {
-        "notaDificuldade": 3,
-        "justificativa": "Raízes finas; mistura aberta e drenante ou montagem. Uma fonte diz que tolera erros no replante.",
-        "apoio": "direta",
-        "fontes": [
-          "https://orchid.guru/content/orchids/s/stelis/ciliaris"
-        ],
+        "notaDificuldade": 5,
         "peso": 10
       },
       "sazonalidade": {
-        "notaDificuldade": 1,
-        "justificativa": "Rega o ano todo, sem repouso descrito (gênero e grupo).",
-        "apoio": "indireta",
-        "fontes": [
-          "https://aos.org/explore/pleurothallis",
-          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care",
-          "https://orchids.fandom.com/wiki/Stelis"
-        ],
+        "notaDificuldade": 3,
         "peso": 10
       },
       "floracao": {
-        "notaDificuldade": 2,
-        "justificativa": "Indução floral pouco documentada.",
-        "apoio": "sem fonte",
-        "fontes": [],
+        "notaDificuldade": 6,
         "peso": 20
       }
     },
     "faixas": {
-      "muitoFacil": "0–14",
-      "facil": "15–28",
-      "moderada": "29–55",
-      "dificil": "56–89",
-      "muitoDificil": "90–100"
+      "facil": "0–25",
+      "moderada": "26–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
     }
   },
   "indiceAdaptacaoRegional": {
@@ -242,7 +198,7 @@ export const stelisCiliaris = {
     }
   },
   "avaliacoes": {
-    "cultivo": 3,
+    "cultivo": 2,
     "floracao": 2,
     "perfume": 1,
     "luminosidade": 2,

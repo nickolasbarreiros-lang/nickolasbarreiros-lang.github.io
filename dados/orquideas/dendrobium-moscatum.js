@@ -6,7 +6,7 @@ export const dendrobiumMoscatum = {
     "sinonimo": "Epidendrum moschatum",
     "genero": "Dendrobium",
     "tipo": "Espécie botânica — epífita flexível em cultivo",
-    "dificuldade": "Fácil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Espécie asiática de grande porte",
         "Hastes longas, robustas e arqueadas",
@@ -101,8 +101,8 @@ export const dendrobiumMoscatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 19,
-        "classificacao": "Fácil",
+        "indice": 35,
+        "classificacao": "Moderada",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -138,7 +138,12 @@ export const dendrobiumMoscatum = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

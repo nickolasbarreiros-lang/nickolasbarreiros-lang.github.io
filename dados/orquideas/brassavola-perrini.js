@@ -6,7 +6,7 @@ export const brassavolaPerrini = {
     genero: "Brassavola",
     sinonimo: "Brassavola perrinii",
     tipo: "Espécie botânica",
-    dificuldade: "Muito fácil",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Antigamente Brassavola perrinii",
         "Perfume noturno",
@@ -99,8 +99,8 @@ export const brassavolaPerrini = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 5,
-        "classificacao": "Muito fácil",
+        "indice": 24,
+        "classificacao": "Fácil",
         "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
@@ -136,7 +136,12 @@ export const brassavolaPerrini = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

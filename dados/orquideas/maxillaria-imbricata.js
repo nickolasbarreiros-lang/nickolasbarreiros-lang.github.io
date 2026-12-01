@@ -111,7 +111,7 @@ export const maxillariaImbricata = {
     ],
     "alerta": "Não enterre o rizoma nem compacte a mistura."
   },
-  "dificuldade": "Fácil",
+  "dificuldade": "Muito fácil",
   "caracteristicas": [
     "Epífita simpodial",
     "Rizoma alongado",
@@ -170,7 +170,7 @@ export const maxillariaImbricata = {
     "perfilVisual": "epifita-rizomatosa"
   },
   "avaliacoes": {
-    "cultivo": 4,
+    "cultivo": 5,
     "raridade": 3,
     "perfume": null,
     "floracao": 3,
@@ -178,10 +178,9 @@ export const maxillariaImbricata = {
     "agua": 4
   },
   "indiceDificuldadeCultivo": {
-        "classificacao": "Fácil",
     "versao": "IDC 3.2",
-    "indice": 24,
-    "cultivoEstrelas": 4,
+    "indice": 23.75,
+    "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 1,
@@ -215,9 +214,8 @@ export const maxillariaImbricata = {
         "notaDificuldade": 2,
         "peso": 20
       }
-    },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
-    },
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
     "litoralQuente": {

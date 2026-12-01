@@ -161,9 +161,9 @@ export const bulbophyllumMiniatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 31,
+        "indice": 31.25,
         "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -198,7 +198,12 @@ export const bulbophyllumMiniatum = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -282,5 +287,5 @@ export const bulbophyllumMiniatum = {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }
     },
-        avaliacoes: { cultivo: 3, floracao: 3, perfume: 1, luminosidade: 3, agua: 5, raridade: 4 }
+        avaliacoes: { cultivo: 4, floracao: 3, perfume: 1, luminosidade: 3, agua: 5, raridade: 4 }
 };

@@ -7,7 +7,7 @@ export const stanhopeaGuttulata = {
     "genero": "Stanhopea",
     "tipo": "Espécie botânica",
     "sinonimo": "Stanhopea oculata var. guttulata",
-    "dificuldade": "Muito fácil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Espécie botânica endêmica do Brasil",
         "Epífita de médio a grande porte",
@@ -104,9 +104,9 @@ export const stanhopeaGuttulata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 11,
-        "classificacao": "Muito fácil",
-        "cultivoEstrelas": 5,
+        "indice": 29,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 1,
@@ -141,7 +141,12 @@ export const stanhopeaGuttulata = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -226,7 +231,7 @@ export const stanhopeaGuttulata = {
         "climaFloracao": { "faixa": "ameno" }
     },
         "avaliacoes": {
-        "cultivo": 5,
+        "cultivo": 4,
         "floracao": 4,
         "perfume": 5,
         "luminosidade": 3,

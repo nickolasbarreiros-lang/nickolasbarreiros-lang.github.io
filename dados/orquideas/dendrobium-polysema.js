@@ -7,7 +7,7 @@ export const dendrobiumPolysema = {
     "sinonimo": "Sayeria polysema",
     "genero": "Dendrobium",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Difícil",
     "caracteristicas": [
         "Espécie da Nova Guiné",
         "Clima montano",
@@ -98,9 +98,9 @@ export const dendrobiumPolysema = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 56,
+        "classificacao": "Difícil",
+        "cultivoEstrelas": 2,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -135,7 +135,13 @@ export const dendrobiumPolysema = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -226,7 +232,7 @@ export const dendrobiumPolysema = {
         "climaFloracao": { "faixa": "ameno" }
     },
         "avaliacoes": {
-        "cultivo": 3,
+        "cultivo": 2,
         "floracao": 4,
         "perfume": 2,
         "luminosidade": 4,

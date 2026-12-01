@@ -7,7 +7,7 @@ export const oncidiumPumilum = {
     "genero": "Trichocentrum",
     "sinonimo": "Oncidium pumilum",
     "tipo": "Espécie botânica",
-    "dificuldade": "Fácil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Miniatura epífita brasileira",
         "Sinônimo tradicional Oncidium pumilum",
@@ -104,9 +104,9 @@ export const oncidiumPumilum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 20,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 36,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -141,7 +141,12 @@ export const oncidiumPumilum = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -226,7 +231,7 @@ export const oncidiumPumilum = {
         "climaFloracao": { "faixa": "quente" }
     },
         "avaliacoes": {
-        "cultivo": 4,
+        "cultivo": 3,
         "floracao": 5,
         "perfume": 2,
         "luminosidade": 4,

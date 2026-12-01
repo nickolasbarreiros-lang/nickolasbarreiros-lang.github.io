@@ -90,14 +90,13 @@ Todas as notas iguais a 1 resultam em IDC 0.
 Todas as notas iguais a 5 resultam em IDC 100.
 
 5. CLASSIFICAÇÃO OFICIAL POR ESTRELAS
-0 a 14:   ★★★★★ — Muito fácil
-15 a 28:  ★★★★☆ — Fácil
-29 a 55:  ★★★☆☆ — Moderada
-56 a 89:  ★★☆☆☆ — Difícil
+0 a 25:   ★★★★★ — Muito fácil
+26 a 35:  ★★★★☆ — Fácil
+36 a 50:  ★★★☆☆ — Moderada
+51 a 89:  ★★☆☆☆ — Difícil
 90 a 100: ★☆☆☆☆ — Muito difícil
 
 Resultados fracionários são arredondados para o inteiro mais próximo, com 0,5 para cima, antes da classificação (decisão aprovada em 30/11/2026).
-Faixas recalibradas em 30/11/2026 (opção 1 da simulação de faixas); são uma escolha editorial, a rever após a revisão das notas.
 
 6. EXEMPLO DE CÁLCULO (HIPOTÉTICO)
 Critério                 Nota  Peso  Produto
@@ -112,10 +111,10 @@ Floração                   3    20      60
 TOTAL                          100     220
 
 IDC = (220 - 100) / 4 = 30
-Classificação: ★★★☆☆ — Moderada.
+Classificação: ★★★★☆ — Fácil.
 
 7. LIMITAÇÕES E PROPOSTA DE EVOLUÇÃO PARA IDC 3.3
-- As faixas de estrelas são desproporcionais: IDC 41 e IDC 89 recebem a mesma classificação.
+- As faixas de estrelas são desproporcionais: IDC 51 e IDC 89 recebem a mesma classificação.
 - O protocolo consultado não apresenta uma matriz objetiva de atribuição das 40 notas possíveis (oito critérios com cinco níveis cada).
 - Recomenda-se estabelecer critérios mensuráveis, considerando tolerância térmica, sensibilidade à desidratação e ao encharcamento, exigências de ventilação, luminosidade, repouso e indução floral.
 - Recomenda-se revisar as faixas de classificação e definir explicitamente o tratamento de resultados fracionários.

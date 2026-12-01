@@ -5,7 +5,7 @@ export const masdevalliaInfracta = {
     genero: "Masdevallia",
     tipo: "Espécie botânica",
     sinonimo: "Alaticaulia infracta; Masdevallia aristata; Masdevallia aurantiaca; Masdevallia longicaudata",
-    dificuldade: "Fácil",
+    dificuldade: "Moderada",
     origem: "Brasil e Bolívia",
     regiao: "Brasil Nordeste, Sudeste e Sul; registros confirmados para Espírito Santo e outros estados do Sudeste",
     habitat: "Epífita de florestas tropicais úmidas, com registros brasileiros em Mata Atlântica e ambientes serranos. Cresce fixada a troncos e ramos, recebendo água frequente, elevada umidade atmosférica e ventilação constante. Muitas ocorrências são em condições intermediárias a montanas; o denominador comum é raiz úmida e oxigenada, não substrato compacto.",
@@ -26,7 +26,7 @@ export const masdevalliaInfracta = {
     ],
     selosCultivo: { rega: { nivel: "frequente" }, climaFloracao: { faixa: "intermediario" } },
     avaliacoes: {
-    "cultivo": 4,
+    "cultivo": 3,
     "floracao": 3,
     "perfume": 1,
     "luminosidade": 2,
@@ -153,7 +153,7 @@ export const masdevalliaInfracta = {
         "Orquidário Aparecida"
     ]
 },
-    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:20, classificacao:"Fácil", cultivoEstrelas:4, criterios:{
+    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:45, classificacao:"Moderada", cultivoEstrelas:3, criterios:{
     "temperatura": {
         "notaDificuldade": 2,
         "peso": 15
@@ -186,7 +186,7 @@ export const masdevalliaInfracta = {
         "notaDificuldade": 2,
         "peso": 20
     }
-}, "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"} },
+}, faixas:{facil:'0–25',moderada:'26–50',dificil:'51–89',extrema:'90–100'} },
     indiceAdaptacaoRegional: { versao:'IAR 2.0 — revisão científica', escala:'compatibilidade regional', metodo:'notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha', litoralQuente:{
     "indice": 47,
     "estrelas": 2,

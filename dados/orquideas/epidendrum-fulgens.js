@@ -32,7 +32,7 @@ export const epidendrumFulgens = {
     }
   },
   "avaliacoes": {
-    "cultivo": 4,
+    "cultivo": 5,
     "floracao": 4,
     "perfume": 1,
     "luminosidade": 5,
@@ -203,7 +203,7 @@ export const epidendrumFulgens = {
     "escala": "dificuldade",
     "indice": 18,
     "classificacao": "Fácil",
-    "cultivoEstrelas": 4,
+    "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -237,9 +237,8 @@ export const epidendrumFulgens = {
         "notaDificuldade": 2,
         "peso": 20
       }
-    },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
-    },
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

@@ -5,7 +5,7 @@ export const notyliaPubescens = {
     "nome": "Notylia pubescens",
     "genero": "Notylia",
     "tipo": "Espécie botânica",
-    "dificuldade": "Fácil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Epífita compacta",
         "Pseudobulbos pequenos, achatados e unifoliados",
@@ -100,8 +100,8 @@ export const notyliaPubescens = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 15,
-        "classificacao": "Fácil",
+        "indice": 32,
+        "classificacao": "Moderada",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -137,7 +137,12 @@ export const notyliaPubescens = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

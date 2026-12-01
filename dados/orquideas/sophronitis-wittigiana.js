@@ -7,7 +7,7 @@ export const sophronitisWittigiana = {
     "genero": "Cattleya",
     "sinonimo": "Sophronitis wittigiana",
     "tipo": "Espécie botânica — sinônimo: Sophronitis wittigiana",
-    "dificuldade": "Muito fácil",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Miniatura brasileira da Mata Atlântica serrana",
         "Sinônimo histórico Sophronitis wittigiana",
@@ -101,9 +101,9 @@ export const sophronitisWittigiana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 13,
-        "classificacao": "Muito fácil",
-        "cultivoEstrelas": 5,
+        "indice": 30,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -138,7 +138,13 @@ export const sophronitisWittigiana = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -223,7 +229,7 @@ export const sophronitisWittigiana = {
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }
     },
         "avaliacoes": {
-        "cultivo": 5,
+        "cultivo": 4,
         "floracao": 3,
         "perfume": 1,
         "luminosidade": 4,

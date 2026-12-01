@@ -106,7 +106,7 @@ export const dendrobiumSpectabile = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
+        "indice": 50,
         "classificacao": "Moderada",
         "cultivoEstrelas": 3,
         "criterios": {
@@ -143,7 +143,13 @@ export const dendrobiumSpectabile = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

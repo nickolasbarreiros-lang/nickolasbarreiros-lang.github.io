@@ -8,7 +8,7 @@ export const cattleyaGuttataVarCoerulea = {
     genero: "Cattleya",
     sinonimo: "Cattleya guttata var. caerulea; Epidendrum elatius",
     tipo: "Espécie botânica — forma horticultural coerulea",
-    dificuldade: "Fácil",
+    dificuldade: "Moderada",
     caracteristicas: [
         "Bifoliada de grande porte",
         "Forma coerulea",
@@ -151,8 +151,8 @@ export const cattleyaGuttataVarCoerulea = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 18,
-        "classificacao": "Fácil",
+        "indice": 34,
+        "classificacao": "Moderada",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -188,7 +188,12 @@ export const cattleyaGuttataVarCoerulea = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

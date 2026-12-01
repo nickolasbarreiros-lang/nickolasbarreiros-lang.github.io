@@ -6,7 +6,7 @@ export const cattleyaLueddemannianaTipo = {
     genero: "Cattleya",
     sinonimo: "Cattleya roezlii",
     tipo: "Espécie botânica — forma tipo",
-    dificuldade: "Fácil",
+    dificuldade: "Moderada",
     caracteristicas: [
         "Unifoliada venezuelana",
         "Flores muito grandes",
@@ -122,9 +122,9 @@ export const cattleyaLueddemannianaTipo = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 20,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 36,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -159,7 +159,12 @@ export const cattleyaLueddemannianaTipo = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -244,7 +249,7 @@ export const cattleyaLueddemannianaTipo = {
         "climaFloracao": { "faixa": "quente" }
     },
         avaliacoes: {
-        cultivo: 4,
+        cultivo: 3,
         floracao: 5,
         perfume: 4,
         luminosidade: 4,

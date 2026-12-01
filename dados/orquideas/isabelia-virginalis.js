@@ -5,7 +5,7 @@ export const isabeliaVirginalis = {
     nome: "Isabelia virginalis",
     genero: "Isabelia",
     tipo: "Espécie botânica",
-    dificuldade: "Fácil",
+    dificuldade: "Moderada",
     caracteristicas: ["Miniatura brasileira", "Hábito rastejante", "Bainhas fibrosas", "Folhas finas como agulhas", "Flores claras com labelo branco"],
     fotos: [
         "imagens/Isabelia virginalis/Isabelia virginalis1.jpg",
@@ -93,8 +93,8 @@ export const isabeliaVirginalis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 15,
-        "classificacao": "Fácil",
+        "indice": 32,
+        "classificacao": "Moderada",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -130,7 +130,12 @@ export const isabeliaVirginalis = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

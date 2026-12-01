@@ -6,7 +6,7 @@ export const dendrobiumAggregatum = {
     "genero": "Dendrobium",
     "sinonimo": "Dendrobium aggregatum",
     "tipo": "Espécie botânica — tradicionalmente cultivada como Dendrobium aggregatum",
-    "dificuldade": "Fácil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Touceira compacta",
         "Pseudobulbos curtos e unifoliados",
@@ -102,8 +102,8 @@ export const dendrobiumAggregatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 15,
-        "classificacao": "Fácil",
+        "indice": 32,
+        "classificacao": "Moderada",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -139,7 +139,12 @@ export const dendrobiumAggregatum = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

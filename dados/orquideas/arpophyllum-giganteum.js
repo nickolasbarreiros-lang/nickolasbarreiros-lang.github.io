@@ -104,7 +104,7 @@ export const arpophyllumGiganteum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 18,
+        "indice": 34,
         "classificacao": "Fácil",
         "cultivoEstrelas": 4,
         "criterios": {
@@ -141,7 +141,13 @@ export const arpophyllumGiganteum = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",

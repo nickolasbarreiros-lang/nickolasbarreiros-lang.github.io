@@ -64,9 +64,9 @@ export const dinemaPolybulbon = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 50,
+    "indice": 30,
     "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
+    "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 3,
@@ -101,7 +101,12 @@ export const dinemaPolybulbon = {
         "peso": 20
       }
     },
-    "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+    "faixas": {
+      "facil": "0–25",
+      "moderada": "26–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
   },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
@@ -198,7 +203,7 @@ export const dinemaPolybulbon = {
     }
   },
   "avaliacoes": {
-    "cultivo": 3,
+    "cultivo": 4,
     "floracao": 3,
     "perfume": 1,
     "luminosidade": 3,

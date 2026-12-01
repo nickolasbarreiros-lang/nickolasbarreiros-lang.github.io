@@ -5,7 +5,7 @@ export const catasetumMattosianum = {
     nome: "Catasetum mattosianum",
     genero: "Catasetum",
     tipo: "Espécie botânica brasileira — caducifólia",
-    dificuldade: "Moderada",
+    dificuldade: "Difícil",
     caracteristicas: [
         "Endêmica do Brasil",
         "Endêmica da Mata Atlântica",
@@ -165,9 +165,9 @@ export const catasetumMattosianum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 48,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 58,
+        "classificacao": "Difícil",
+        "cultivoEstrelas": 2,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -202,7 +202,12 @@ export const catasetumMattosianum = {
                 "peso": 20
             }
         },
-        "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+        "faixas": {
+            "facil": "0–25",
+            "moderada": "26–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
+        }
     },
     indiceAdaptacaoRegional: {
         "versao": "IAR 2.0 — revisão científica",
@@ -287,7 +292,7 @@ export const catasetumMattosianum = {
         "climaFloracao": { "faixa": "quente" }
     },
         avaliacoes: {
-        cultivo: 3,
+        cultivo: 2,
         floracao: 4,
         perfume: 3,
         luminosidade: 4,

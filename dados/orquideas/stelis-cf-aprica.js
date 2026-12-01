@@ -5,7 +5,7 @@ export const stelisCfAprica = {
     genero: "Stelis",
     tipo: "Espécie botânica — identificação conferida como Stelis aprica, mantida como cf. por prudência taxonômica",
     sinonimo: "Stelis catharinensis; Stelis crassifolia; Stelis microglossa",
-    dificuldade: "Muito fácil",
+    dificuldade: "Fácil",
     origem: "América do Sul tropical; espécie registrada no Brasil",
     regiao: "Brasil (incluindo ES, MG, RJ, SP, PR, SC e BA); florestas tropicais úmidas",
     habitat: "Epífita de florestas tropicais úmidas, estabelecendo-se sobre cascas e ramos onde há umidade atmosférica elevada, luz filtrada e circulação de ar. Musgos e líquens podem acompanhar o micro-habitat, mas isso não significa raízes permanentemente encharcadas: a água chega com frequência e o excesso escoa rapidamente.",
@@ -153,7 +153,7 @@ export const stelisCfAprica = {
         "Orquidário 4 Estações"
     ]
 },
-    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:11, classificacao:"Muito fácil", cultivoEstrelas:5, criterios:{
+    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:11, classificacao:"Fácil", cultivoEstrelas:5, criterios:{
     "temperatura": {
         "notaDificuldade": 1,
         "peso": 15
@@ -186,7 +186,7 @@ export const stelisCfAprica = {
         "notaDificuldade": 1,
         "peso": 20
     }
-}, "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"} },
+}, faixas:{cincoEstrelas:'0–25',quatroEstrelas:'26–35',tresEstrelas:'36–50',duasEstrelas:'51–89',umaEstrela:'90–100'} },
     indiceAdaptacaoRegional: { versao:'IAR 2.0 — revisão científica', escala:'compatibilidade regional', metodo:'notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha', litoralQuente:{
     "indice": 80,
     "estrelas": 4,

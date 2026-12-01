@@ -4,7 +4,7 @@ export const prosthecheaFragrans = {
   "nome": "Prosthechea fragrans",
   "genero": "Prosthechea",
   "tipo": "Espécie botânica",
-  "dificuldade": "Difícil",
+  "dificuldade": "Moderada",
   "fotos": [
     "https://bs.plantnet.org/image/o/1640afbb70e63d75ead8e88c817540e7eee60c36",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Prosthechea%20fragrans.jpg",
@@ -60,9 +60,9 @@ export const prosthecheaFragrans = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 68,
-    "classificacao": "Difícil",
-    "cultivoEstrelas": 2,
+    "indice": 37,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 4,
@@ -97,7 +97,12 @@ export const prosthecheaFragrans = {
         "peso": 20
       }
     },
-    "faixas": {"muitoFacil": "0–14", "facil": "15–28", "moderada": "29–55", "dificil": "56–89", "muitoDificil": "90–100"}
+    "faixas": {
+      "facil": "0–25",
+      "moderada": "26–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
   },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
@@ -193,7 +198,7 @@ export const prosthecheaFragrans = {
     }
   },
   "avaliacoes": {
-    "cultivo": 2,
+    "cultivo": 3,
     "floracao": 3,
     "perfume": 3,
     "luminosidade": 3,
