@@ -31,12 +31,14 @@ jobs:
             const entries=page.locator('.substratos-recomendados-v4 li');
             if(await entries.count()!==2)throw Error('Esperadas exatamente duas misturas');
             const texts=await entries.allTextContents();
-            if(!texts[0].includes('50% Esfagno')||!texts[1].includes('55% Casca de pinus'))throw Error('Percentuais de alternativas incorretos: '+texts.join(' | '));
+            if(texts.some(t=>/\d+(?:[.,]\d+)?\s*%/.test(t)))throw Error('Alternativas devem ser qualitativas, sem percentuais: '+texts.join(' | '));
+            const esperadas=["Esfagno de fibra longa solto + Casca de arroz carbonizada", "Casca de pinus fina + Casca de arroz carbonizada + Esfagno de fibra longa solto"];
+            if(!esperadas.every((receita,n)=>texts[n].includes(receita)))throw Error('Ingredientes das alternativas divergentes: '+texts.join(' | '));
             if(errors.length)throw Error('Erros JavaScript: '+errors.join(' | '));
             await section.screenshot({path:'macs-113-substrato-desktop.png'});
             await page.setViewportSize({width:390,height:844});
             await section.screenshot({path:'macs-113-substrato-mobile.png'});
-            console.log('APROVADO: renderização desktop/mobile, 2 receitas com percentuais e sem erros JavaScript.');
+            console.log('APROVADO: renderização desktop/mobile, 2 receitas qualitativas e sem erros JavaScript.');
             await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
