@@ -32,7 +32,7 @@ export const brassavolaPerrini = {
         observacoes: "Gosta de luminosidade muito alta e tende a florescer melhor em um local bem claro e ventilado. Um sombrite de 30% a 40% é uma referência inicial, mas em dias muito quentes observe se as folhas estão aquecendo e aumente a proteção quando necessário. Depois de aclimatada, pode receber sol direto suave no início da manhã ou no final da tarde; evite exposição intensa nas horas mais quentes. Folhas firmes e verde-claras são bons sinais. Folhas muito escuras e pouca floração podem indicar falta de luz, enquanto amarelecimento rápido e manchas secas pedem mais proteção.",
         seloLuz: "vermelho"
     },
-    floracao: "Pode florescer em diferentes estações, especialmente entre julho e fevereiro, com variações conforme o exemplar. As hastes curtas produzem geralmente de uma a seis flores estreladas, com sépalas e pétalas estreitas, esverdeadas a esbranquiçadas, e labelo branco, às vezes marcado de púrpura. O perfume é doce e floral, mais intenso à noite, podendo lembrar jasmim, baunilha ou gardênia. Cada flor dura em média cerca de 16 a 17 dias, com variações no cultivo.",
+    floracao: "Pode florescer em diferentes estações, especialmente entre junho e fevereiro, com variações conforme o exemplar. As hastes curtas produzem geralmente de uma a seis flores estreladas, com sépalas e pétalas estreitas, esverdeadas a esbranquiçadas, e labelo branco, às vezes marcado de púrpura. O perfume é doce e floral, mais intenso à noite, lembrando gardênia. Cada flor dura em média cerca de 16 a 17 dias, com variações no cultivo.",
     rega: "Regue abundantemente, mas garanta que o sistema radicular seque completamente antes da próxima irrigação. Exemplares montados em troncos ou cascas podem receber água diariamente nos dias quentes de verão; em dias frios ou chuvosos, espace bastante as regas. Esta espécie tolera a seca curta muito melhor do que a umidade constante. Prefira regar pela manhã, para que as folhas e raízes sequem ao longo do dia. Em vaso ou cachepô, o intervalo costuma ser maior que na placa; confira o interior do recipiente antes de molhar novamente.",
     adubacao: "🌿 Orgânica: Bokashi (1 g por vaso de 1 L), em porta-adubo, longe dos brotos e raízes. Alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M (1 g por litro de substrato drenante), longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Quando as folhas novas estiverem firmes e totalmente alongadas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de macadâmia grossa + carvão vegetal grosso + brita fina","Casca de pinus grossa + carvão vegetal grosso + perlita grossa"],
@@ -89,7 +89,7 @@ export const brassavolaPerrini = {
         "distribuicaoGeografica": "Bolívia · Paraguai · Brasil · NE Argentina",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.scielo.br/j/oh/a/5m5bxpPYr9ppxJvtPhY9k9y/?lang=en", "https://orchidspecies.com/brassavolaperrinii.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -215,7 +215,7 @@ export const brassavolaPerrini = {
         litoralQuente: { texto: "É muito bem adaptada ao calor, desde que receba ventilação e secagem rápida. O cultivo montado ou em cachepô aberto reduz o risco de podridão durante períodos chuvosos. Ofereça muita claridade, com adaptação gradual ao sol suave, e regue pela manhã nos dias quentes." },
         montanhaFrio: { texto: "Tolera noites frescas, mas deve permanecer mais seca durante sequências frias. Proteja de geadas e mantenha alta luminosidade no inverno. Prefira o local mais claro e ventilado, protegido de vento gelado, e retome regas mais frequentes quando as raízes voltarem a crescer." }
     },
-    mesesFloracao: [7, 8, 9, 10, 11, 12, 1, 2],
+    mesesFloracao: [6, 7, 8, 9, 10, 11, 12, 1, 2],
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

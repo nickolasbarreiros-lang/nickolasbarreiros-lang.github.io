@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A2 (11ª à 20ª ficha em ordem alfabética)
 
-Data: 30/11/2026. **Nenhuma ficha deste grupo foi alterada.** Índices (IDC/IAR) fora do escopo.
+Data: 30/11/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as correções propostas foram aprovadas e aplicadas na branch (não publicadas) em *Arpophyllum* (retirada do aroma de uva), *Aspasia* (habitat), *B. aureofulva*, *B. harrisoniae*, *Brassavola*, *Brassia*, *Bryobium* e *Bulbophyllum ambrosia*. *B. verboonenii*, o híbrido e as dúvidas de distribuição não foram alterados. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

@@ -35,7 +35,7 @@ export const bulbophyllumAmbrosia = {
         observacoes: "Prefere meia-sombra clara, com luz filtrada e boa circulação de ar. Um sombrite de 60% a 70% é um ponto de partida, especialmente em ambientes quentes. Não exponha a planta ao sol direto: o aquecimento das folhas e do rizoma pode prejudicar o crescimento. Pseudobulbos firmes e compactos indicam boas condições. Se as folhas ficarem muito escuras e a floração diminuir, aumente a claridade indireta aos poucos; amarelecimento repentino ou manchas secas pedem mais proteção. Evite tanto o sol forte quanto a sombra muito fechada.",
         seloLuz: "amarelo"
     },
-    floracao: "Floresce principalmente na primavera, entre setembro e novembro. Produz flores solitárias em hastes curtas, com cerca de 2,8 cm, em tons creme a amarelados e delicadas marcas rosadas ou avermelhadas. O perfume é doce e agradável, podendo lembrar mel e amêndoas amargas, e costuma ser perceptível mesmo em plantas pequenas. Cada flor pode durar aproximadamente 14 dias.",
+    floracao: "Floresce principalmente do inverno ao início da primavera, aproximadamente entre junho e setembro. Produz flores solitárias em hastes curtas, com cerca de 2,8 cm, em tons creme a amarelados e delicadas marcas rosadas ou avermelhadas. O perfume é doce e agradável, podendo lembrar mel e amêndoas amargas, e costuma ser perceptível mesmo em plantas pequenas. Cada flor pode durar aproximadamente 14 dias.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> a cada 15 dias. Entre aplicações, lave as raízes e o suporte com água sem fertilizante para evitar depósitos de sais. Se as pontas das raízes escurecerem, suspenda a adubação até surgirem raízes saudáveis.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante o crescimento, molhe completamente e deixe o excesso drenar de imediato. Mantenha leve umidade residual, sem deixar o conjunto permanecer seco por vários dias. No inverno ou quando o crescimento desacelerar, aumente apenas moderadamente o intervalo entre regas; não imponha repouso seco. Em montagem, a frequência pode ser maior porque o sistema seca rapidamente. Regue de preferência pela manhã, para que a base dos brotos não permaneça encharcada durante a noite. Pseudobulbos murchos indicam falta de água ou raízes comprometidas.",
     suporte: "🥇 Placa de cortiça ou madeira com fina camada de esfagno sob as raízes.\n🥈 Cesto raso e bem perfurado, acompanhando o avanço do rizoma.\n🥉 Vaso baixo e largo, com meio muito aberto.\nA espécie cresce horizontalmente; reserve espaço livre à frente do rizoma.",
@@ -165,7 +165,7 @@ export const bulbophyllumAmbrosia = {
         "distribuicaoGeografica": "Nepal, Assam, sul e sudeste da China, Hainan, Laos e Vietnã (POWO).",
         "cultivoPremiacao": "Orquidário Mogi Mirim recomenda montagem em placa/cortiça ou pinus fino, esfagno, perlita e carvão para a espécie; orientação qualitativa, não ensaio.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/bulbambrosia.htm", "https://www.orchiddigest.org/bulbophyllum-ambrosia",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -291,7 +291,7 @@ export const bulbophyllumAmbrosia = {
         litoralQuente: { texto: "A espécie possui populações de baixa a média altitude e pode crescer bem no litoral, mas exige ventilação intensa e meio aberto para compensar noites quentes. Mantenha luz filtrada e regue pela manhã, conferindo a umidade da montagem nos dias secos." },
         montanhaFrio: { texto: "Muito boa em condições intermediárias a frescas, desde que protegida de frio extremo e de secagem prolongada. Mantenha claridade filtrada e ventilação suave, abrigando a planta de geadas e de vento gelado, e ajuste as regas à secagem do suporte durante o inverno." }
     },
-    mesesFloracao: [9, 10, 11],
+    mesesFloracao: [6, 7, 8, 9],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "intermediario" }

@@ -22,7 +22,7 @@ export const aspasiaLunata = {
     descricao: "Uma orquídea brasileira elegante e discreta, a Aspasia lunata chama atenção pelo contraste entre as pétalas e sépalas verde-amareladas, marcadas de castanho, e o labelo amplo em tons claros a violáceos. É uma epífita de porte relativamente compacto, encontrada em florestas úmidas da Bolívia e de várias regiões do Brasil, onde cresce apoiada em árvores sob boa luminosidade filtrada. Seus pseudobulbos achatados carregam folhas estreitas e firmes, enquanto as hastes curtas surgem junto à base dos pseudobulbos maduros e normalmente produzem poucas flores — justamente por isso, cada flor ganha bastante destaque. O nome lunata faz referência à ideia de meia-lua, associada à forma de estruturas florais da espécie.",
     origem: "América do Sul",
     regiao: "Bolívia · Brasil (Centro-Oeste, Sudeste e Sul)",
-    habitat: "Florestas tropicais úmidas; epífita sob luz filtrada. Ocorre na Bolívia e no Brasil, apoiada em árvores. Nesse ambiente, recebe umidade frequente, claridade moderada e circulação de ar, condições que servem de referência para o cultivo.",
+    habitat: "Florestas tropicais úmidas; epífita sob luz filtrada. Ocorre na Bolívia e no Brasil, apoiada em árvores; na Mata Atlântica, cresce próximo a cursos d’água. Nesse ambiente, recebe umidade frequente, claridade moderada e circulação de ar, condições que servem de referência para o cultivo.",
     clima: "Quente a fresco · úmido e ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade equilibrada e luz filtrada. Pode florescer tanto no litoral quanto na montanha, desde que fique protegida do frio excessivo. Os pseudobulbos precisam amadurecer bem antes da floração. Regue normalmente durante o crescimento e aumente um pouco os intervalos quando a planta desacelerar. Não precisa de seca rigorosa nem de choque térmico. A ventilação constante ajuda em todas as fases.",
     iluminacao: {
@@ -93,7 +93,7 @@ export const aspasiaLunata = {
         "distribuicaoGeografica": "Bolívia; Centro-Oeste, Sudeste e Sul do Brasil.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=53&especie=Aspasia+lunata",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
