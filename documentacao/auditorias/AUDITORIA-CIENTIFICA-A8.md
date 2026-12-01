@@ -93,19 +93,19 @@ Fontes (dos parentais): [IOSPE *E. patens*](https://orchidspecies.com/encpatens.
 
 **Proposta:** manter o calendário marcado como indicativo; unificar o texto: “o perfume pode variar; um dos parentais é muito perfumado”. Se você já sentiu o perfume na sua planta, vale o seu registro.
 
-## 77. Encyclia alboxanthina — **corrigir habitat**
-Fontes: [IOSPE](https://orchidspecies.com/encalboxanthina.htm), [registro em Sergipe](https://seer.ufrgs.br/index.php/rbrasbioci/article/download/115596/62881/476185), [trabalho acadêmico sobre o gênero](https://core.ac.uk/download/478532585.pdf).
+## 77. Encyclia alboxanthina — **dar destaque às rochas**
+Fontes: [POWO](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276526-2), [IOSPE](https://orchidspecies.com/encalboxanthina.htm), [registro em Sergipe](https://seer.ufrgs.br/index.php/rbrasbioci/article/download/115596/62881/476185), [trabalho acadêmico sobre o gênero](https://core.ac.uk/download/478532585.pdf).
 
 | Afirmação | Resultado |
 |---|---|
 | Bahia e Sergipe | Confirma |
-| **Epífita e também sobre rochas** | **Diverge:** principalmente **rupícola**, ocasionalmente em areia branca; nenhuma fonte a cita como epífita |
+| Epífita e também sobre rochas | **Parcial:** o POWO a classifica como epífita; os levantamentos de campo e o IOSPE a registram sobre **rochas**, e um trabalho também em areia branca |
 | Cerca de 4 cm | Confirma |
 | Outubro a fevereiro | Compatível (fim da primavera ao início do verão; um trabalho cita o ano todo) |
 | Perfume forte | Confirma; “laranja ou tangerina” sem fonte |
 | Tons alaranjados ao envelhecer | Sem fonte |
 
-**Proposta:** habitat rupícola em campos rupestres, caatinga e cerrado, ocasionalmente em areia; revisar a descrição que fala em “hábito epífito”; retirar a comparação com laranja e o envelhecimento. Isso pode afetar a orientação de suporte, que eu revisaria sem mudar a receita.
+**Proposta:** habitat “registrada principalmente sobre rochas em campos rupestres, caatinga e cerrado, às vezes em areia branca; também classificada como epífita”; retirar a comparação com laranja e o envelhecimento. Suporte e receita não mudam.
 
 ## 78. Encyclia bracteata — **corrigir calendário**
 Fontes: [IOSPE](https://orchidspecies.com/encybracteata.htm), [Cattleya Orchid Source](https://cattleyaorchidsource.blogspot.com/2010/02/encyclia-bracteata-native-to-brazil.html?m=0).
@@ -149,6 +149,6 @@ Fontes: [IOSPE](https://orchidspecies.com/enconcidioides.htm), [Gardens Explorer
 
 ## Resumo de prioridade
 
-1. **Corrigir:** *Dinema* (anotação interna visível), *E. alboxanthina* (habitat), *E. bracteata* (calendário), *D. pendula* (tamanho e duração), contradições de *D. lilliputiana* e ‘Mineirinha’.
-2. **Alinhar ou completar:** *D. cogniauxiana*, *D. aviceps*, *E. oncidioides*, *E. gallopavina*.
+1. **Corrigir:** *Dinema* (anotação interna visível), *E. bracteata* (calendário), *D. pendula* (tamanho e duração), contradições de *D. lilliputiana* e ‘Mineirinha’.
+2. **Alinhar ou completar:** *E. alboxanthina*, *D. cogniauxiana*, *D. aviceps*, *E. oncidioides*, *E. gallopavina*.
 3. **Sem confirmação:** época e ascendência de ‘Mineirinha’ e a distribuição de *D. cogniauxiana* no Nordeste.
