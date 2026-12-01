@@ -144,7 +144,7 @@ Fontes: [POWO](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155104
 Não achei fonte nova. O calendário indicativo de verão permanece.
 
 **Proposta:**
-- Habitat: "Epífita de florestas tropicais úmidas, incluindo matas de montanha da Mata Atlântica. Vive sobre árvores, em locais com umidade constante, boa ventilação e luz filtrada pela copa das árvores."
+- Habitat: "Epífita de florestas tropicais úmidas, incluindo matas de montanha da Mata Atlântica. Vive sobre árvores, em locais com umidade constante, boa ventilação e luz filtrada pela copa das árvores maiores."
 - Floração: "A floração pode ocorrer no verão, geralmente de dezembro a fevereiro, e dura cerca de 15 dias. Cada pseudobulbo pode emitir várias hastes curtas, menores que as folhas. As flores amarelas medem cerca de 2 cm, com pétalas menores que as sépalas e labelo amarelo dividido em três partes. O perfume é pouco conhecido."
 
 ## 9. Maxillaria leucaimata — **alinhar**
