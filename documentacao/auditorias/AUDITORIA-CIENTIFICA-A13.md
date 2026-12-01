@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A13 (121ª à 130ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** propostas aprovadas e aplicadas em 01/12/2026. As tabelas abaixo descrevem o texto anterior.
 
 ## Como ler
 

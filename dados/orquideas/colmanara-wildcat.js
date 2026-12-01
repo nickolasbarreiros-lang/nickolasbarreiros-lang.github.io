@@ -23,7 +23,7 @@ export const colmanaraWildcat = {
         "imagens/Oncostele Wildcat/Oncostele Wildcat3.jpg",
         "imagens/Oncostele Wildcat/Oncostele Wildcat4.jpg"
     ],
-    "descricao": "Um dos híbridos pintalgados mais populares do grupo Oncidium! Oncostele Wildcat chama atenção pelas hastes altas, frequentemente ramificadas, carregadas de flores cerosas em combinações de amarelo, vinho, vermelho e castanho. É um grex bastante variável, por isso cultivares diferentes podem apresentar desenhos, cores e tamanhos distintos. Registrado em 1992 a partir de Oncostele Rustic Bridge × Oncidium Crowborough, tornou-se conhecido durante muitos anos pelo antigo nome Colmanara Wildcat. As flores podem alcançar cerca de 5 cm e apresentam perfume variável. Por ser um híbrido horticultural, não possui habitat natural próprio. Cultive com raízes aeradas.",
+    "descricao": "Um dos híbridos pintalgados mais populares do grupo Oncidium! Oncostele Wildcat chama atenção pelas hastes altas, frequentemente ramificadas, carregadas de flores cerosas em combinações de amarelo, vinho, vermelho e castanho. É um grex bastante variável, por isso cultivares diferentes podem apresentar desenhos, cores e tamanhos distintos. Registrado em 1992 a partir de Oncostele Rustic Bridge × Oncidium Crowborough, tornou-se conhecido durante muitos anos pelo antigo nome Colmanara Wildcat. As flores medem cerca de 3 a 6 cm e apresentam perfume variável. Por ser um híbrido horticultural, não possui habitat natural próprio. Cultive com raízes aeradas.",
     "origem": "Híbrido horticultural",
     "regiao": "Sem ocorrência natural",
     "habitat": "Cultivo em vaso/cesto · raízes finas e aeradas.",
@@ -36,7 +36,7 @@ export const colmanaraWildcat = {
         "observacoes": "Prefere luminosidade moderada, brilhante e filtrada, sem sol direto sobre as folhas. Um sombrite de 60% a 70% é uma referência inicial conservadora para ambientes quentes; mantenha boa ventilação e evite o acúmulo de calor. Folhas firmes, de verde médio, e pseudobulbos compactos indicam bom equilíbrio. Folhas muito escuras, crescimento fraco e poucas hastes podem sugerir falta de luz; amarelecimento rápido e manchas secas pedem mais proteção. Ajuste a luminosidade gradualmente.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente de abril a julho, podendo apresentar outra florada conforme o cultivar e o cultivo. As hastes altas, muitas vezes ramificadas, carregam numerosas flores de até cerca de 5 cm, em combinações de amarelo, vinho, vermelho e castanho, com manchas que lembram a pelagem de um felino. O perfume varia entre seleções, podendo ser leve ou imperceptível. As flores podem durar até cerca de 30 dias, enquanto a haste permanece vistosa por mais tempo.",
+    "floracao": "Floresce principalmente de abril a julho, podendo apresentar outra florada conforme o cultivar e o cultivo. As hastes altas, muitas vezes ramificadas, carregam numerosas flores de cerca de 3 a 6 cm, em combinações de amarelo, vinho, vermelho e castanho, com manchas que lembram a pelagem de um felino. O perfume varia entre seleções, podendo ser leve ou imperceptível. As flores podem durar até cerca de 30 dias, enquanto a haste permanece vistosa por mais tempo.",
     "rega": "Regue abundantemente e volte a molhar quando o substrato estiver próximo de secar, sem deixar a mistura permanecer encharcada. Durante brotação e formação do pseudobulbo, evite secas longas. Em períodos mais frios ou de crescimento lento, aumente o intervalo entre regas. Pseudobulbo enrugado com substrato constantemente molhado sugere problema radicular, não falta de água.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe das raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a necessidade de reposição após cinco meses da aplicação; em clima quente, confira a duração indicada na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; quando o pseudobulbo novo estiver cheio e firme, passe para 30 dias; lave o vaso com água pura entre aplicações.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de pinus média + chips de coco médios preparados + carvão vegetal pequeno","Casca de pinus média + perlita grossa + esfagno de fibra longa solto"],
@@ -92,7 +92,7 @@ export const colmanaraWildcat = {
         "distribuicaoGeografica": "Sem ocorrência natural.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://www.rhs.org.uk/plants/327504/oncostele-wildcat-gx/details",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -225,6 +225,7 @@ export const colmanaraWildcat = {
         "montanhaFrio": "Excelente desempenho em clima de montanha. Noites amenas normalmente melhoram firmeza das hastes, intensidade das cores e duração das flores; proteja apenas de geadas."
     },
     "mesesFloracao": [4, 5, 6, 7],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

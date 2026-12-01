@@ -10,7 +10,7 @@ export const notyliaPubescens = {
         "Epífita compacta",
         "Pseudobulbos pequenos, achatados e unifoliados",
         "Hastes pendentes",
-        "Flores de aproximadamente 1,25–1,5 mm",
+        "Flores com menos de 1 cm",
         "Raízes finas"
     ],
     "fotos": [
@@ -19,10 +19,10 @@ export const notyliaPubescens = {
         "imagens/Notylia pubescens/Notylia pubescens3.jpg",
         "imagens/Notylia pubescens/Notylia pubescens4.jpg"
     ],
-    "descricao": "Notylia pubescens é uma pequena orquídea epífita brasileira, de crescimento agrupado e pseudobulbos ovais, achatados, que sustentam uma única folha coriácea. Na base dos pseudobulbos surgem cachos densos, arqueados ou pendentes, geralmente com quinze a trinta centímetros de comprimento. As numerosas flores são minúsculas, com aproximadamente um a um e meio milímetro, e podem apresentar perfume delicado. O nome pubescens faz referência à pilosidade do labelo, característica que ajuda a distinguir a espécie. Presente em florestas e outras formações tropicais brasileiras, forma touceiras compactas cujo aspecto muda completamente quando as inflorescências aparecem.",
+    "descricao": "Notylia pubescens é uma pequena orquídea epífita brasileira, de crescimento agrupado e pseudobulbos ovais, achatados, que sustentam uma única folha coriácea. Na base dos pseudobulbos surgem cachos densos, arqueados ou pendentes, geralmente com dez a trinta centímetros de comprimento. As numerosas flores são pequenas, com menos de um centímetro, e podem apresentar perfume delicado. O nome pubescens faz referência à pilosidade do labelo, característica que ajuda a distinguir a espécie. Presente em florestas e outras formações tropicais brasileiras, forma touceiras compactas cujo aspecto muda completamente quando as inflorescências aparecem.",
     "origem": "Brasil",
     "regiao": "Nordeste, Centro-Oeste, Sudeste e Sul do Brasil",
-    "habitat": "Florestas tropicais · epífita.",
+    "habitat": "Epífita brasileira de matas úmidas e também de matas mais secas, como a mata de cipó da Bahia. Costuma aparecer nos trechos densos e sombreados, onde forma pequenas touceiras presas aos troncos e galhos.",
     "clima": "Quente a ameno · úmido.",
     "climaFloracao": "Prefere clima quente a intermediário, umidade regular e luz filtrada. Pode florescer no litoral e na montanha, desde que protegida de frio intenso. Mantenha os novos crescimentos saudáveis e boa circulação de ar, especialmente durante a formação dos cachos. Não precisa de noites frias nem de repouso seco para produzir flores. Evite deixar água acumulada entre as folhas e secar demais as raízes.",
     "iluminacao": {
@@ -32,7 +32,7 @@ export const notyliaPubescens = {
         "observacoes": "Prefere baixa luminosidade, com sombra clara e luz indireta constante, sem sol direto. Um sombrite de 60% a 75% é uma referência inicial, com boa ventilação para evitar o aquecimento das folhas. Folhas firmes e crescimento regular indicam equilíbrio; folhas muito escuras e moles podem sugerir pouca luz. Amarelecimento, textura áspera e manchas secas pedem maior proteção. Ajuste a claridade gradualmente, sem expor a planta ao sol direto.",
         "seloLuz": "azul"
     },
-    "floracao": "Floresce principalmente de setembro a novembro. As inflorescências surgem na base dos pseudobulbos maduros e formam cachos arqueados ou pendentes, com cerca de 15 a 30 cm e dezenas de flores pequenas. As flores são creme-amareladas a amarelo-alaranjadas, geralmente menores que 1 cm, com labelo estreito e delicadamente piloso. O perfume é suave e levemente adocicado. A duração da floração varia conforme as condições de cultivo.",
+    "floracao": "Floresce principalmente de setembro a novembro. As inflorescências surgem na base dos pseudobulbos maduros e formam cachos arqueados ou pendentes, com cerca de 10 a 30 cm e dezenas de flores pequenas. As flores são creme-amareladas a amarelo-alaranjadas, geralmente menores que 1 cm, com labelo estreito e delicadamente piloso. O perfume é suave e levemente adocicado. A duração da floração varia conforme as condições de cultivo.",
     "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para remover sais acumulados e suspenda se as pontas radiculares escurecerem.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Se montada em placa, regue diariamente nos dias quentes, permitindo que as raízes sequem em poucas horas. Em cestos ou cuias rasas, regue quando o material interno estiver próximo da secagem. Não deixe a planta passar por seca prolongada durante a formação das hastes, pois os botões podem abortar. Ao mesmo tempo, evite água acumulada na base da folha. Folha única murcha ou dobrada, associada a raízes escuras e moles, geralmente indica perda radicular por abafamento, e não simples falta de água.",
     "suporte": "🥇 Placa ou tronquinho de madeira dura, cortiça ou sanção-do-campo: melhor opção para raízes aeradas e racemos livres.\n🥈 Cesto pequeno de madeira sem fundo fechado: excelente para cultivo elevado.\n🥉 Cuia plástica pequena, rasa e muito perfurada: alternativa para locais mais secos.\nInstale a planta acima da linha dos olhos, com espaço totalmente livre abaixo e leve inclinação para favorecer o escoamento da água.",
@@ -90,7 +90,7 @@ export const notyliaPubescens = {
         "distribuicaoGeografica": "Nordeste, Centro-Oeste, Sudeste e Sul do Brasil, segundo POWO.",
         "cultivoPremiacao": "AOS recomenda para o gênero placas pequenas com pouco material retentivo e raízes secando entre regas; nenhuma receita percentual específica confirmada.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=281", "https://periodicos.ufsb.edu.br/index.php/paubrasilia/article/download/107/61/1808",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

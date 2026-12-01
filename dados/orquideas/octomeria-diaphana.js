@@ -22,7 +22,7 @@ export const octomeriaDiaphana = {
     "descricao": "Octomeria diaphana é uma orquídea epífita brasileira que forma touceiras de ramicaules finos, revestidos por bainhas sobrepostas, cada um terminado em uma folha firme e estreita. Perto da base das folhas aparecem pequenos fascículos de uma a quatro flores brancas e translúcidas, com uma discreta mancha vinho no labelo. Embora as hastes florais sejam curtíssimas, as peças florais podem alcançar mais de um centímetro, criando um efeito delicado quando vários brotos florescem juntos. A espécie habita florestas úmidas do Sudeste e Sul do Brasil, incluindo ambientes montanos e matas próximas ao litoral.",
     "origem": "Brasil",
     "regiao": "Sul e Sudeste do Brasil",
-    "habitat": "Matas úmidas · troncos musgosos.",
+    "habitat": "Epífita de florestas úmidas e matas ciliares do Sudeste e do Sul do Brasil, geralmente acima de 500 metros de altitude, inclusive em matas com araucária. Vive sobre troncos e galhos cobertos de musgo, em ambientes preservados.",
     "clima": "Quente a fresco · úmido.",
     "climaFloracao": "Gosta de clima quente a intermediário, sombra luminosa, umidade elevada e ventilação constante. Pode florescer no litoral e na montanha, com proteção contra calor abafado e frio intenso. Mantenha as raízes hidratadas, permitindo apenas uma leve secagem superficial entre regas. Não precisa de repouso seco nem de choque térmico. Em regiões quentes, o movimento do ar ajuda a manter a planta saudável e apta a florescer.",
     "iluminacao": {
@@ -89,7 +89,7 @@ export const octomeriaDiaphana = {
         "distribuicaoGeografica": "Sul e Sudeste do Brasil.",
         "cultivoPremiacao": "Orquidário Aparecida lista a espécie sem receita de substrato; orientações de ESALQ e SENAR são gerais para epífitas, não homologam a fórmula visual.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://scielo.br/scielo.php?pid=S2175-78602020000100217&script=sci_arttext",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

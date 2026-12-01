@@ -24,7 +24,7 @@ export const pabstiellaTrifida = {
         "Miniatura sem pseudobulbos",
         "Ramicaules cespitosos",
         "Raízes capilares sensíveis",
-        "Exigência de noites frescas",
+        "Aprecia noites amenas",
         "Cultivo montado"
     ],
     "fotos": [
@@ -36,7 +36,7 @@ export const pabstiellaTrifida = {
     "descricao": "Pabstiella trifida é uma pequena orquídea epífita brasileira, de crescimento cespitoso, com ramicaules delicados e folhas estreitas e firmes. Suas inflorescências discretas podem apresentar até duas flores abertas simultaneamente, um detalhe que vale observar de perto. O nome da espécie faz referência à forma dividida em três partes de uma estrutura floral. Encontrada em florestas úmidas do leste e sul do Brasil, ocorre inclusive em altitudes inferiores a mil metros, perto de cursos d’água em alguns registros. Sem pseudobulbos evidentes, forma touceiras compactas sobre superfícies vegetais, com raízes finas expostas à umidade do ambiente florestal.",
     "origem": "Brasil",
     "regiao": "Leste e Sul do Brasil",
-    "habitat": "Matas úmidas e sombreadas · altitudes variáveis, inclusive abaixo de 1.000 m.",
+    "habitat": "Epífita de florestas úmidas e sombreadas do leste e do sul do Brasil, sobre troncos cobertos de musgo. Pode crescer junto a cursos d'água e há registros em montanhas, entre cerca de 1.000 e 1.200 metros de altitude.",
     "clima": "Intermediário a fresco · úmido.",
     "climaFloracao": "Prefere clima intermediário a fresco, sombra luminosa, umidade elevada e ventilação constante. A montanha favorece a floração; no litoral quente, procure um local protegido das noites abafadas. Como tem pouca reserva de água, precisa de raízes hidratadas durante todo o ano. Não faça repouso seco. Temperaturas noturnas amenas e crescimento saudável ajudam na formação das flores.",
     "iluminacao": {
@@ -48,6 +48,7 @@ export const pabstiellaTrifida = {
     },
     "floracao": "Pode florescer em março e maio, conforme o ambiente. As inflorescências curtas surgem próximas à base das folhas e abrem as flores sucessivamente, geralmente uma ou duas de cada vez. As flores são pequenas e delicadas, com sépalas de cerca de 6 mm, em tons amarelos com listras acastanhadas ou alaranjados, conforme o exemplar. O perfume e a duração das flores ainda são pouco conhecidos.",
     "mesesFloracao": [3, 5],
+    "mesesFloracaoIndicativos": true,
     "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Intercale regas com água de baixa salinidade e lave o suporte mensalmente.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Em placas, regue pela manhã diariamente durante o calor, permitindo secagem parcial com forte ventilação. O suporte não deve secar por vários dias nem permanecer ensopado. Use água de chuva, filtrada ou de baixa salinidade quando possível. Pontas secas podem indicar ar seco, sais ou raízes mortas; base do ramicaule escurecendo indica abafamento; murchamento com suporte úmido sugere perda radicular.",
     "suporte": "🥇 Placa de cortiça ou madeira rugosa com fina lâmina de esfagno: melhor equilíbrio entre água e oxigênio.\n🥈 Cachepô muito pequeno e vazado: alternativa para ambiente mais seco.\n🥉 Vaso de barro minúsculo: apenas com mistura extremamente aerada.\nPosicione na bancada mais baixa, próxima ao solo e cercada por outras plantas, sem encostar em áreas quentes.",

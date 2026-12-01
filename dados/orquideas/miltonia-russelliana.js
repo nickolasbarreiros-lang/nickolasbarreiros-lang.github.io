@@ -11,7 +11,6 @@ export const miltoniaRusselliana = {
         "Espécie brasileira",
         "Mata Atlântica",
         "Flores discretas",
-        "Haste longa",
         "Clima intermediário",
         "Floração outono-inverno"
     ],
@@ -21,10 +20,10 @@ export const miltoniaRusselliana = {
         "imagens/Miltonia russelliana/Miltonia russelliana3.jpg",
         "imagens/Miltonia russelliana/Miltonia russelliana4.jpg"
     ],
-    descricao: "Miltonia russelliana é uma espécie brasileira de beleza mais sutil do que as Miltonia de flores muito abertas. Forma pseudobulbos compactos, verde-oliva, com duas folhas estreitas no ápice, e produz hastes arqueadas que podem chegar a cerca de 60 cm, carregando várias flores. Sépalas e pétalas permanecem relativamente fechadas ao redor da coluna, enquanto o labelo mais claro e marcado em púrpura aparece como ponto de contraste. É uma orquídea elegante para quem aprecia espécies botânicas menos óbvias, e costuma responder muito bem quando cultivada com boa umidade, luz filtrada e bastante movimento de ar.",
+    descricao: "Miltonia russelliana é uma espécie brasileira de beleza mais sutil do que as Miltonia de flores muito abertas. Forma pseudobulbos compactos, verde-oliva, com duas folhas estreitas no ápice, e produz hastes geralmente de 12 a 15 cm, com uma a cinco flores. Sépalas e pétalas permanecem relativamente fechadas ao redor da coluna, enquanto o labelo mais claro e marcado em púrpura aparece como ponto de contraste. É uma orquídea elegante para quem aprecia espécies botânicas menos óbvias, e costuma responder muito bem quando cultivada com boa umidade, luz filtrada e bastante movimento de ar.",
     origem: "Brasil",
     regiao: "Sudeste e Sul do Brasil",
-    habitat: "Epífita de florestas úmidas e áreas ripárias, em ambiente ventilado.",
+    habitat: "Epífita encontrada somente no Brasil, nas regiões Sudeste e Sul. Cresce sobre árvores em florestas, em clima de quente a fresco, e se desenvolve melhor com boa umidade, luz filtrada e ar em movimento.",
     clima: "Intermediário a ameno, úmido e ventilado.",
     climaFloracao: "Gosta de clima intermediário a ameno, com umidade regular e noites mais frescas. A montanha costuma favorecer a floração; no litoral quente, escolha um local ventilado e protegido do calor noturno. Ofereça boa luminosidade filtrada e mantenha as raízes ativas durante o crescimento. Não precisa de seca rigorosa. Noites amenas ajudam a estimular a floração, especialmente no período mais fresco do ano.",
     iluminacao: {
@@ -34,7 +33,7 @@ export const miltoniaRusselliana = {
         observacoes: "Prefere luminosidade moderada e filtrada, sem sombra profunda nem sol forte. Um sombrite de 50% a 60% é uma referência inicial, com boa circulação de ar. Depois de aclimatada, admite sol muito suave somente no início da manhã. Folhas firmes e crescimento compacto indicam equilíbrio; folhas muito escuras e crescimento alongado podem sugerir pouca luz. Amarelecimento rápido e aquecimento das folhas pedem mais proteção. Faça mudanças de exposição gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Floresce principalmente de maio a julho. Cada pseudobulbo maduro pode produzir uma ou duas hastes eretas ou arqueadas, com uma a sete flores de aproximadamente 2,5 a 3 cm. As sépalas e pétalas castanho-esverdeadas permanecem pouco abertas, dando à flor um aspecto fechado, enquanto o labelo estreito, branco e marcado de roxo, se projeta para a frente. O perfume e a duração das flores ainda são pouco conhecidos.",
+    floracao: "Floresce no outono e no inverno, principalmente de maio a julho. Cada pseudobulbo maduro pode produzir uma ou duas hastes, geralmente de 12 a 15 cm, com uma a cinco flores de aproximadamente 4 cm. Sépalas e pétalas castanho-esverdeadas não se abrem por completo, enquanto o labelo claro, marcado de roxo, se projeta para a frente. O perfume é pouco conhecido.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L em porta-adubo removível, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Regue com frequência durante a formação de novos pseudobulbos, permitindo que o substrato fique apenas levemente úmido entre as irrigações. Não deixe as raízes permanecerem encharcadas, mas também evite seca prolongada. No inverno, ajuste a frequência pela velocidade real de secagem, sem impor repouso seco severo.",
     suporte: [
@@ -96,7 +95,7 @@ export const miltoniaRusselliana = {
         "distribuicaoGeografica": "Endêmica do Brasil, nas regiões Sul e Sudeste, conforme POWO/Kew.",
         "cultivoPremiacao": "AOS orienta para o gênero Miltonia regas abundantes com drenagem eficiente, luz sombreada, ventilação e atenção ao acúmulo de sais; admite montagens e substratos com casca, carvão e perlita, mas não testou a receita 35/30/25/10 desta ficha. IOSPE registra inflorescências de aproximadamente cinco a nove flores e floração no outono/inverno. Catálogos secundários mencionam cultivar 'Wasen', sem comprovação de premiação primária AOS nesta revisão. Nenhum ensaio comparativo dos quatro suportes foi localizado.",
         "confianca": "Taxonomia e distribuição: alta (POWO). Morfologia e sazonalidade: moderada (IOSPE). Manejo: orientação geral de gênero (AOS). Percentuais e ranking de suportes MACS 1.1: Classe D, sem validação quantitativa.",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/miltrusseliana.htm",
             "POWO/Kew, nome aceito e sinonímia — https://powo.science.kew.org/taxon/644771-1",
             "IOSPE, Miltonia russelliana — https://www.orchidspecies.com/miltrusseliana.htm",
             "American Orchid Society, Miltonia Culture Sheet — https://www.aos.org/orchid-care/care-sheets/miltonia-culture-sheet",
@@ -229,6 +228,7 @@ export const miltoniaRusselliana = {
         montanhaFrio: { texto: "Muito boa adaptação. Noites frescas favorecem vigor e floração, desde que as raízes não permaneçam frias e encharcadas por longos períodos." }
     },
     mesesFloracao: [5, 6, 7],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "sazonal" },
         "climaFloracao": { "faixa": "ameno" }

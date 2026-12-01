@@ -90,7 +90,7 @@ export const oncidiumTwinkle = {
         "distribuicaoGeografica": "Grex registrado em 1958.",
         "cultivoPremiacao": "Cultivo confrontado com orientações horticulturais para o grex e para o grupo Oncidium; o híbrido não possui habitat natural próprio. Não foi documentada premiação AOS específica nesta ficha.",
         "confianca": "Alta para identidade do grex; moderada para recomendações gerais de cultivo; composição MACS inferencial (C), percentuais não validados experimentalmente e estrelas de suportes sem homologação (D).",
-        "fontes": [
+        "fontes": ["https://www.rhs.org.uk/plants/327502/oncidium-twinkle-gx/details",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -231,6 +231,7 @@ export const oncidiumTwinkle = {
         7,
         8
     ],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

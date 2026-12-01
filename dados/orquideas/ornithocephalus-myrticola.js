@@ -23,7 +23,7 @@ export const ornithocephalusMyrticola = {
     "descricao": "Ornithocephalus myrticola é uma miniatura epífita brasileira de aparência delicada e incomum. Sem pseudobulbos, organiza folhas pequenas, carnudas e sobrepostas em leques achatados, dos quais surgem hastes florais finas e levemente pilosas. Essas inflorescências podem medir de quatro a oito centímetros e reunir até quinze flores claras, com cerca de um centímetro, cujo perfume é descrito como cítrico, lembrando limão. A espécie ocorre em diferentes paisagens brasileiras, de florestas úmidas a ambientes sazonalmente secos. Seu nome faz referência à associação com plantas da família das mirtáceas, e o conjunto de flores parece uma pequena nuvem sobre a folhagem.",
     "origem": "Brasil",
     "regiao": "Norte, Centro-Oeste, Sudeste e Sul do Brasil",
-    "habitat": "Matas montanas a baixadas e savanas.",
+    "habitat": "Pequena epífita que vive em matas frescas de montanha, em matas mais secas, como a mata de cipó da Bahia, e em áreas de savana. Ocorre também em terras baixas e quentes, presa a troncos e galhos.",
     "clima": "Quente a fresco · boa umidade e ar.",
     "climaFloracao": "Gosta de clima quente a intermediário, umidade regular e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegido de temperaturas extremas. Plantas bem estabelecidas podem produzir várias hastes pequenas. Mantenha luz filtrada e raízes hidratadas, sem deixar água acumulada no centro das folhas. Não precisa de repouso seco. Evite principalmente noites abafadas e ar parado.",
     "iluminacao": {
@@ -90,7 +90,7 @@ export const ornithocephalusMyrticola = {
         "distribuicaoGeografica": "Norte, Centro-Oeste, Sudeste e Sul do Brasil (POWO). IOSPE cita Bolívia, não confirmada por POWO.",
         "cultivoPremiacao": "Orquidário Emanuel documenta exemplar em placa de madeira; Orquidário Oriental registra 70% de sombreamento. Sem receitas percentuais específicas verificadas.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://periodicos.ufsb.edu.br/index.php/paubrasilia/article/download/107/61/1808", "https://orchids.org/grexes/21815",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,6 +222,7 @@ export const ornithocephalusMyrticola = {
         "montanhaFrio": "Tolera bem clima ameno. Reduza borrifos no inverno, sem permitir seca prolongada, e proteja de vento frio ressecante e geada."
     },
     "mesesFloracao": [1, 2, 11, 12],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "intermediario" }

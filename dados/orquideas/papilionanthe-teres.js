@@ -6,7 +6,7 @@ export const papilionantheTeres = {
   "sinonimo": "Vanda teres; Dendrobium teres",
   "tipo": "Espécie botânica",
   "origem": "Ásia tropical",
-  "habitat": "Ocorre sobre troncos em florestas abertas e bordas de mata asiáticas, também em vegetação arbustiva e sobre rochas. Há registros entre 200 e 2.400 m no Butão e entre 500 e 900 m na China. A exposição e a disponibilidade de água variam com a altitude e a estação.",
+  "habitat": "Cresce sobre árvores em florestas abertas e bordas de mata do sul e sudeste da Ásia, geralmente até cerca de 850 metros de altitude. Sobe pela vegetação com seus caules longos e raízes aéreas, buscando o sol pleno.",
   "iluminacao": {
     "observacoes": "As folhas cilíndricas toleram exposição elevada, mas uma planta criada à sombra pode queimar ao mudar de local. Comece com sol suave pela manhã e aumente a exposição em etapas, observando a temperatura do caule e das folhas. Plantas aclimatadas podem receber várias horas de sol, desde que tenham hidratação e circulação de ar. Crescimento fino e ausência persistente de flores sugerem investigar falta de luz; manchas secas nas faces expostas indicam possível excesso.",
     "sombrite": "0–30% para plantas aclimatadas; até 50–60% em condições de calor intenso ou durante adaptação",
@@ -15,7 +15,7 @@ export const papilionantheTeres = {
     "horario": "Começar antes das 9h; ampliar progressivamente"
   },
   "rega": "Molhe completamente as raízes aéreas pela manhã, permitindo que o excesso escorra. Em montagem exposta ao vento, confira novamente a hidratação durante dias quentes; uma segunda rega pode ser útil se as raízes secarem rapidamente. Em recipiente, examine a mistura antes de repetir, pois a superfície pode secar antes do interior. No frio ou em tempo nublado, espace as regas conforme a evaporação. Raízes ativas e folhas cilíndricas firmes ajudam a avaliar o equilíbrio, enquanto enrugamento persistente pede investigação da hidratação e da saúde radicular. Não mantenha a base saturada nem imponha seca prolongada para estimular flores.",
-  "floracao": "As flores abertas e vistosas, geralmente rosadas ou lilases com labelo mais intenso, surgem em inflorescências laterais ao longo do caule maduro. A primavera e o verão são referências de cultivo, podendo ocorrer antecipação no fim do inverno. Há relatos de perfume, mas intensidade, duração individual e eventual repetição de floração na mesma haste não estão suficientemente estabelecidas.",
+  "floracao": "Floresce principalmente na primavera e no começo do verão, podendo ocorrer em outras épocas. Hastes laterais de cerca de 15 a 30 cm surgem nos caules maduros, geralmente com três a seis flores perfumadas de 6 a 10 cm. As flores são rosadas ou lilases, bem abertas e vistosas, com o labelo em tom mais intenso.",
   "fotos": [
     "https://commons.wikimedia.org/wiki/Special:FilePath/Stellenbosch%20University%20Botanical%20Garden%20-%20Vanda%20teres.jpg",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Plant%20Orchid%20Papilionanthe%20teres%20IMG%208643%2004.jpg?width=1280",
@@ -120,8 +120,8 @@ export const papilionantheTeres = {
     "Flores rosadas a lilases",
     "Porte grande"
   ],
-  "descricao": "Papilionanthe teres, conhecida também como Vanda teres, é uma orquídea asiática de crescimento monopodial, com caules longos e ramificados que podem alcançar grande porte. As folhas cilíndricas distinguem sua aparência das vandas de folhas achatadas. As raízes aéreas fixam a planta aos suportes e absorvem água durante as regas. Produz inflorescências axilares com poucas flores vistosas, geralmente rosadas, de tamanho variável e perfume relatado. Na natureza, ocorre em ambientes tropicais com elevada disponibilidade de luz. Em cultivo, beneficia-se de suportes verticais firmes, boa circulação de ar e hidratação frequente. A tolerância ao calor pode variar conforme a procedência.",
-  "climaFloracao": "A luminosidade elevada e a maturidade do caule são prioridades para florescer. Procedências de altitude podem responder melhor a noites amenas, mas a espécie ocupa ambientes variados. Dias de 24–30 °C e noites de 16–22 °C são referências práticas. No litoral, controle o calor acumulado e mantenha raízes hidratadas; na montanha, aproveite a claridade e proteja de geadas. Não há fundamento suficiente para exigir uma quebra térmica fixa ou repouso seco rigoroso.",
+  "descricao": "Papilionanthe teres, conhecida também como Vanda teres, é uma orquídea asiática de crescimento monopodial, com caules longos e ramificados que podem alcançar grande porte. As folhas cilíndricas distinguem sua aparência das vandas de folhas achatadas. As raízes aéreas fixam a planta aos suportes e absorvem água durante as regas. Produz inflorescências axilares com poucas flores vistosas, geralmente rosadas e perfumadas. Na natureza, ocorre em ambientes tropicais com elevada disponibilidade de luz. Em cultivo, beneficia-se de suportes verticais firmes, boa circulação de ar e hidratação frequente. A tolerância ao calor pode variar conforme a procedência.",
+  "climaFloracao": "Precisa de muita luz e de um caule já maduro para florescer. Vai bem com dias de 24 a 30 °C e noites de 16 a 22 °C, embora plantas de origem montanhosa possam preferir noites mais amenas. No litoral, evite o calor acumulado e mantenha as raízes hidratadas. Na montanha, aproveite a claridade e proteja a planta de geadas. Não é preciso fazer repouso seco rigoroso.",
   "mesesFloracao": [
     8,
     9,
@@ -353,7 +353,7 @@ export const papilionantheTeres = {
     "Ignorar diferenças de procedência"
   ],
   "revisaoCientificaIAR": {
-    "fontes": [
+    "fontes": ["https://orchidspecies.com/papiteres.htm",
       "https://www.orchidspecies.com/papiteres.htm",
       "https://powo.science.kew.org/taxon/649872-1",
       "https://www.aos.org/explore/papilionanthe",
