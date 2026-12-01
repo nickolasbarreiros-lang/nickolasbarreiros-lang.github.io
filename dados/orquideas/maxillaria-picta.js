@@ -23,7 +23,7 @@ export const maxillariaPicta = {
     "descricao": "Maxillaria picta é uma orquídea sul-americana que forma touceiras densas de pseudobulbos ovoides, sulcados e geralmente com duas folhas firmes. Da base dos pseudobulbos surgem hastes curtas, cada uma com uma flor cerosa de cerca de 5 cm. As sépalas e pétalas creme-amareladas exibem manchas castanhas ou vinho, em padrões que variam entre plantas; o perfume pode ser bastante perceptível. Vive sobre árvores e ocasionalmente rochas em florestas do Sul e Sudeste brasileiros e áreas vizinhas da América do Sul. A combinação de folhagem compacta, flores pintalgadas e fragrância torna a espécie marcante mesmo fora do período de floração.",
     "origem": "América do Sul",
     "regiao": "Sul e Sudeste do Brasil · Paraguai · nordeste da Argentina",
-    "habitat": "Epífita/rupícola · matas sazonais e úmidas.",
+    "habitat": "Epífita ou, às vezes, sobre rochas cobertas de musgo, em matas úmidas do Rio de Janeiro ao Rio Grande do Sul e em Misiones, na Argentina, geralmente entre cerca de 600 e 1.200 metros de altitude.",
     "clima": "Quente a fresco · noites amenas favorecem.",
     "climaFloracao": "Prefere clima intermediário a ameno, com boa luminosidade filtrada e noites mais frescas. A montanha costuma favorecer a floração; no litoral, escolha um local ventilado e protegido do calor noturno. Pseudobulbos maduros e uma redução moderada das temperaturas podem estimular os botões. Espace levemente as regas após o crescimento, mas não provoque seca intensa para compensar a falta de noites amenas.",
     "iluminacao": {
@@ -33,7 +33,7 @@ export const maxillariaPicta = {
         "observacoes": "Prefere boa luminosidade indireta, com luz filtrada abundante e proteção contra sol direto. Um sombrite de 50% a 60% é uma referência inicial, com boa ventilação. Folhas firmes, de verde médio, e pseudobulbos compactos sugerem equilíbrio; vegetação muito escura, alongada ou frouxa pode indicar pouca luz. Amarelecimento rápido, manchas secas e folhas aquecidas pedem mais proteção. Ajuste a claridade gradualmente, sem expor a planta ao sol direto.",
         "seloLuz": "amarelo"
     },
-    "floracao": "Floresce principalmente de abril a agosto. As hastes surgem junto à base dos pseudobulbos, cada uma com uma flor, mas touceiras adultas podem produzir muitas ao mesmo tempo. As flores cerosas medem cerca de 3,5 a 5 cm, são amarelas por dentro e creme-amareladas por fora, frequentemente salpicadas de vinho ou castanho. O perfume é marcante e lembra mel, sobretudo durante o dia. Cada flor costuma durar aproximadamente 12 a 25 dias, conforme o cultivo.",
+    "floracao": "Floresce principalmente no inverno, de junho a agosto. As hastes surgem na base dos pseudobulbos, cada uma com uma flor, e touceiras adultas podem produzir muitas ao mesmo tempo. As flores cerosas medem cerca de 4 a 5 cm, amarelas por dentro e creme por fora, com pintas vinho ou castanhas. O perfume é forte e lembra mel. A floração dura cerca de 25 dias.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante a brotação, regue generosamente e permita que o substrato perca parte da umidade antes da próxima irrigação. Após a maturação, aumente discretamente o intervalo, sobretudo nas semanas frias e nubladas. A espécie não deve receber seca severa. Pseudobulbos levemente sulcados podem ser normais; enrugamento progressivo exige inspeção. Se houver raízes escuras e substrato molhado, o problema tende a ser perda radicular por falta de oxigênio; se as raízes estiverem firmes e a mistura seca, pode ser deficiência hídrica real.",
     "suporte": "🥇 Vaso de barro ou plástico muito perfurado, apenas um pouco maior que a touceira.\n🥈 Cachepô de madeira, adequado a exemplares grandes e bem estabelecidos.\n🥉 Placa de madeira ou cortiça com pequena quantidade de musgo, somente onde a umidade ambiente e a rotina de rega evitarem desidratação. Preserve espaço para poucos crescimentos futuros.",
@@ -89,7 +89,7 @@ export const maxillariaPicta = {
         "distribuicaoGeografica": "Sul e Sudeste do Brasil, Paraguai e nordeste da Argentina.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2020/07/26/brasiliorchis-picta/",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -220,7 +220,7 @@ export const maxillariaPicta = {
         "litoralQuente": "Em regiões litorâneas quentes, mantenha vaso pequeno, ventilação forte e o ponto mais fresco do orquidário. A mistura experimental com vermiculita retém umidade: monitore a secagem e evite saturação e calor noturno abafado.",
         "montanhaFrio": "Em regiões serranas mais frescas, a amplitude térmica natural pode favorecer a floração. Reduza a rega em semanas frias e chuvosas, sem impor seca completa."
     },
-    "mesesFloracao": [4, 5, 6, 7, 8],
+    "mesesFloracao": [6,7,8],
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

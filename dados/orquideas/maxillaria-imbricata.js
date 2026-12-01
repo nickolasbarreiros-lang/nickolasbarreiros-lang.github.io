@@ -6,7 +6,7 @@ export const maxillariaImbricata = {
   "sinonimo": "Camaridium hoehnei; Chelyella imbricata; Camaridium carinatum; Maxillaria carinata; Maxillaria iguapensis",
   "tipo": "Espécie botânica",
   "origem": "América do Sul tropical, incluindo o Brasil",
-  "habitat": "Epífita de florestas tropicais úmidas, incluindo florestas nebulares entre 100 e 1.000 metros de altitude, conforme registros horticulturais. Apresenta rizoma alongado, pseudobulbos achatados e folhas basais sobrepostas. Cresce sobre árvores, em condições de umidade regular e ventilação; a faixa altitudinal registrada não constitui uma exigência rígida de cultivo.",
+  "habitat": "Epífita de florestas tropicais úmidas, inclusive florestas de neblina, entre cerca de 100 e 1.000 metros de altitude. Cresce sobre árvores, em ambientes de umidade constante e boa ventilação, onde o rizoma alongado se estende livremente.",
   "iluminacao": {
     "observacoes": "Comece com claridade filtrada e circulação de ar, evitando exposição direta intensa enquanto a planta se adapta. Se houver sol suave no início da manhã, observe a resposta antes de aumentar a exposição. Crescimento pouco vigoroso associado a folhas muito escuras pode indicar iluminação insuficiente; manchas secas nas áreas expostas pedem investigação do calor e da luz. O sombreamento indicado é um ponto de partida; ajuste conforme a resposta da planta.",
     "sombrite": "60–70% no litoral; 50–60% na montanha, como referência",
@@ -15,7 +15,7 @@ export const maxillariaImbricata = {
     "horario": "Início da manhã"
   },
   "rega": "Hidrate completamente as raízes e deixe o excesso escorrer. Em placa, acompanhe diariamente a velocidade de secagem no calor; se a madeira secar depressa demais, ajuste a frequência ou use uma pequena reserva de esfagno solto. Em recipiente, examine a umidade interna antes de regar novamente, evitando saturação prolongada. No frio, espace as regas conforme a evaporação. Pseudobulbos progressivamente enrugados podem indicar falta de água ou raízes danificadas, portanto confira ambas as condições. Não imponha um período de seca prolongada, pois a necessidade de repouso seco não está estabelecida para esta espécie.",
-  "floracao": "Pode florescer em diferentes estações, com registros brasileiros em março, julho e dezembro e registro equatoriano em outubro, sob um sinônimo taxonômico. Não há um pico anual definido. As flores creme a amarelas, de aproximadamente 3 cm, apresentam labelo trilobado e surgem individualmente em hastes basais de cerca de 4–5 cm. Há relato de néctar e odor desagradável, de intensidade não quantificada. Duração floral e reflorescência na mesma haste permanecem desconhecidas.",
+  "floracao": "Pode florescer em diferentes épocas do ano, sem um pico definido. As flores, de creme a amarelas e com cerca de 3 cm, têm labelo dividido em três partes e surgem uma a uma em hastes curtas, de aproximadamente 4 a 5 cm, na base dos pseudobulbos. Podem ter odor desagradável. A duração das flores é pouco conhecida.",
   "fotos": [
     "https://www.orchidspecies.com/orphotdir/maxiimbricata.jpg",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB0r_zfutIlVE2QEO76k7wSnP3fwb7lepMN2tsHHtRC-0aAYax_Wx0B8o2&s=10",
@@ -119,7 +119,7 @@ export const maxillariaImbricata = {
     "Uma folha apical por pseudobulbo",
     "Flores solitárias de cerca de 3 cm"
   ],
-  "descricao": "Maxillaria imbricata é uma orquídea sul-americana de arquitetura vegetativa peculiar, caracterizada pelos crescimentos pendentes e pseudobulbos sobrepostos. Essa disposição confere à planta um aspecto ornamental mesmo quando está sem flores. As folhas alongadas acompanham os segmentos vegetativos, enquanto as flores claras ou amareladas aparecem individualmente em hastes próximas aos pseudobulbos. Seu hábito epífito sugere a importância de raízes bem ventiladas e de um suporte que permita a expansão natural dos crescimentos. Em cultivo, convém oferecer luminosidade filtrada e hidratação regular, observando a resposta individual da planta. A documentação disponível sobre suas exigências específicas e a duração das flores ainda é limitada.",
+  "descricao": "Maxillaria imbricata é uma orquídea sul-americana de crescimento curioso, com rizoma alongado, muitas vezes pendente, e pseudobulbos achatados que se sobrepõem em sequência. Essa disposição torna a planta ornamental mesmo sem flores. Cada pseudobulbo leva uma folha alongada e firme no ápice, e folhas menores envolvem a sua base. As flores, de creme a amareladas, aparecem uma a uma em hastes curtas próximas aos pseudobulbos. Na natureza, vive sobre árvores em florestas úmidas da América do Sul. No cultivo, gosta de luz filtrada, umidade regular, ventilação e de um suporte que deixe espaço para os novos crescimentos.",
   "climaFloracao": "Priorize a continuidade do crescimento, maturação dos pseudobulbos e umidade regular, com luz filtrada e ventilação. Dias de 23–30 °C e noites de 17–23 °C são um ponto de partida para o manejo, ajustável conforme a planta. No litoral, evite calor abafado e raízes saturadas; na montanha, proteja de frio prolongado. Não force queda térmica nem repouso seco para estimular a floração.",
   "mesesFloracao": [
     3,
@@ -367,7 +367,7 @@ export const maxillariaImbricata = {
     "fenologia": "UFC 2024 pp. 74–75: Lima-Verde 3498 (EAC), 08.VII.2008, flores e frutos; coleta 08.X.2008 sem indicação floral. Barbosa Rodrigues 1877: dezembro, Petrópolis, corroborado Blanco 2008. IOSPE indica quatro estações. Abril Instagram não confirmado; excluir fevereiro colombiano por divergência taxonômica. Revisão bibliográfica anterior: Blanco (2008), DOI 10.3100/1043-4534-13.2.241, registra março no Brasil sob M. carinata e outubro no Equador sob M. bomboizensis. Outubro é indicativo para cultivo brasileiro; abril permanece não confirmado. Texto integral não reconferido nesta edição.",
     "auditoriaGaleria": "Quatro links fornecidos pelo usuário; identidade, licença individual e carregamento ainda pendentes. IOSPE alerta que registros do Equador podem representar M. ferruginea. Galeria provisória."
   },
-  "regiao": "América do Sul tropical; com ocorrência no Brasil e na Bolívia.",
+  "regiao": "Bolívia, Brasil (Norte e Sudeste), Colômbia, Equador, Guiana, Peru e Venezuela",
   "clima": "Tropical úmido, quente",
   "adaptacaoRegional": {
     "litoralQuente": {

@@ -22,7 +22,7 @@ export const maxillariaLeucaimata = {
     descricao: "Maxillaria leucaimata é uma orquídea de aspecto elegante, com pseudobulbos fusiformes, ligeiramente achatados, cada um sustentando uma folha firme e oblonga. Da base surgem hastes relativamente longas, geralmente com uma flor creme a amarelada, marcada por nuances ou pintas vinosas nas pétalas, sépalas e labelo. As flores, de cerca de 3 cm, contrastam com a folhagem verde e aparecem em touceiras bem estabelecidas. Nativa da Guiana Francesa e de várias regiões brasileiras, vive em florestas tropicais úmidas, principalmente sobre árvores, mas também há registros sobre rochas. Sua ampla distribuição revela uma espécie associada a diferentes paisagens florestais.",
     origem: "Brasil",
     regiao: "Guiana Francesa e regiões Norte, Nordeste, Sudeste e Sul do Brasil",
-    habitat: "Mata Atlântica · epífita/rupícola · áreas abertas.",
+    habitat: "Orquídea da Mata Atlântica que cresce em locais abertos, com frequência sobre rochas e também sobre árvores. Há registros no litoral do Sudeste, em Minas Gerais e no Ceará, em ambientes de boa claridade e ventilação.",
     clima: "Quente a fresco · úmido e ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, boa claridade filtrada e raízes muito arejadas. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. Regue durante o crescimento e permita que as raízes respirem entre regas. Depois da maturação, reduza apenas um pouco a frequência. Não precisa de repouso seco prolongado. Touceiras adultas costumam produzir mais hastes florais.",
     iluminacao: {
@@ -32,7 +32,7 @@ export const maxillariaLeucaimata = {
         observacoes: "Prefere luminosidade alta e filtrada, com proteção adicional contra calor excessivo. Um sombrite de 50% a 70% é uma referência inicial; em ambientes quentes, comece com 60% a 70%. Depois de aclimatada, admite sol muito suave somente no início da manhã. Folhas firmes, de verde médio a verde-claro, e pseudobulbos compactos sugerem equilíbrio; folhas muito escuras e crescimento frouxo podem indicar pouca luz. Amarelecimento intenso e manchas secas pedem mais proteção. Ajuste gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente de fevereiro a maio. As hastes surgem em grupos junto à base dos pseudobulbos, com uma flor por haste; plantas adultas podem apresentar várias flores abertas ao mesmo tempo. As flores são creme a amareladas, com manchas ou nuances castanho-vinhosas nas sépalas e pétalas e labelo claro com detalhes acastanhados. Medem aproximadamente 2,5 a 4 cm, conforme o exemplar. O perfume e a duração da floração ainda são pouco conhecidos.",
+    floracao: "Floresce principalmente de fevereiro a maio. As hastes surgem em grupos junto à base dos pseudobulbos, com uma flor por haste; plantas adultas podem apresentar várias flores abertas ao mesmo tempo. As flores são creme a amareladas, com manchas ou nuances castanho-vinhosas nas sépalas e pétalas e labelo claro com detalhes acastanhados. Medem aproximadamente 3 a 4 cm, conforme o exemplar. O perfume e a duração da floração ainda são pouco conhecidos.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; em clima quente, confira a duração na tabela térmica do fabricante.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Na fase de crescimento, molhe abundantemente e deixe o excesso escorrer. Ajuste vaso, substrato e ventilação para que a mistura perca rapidamente a água livre e volte a receber oxigênio. Após a maturação, amplie levemente o intervalo entre regas, sem impor seca severa. Pseudobulbos enrugados com substrato ainda molhado geralmente indicam perda radicular, abafamento ou substrato degradado — não simples falta de água.",
     suporte: "🥇 Vaso pequeno e muito perfurado: melhor equilíbrio entre retenção e oxigenação.\n🥈 Vaso de barro: excelente em locais úmidos ou para quem rega com frequência.\n🥉 Cesto de madeira ou placa: bons quando a umidade relativa permanece alta e é possível regar regularmente. O recipiente deve acomodar apenas poucos crescimentos futuros.",
@@ -90,7 +90,7 @@ export const maxillariaLeucaimata = {
         "distribuicaoGeografica": "Guiana Francesa e Brasil, com registros em diferentes regiões brasileiras conforme fontes botânicas.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/maxleucaimata.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,6 +222,7 @@ export const maxillariaLeucaimata = {
         montanhaFrio: { texto: "Em regiões serranas, As noites frescas favorecem o ciclo; em semanas frias, nubladas ou chuvosas, aumente o intervalo entre regas sem deixar a planta desidratar." }
     },
     mesesFloracao: [2, 3, 4, 5],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

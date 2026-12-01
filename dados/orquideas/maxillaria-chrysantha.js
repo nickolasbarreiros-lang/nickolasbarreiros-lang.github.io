@@ -32,7 +32,7 @@ export const maxillariaChrysantha = {
         observacoes: "Prefere luminosidade moderada e filtrada. Um sombrite de cerca de 60%, chegando a 70% em ambientes muito quentes, é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã, com ventilação constante. Folhas firmes e verde-médias indicam equilíbrio; folhagem muito escura e crescimento fraco podem sugerir pouca luz. Amarelecimento e manchas secas pedem maior proteção. Ajuste a exposição gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer em janeiro, setembro e outubro, principalmente na primavera e no verão. As hastes laterais produzem flores solitárias e carnosas, em tons de creme a amarelo, com centro mais dourado e coluna púrpura-escura. O tamanho varia entre exemplares, podendo ficar próximo de 2 cm. O perfume pode ser perceptível ou ausente, conforme a planta. Cada flor pode durar aproximadamente 12 dias.",
+    floracao: "Pode florescer em janeiro, setembro e outubro. As hastes saem da base dos pseudobulbos, cada uma com uma flor carnosa, em tons de creme a amarelo-ouro, com centro mais dourado e coluna escura. As flores chegam a cerca de 5 cm e têm perfume adocicado. Cada flor pode durar aproximadamente 12 dias.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Lave o substrato mensalmente com água pura e evite depósitos de sais nas raízes. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante o crescimento, mantenha umidade regular, permitindo boa aeração entre regas. O substrato não deve secar completamente por períodos longos nem permanecer saturado. Após a maturação, aumente discretamente o intervalo. Em dias frios, úmidos ou nublados, ajuste a frequência à menor evaporação. Pseudobulbos enrugando progressivamente exigem inspeção das raízes antes de aumentar a água.",
     suporte: "🥇 Vaso de barro pequeno e bem furado, apenas um pouco maior que a touceira.\n🥈 Cachepô de madeira vazado.\n🥉 Placa de madeira ou cortiça somente em ambiente fresco e úmido o suficiente para evitar desidratação rápida.",
@@ -90,7 +90,7 @@ export const maxillariaChrysantha = {
         "distribuicaoGeografica": "Sul e Sudeste do Brasil e nordeste da Argentina (Misiones), conforme POWO/Kew.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/maxchrysantha.htm", "https://list.worldfloraonline.org/wfo-0000238272",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,6 +222,7 @@ export const maxillariaChrysantha = {
         montanhaFrio: { texto: "Em regiões serranas, as noites amenas favorecem o ciclo e a floração; evite geadas e substrato permanentemente molhado em períodos frios e nublados." }
     },
     mesesFloracao: [1, 9, 10],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

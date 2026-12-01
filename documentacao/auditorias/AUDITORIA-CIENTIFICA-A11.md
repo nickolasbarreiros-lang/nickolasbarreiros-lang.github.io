@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A11 (101ª à 110ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** propostas aprovadas e aplicadas em 01/12/2026. As duas fichas de *Maxillaria imbricata* foram mantidas separadas (opção B), com os calendários originais. Também foi simplificada a primeira frase da descrição da *Maxillaria camaridii*. As tabelas abaixo descrevem o texto anterior.
 
 ## Como ler
 

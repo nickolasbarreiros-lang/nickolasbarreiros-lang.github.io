@@ -46,7 +46,7 @@ export const maxillariaJohannis = {
   "descricao": "Maxillaria johannis é uma orquídea epífita brasileira de florestas úmidas, inclusive montanas, com crescimento escandente e porte médio em cultivo. Seus pseudobulbos ovoides podem alcançar cerca de 10 cm, enquanto os crescimentos folhosos alongados podem levar o conjunto vegetativo a aproximadamente 40 cm, conforme observações de cultivo. As folhas são alongadas e as pequenas flores surgem lateralmente, junto às axilas foliares. Amarelas, com aproximadamente 2 cm, apresentam labelo trilobado e pétalas menores que as sépalas. O perfume permanece desconhecido. No cultivo, favoreça luz filtrada, umidade regular e ventilação, oferecendo espaço vertical para os novos crescimentos e a fixação das raízes.",
   "origem": "Brasil",
   "regiao": "Sul e Sudeste do Brasil",
-  "habitat": "Florestas tropicais úmidas, incluindo matas montanas da Mata Atlântica · epífita sobre árvores. Faixa altitudinal específica ainda não estabelecida.",
+  "habitat": "Epífita de florestas tropicais úmidas, incluindo matas de montanha da Mata Atlântica. Vive sobre árvores, em locais com umidade constante, boa ventilação e luz filtrada pela copa das árvores maiores.",
   "clima": "Tropical a intermediário, úmido e ventilado.",
   "climaFloracao": "O verão é uma referência para a floração. Mantenha crescimento vigoroso, umidade regular e luz filtrada. No litoral, proteja do calor excessivo; na montanha, ajuste a rega durante noites frias. Como referência de cultivo, procure dias entre 20 e 28 °C e noites entre 14 e 20 °C, sem impor choque térmico ou repouso seco. Uma diferença moderada entre dia e noite é bem-vinda, mas não obrigatória.",
   "iluminacao": {
@@ -56,7 +56,7 @@ export const maxillariaJohannis = {
     "observacoes": "Cultive em meia-sombra, com luz filtrada. Os percentuais são uma orientação prática; ajuste conforme a resposta da planta. Em ambiente quente, aumente a proteção conforme o aquecimento das folhas. Aclimate gradualmente antes de oferecer sol suave no início da manhã. Queimaduras indicam excesso de exposição; brotação fraca pode indicar luz insuficiente.",
     "seloLuz": "laranja"
   },
-  "floracao": "Cada pseudobulbo pode emitir várias inflorescências mais curtas que as folhas. As flores amarelas, sem ornamentação evidente, medem cerca de 2 cm e possuem pétalas menores que as sépalas e labelo amarelo trilobado. Não apresentam recompensa floral aparente, como néctar ou secreções; isso não significa ausência de perfume. A floração pode ocorrer no verão, com duração de cerca de 15 dias; dezembro a fevereiro são meses indicativos. Perfume, duração de cada flor e reflorescimento da haste ainda são pouco conhecidos.",
+  "floracao": "A floração pode ocorrer no verão, geralmente de dezembro a fevereiro, e dura cerca de 15 dias. Cada pseudobulbo pode emitir várias hastes curtas, menores que as folhas. As flores amarelas medem cerca de 2 cm, com pétalas menores que as sépalas e labelo amarelo dividido em três partes. O perfume é pouco conhecido.",
   "mesesFloracao": [
     12,
     1,

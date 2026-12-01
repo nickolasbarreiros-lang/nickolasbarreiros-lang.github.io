@@ -24,7 +24,7 @@ export const camaridiumCarinatum = {
     ],
     descricao: "Uma orquídea sul-americana de arquitetura curiosa, Maxillaria imbricata desenvolve um rizoma alongado, muitas vezes pendente, revestido por numerosos pseudobulbos estreitos e imbricados. Cada pseudobulbo sustenta uma folha alongada e firme, criando um conjunto de aspecto encadeado. Próximo à base surgem hastes curtas, geralmente com uma única flor creme ou amarela e labelo trilobado, detalhes delicados que recompensam a observação atenta. Durante muito tempo foi conhecida como Camaridium carinatum, nome ainda encontrado em coleções e estudos florísticos. Na natureza, vive sobre árvores em florestas úmidas da América do Sul tropical, onde seus ramos podem se estender livremente.",
     origem: "América do Sul tropical",
-    regiao: "Bolívia e Brasil",
+    regiao: "Bolívia, Brasil (Norte e Sudeste), Colômbia, Equador, Guiana, Peru e Venezuela",
     habitat: "Florestas úmidas/nebulosas · 100–1.000 m.",
     clima: "Quente a intermediário · úmido e ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade equilibrada e boa ventilação. Pode florescer no litoral e na montanha, desde que fique protegido de frio excessivo. Mantenha luz filtrada e raízes ativas durante o crescimento. As hastes surgem próximas à base dos pseudobulbos, por isso deixe essa região livre e arejada. Não precisa de repouso seco nem de choque térmico.",
@@ -140,7 +140,7 @@ export const camaridiumCarinatum = {
         "distribuicaoGeografica": "Bolívia e Brasil.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155104-2",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

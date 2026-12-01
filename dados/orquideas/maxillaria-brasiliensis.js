@@ -90,7 +90,7 @@ export const maxillariaBrasiliensis = {
         "distribuicaoGeografica": "Brasil · registros em formações tropicais e subtropicais.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/maxbrasiliensis.htm", "https://list.worldfloraonline.org/wfo-0000238217",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,6 +222,7 @@ export const maxillariaBrasiliensis = {
         montanhaFrio: { texto: "Em clima de montanha, durante semanas frias e úmidas, aumente o intervalo entre regas, mantendo circulação de ar e sem impor seca prolongada." }
     },
     mesesFloracao: [11],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

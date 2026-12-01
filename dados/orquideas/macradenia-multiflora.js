@@ -26,11 +26,11 @@ export const macradeniaMultiflora = {
         "imagens/Macradenia multiflora/Macradenia3.jpg"
     ],
 
-    descricao: "Macradenia multiflora é uma orquídea epífita sul-americana de pseudobulbos pequenos, comprimidos, com duas folhas estreitas e alongadas. Seu destaque aparece na floração: hastes pendentes de até cerca de 20 cm reúnem numerosas flores delicadas, com aproximadamente 2 cm, em tons castanhos, vinho e verde-amarelados. As flores podem ser perfumadas e, vistas em conjunto, formam uma cortina leve abaixo da folhagem. A espécie ocorre no Brasil e no Paraguai, associada a ambientes florestais tropicais com sazonalidade. Apesar do porte relativamente compacto, as inflorescências longas dão à planta uma aparência exuberante quando floresce.",
+    descricao: "Macradenia multiflora é uma orquídea epífita sul-americana de pseudobulbos pequenos, comprimidos, com uma folha estreita e alongada. Seu destaque aparece na floração: hastes pendentes de até cerca de 20 cm reúnem numerosas flores delicadas, com aproximadamente 2 cm, em tons castanhos, vinho e verde-amarelados. As flores podem ser perfumadas e, vistas em conjunto, formam uma cortina leve abaixo da folhagem. A espécie ocorre no Brasil e no Paraguai, associada a ambientes florestais tropicais com sazonalidade. Apesar do porte relativamente compacto, as inflorescências longas dão à planta uma aparência exuberante quando floresce.",
 
     origem: "América do Sul",
-    regiao: "Brasil (Centro-Oeste · Sudeste · Sul) · Paraguai",
-    habitat: "Epífita de ambientes florestais, incluindo matas ciliares e formações úmidas associadas ao Cerrado e florestas tropicais · de terras baixas a cerca de 1.000 m de altitude, conforme a região.",
+    regiao: "Brasil (Norte · Centro-Oeste · Sudeste · Sul) · Paraguai",
+    habitat: "Epífita de matas densas e secundárias, matas ciliares e formações úmidas ligadas ao Cerrado e à floresta tropical. Ocorre desde terras baixas até cerca de 1.000 metros de altitude, conforme a região.",
     clima: "Intermediário a quente · úmido · boa circulação de ar.",
 
     climaFloracao: "Gosta de clima quente a intermediário, umidade regular e boa ventilação. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Mantenha luz filtrada, raízes ativas e regas regulares ao longo do ano. Plantas bem estabelecidas podem produzir novas hastes e repetir a floração. Não precisa de repouso seco nem de noites muito frias para formar flores.",
@@ -43,7 +43,7 @@ export const macradeniaMultiflora = {
         seloLuz: "amarelo"
     },
 
-    floracao: "Pode florescer em março, abril, maio, junho, novembro e dezembro, às vezes com mais de uma florada ao ano. As hastes laterais e pendentes, com cerca de 8 a 20 cm, carregam de 12 a 26 flores pequenas, de aproximadamente 2 cm. Sépalas e pétalas púrpuras ou castanho-vinho, com margens verde-amareladas, contrastam com o labelo branco manchado de arroxeado. O perfume pode ser perceptível ou ausente, conforme o exemplar. A duração da floração varia com o cultivo.",
+    floracao: "Pode florescer em março, abril, maio, junho, novembro e dezembro, às vezes com mais de uma florada ao ano. As hastes laterais e pendentes, com cerca de 8 a 20 cm, carregam de 12 a 26 flores pequenas, de aproximadamente 2 cm. Sépalas e pétalas púrpuras ou castanho-vinho, com margens verde-amareladas, contrastam com o labelo branco manchado de arroxeado. As flores são perfumadas. A duração da floração varia com o cultivo.",
 
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Nas demais regas, use apenas água; não imponha seca para estimular flores. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
 
@@ -111,7 +111,7 @@ export const macradeniaMultiflora = {
         distribuicaoGeografica: "POWO/WCVP: Brasil (Centro-Oeste, Sudeste e Sul) e Paraguai. A Flora e Funga do Brasil, sob o conceito taxonômico de M. paraensis, registra ocorrências também no Norte e em Minas Gerais; essa diferença é mantida explicitamente na ficha em vez de fundir bases taxonômicas incompatíveis.",
         cultivoPremiacao: "Comparativo brasileiro: Orquidário Paulista recomenda 50% de sombreamento, 10–35 °C e substrato de secagem moderada com boa drenagem. Orquídeas & Cia recomenda meia-sombra sem sol direto, rega frequente e pinus/esfagno/tronco. Merten Orquídeas relata boa umidade, bom sombreamento, tolerância a até 35 °C e floração predominante no verão, podendo repetir no ano. ORCHIDS.ORG/IOSPE registra cultivares premiados e descreve flores fragrantes.",
         confianca: "alta",
-        fontes: [
+        fontes: ["https://new.scielo.br/j/bjb/a/ngkT7MLKFzXfzCbYnbtMfVr/?lang=en", "https://www.orchidspecies.com/macmultiflora.htm",
             "POWO/WCVP 2026",
             "World Flora Online",
             "Flora e Funga do Brasil 2020",

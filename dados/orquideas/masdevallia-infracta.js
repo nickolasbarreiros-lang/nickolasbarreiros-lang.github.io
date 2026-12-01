@@ -7,16 +7,15 @@ export const masdevalliaInfracta = {
     sinonimo: "Alaticaulia infracta; Masdevallia aristata; Masdevallia aurantiaca; Masdevallia longicaudata",
     dificuldade: "Moderada",
     origem: "Brasil e Bolívia",
-    regiao: "Brasil Nordeste, Sudeste e Sul; registros confirmados para Espírito Santo e outros estados do Sudeste",
-    habitat: "Epífita de florestas tropicais úmidas, com registros brasileiros em Mata Atlântica e ambientes serranos. Cresce fixada a troncos e ramos, recebendo água frequente, elevada umidade atmosférica e ventilação constante. Muitas ocorrências são em condições intermediárias a montanas; o denominador comum é raiz úmida e oxigenada, não substrato compacto.",
+    regiao: "Nordeste, Sudeste e Sul do Brasil · Bolívia",
+    habitat: "Epífita de florestas tropicais úmidas, na Mata Atlântica e em regiões serranas. Vive presa a troncos e ramos, com água frequente, umidade alta e ventilação constante, geralmente em clima de montanha.",
     descricao: "Masdevallia infracta é uma epífita compacta, sem pseudobulbos, que forma touceiras de folhas coriáceas sustentadas por ramicaules curtos. Das laterais surgem inflorescências eretas ou arqueadas, geralmente com uma flor vistosa de cada vez. As sépalas unidas formam uma estrutura tubular com caudas, em tonalidades que variam do amarelo e alaranjado ao vermelho, vinho e púrpura. Distribui-se do Brasil à Bolívia, em ambientes úmidos, inclusive na Mata Atlântica. Tolera condições intermediárias melhor que muitas espécies andinas do gênero, mas depende de raízes continuamente funcionais. No cultivo, combine hidratação frequente com ventilação e evite calor excessivo junto às raízes.",
     caracteristicas: [
     "Miniatura a pequena",
     "Epífita cespitosa",
     "Flores até ~7,5 cm",
     "Pleurothallidinae",
-    "1100–2000 m",
-    "Floração de verão"
+    "1100–2000 m"
 ],
     fotos: [
       "https://www.ocotea.net.br/storage/2025/02/6433925813_b7d4e008db_b-1.jpg",
@@ -34,6 +33,7 @@ export const masdevalliaInfracta = {
     "raridade": 4
 },
     mesesFloracao: [5, 6, 10, 11, 12],
+    mesesFloracaoIndicativos: true,
     clima: "Intermediário a fresco, úmido e muito ventilado; tolera calor melhor que muitas Masdevallia quando há circulação de ar.",
     climaFloracao: "Prefere clima intermediário a fresco, com muita umidade e excelente ventilação. A montanha favorece a floração; no litoral quente, pode florescer se as raízes ficarem protegidas do superaquecimento e as noites não forem abafadas. Como não possui pseudobulbos, precisa de hidratação regular durante todo o ano. Não provoque seca para estimular flores. Folhas firmes e raízes saudáveis indicam boas condições de cultivo.",
     iluminacao: {
@@ -144,7 +144,7 @@ export const masdevalliaInfracta = {
     "distribuicaoGeografica": "Brasil a Bolívia; POWO confirma Nordeste, Sudeste e Sul do Brasil; checklist do Espírito Santo confirma ocorrência estadual.",
     "cultivoPremiacao": "Orquidário Aparecida relata cultivo fácil, floração no verão, ripinha de cambará e estufa com 70–80% de sombreamento.",
     "confianca": "alta",
-    "fontes": [
+    "fontes": ["https://orchidspecies.com/masinfracta.htm",
         "POWO/Kew",
         "IPNI",
         "GBIF",
