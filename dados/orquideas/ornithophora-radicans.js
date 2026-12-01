@@ -11,7 +11,7 @@ export const ornithophoraRadicans = {
         "Miniatura brasileira",
         "Touceira pendente",
         "Raízes filiformes e delicadas",
-        "Hastes ramificadas com muitas flores"
+        "Hastes finas e arqueadas"
     ],
     fotos: [
         "imagens/Ornithophora radicans/Ornithophora radicans1.webp",
@@ -19,10 +19,10 @@ export const ornithophoraRadicans = {
         "imagens/Ornithophora radicans/Ornithophora radicans3.webp",
         "imagens/Ornithophora radicans/Ornithophora radicans4.jpeg"
     ],
-    descricao: "Uma miniatura brasileira de visual delicado e movimento pendente. A Gomesa radicans forma touceiras com pseudobulbos pequenos e folhas finas, quase como capim, de onde surgem hastes arqueadas de cerca de 18 cm com pequenas flores perfumadas de 5 mm a 1 cm. O aroma pode lembrar mel. É típica do Sul e Sudeste do Brasil, inclusive áreas próximas ao litoral, em torno de 400 m, o que explica sua boa tolerância ao calor quando recebe sombra moderada, umidade regular e principalmente bastante circulação de ar. As hastes carregam geralmente cinco a doze flores de labelo claro.",
+    descricao: "Uma miniatura brasileira de visual delicado e movimento pendente. A Gomesa radicans forma touceiras com pseudobulbos pequenos e folhas finas, quase como capim, de onde surgem hastes arqueadas de cerca de 18 cm com pequenas flores de 5 mm a 1 cm, que podem não ter perfume ou exalar um aroma suave, lembrando mel. É típica do Sul e Sudeste do Brasil, inclusive áreas próximas ao litoral, do nível do mar até cerca de 600 m, o que explica sua boa tolerância ao calor quando recebe sombra moderada, umidade regular e principalmente bastante circulação de ar. As hastes carregam geralmente cinco a doze flores de labelo claro.",
     origem: "Brasil",
     regiao: "Sul e Sudeste do Brasil",
-    habitat: "Mata Atlântica costeira · ~400 m.",
+    habitat: "Epífita das matas úmidas da Mata Atlântica, do Espírito Santo ao Rio Grande do Sul, registrada do nível do mar até cerca de 600 metros, com referências estrangeiras que chegam a aproximadamente 800 metros de altitude.",
     clima: "Quente a intermediário · muito ventilado.",
     climaFloracao: "Prefere clima quente a intermediário, luz filtrada e boa circulação de ar. O litoral pode oferecer condições favoráveis; na montanha, proteja do frio prolongado. Touceiras maduras e raízes bem arejadas favorecem a formação das hastes. Mantenha regas regulares durante o crescimento, permitindo boa drenagem. Noites ligeiramente mais amenas podem ajudar, mas não precisa de frio intenso nem de repouso seco severo.",
     iluminacao: {
@@ -32,7 +32,7 @@ export const ornithophoraRadicans = {
         observacoes: "Prefere luminosidade moderada e filtrada, em meia-sombra clara, com boa ventilação. Um sombrite de 50% a 70% é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte. Folhas firmes e crescimento compacto sugerem equilíbrio; folhas muito escuras e floração escassa podem indicar pouca luz. Amarelecimento brusco, manchas secas e folhas aquecidas pedem maior proteção. Ajuste gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer da primavera ao outono, com registros entre dezembro e maio. As hastes finas, arqueadas ou pendentes, alcançam cerca de 18 cm e carregam de cinco a doze flores pequenas, com aproximadamente 0,5 a 1 cm. Sépalas e pétalas verde-claras contrastam com o labelo branco marcado de amarelo e castanho, lembrando pequenas aves. O perfume pode ser doce, semelhante ao mel, ou quase imperceptível. A floração costuma durar de 15 a 30 dias.",
+    floracao: "Floresce principalmente no verão, entre dezembro e fevereiro; há referências estrangeiras que incluem o outono. As hastes finas, arqueadas ou pendentes, alcançam cerca de 18 cm e carregam de cinco a doze flores pequenas, com aproximadamente 0,5 a 1 cm. Sépalas e pétalas verde-claras contrastam com o labelo branco marcado de amarelo e castanho, lembrando pequenas aves. Um relato brasileiro descreve flores sem perfume, enquanto fontes estrangeiras citam aroma suave ou de mel. A floração costuma durar de 20 a 30 dias.",
     rega: "Mantenha umidade regular durante o crescimento, mas com secagem superficial rápida e alta oxigenação. Plantas montadas podem necessitar de rega diária nos dias quentes. Regue preferencialmente pela manhã e evite que folhas e raízes permaneçam molhadas durante toda a noite. Reduza no frio sem deixar a touceira ressecar por vários dias.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; intercale regas com água pura para evitar depósitos de sais nas raízes delicadas.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de pinus pequena + carvão vegetal pequeno + esfagno de fibra longa solto","Casca de pinus pequena + chips de coco pequenos preparados + carvão vegetal pequeno"],
@@ -83,12 +83,12 @@ export const ornithophoraRadicans = {
         "nome": "Gomesa radicans",
         "statusTaxonomico": "Nome aceito usado na ficha: Gomesa radicans.",
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
-        "morfologiaDimensoes": "Uma miniatura brasileira de visual delicado e movimento pendente. A Gomesa radicans forma touceiras com pseudobulbos pequenos e folhas finas, quase como capim, de onde surgem hastes arqueadas de cerca de 18 cm com pequenas flores perfumadas de 5 mm a 1 cm. O aroma pode lembrar mel. É típica do Sul e Sudeste do Brasil, inclusive áreas próximas ao litoral, em torno de 400 m, o qu",
+        "morfologiaDimensoes": "Uma miniatura brasileira de visual delicado e movimento pendente. A Gomesa radicans forma touceiras com pseudobulbos pequenos e folhas finas, quase como capim, de onde surgem hastes arqueadas de cerca de 18 cm com pequenas flores de 5 mm a 1 cm, que podem não ter perfume ou exalar um aroma suave, lembrando mel. É típica do Sul e Sudeste do Brasil, inclusive áreas próximas ao litoral, do nível do mar até cerca de 600 m, o qu",
         "habitatAltitudeClima": "Mata Atlântica costeira · ~400 m. | Quente a intermediário · muito ventilado.",
         "distribuicaoGeografica": "Sul e Sudeste do Brasil.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2016/12/15/ornithophora-radicans/", "https://orchidspecies.com/ornithophoradicans.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -216,10 +216,11 @@ export const ornithophoraRadicans = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Ao litoral quente quando cultivada em meia-sombra clara, posição elevada e ventilação constante. Como há registros naturais próximos da costa em torno de 400 m, o problema maior não é o calor em si, e sim calor abafado somado a raízes permanentemente molhadas." },
+        litoralQuente: { texto: "Ao litoral quente quando cultivada em meia-sombra clara, posição elevada e ventilação constante. Como há registros naturais próximos da costa, do nível do mar até cerca de 600 m, o problema maior não é o calor em si, e sim calor abafado somado a raízes permanentemente molhadas." },
         montanhaFrio: { texto: "Desenvolve-se com vigor em clima intermediário e serrano. Proteja de geadas, reduza a rega quando o frio diminuir a atividade radicular e evite noites frias com a touceira encharcada." }
     },
-    mesesFloracao: [12, 1, 2, 3, 4, 5],
+    mesesFloracao: [12,1,2],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "quente" }

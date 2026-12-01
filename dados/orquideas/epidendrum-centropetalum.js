@@ -24,7 +24,7 @@ export const epidendrumCentropetalum = {
     descricao: "Epidendrum centropetalum é uma espécie delicada e muito charmosa da América Central, conhecida durante décadas em coleções como Oerstedella centradenia. Seus caules finos lembram pequenas hastes e podem produzir keikis ao longo do crescimento, criando touceiras leves e ramificadas. As inflorescências surgem no topo dos caules maduros e carregam várias flores rosa-intenso, marcadas por uma área branca na base do labelo e um pequeno calo amarelo. Apesar da aparência tropical, é uma planta ligada a florestas montanas úmidas e responde melhor quando recebe muita ventilação, umidade constante e noites mais amenas.",
     origem: "México e América Central",
     regiao: "Sul do México · América Central até o Panamá",
-    habitat: "Epífita de florestas montanas úmidas, geralmente entre 1.200 e 1.500 m.",
+    habitat: "Epífita, às vezes terrestre, de florestas montanas úmidas do sul do México à América Central, geralmente entre cerca de 1.000 e 1.500 metros de altitude, com registros que chegam a aproximadamente 2.400 metros.",
     clima: "Intermediário a fresco, úmido e muito ventilado.",
     climaFloracao: "Prefere clima intermediário a fresco, com umidade elevada e noites amenas. A montanha favorece a floração; no litoral quente, escolha um local ventilado e protegido do calor noturno. Mantenha luz filtrada abundante e raízes hidratadas enquanto os caules crescem. Depois da maturação, reduza levemente as regas se a secagem ficar mais lenta. Não precisa de frio intenso nem de uma longa seca.",
         iluminacao: {
@@ -34,7 +34,7 @@ export const epidendrumCentropetalum = {
         observacoes: "Prefere luminosidade moderada a intensa, sempre bem filtrada nos períodos mais quentes. Um sombrite de 50% a 60% é uma referência inicial, com ventilação constante para proteger folhas e raízes aéreas. Depois de aclimatada, admite sol muito suave no início da manhã ou no final da tarde, evitando calor excessivo. Caules firmes e crescimento regular indicam bom equilíbrio; caules fracos e poucas flores podem sugerir sombra excessiva. Amarelecimento rápido, manchas secas e desidratação pedem maior proteção. Ajuste a exposição aos poucos.",
         seloLuz: "amarelo"
     },
-    floracao: "Entre novembro e março é o período registrado na região de origem; no cultivo brasileiro, a época pode variar conforme o clima. As inflorescências surgem no topo dos caules maduros ou de brotações laterais, com aproximadamente quatro a treze flores que costumam abrir quase ao mesmo tempo. Cada flor mede cerca de 2 a 3 cm, em tons de rosa intenso a lilás, com mancha branca na base do labelo e detalhe amarelo no centro. Geralmente não apresenta perfume perceptível. O conjunto da floração pode permanecer vistoso por até dois meses.",
+    floracao: "Floresce principalmente do fim do inverno ao início do verão; no Brasil, o período de agosto a dezembro é uma referência indicativa e pode variar conforme o clima e o cultivo. As inflorescências surgem no topo dos caules maduros ou de brotações laterais, com aproximadamente quatro a treze flores que costumam abrir quase ao mesmo tempo. Cada flor mede cerca de 1,5 a 2,5 cm, em tons de rosa intenso a lilás, com mancha branca na base do labelo e detalhe amarelo no centro. Geralmente não apresenta perfume perceptível. O conjunto da floração pode permanecer vistoso por cerca de quatro semanas.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Intercale regas com água pura. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha hidratação regular durante todo o ano, sobretudo enquanto os caules e raízes estão em crescimento. O suporte deve drenar rapidamente e nunca permanecer encharcado. Depois que os caules amadurecem, pode-se ampliar discretamente o intervalo entre regas, sem permitir desidratação prolongada.",
     suporte: [
@@ -95,7 +95,7 @@ export const epidendrumCentropetalum = {
         "distribuicaoGeografica": "México (Chiapas), Guatemala, El Salvador, Honduras, Nicarágua, Costa Rica e Panamá, segundo POWO/Kew.",
         "cultivoPremiacao": "IOSPE descreve umidade alta, água durante o ano com alguma redução quando os caules amadurecem e floração do fim do inverno ao verão em sua referência regional. A AOS mantém parecer de identificação de forma albiflora de Epidendrum centropetalum, com determinação preliminar em 2018 e ressalva de confirmação final; esse registro não prova premiação horticultural definitiva nem valida receita de substrato. Não foi localizado ensaio comparativo da mistura 45/35/20 ou dos quatro suportes.",
         "confianca": "Taxonomia/distribuição: alta (POWO/WFO). Morfologia, altitude regional e manejo: referência secundária IOSPE, confiança moderada. Suportes e percentuais MACS 1.1: evidência quantitativa insuficiente, Classe D.",
-        "fontes": [
+        "fontes": ["https://www.monaconatureencyclopedia.com/epidendrum-centropetalum/?lang=en",
             "POWO/Kew, nome aceito e sinonímia — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:631548-1",
             "WFO, Epidendrum centropetalum — https://www.worldfloraonline.org/taxon/wfo-1000054429",
             "POWO/Kew, homônimo posterior de 1855 (outro táxon) — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77240549-1",
@@ -228,7 +228,8 @@ export const epidendrumCentropetalum = {
         litoralQuente: { texto: "Pode crescer bem com 50% a 60% de sombreamento, umidade alta e ventilação constante, mas noites muito quentes e abafadas podem reduzir vigor e floração." },
         montanhaFrio: { texto: "Noites frescas e boa umidade se aproximam bastante das condições montanas onde a espécie ocorre naturalmente." }
     },
-    mesesFloracao: [1, 2, 3, 11, 12],
+    mesesFloracao: [8,9,10,11,12],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "moderada", "evitarEncharcamento": true },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

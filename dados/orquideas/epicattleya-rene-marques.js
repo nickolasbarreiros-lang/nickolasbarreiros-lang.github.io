@@ -18,7 +18,7 @@ export const epicattleyaReneMarques = {
         "imagens/epicattleya-rene-marques/epicattleya-rene-marques-3.webp",
         "imagens/epicattleya-rene-marques/epicattleya-rene-marques-4.jpg"
     ],
-    descricao: "Epicattleya René Marqués impressiona pelos caules altos, com folhas firmes e hastes terminais que sustentam várias flores cerosas. As pétalas e sépalas verde-limão contrastam com o labelo alaranjado, rosado ou avermelhado, conforme o clone. Registrado em 1979 por W. S. Murray, a partir de cruzamento realizado por Z. Brough, o grex combina Epidendrum pseudepidendrum com Cattleya Claesiana. Sua ascendência reúne metade de Epidendrum pseudepidendrum e um quarto de cada uma das espécies Cattleya intermedia e Cattleya loddigesii. Sem habitat natural próprio, é um híbrido vigoroso que pode formar touceiras altas e vistosas.",
+    descricao: "Epicattleya René Marqués impressiona pelos caules altos, com folhas firmes e hastes terminais que sustentam várias flores cerosas. As pétalas e sépalas verdes ou amareladas contrastam com o labelo geralmente rosado, que varia conforme o clone. Registrado em 1979 por W. S. Murray, a partir de cruzamento realizado por Z. Brough, o grex combina Epidendrum pseudepidendrum com Cattleya Claesiana. Sua ascendência reúne metade de Epidendrum pseudepidendrum e um quarto de cada uma das espécies Cattleya intermedia e Cattleya loddigesii. Sem habitat natural próprio, é um híbrido vigoroso que pode formar touceiras altas e vistosas.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · E. pseudepidendrum × C. Claesiana",
     habitat: "Sem habitat natural · grex horticultural.",
@@ -31,7 +31,7 @@ export const epicattleyaReneMarques = {
         observacoes: "Exige luminosidade alta, próxima à de muitas Cattleyas, para formar caules firmes e favorecer a floração. Um sombrite de 40% a 50% é uma referência inicial, com boa circulação de ar. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte prolongado. Folhas verde-claras e caules robustos sugerem equilíbrio; folhas muito escuras e floração escassa podem indicar pouca luz. Amarelecimento brusco e manchas secas pedem maior proteção. Aumente a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Há registro de floração em julho no Brasil, mas o período pode variar conforme o clone e o cultivo. As hastes surgem no alto dos caules maduros e carregam cachos de flores cerosas, às vezes com até dez flores por haste. Cada flor mede cerca de 4 cm, com sépalas e pétalas verdes e labelo contrastante em tons de amarelo, rosa, laranja ou vermelho. O perfume costuma ser pouco perceptível. A floração pode durar aproximadamente 14 a 25 dias.",
+    floracao: "Em lojas brasileiras, a floração é indicada para o outono e o inverno; o período pode variar conforme o clone e o cultivo, e há relatos de outras épocas. As hastes surgem no alto dos caules maduros e carregam cachos de flores cerosas, às vezes com até dez flores por haste. Cada flor mede cerca de 4 cm, com sépalas e pétalas verdes ou amareladas e labelo contrastante, geralmente rosado, que varia entre clones. O perfume costuma ser pouco perceptível ou ausente, embora haja relato de clone perfumado. A floração dura em média cerca de 15 dias, podendo chegar a cerca de 25.",
     adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g por litro de substrato drenante, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os pseudobulbos novos estiverem firmes e as folhas totalmente expandidas, passe para 20 dias. Escolha uma modalidade de adubação principal por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Regue generosamente durante a emissão de brotos e raízes, permitindo que o substrato se aproxime da secagem antes da próxima irrigação. Reduza a frequência no inverno ou quando não houver crescimento ativo. Evite água acumulada no miolo das folhas e nas inflorescências em formação.",
     suporte: "🥇 Vaso de barro firme e bem drenado.\n🥈 Vaso plástico com furação lateral abundante.\n🥉 Cachepô de madeira robusto.\n🌿 Placa de madeira apenas para divisões jovens e vigorosas.",
@@ -84,12 +84,12 @@ export const epicattleyaReneMarques = {
         "nome": "Epicattleya René Marqués",
         "statusTaxonomico": "Híbrido horticultural; taxonomia botânica de espécie não se aplica diretamente.",
         "sinonimosPrincipais": "Não se aplica lista de sinônimos de espécie; grex registrado como Epicattleya René Marqués.",
-        "morfologiaDimensoes": "Epicattleya René Marqués impressiona pelos caules altos, com folhas firmes e hastes terminais que sustentam várias flores cerosas. As pétalas e sépalas verde-limão contrastam com o labelo alaranjado, rosado ou avermelhado, conforme o clone. Registrado em 1979 por W. S. Murray, a partir de cruzamento realizado por Z. Brough, o grex combina Epidendrum pseudepidendrum com Cattleya Claesiana. Sua ascendência reúne metade de Epidendrum pseudepidendrum e um quarto de cada uma das espécies Cattleya intermedia e Cattleya loddigesii. Sem habitat natural próprio, é um híbrido vigoroso que pode formar touceiras altas e vistosas.",
+        "morfologiaDimensoes": "Epicattleya René Marqués impressiona pelos caules altos, com folhas firmes e hastes terminais que sustentam várias flores cerosas. As pétalas e sépalas verdes ou amareladas contrastam com o labelo geralmente rosado, que varia conforme o clone. Registrado em 1979 por W. S. Murray, a partir de cruzamento realizado por Z. Brough, o grex combina Epidendrum pseudepidendrum com Cattleya Claesiana. Sua ascendência reúne metade de Epidendrum pseudepidendrum e um quarto de cada uma das espécies Cattleya intermedia e Cattleya loddigesii. Sem habitat natural próprio, é um híbrido vigoroso que pode formar touceiras altas e vistosas.",
         "habitatAltitudeClima": "Sem habitat natural · grex horticultural. | Quente a intermediário · muito luminoso.",
         "distribuicaoGeografica": "E. pseudepidendrum × C. Claesiana.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://www.orquidario4e.com.br/orquidea-epicattleya-rene-marques-tyler-nbs", "https://www.orquidarioitaipava.com.br/epicattleya-rene-marques-adulta",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,7 +222,8 @@ export const epicattleyaReneMarques = {
         litoralQuente: { texto: "Em regiões litorâneas quentes, Garanta ventilação forte, luz alta filtrada e substrato de secagem rápida. O porte pode ultrapassar 1,20 m, por isso reserve espaço e use tutor quando necessário." },
         montanhaFrio: { texto: "Proteja de geadas e ventos muito frios, reduza a rega em dias de baixa temperatura e evite deixar raízes molhadas durante a noite." }
     },
-    mesesFloracao: [7],
+    mesesFloracao: [4,5,6,7,8],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente" }

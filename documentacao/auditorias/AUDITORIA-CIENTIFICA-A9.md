@@ -1,6 +1,24 @@
 # Auditoria científica — grupo A9 (81ª à 90ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as propostas foram aprovadas e aplicadas em 01/12/2026, com a regra definida pelo autor do site: **as fontes brasileiras sempre prevalecem**. Uma nova busca por fontes brasileiras mudou parte das propostas (ver "Revisão com prioridade às fontes brasileiras"). As tabelas abaixo descrevem o texto anterior às correções e o resultado da primeira rodada.
+
+## Revisão com prioridade às fontes brasileiras
+
+Fontes acrescentadas: [Merten Orquídeas](https://www.mertenorquideas.com.br/epicattleya-rene-marques-adulta), [Orquidário 4 Estações](https://www.orquidario4e.com.br/orquidea-epicattleya-rene-marques-tyler-nbs) e [Orquidário Itaipava](https://www.orquidarioitaipava.com.br/epicattleya-rene-marques-adulta) (lojas); [Acta Botanica Brasilica, propagação de Baptistonia pubes](https://www.scielo.br/j/abb/a/94pyRPtvDvwryk8zvcbjMVn/?lang=pt); [Flora Digital UFSC](https://floradigital.ufsc.br/open_sp.php?img=26744), [Orquídeas JPH](https://orquideasjph.wordpress.com/2016/10/15/gongora-bufonia/) e [Merten](https://www.mertenorquideas.com.br/orquideas/outras-variedades/gongora-bufonia-adulta) sobre Gongora bufonia.
+
+| Ficha | O que foi aplicado |
+|---|---|
+| Epicattleya René Marqués | **Muda a proposta:** mantidos 4 cm e até dez flores (confirmados por loja brasileira); duração de cerca de 15 a 25 dias (confirmada); calendário de abril a agosto (outono e inverno), indicativo; perfume pouco perceptível ou ausente; cores sem laranja e vermelho |
+| Epidendrum centropetalum | Como proposto (sem fonte brasileira, por não ser nativa) |
+| Epidendrum fulgens e E. secundum | Como proposto |
+| Gomesa cornigera | Como proposto, com a Argentina acrescentada (fontes brasileiras a citam); perfume descrito como pouco documentado |
+| Gomesa pubes | Distribuição pelo artigo brasileiro (RJ, MG, SP, Paraguai, norte da Argentina; ES e PR por fonte estrangeira); duas ou mais folhas (o artigo informa duas a cinco) no lugar de "bifoliados"; até centenas de flores; calendário de setembro a fevereiro, indicativo (sem fonte brasileira de época) |
+| Gomesa radicans | Calendário de dezembro a fevereiro (verão); altitude de 0 a 600 m como principal; relato brasileiro sem perfume citado antes das fontes estrangeiras |
+| Gomesa recurva | Calendário de dezembro a fevereiro (e não novembro a fevereiro); habitat com matas úmidas da Serra do Mar |
+| Gongora bufonia | **Muda a proposta:** fontes brasileiras confirmam até 30 flores, cerca de 15 dias, primavera e verão e Leste do Brasil. Mantidos texto e meses; região detalhada (Bahia e Pernambuco a Santa Catarina), habitat ampliado e calendário marcado como indicativo. A Colômbia não foi incluída. A linha "sem fonte" da primeira rodada para número de flores e duração estava incompleta |
+| Huntleya meleagris | Flor de 7 a 10 cm como principal (até 12,5 cm em fonte estrangeira); registros entre 200 e 1.300 m |
 
 ## Como ler
 

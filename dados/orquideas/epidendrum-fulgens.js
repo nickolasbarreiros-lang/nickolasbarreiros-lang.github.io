@@ -8,7 +8,7 @@ export const epidendrumFulgens = {
   "dificuldade": "Fácil",
   "origem": "Brasil",
   "regiao": "Litoral e outras áreas do Sul e Sudeste do Brasil",
-  "habitat": "Principalmente terrestre em restingas, campos arenosos ensolarados e afloramentos; há registros em outros ambientes.",
+  "habitat": "Principalmente terrestre em restingas, dunas, campos arenosos ensolarados e afloramentos rochosos do litoral, em geral até cerca de 100 metros de altitude, com registros mais altos e ocorrência ocasional como epífita. As touceiras podem alcançar cerca de 1 metro.",
   "descricao": "Epidendrum fulgens é uma orquídea brasileira de porte ereto, conhecida pelas touceiras vigorosas que crescem em restingas e áreas abertas. Seus caules semelhantes a canas sustentam folhas alternadas e terminam em inflorescências vistosas. As flores, geralmente com um a dois centímetros, variam do amarelo ao laranja e ao vermelho, com labelo trilobado. A diversidade de cores é uma característica marcante da espécie. Na natureza, cresce frequentemente em solos arenosos expostos a muita luz e ventilação, formando conjuntos resistentes ao calor e à secagem rápida. Em cultivo, desenvolve-se melhor com espaço para crescer, substrato firme e drenante e adaptação gradual à exposição solar.",
   "caracteristicas": [
     "Terrestre de restinga",
@@ -63,7 +63,7 @@ export const epidendrumFulgens = {
     "observacoes": "Nas restingas, a espécie cresce em locais abertos e muito ensolarados; também ocorre em afloramentos rochosos. Plantas bem enraizadas podem receber sol direto após aclimatação gradual, com ventilação e regas ajustadas à secagem. Em vasos, a exposição intensa aumenta a necessidade de acompanhamento da umidade. Folhas com queimaduras, áreas esbranquiçadas ou tecido seco indicam excesso de radiação ou transição abrupta; ofereça proteção temporária e retome a aclimatação gradualmente.",
     "seloLuz": "vermelho"
   },
-  "floracao": "Inflorescências terminais com flores de aproximadamente 1 a 2 cm, em tons de amarelo, laranja e vermelho, com labelo trilobado. A espécie pode apresentar flores ao longo de todo o ano, embora a intensidade varie entre populações e condições locais. O perfume e a duração das flores ainda são pouco conhecidos.",
+  "floracao": "Inflorescências terminais com flores de aproximadamente 1 a 2 cm, em tons de amarelo, laranja e vermelho, com labelo trilobado. A espécie pode apresentar flores ao longo de todo o ano, embora a intensidade varie entre populações e condições locais. Um relato brasileiro indica cerca de 45 dias por floração. O perfume ainda é pouco documentado.",
   "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; evite enriquecer excessivamente o substrato arenoso. Escolha uma modalidade de adubação principal por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
   "rega": "💧 Crescimento ativo: regue abundantemente e permita que a água escorra; repita quando a mistura perder boa parte da umidade.\n🌤️ Calor e sol: em ambiente quente e ventilado, a secagem pode ser rápida; observe a umidade do recipiente e a atividade das raízes para ajustar a frequência.\n🌧️ Frio e períodos úmidos: aumente os intervalos quando o crescimento desacelerar e evite manter o substrato encharcado. Mesmo sendo resistente à secagem, não deixe a planta desidratar por longos períodos em vaso.",
   "suporte": [
@@ -190,7 +190,7 @@ export const epidendrumFulgens = {
     "distribuicaoGeografica": "Brasil: Rio de Janeiro, São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.",
     "cultivoPremiacao": "Estudo de cultivo em ambiente aberto empregou 30% de sombreamento, rega a cada três dias e mistura em partes iguais de casca de pínus e carvão, partículas de 10–15 mm. A frequência de rega é contextual, não regra universal.",
     "confianca": "moderada",
-    "fontes": [
+    "fontes": ["https://scielo.br/scielo.php?pid=S0102-33062009000300028&script=sci_arttext", "https://orquideasjph.wordpress.com/2016/11/07/epidendrum-fulgens/",
       "POWO/Kew",
       "Acta Botanica Brasilica — O gênero Epidendrum no Paraná",
       "Botanical Journal of the Linnean Society — ecótipos de E. fulgens",

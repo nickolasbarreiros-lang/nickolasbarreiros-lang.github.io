@@ -14,10 +14,10 @@ export const huntleyaMeleagris = {
         "imagens/Huntleya meleagris/Huntleya meleagris3.webp",
         "imagens/Huntleya meleagris/Huntleya meleagris4.webp"
     ],
-    descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, sem pseudobulbos desenvolvidos. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, podendo alcançar cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
+    descricao: "Huntleya meleagris é uma orquídea de aparência singular: suas folhas largas nascem em leques, lembrando uma pequena bromélia, sem pseudobulbos desenvolvidos. Entre as bases das folhas despontam hastes que sustentam uma flor solitária, cerosa, estrelada e intensamente perfumada, geralmente com 7 a 10 cm, podendo chegar a cerca de 12,5 cm. Sépalas e pétalas exibem desenhos variáveis em tons claros e castanhos, com um labelo destacado no centro. Conhecida por alguns orquidófilos como Estrela da República ou Flor de Couro, vive sobre árvores de florestas úmidas da América do Sul e do Caribe. Populações brasileiras foram observadas inclusive em matas de baixa altitude.",
     origem: "América tropical",
-    regiao: "Trinidad · norte e centro da América do Sul (incl. Brasil)",
-    habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros de campo entre 200 e 600 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
+    regiao: "Trinidad e América do Sul tropical, até o Sul do Brasil",
+    habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros entre cerca de 200 e 1.300 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
     clima: "Intermediário · úmido e muito ventilado.",
     climaFloracao: "Ocorre em ambientes úmidos de baixa e média altitude, inclusive entre 200 e 600 metros no Brasil. Temperaturas diurnas amenas a quentes e noites mais frescas são uma boa orientação prática. Proteja a planta do calor abafado e de geadas, mantendo ventilação e hidratação durante a maturação dos leques. Não force queda de temperatura nem repouso seco para estimular a floração. A regularidade do crescimento favorece a formação das hastes.",
     iluminacao: {
@@ -27,7 +27,7 @@ export const huntleyaMeleagris = {
         observacoes: "Ofereça luminosidade moderada, filtrada por sombrite de 50% a 70%, ajustando a proteção conforme a estação e a incidência solar. Evite sol direto forte, especialmente próximo ao meio-dia e durante o verão. No inverno, ambientes muito escuros podem exigir redução do sombreamento, sempre de modo gradual. Folhas firmes e crescimento regular indicam equilíbrio; manchas secas e aquecimento foliar sugerem excesso, enquanto crescimento fraco sob sombra profunda pode indicar deficiência. Preserve circulação de ar sem vento ressecante.",
         seloLuz: "laranja"
     },
-    floracao: "Floresce principalmente do final da primavera ao verão, com período indicativo de novembro a fevereiro. Há registros brasileiros em novembro e dezembro, além de ocorrências fora dessa época. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, de tamanho variável, podendo alcançar 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. Relatos de cultivo indicam duração aproximada de 30 dias, variável conforme as condições ambientais. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
+    floracao: "Floresce principalmente do final da primavera ao verão, com período indicativo de novembro a fevereiro. Há registros brasileiros em novembro e dezembro, além de ocorrências fora dessa época. Cada haste axilar ereta sustenta uma flor solitária, cerosa e estrelada, geralmente com 7 a 10 cm, podendo chegar a cerca de 12,5 cm. As flores apresentam tons claros com desenhos castanhos contrastantes e fragrância intensa. Relatos de cultivo indicam duração aproximada de 30 dias, variável conforme as condições ambientais. A frequência anual e a duração total em plantas com várias hastes permanecem variáveis.",
     adubacao: "🌿 Orgânica: Bokashi 2 g/vaso de aproximadamente 1 L; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. Use porta-adubo. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote Osmocote 15-09-12 5M, 2 g/L de substrato, em cobertura. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 7–10 dias. Escolha uma modalidade principal; não some doses.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     dosesMANA: {
   "status": "proposta de doses iniciais, não validadas para a espécie",
@@ -869,7 +869,7 @@ export const huntleyaMeleagris = {
         "distribuicaoGeografica": "América do Sul tropical · Brasil incluído.",
         "cultivoPremiacao": "Orquidário Paulista indica substrato de secagem rápida e ventilação; OrquidaRIO (2008) cita recomendação histórica de Decker (1946), sem percentuais ou ensaio específico.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["http://orquideasgauchas.net/P_desc_especie.php?cod_especie=256",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -1025,7 +1025,8 @@ export const huntleyaMeleagris = {
         litoralQuente: { texto: "Em litoral quente, a umidade ambiental favorece a hidratação, mas noites abafadas podem dificultar a indução floral. Reserve um local arejado, com luz filtrada e raízes protegidas do superaquecimento. Ajuste as regas ao calor, sem saturar o recipiente, e observe o crescimento antes de intensificar a adubação." },
         montanhaFrio: { texto: "Em montanha com noites amenas, a redução térmica pode favorecer a indução floral. Mantenha luz filtrada e umidade regular, evitando correntes frias, geadas e água acumulada nas folhas. Durante períodos nublados, reduza a frequência das regas conforme a secagem do substrato, preservando a ventilação." }
     },
-    mesesFloracao: [11, 12, 1, 2],
+    mesesFloracao: [11,12,1,2],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "intermediario" }

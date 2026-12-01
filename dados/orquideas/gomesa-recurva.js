@@ -17,7 +17,7 @@ export const gomesaRecurva = {
     descricao: "Uma espécie brasileira que vira uma pequena cascata quando floresce! Gomesa recurva produz hastes arqueadas de aproximadamente 10–35 cm carregadas de muitas flores perfumadas, cada uma com cerca de 2 cm. Seus pseudobulbos são comprimidos e sustentam duas folhas firmes, enquanto as inflorescências se curvam naturalmente para baixo. Ocorre do leste do Brasil até o nordeste da Argentina, entre cerca de 50 e 1.400 m, o que explica sua capacidade de viver em diferentes condições — embora floresça com mais facilidade quando recebe boa luz, ventilação e noites mais amenas no fim do ciclo.",
     origem: "América do Sul",
     regiao: "ES ao Sul do Brasil · Paraguai · Argentina (Misiones)",
-    habitat: "Florestas sazonais · epífita/terrestre · 50–1.400 m.",
+    habitat: "Epífita ou terrestre em matas úmidas da Serra do Mar e em outras formações do Sudeste e Sul do Brasil, Paraguai e nordeste da Argentina, entre cerca de 50 e 1.400 metros de altitude.",
     clima: "Intermediário a fresco · sazonal.",
     climaFloracao: "Prefere clima intermediário a ameno, com boa luminosidade filtrada e ventilação. A montanha costuma favorecer a floração; no litoral quente, procure o ponto mais fresco do orquidário. Regue normalmente enquanto os pseudobulbos crescem. Depois que amadurecerem, aumente moderadamente os intervalos entre regas, sem deixar a planta desidratar. Não precisa de frio intenso nem de repouso seco severo.",
     iluminacao: {
@@ -27,7 +27,7 @@ export const gomesaRecurva = {
         observacoes: "Aprecia luminosidade alta e filtrada, com ventilação constante para favorecer pseudobulbos vigorosos e floração. Um sombrite próximo de 50%, podendo chegar a 60% em ambientes muito quentes, é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte. Folhas firmes e verde-claras sugerem bom equilíbrio; folhas muito escuras e poucas flores podem indicar pouca luz. Amarelecimento rápido e manchas secas pedem mais proteção. Ajuste a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "A floração ocorre principalmente durante a primavera e o início do verão, entre setembro e dezembro, no Brasil. Em cultivo, pode ocasionalmente emitir hastes florais fora desse período, dependendo da estabilidade térmica e da umidade. Suas hastes arqueadas e pendentes, com 10 a 35 cm de comprimento, formam delicadas cascatas de aproximadamente 15 a 30 flores por haste. As flores medem cerca de 2 cm e apresentam sépalas e pétalas verde-amareladas, com coluna clara. Em determinados momentos do dia, liberam uma fragrância agradável, com notas que lembram frutas cítricas. A floração costuma durar cerca de 20 dias.",
+    floracao: "No Brasil, a floração é registrada principalmente no verão, entre dezembro e fevereiro; há referências estrangeiras que indicam outras estações. Suas hastes arqueadas e pendentes, com 10 a 35 cm de comprimento, formam delicadas cascatas com dezenas de pequenas flores. As flores medem cerca de 2 cm e apresentam sépalas e pétalas verde-amareladas, com coluna clara. Em determinados momentos do dia, liberam uma fragrância suave e agradável, com notas que lembram frutas cítricas. A floração costuma durar cerca de 20 dias.",
     rega: "Durante a brotação, regue quando o substrato estiver próximo da secagem, mantendo umidade regular sem saturação. Após a maturação dos pseudobulbos, aumente gradualmente o intervalo entre as irrigações, sem permitir enrugamento intenso. No final do inverno, ajuste a água à menor atividade vegetativa, mas não imponha dormência seca.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe das raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a necessidade de reposição após cinco meses da aplicação; em clima quente, confira a duração indicada na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias; quando os pseudobulbos novos estiverem firmes e as folhas totalmente expandidas, passe para 20 dias. Escolha uma modalidade de adubação principal por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de pinus pequena + carvão vegetal pequeno + esfagno de fibra longa solto","Chips de coco pequenos preparados + casca de arroz carbonizada + carvão vegetal pequeno"],
@@ -83,7 +83,7 @@ export const gomesaRecurva = {
         "distribuicaoGeografica": "ES ao Sul do Brasil · Paraguai · Misiones.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://lume.ufrgs.br/bitstream/handle/10183/180484/001026921.pdf", "https://orquideasjph.wordpress.com/2017/02/03/gomesa-recurva/", "https://orchidspecies.com/gomrecurva.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -214,7 +214,8 @@ export const gomesaRecurva = {
         litoralQuente: { texto: "Adapta-se bem em Litoral de clima quente quando cultivada no ponto mais fresco, claro e ventilado. Evite calor parado, vaso grande e excesso de esfagno." },
         montanhaFrio: { texto: "Proteja apenas contra geadas e excesso de água no inverno; as noites naturalmente frescas favorecem a indução floral." }
     },
-    mesesFloracao: [9, 10, 11, 12],
+    mesesFloracao: [12,1,2],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "sazonal", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "ameno" }
