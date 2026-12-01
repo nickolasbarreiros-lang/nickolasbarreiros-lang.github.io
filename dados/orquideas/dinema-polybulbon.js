@@ -24,7 +24,7 @@ export const dinemaPolybulbon = {
     "observacoes": "Prefere luminosidade moderada e filtrada, com claridade estável e boa ventilação. Um sombrite de 60% a 70% é uma referência inicial, não uma medida universal da luz recebida. Depois de aclimatada, admite sol direto muito suave somente no início da manhã; evite calor excessivo sobre folhas e raízes. Crescimento firme e floração regular indicam bom equilíbrio. Folhas muito escuras e floração escassa podem sugerir pouca luz; amarelecimento, manchas secas e desidratação pedem mais proteção. Ajuste a exposição gradualmente.",
     "seloLuz": "amarelo"
   },
-  "floracao": "Floresce principalmente do outono ao inverno, entre abril e agosto, podendo repetir a floração no fim da primavera. As flores surgem isoladas na ponta dos pequenos pseudobulbos maduros e podem abrir em grande número nas touceiras. Medem cerca de 2,5 a 3 cm, com sépalas e pétalas castanho-amareladas e labelo branco a creme, de centro amarelado. O perfume pode ser suave ou imperceptível. A floração costuma durar aproximadamente 15 dias.",
+  "floracao": "No calendário, abril a agosto são uma referência indicativa, pois a época varia muito entre plantas e locais, com relatos em outras estações. As flores surgem isoladas na ponta dos pequenos pseudobulbos maduros e podem abrir em grande número nas touceiras. Medem cerca de 1,5 a 3 cm, com sépalas e pétalas castanho-amareladas e labelo branco a creme, de centro amarelado. O perfume pode ser suave ou imperceptível, e as flores são descritas como duradouras.",
   "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
   "rega": "Regue com frequência durante a expansão da touceira, sobretudo quando cultivada em placa, onde as raízes superficiais secam rapidamente. Em dias quentes, pode precisar de água diariamente; em vaso raso, espere a superfície perder parte da umidade antes de repetir. Mantenha uma pequena reserva de umidade perto das raízes, mas não cubra o rizoma com esfagno compacto. Após a maturação dos brotos, ajuste a rega à secagem do suporte, sem prolongar a seca.",
   "suporte": "Por formar crescimento rastejante com pseudobulbos sucessivos, prefira placa ou tronco com espaço livre para expansão lateral. Prenda segmentos antigos, deixando os brotos novos descobertos para que enraízem na superfície. Cesto raso é opção quando a secagem da placa é rápida demais; em vaso baixo, não cubra o rizoma com partículas finas. Árvore viva pode funcionar em casca rugosa e local úmido, desde que a planta não seja deslocada após aderir. Evite esfagno compacto e permanentemente molhado sobre os brotos.",
@@ -51,7 +51,7 @@ export const dinemaPolybulbon = {
     "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": [
+    "fontes": ["https://en.wikipedia.org/wiki/Dinema_(plant)",
       "https://orquidarioaparecida.com.br/produtos/dinema-polybulbon/",
       "https://orquideasjph.wordpress.com/2017/07/30/dinema-polybulbon/",
       "https://www.mertenorquideas.com.br/orquideas/outras-variedades/dinema-polybulbon-com-haste-floral"
@@ -186,13 +186,8 @@ export const dinemaPolybulbon = {
     "montanhaFrio": "Com evaporação mais lenta, reduza frequência de irrigação, mas não deixe a montagem passar longos períodos totalmente seca. O rizoma deve continuar superficial e ventilado; vigie manchas em períodos úmidos e frios.",
     "montanhaFria": ""
   },
-  "mesesFloracao": [
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
+  "mesesFloracao": [4,5,6,7,8],
+  "mesesFloracaoIndicativos": true,
   "selosCultivo": {
     "rega": {
       "nivel": "frequente",
@@ -211,14 +206,14 @@ export const dinemaPolybulbon = {
     "raridade": 4
   },
   "statusRevisao": "V4.06 — integridade estrutural auditada; galeria incompleta e validação externa pendente",
-  "sinonimo": "Epidendrum polybulbon (basiônimo histórico; verificar autoria)",
+  "sinonimo": "Epidendrum polybulbon",
   "caracteristicas": [
     "Miniatura epífita rastejante",
     "Rizomas superficiais",
     "Numerosos pseudobulbos pequenos",
     "Expansão horizontal",
     "Floração em touceiras maduras",
-    "Perfume variável entre relatos"
+    "Perfume variável"
   ],
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",

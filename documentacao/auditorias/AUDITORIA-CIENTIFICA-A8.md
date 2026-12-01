@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A8 (71ª à 80ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as propostas foram aprovadas e aplicadas nas 10 fichas no branch de trabalho em 01/12/2026. Na *Dichaea pendula*, a frase dos “dois dias” virou “duração limitada”. Na *E. alboxanthina*, o resumo e a justificativa do substrato passaram a dizer “rupícola e também epífita”; a receita não mudou. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

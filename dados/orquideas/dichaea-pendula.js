@@ -13,7 +13,7 @@ export const dichaeaPendula = {
         "Hastes pendentes e flexíveis",
         "Folhas em duas fileiras",
         "Sem pseudobulbos",
-        "Flores axilares pequenas, com sépalas de 6–9 mm",
+        "Flores axilares pequenas, de cerca de 1 a 2 cm",
         "Alta umidade ambiental",
         "Ocorre em florestas úmidas de diferentes altitudes"
     ],
@@ -23,7 +23,7 @@ export const dichaeaPendula = {
         "imagens/Dichaea pendula/Dichaea pendula3.jpeg",
         "imagens/Dichaea pendula/Dichaea pendula4.webp"
     ],
-    descricao: "Dichaea pendula forma longas hastes flexíveis que se arqueiam e pendem, revestidas por pequenas folhas em duas fileiras. Sem pseudobulbos, a planta lembra uma delicada cortina verde, pontuada por flores solitárias que surgem nas axilas das folhas. As flores são discretas, geralmente amareladas, com sépalas de poucos milímetros e labelo de formato característico. Seus frutos podem apresentar pequenas projeções na superfície, detalhe útil para reconhecer a espécie. Distribui-se amplamente pela América tropical, em florestas úmidas de diferentes altitudes. No Brasil, há registros tanto em ambientes amazônicos quanto em florestas da Mata Atlântica.",
+    descricao: "Dichaea pendula forma longas hastes flexíveis que se arqueiam e pendem, revestidas por pequenas folhas em duas fileiras. Sem pseudobulbos, a planta lembra uma delicada cortina verde, pontuada por flores solitárias que surgem nas axilas das folhas. As flores são discretas, geralmente amareladas, com cerca de 1 a 2 cm e labelo de formato característico. Seus frutos podem apresentar pequenas projeções na superfície, detalhe útil para reconhecer a espécie. Distribui-se amplamente pela América tropical, em florestas úmidas de diferentes altitudes. No Brasil, há registros tanto em ambientes amazônicos quanto em florestas da Mata Atlântica.",
     origem: "América Tropical",
     regiao: "Caribe · América Central · América do Sul",
     habitat: "Florestas úmidas tropicais · epífita ou rupícola · altitude variável.",
@@ -36,7 +36,7 @@ export const dichaeaPendula = {
         observacoes: "Prefere baixa luminosidade a sombra clara de sub-bosque, com luz difusa e sem sol direto. Um sombrite de 70% a 80% é uma referência inicial; em locais quentes, proteja também as raízes finas do superaquecimento. Hastes firmes e crescimento regular indicam bom equilíbrio. Hastes fracas e pouca floração podem sugerir claridade insuficiente; amarelecimento, manchas secas e desidratação rápida indicam excesso de luz ou calor. Ajuste a posição gradualmente e mantenha boa circulação de ar.",
         seloLuz: "azul"
     },
-    floracao: "Floresce principalmente de novembro a janeiro, com destaque para novembro e dezembro, podendo também florir em abril. As flores surgem isoladas nas axilas das folhas, ao longo dos ramos pendentes. Medem cerca de 2 cm e apresentam sépalas e pétalas esbranquiçadas ou amareladas, às vezes com manchas arroxeadas e labelo de formato peculiar. Produzem substâncias aromáticas que atraem abelhas, embora o cheiro não tenha descrição característica. Cada flor dura aproximadamente dois dias, mas novas flores podem surgir por várias semanas.",
+    floracao: "Floresce principalmente da primavera ao verão, de novembro a fevereiro. As flores surgem isoladas nas axilas das folhas, ao longo dos ramos pendentes. Medem cerca de 1 a 2 cm e apresentam sépalas e pétalas esbranquiçadas ou amareladas, às vezes com manchas arroxeadas e labelo de formato peculiar. Produzem substâncias aromáticas que atraem abelhas, embora o cheiro não tenha descrição característica. Cada flor tem duração limitada, mas novas flores podem surgir por várias semanas.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Lave o suporte com água pura entre aplicações, sem impor repouso seco.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha as raízes regularmente úmidas, sem permitir secas prolongadas. Em placas, regas diárias podem ser necessárias no verão. A frequência deve cair quando a evaporação diminuir, mas nunca ao ponto de desidratar completamente a planta. Regue preferencialmente pela manhã e garanta ventilação suficiente para que a água não permaneça acumulada entre bainhas e folhas durante a noite.",
     suporte: "🥇 Placa vertical de cortiça ou madeira com fina camada de esfagno — favorece o hábito pendente e a aeração.\n🥈 Cesto suspenso pequeno — permite que as hastes cresçam livres.\n🥉 Vaso estreito e muito ventilado — útil quando a umidade ambiental é menor.\nMantenha espaço livre abaixo da planta para o desenvolvimento natural dos ramos.",
@@ -93,7 +93,7 @@ export const dichaeaPendula = {
         "distribuicaoGeografica": "Caribe, América Central e América do Sul.",
         "cultivoPremiacao": "Sem ensaio brasileiro específico de substrato confirmado nesta passagem; recomendações de montagem e rega são inferências de manejo.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/dichapendula.htm", "https://sites.google.com/site/florasbs/orchidaceae/dichaea",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -224,7 +224,8 @@ export const dichaeaPendula = {
         litoralQuente: { texto: "Boa compatibilidade potencial com litoral quente e úmido; mantenha sombra clara, umidade regular e ventilação, evitando calor noturno abafado e secagem das raízes." },
         montanhaFrio: { texto: "Boa adaptação potencial em condições intermediárias e frescas, desde que não haja geada, vento seco ou secagem prolongada." }
     },
-    mesesFloracao: [1, 4, 11, 12],
+    mesesFloracao: [11,12,1,2],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "ameno" }

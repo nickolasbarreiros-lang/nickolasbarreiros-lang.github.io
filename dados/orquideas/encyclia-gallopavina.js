@@ -25,8 +25,8 @@ export const encycliaGallopavina = {
     ],
     descricao: "Encyclia gallopavina é uma orquídea epífita brasileira de pseudobulbos arredondados, geralmente com duas folhas firmes no ápice. De cada pseudobulbo maduro pode surgir uma haste ereta e ramificada, que alcança cerca de 90 cm e reúne numerosas flores de aproximadamente 3 cm. As sépalas e pétalas têm tons verde-oliva, enquanto o labelo exibe um pequeno lobo central rosado com bordas claras, lembrando um desenho delicado. O perfume das flores é descrito como semelhante ao chá. Nativa de florestas úmidas da Mata Atlântica, chama atenção pela abundância floral e pelo contraste entre o verde das pétalas e o rosa do labelo.",
     origem: "Brasil",
-    regiao: "Sudeste brasileiro",
-    habitat: "Mata Atlântica úmida · epífita.",
+    regiao: "Sudeste brasileiro: Espírito Santo, Rio de Janeiro e São Paulo",
+    habitat: "Epífita sobre árvores antigas em florestas úmidas da Mata Atlântica do Espírito Santo, Rio de Janeiro e São Paulo, entre cerca de 100 e 500 metros de altitude, em ambiente quente.",
     clima: "Quente a intermediário · ventilado.",
     climaFloracao: "Prefere clima quente a intermediário, bastante luz filtrada e boa ventilação. O litoral oferece condições favoráveis; na montanha, proteja do frio intenso. A floração costuma acompanhar o amadurecimento dos pseudobulbos. Regue durante o crescimento e espace um pouco as regas quando a atividade diminuir, sem deixar a planta passar por seca prolongada. Raízes saudáveis e boa claridade ajudam a produzir hastes.",
         iluminacao: {
@@ -94,7 +94,7 @@ export const encycliaGallopavina = {
         "distribuicaoGeografica": "Sudeste brasileiro.",
         "cultivoPremiacao": "Estudo brasileiro sobre substrato e adubação em híbrido de Encyclia não valida receitas de E. gallopavina; ausência de ensaio específico identificado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/encgallopavina.htm", "https://orchids.org/grexes/encyclia-gallopavina",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

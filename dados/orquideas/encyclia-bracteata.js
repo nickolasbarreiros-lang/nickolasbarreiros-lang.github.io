@@ -36,7 +36,7 @@ export const encycliaBracteata = {
         observacoes: "Prefere luminosidade alta, semelhante à de muitas Cattleyas compactas, com boa ventilação e proteção contra calor excessivo. Um sombrite de 40% a 50% é uma referência inicial. Depois de aclimatada, pode receber sol suave no início da manhã ou no final da tarde, evitando o sol forte prolongado. Folhas firmes e verde-claras indicam bom equilíbrio; folhas muito escuras e poucas flores podem sugerir falta de luz. Amarelecimento rápido e queimaduras secas pedem mais proteção. Ajuste gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Pode florescer de novembro a maio, em episódios que variam conforme o cultivo. Cada pseudobulbo maduro pode produzir mais de uma haste curta, geralmente com duas ou três flores por haste. As flores medem cerca de 2,5 cm, com sépalas e pétalas esverdeadas ou amareladas, às vezes marcadas de castanho, e labelo contrastante. O perfume costuma ser pouco perceptível. A abertura de flores em hastes diferentes pode prolongar a apresentação da touceira.",
+    floracao: "A primavera, de setembro a novembro, é a época provável de floração, conforme registros da natureza; em cultivo, há também relatos no fim do verão. Cada pseudobulbo maduro pode produzir mais de uma haste curta, geralmente com duas ou três flores por haste. As flores medem cerca de 2,5 cm, com sépalas e pétalas esverdeadas ou amareladas, às vezes marcadas de castanho, e labelo contrastante. O perfume costuma ser pouco perceptível. A abertura de flores em hastes diferentes pode prolongar a apresentação da touceira.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante novos brotos e raízes, regue bem e espere o substrato se aproximar da secagem antes da próxima irrigação. Após a maturação dos pseudobulbos, reduza discretamente a frequência, sem impor repouso seco prolongado. O risco principal no litoral quente é manter raízes úmidas e abafadas por muitas horas.",
     suporte: "🥇 Vaso pequeno de barro — excelente evaporação e estabilidade.\n🥈 Cachepô bem vazado — combina aeração e retenção moderada.\n🥉 Placa de cortiça ou madeira — ótima opção em orquidário úmido, com regas mais frequentes.\nUse recipiente apenas ligeiramente maior que o rizoma.",
@@ -94,7 +94,7 @@ export const encycliaBracteata = {
         "distribuicaoGeografica": "Bahia e Sudeste brasileiro.",
         "cultivoPremiacao": "Relato brasileiro de 2017 documenta primeira colocação em exposição orquidófila com planta montada em toco de madeira; observação individual, não ensaio de substratos.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/encybracteata.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -225,7 +225,8 @@ export const encycliaBracteata = {
         litoralQuente: { texto: "Sua ocorrência em 10–500 m favorece o cultivo em clima quente, desde que haja ventilação, luz alta filtrada e secagem rápida das raízes." },
         montanhaFrio: { texto: "Reduzindo regas em períodos frios e nublados e protegendo de geada." }
     },
-    mesesFloracao: [1, 2, 3, 4, 5, 11, 12],
+    mesesFloracao: [9,10,11],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

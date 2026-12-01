@@ -6,14 +6,14 @@ export const encycliaMineirinha = {
     genero: "Encyclia",
     tipo: "Híbrido primário interespecífico",
     dificuldade: "Moderada",
-    caracteristicas: ["Híbrido brasileiro", "Hastes multiflorais", "Flores perfumadas", "Boa adaptação"],
+    caracteristicas: ["Híbrido brasileiro", "Hastes multiflorais", "Perfume variável", "Boa adaptação"],
     fotos: [
         "imagens/encyclia-mineirinha/encyclia-mineirinha-1.jpg",
         "imagens/encyclia-mineirinha/encyclia-mineirinha-2.jpeg",
         "imagens/encyclia-mineirinha/encyclia-mineirinha-3.jpeg",
         "imagens/encyclia-mineirinha/encyclia-mineirinha-4.jpg"
     ],
-    descricao: "Uma Encyclia brasileira de aparência delicada, mas cultivo bastante rústico! ‘Mineirinha’ é um híbrido primário de Encyclia patens × Encyclia oliveirana, combinação que reúne a resistência de um parental amplamente distribuído pelo leste e sul do Brasil com a influência de E. oliveirana, espécie mineira de ambientes sazonais. Forma pseudobulbos firmes, folhas coriáceas e hastes altas com várias flores em tons verde-acastanhados, geralmente acompanhadas de labelo mais claro e perfume agradável. Em cultivo, responde melhor a muita claridade, raízes bem arejadas e secagem rápida entre as regas. As flores pequenas e numerosas criam um efeito leve ao longo das hastes, especialmente quando observadas contra a folhagem. Sua arquitetura epífita favorece a exposição das raízes ao ar.",
+    descricao: "Uma Encyclia brasileira de aparência delicada, mas cultivo bastante rústico! ‘Mineirinha’ é um híbrido primário de Encyclia patens × Encyclia oliveirana, combinação que reúne a resistência de um parental amplamente distribuído pelo leste e sul do Brasil com a influência de E. oliveirana, espécie mineira de ambientes sazonais. Forma pseudobulbos firmes, folhas coriáceas e hastes altas com várias flores em tons verde-acastanhados, geralmente acompanhadas de labelo mais claro; o perfume pode variar, e um dos parentais é muito perfumado. Em cultivo, responde melhor a muita claridade, raízes bem arejadas e secagem rápida entre as regas. As flores pequenas e numerosas criam um efeito leve ao longo das hastes, especialmente quando observadas contra a folhagem. Sua arquitetura epífita favorece a exposição das raízes ao ar.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · E. patens × E. oliveirana · parentais brasileiros",
     habitat: "Sem habitat natural · parentais de florestas e ambientes sazonais.",
@@ -26,7 +26,7 @@ export const encycliaMineirinha = {
         observacoes: "Prefere luminosidade alta e filtrada, com boa ventilação para favorecer pseudobulbos firmes e hastes florais. Um sombrite de 40% a 50% é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte e o calor excessivo. Folhas firmes, eretas e verde-claras sugerem boa exposição; folhas muito escuras, moles e crescimento fraco podem indicar sombra excessiva. Amarelecimento brusco e manchas secas pedem mais proteção. Ajuste a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Há registros de floração em agosto e setembro no Brasil. A planta pode emitir novas hastes e voltar a florescer no mesmo ano, mas a época da próxima abertura varia conforme o cultivo. As hastes surgem de pseudobulbos maduros e podem carregar várias flores pequenas, com sépalas e pétalas em tons verde-amarelados ou acastanhados e labelo mais claro. Como se trata de um cruzamento, a forma, as cores e a quantidade de flores podem variar entre plantas. O perfume e a duração da floração ainda são pouco conhecidos.",
+    floracao: "Agosto e setembro são uma referência indicativa de floração, e a época pode variar conforme o cultivo; a planta pode emitir novas hastes e voltar a florescer no mesmo ano. As hastes surgem de pseudobulbos maduros e podem carregar várias flores pequenas, com sépalas e pétalas em tons verde-amarelados ou acastanhados e labelo mais claro. Como se trata de um cruzamento, a forma, as cores e a quantidade de flores podem variar. O perfume também pode variar, e um dos parentais, E. patens, é muito perfumado. A duração da floração ainda é pouco conhecida.",
     rega: "Regue abundantemente durante a brotação e deixe o substrato secar completamente entre as regas. Após o amadurecimento dos pseudobulbos, reduza a frequência. Nunca use prato sob o vaso nem permita água acumulada no fundo.",
     adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 20 dias; retome o intervalo de 10 dias quando surgirem novos brotos.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de macadâmia média + argila expandida + carvão vegetal + casca de pinus grossa","Chips de coco grossos preparados + perlita grossa + carvão vegetal + casca de pinus média"],
@@ -83,7 +83,7 @@ export const encycliaMineirinha = {
         distribuicaoGeografica: "Sem distribuição natural própria. Parentais brasileiros: E. patens ocorre no leste e sul do Brasil; E. oliveirana é nativa de Minas Gerais, segundo POWO.",
         cultivoPremiacao: "Orquidário Wolf documenta o cruzamento primário e comercializa plantas adultas em cestinhos, registrando variabilidade floral. Isso constitui confronto qualitativo com um produtor brasileiro, não experimento de superioridade de cesto sobre vaso de barro. POWO valida a ecologia dos parentais, não a fórmula de substrato do híbrido. Receita 35% macadâmia + 30% pinus + 20% perlita + 15% carvão e ranking dos quatro suportes não possuem ensaio comparativo demonstrado. Não foi comprovado registro RHS de 'Mineirinha', premiação AOS específica ou levantamento individualizado de 25 orquidários brasileiros.",
         confianca: "Parentais e comercialização: moderada a alta (Orquidário Wolf). Taxonomia e ecologia de cada parental: alta (POWO). Identidade formal do nome horticultural e genealogia além do cruzamento imediato: não confirmadas por RHS. Cultivo, substrato e suportes: MACS 1.1 Classe D, sem validação quantitativa.",
-        fontes: [
+        fontes: ["https://orchidspecies.com/encpatens.htm", "https://orchidspecies.com/encolivierana.htm",
             "Orquidário Wolf, Encyclia Mineirinha, cruzamento e variabilidade — https://www.orquidariowolf.com.br/produtos/encyclia-mineirinha-xb68w/",
             "POWO/Kew, Encyclia patens — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:631026-1/general-information",
             "POWO/Kew, Encyclia oliveirana — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77085027-1/general-information"
@@ -211,7 +211,8 @@ export const encycliaMineirinha = {
         }
     },
         adaptacaoRegional: { litoralQuente: { texto: "Desde que haja ventilação constante e secagem rápida após as regas." }, montanhaFrio: { texto: "Reduza bastante as regas nos meses frios sem crescimento ativo." } },
-    mesesFloracao: [8, 9],
+    mesesFloracao: [8,9],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }

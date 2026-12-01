@@ -25,7 +25,7 @@ export const dryadellaAviceps = {
     ],
     descricao: "Pequena no tamanho, mas cheia de detalhes, Dryadella aviceps forma tufos compactos de folhas firmes e produz flores discretas muito próximas à base da planta. Suas estruturas florais delicadas merecem observação de perto, pois o tamanho e a aparência podem passar despercebidos entre as folhas. Ocorre no Brasil e no Paraguai, inclusive em ambientes florestais sazonais e restingas arbóreas, mostrando uma distribuição ecológica mais ampla do que a de uma espécie exclusivamente montana. Em cultivo, a touceira aprecia sombra luminosa, umidade regular e raízes ventiladas. Uma placa pequena pode favorecer seu hábito epífito, desde que a secagem não seja excessiva.",
     origem: "América do Sul",
-    regiao: "Leste e Sul do Brasil · Paraguai",
+    regiao: "Brasil, do Nordeste ao Sul e Mato Grosso do Sul · Paraguai",
     habitat: "Epífita · florestas sazonais · ~310–1.500 m.",
     clima: "Quente a fresco · úmido e ventilado.",
     climaFloracao: "Prefere ambiente úmido, sombreado e bem ventilado, com temperaturas intermediárias a amenas. A montanha costuma facilitar a floração; no litoral, escolha um local fresco e protegido do abafamento. Mantenha umidade regular nas raízes e permita que a touceira amadureça. Não precisa de frio intenso nem de seca prolongada. Plantas de origem mais quente podem se adaptar melhor ao litoral.",
@@ -36,7 +36,7 @@ export const dryadellaAviceps = {
         observacoes: "Prefere baixa luminosidade, com sombra clara e luz indireta constante, sem sol direto. Um sombrite de 60% a 70% é uma referência inicial, ajustável conforme a intensidade da claridade e o calor do ambiente. Mantenha boa ventilação sem ressecar a planta. Folhas firmes e crescimento regular sugerem equilíbrio; folhas muito escuras, alongamento e pouco vigor podem indicar sombra excessiva. Amarelecimento, avermelhamento intenso e manchas secas pedem mais proteção. Faça ajustes graduais.",
         seloLuz: "azul"
     },
-    floracao: "Pode florescer em qualquer época do ano, em episódios sucessivos, com destaque para o verão. As hastes curtíssimas surgem junto à base das folhas e produzem pequenas flores, geralmente uma aberta por vez. As flores apresentam tons amarelo-escuros com pintas púrpuras ou vinho e pequeno labelo visível. Seu tamanho varia conforme a forma de medição, de cerca de 5 mm a 1,5 cm. O perfume é pouco perceptível, e a duração das flores ainda é pouco conhecida.",
+    floracao: "Pode florescer em qualquer época do ano, em episódios sucessivos. As hastes curtíssimas surgem junto à base das folhas e produzem pequenas flores, geralmente uma aberta por vez. As flores apresentam tons amarelo-escuros com pintas púrpuras ou vinho e pequeno labelo visível. As flores medem cerca de 5 mm. O perfume é pouco perceptível, e a duração das flores ainda é pouco conhecida.",
     rega: "Mantenha umidade relativamente constante, permitindo que o excesso de água saia rapidamente. Não deixe a touceira secar por longos períodos, mas também não mantenha o centro do vaso cronicamente saturado. Em montagens, a rega pode ser diária no calor; em vasos com esfagno, espere a superfície se aproximar da secagem antes de regar novamente.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; evite salinização do esfagno.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Esfagno de fibra longa solto + perlita de granulometria adequada a miniaturas","Casca de pinus fina + perlita de granulometria adequada a miniaturas + esfagno de fibra longa solto"],
@@ -92,7 +92,7 @@ export const dryadellaAviceps = {
         "distribuicaoGeografica": "Leste/Sul do Brasil · Paraguai.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "baixa",
-        "fontes": [
+        "fontes": ["https://scielo.br/j/rod/a/xzwL7bpkwWTscFCc8RyVYCP/?lang=en", "https://orchidspecies.com/dryaviceps.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

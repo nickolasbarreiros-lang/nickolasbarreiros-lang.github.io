@@ -16,8 +16,8 @@ export const encycliaOncidioides = {
     ],
     descricao: "Uma Encyclia de presença marcante, feita para quem gosta de hastes longas e cheias de flores! Encyclia oncidioides forma pseudobulbos robustos, normalmente com duas ou três folhas firmes, e pode produzir inflorescências ramificadas próximas de 90 cm. As flores, que podem chegar a cerca de 5 cm, variam do amarelo-esverdeado ao castanho e costumam ser doces e perfumadas. Na natureza aparece desde áreas próximas ao nível do mar até cerca de 750 m, inclusive em areia branca e afloramentos rochosos — uma pista clara de sua preferência por muita luz, ventilação e raízes que sequem rapidamente.",
     origem: "América tropical · Brasil incluído",
-    regiao: "Brasil e outros pontos da América tropical",
-    habitat: "Areia branca e afloramentos · 0–750 m.",
+    regiao: "Brasil, Guianas, Venezuela e Trinidad",
+    habitat: "Terrestre ou rupícola em areia branca e afloramentos rochosos, do nível do mar a cerca de 750 metros de altitude, em locais abertos, com muita luz, ventilação e raízes que secam rapidamente.",
     clima: "Quente a intermediário · sazonal.",
     climaFloracao: "Gosta de clima quente a intermediário, muita claridade e raízes que sequem bem entre regas. O litoral é favorável à floração; na montanha, proteja do frio prolongado. Durante o crescimento, ofereça água e nutrição para formar pseudobulbos fortes. Depois da maturação, aumente um pouco os intervalos entre regas. Não precisa de frio intenso nem de uma seca prolongada para florescer.",
         iluminacao: {
@@ -27,7 +27,7 @@ export const encycliaOncidioides = {
         observacoes: "Prefere luminosidade alta e filtrada, com boa ventilação para favorecer pseudobulbos vigorosos e floração. Um sombrite de 40% a 50% é uma referência inicial, ajustável conforme a resposta da planta. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde; evite o sol forte e o superaquecimento. Folhas firmes e verde-claras sugerem bom equilíbrio; folhas muito escuras e pseudobulbos alongados podem indicar pouca luz. Amarelecimento intenso e manchas secas pedem maior proteção. Faça mudanças gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente de setembro a fevereiro. As hastes longas e ramificadas surgem de pseudobulbos maduros e carregam numerosas flores, podendo ultrapassar um metro em plantas vigorosas. As flores medem aproximadamente 4 a 5 cm, com sépalas e pétalas amarelo-esverdeadas a castanhas, frequentemente pintalgadas de púrpura, e labelo branco a amarelado. O perfume é doce e agradável. As flores são relativamente duradouras, com variações conforme o cultivo.",
+    floracao: "Floresce principalmente de setembro a fevereiro. As hastes longas e ramificadas surgem de pseudobulbos maduros e carregam numerosas flores, podendo alcançar cerca de 90 cm em plantas vigorosas. As flores medem aproximadamente 4 a 5 cm, com sépalas e pétalas amarelo-esverdeadas a castanhas, frequentemente pintalgadas de púrpura, e labelo branco a amarelado. O perfume é doce e agradável. As flores são relativamente duradouras, com variações conforme o cultivo.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante a emissão de brotos e raízes, regue abundantemente e permita que o substrato seque completamente antes da próxima irrigação. Após a maturação dos pseudobulbos, aumente gradualmente o intervalo entre as regas, sem impor desidratação severa nem seguir um número fixo de dias. Observe o clima, a ventilação, o tamanho do vaso e a firmeza dos pseudobulbos.",
     suporte: "🥇 Vaso de barro justo, com furos laterais e drenagem rápida.\n🥈 Cachepô de madeira bem vazado.\n🥉 Tronco ou placa de madeira dura para plantas adaptadas ao cultivo montado.",
@@ -82,10 +82,10 @@ export const encycliaOncidioides = {
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
         "morfologiaDimensoes": "Uma Encyclia de presença marcante, feita para quem gosta de hastes longas e cheias de flores! Encyclia oncidioides forma pseudobulbos robustos, normalmente com duas ou três folhas firmes, e pode produzir inflorescências ramificadas próximas de 90 cm. As flores, que podem chegar a cerca de 5 cm, variam do amarelo-esverdeado ao castanho e costumam ser doces e perfumadas. Na natureza, ocorre também em ambientes abertos, sobre areia branca e afloramentos rochosos, onde luz e ventilação são abundantes.",
         "habitatAltitudeClima": "Areia branca e afloramentos · 0–750 m. | Quente a intermediário · sazonal.",
-        "distribuicaoGeografica": "Brasil e outros pontos da América tropical.",
+        "distribuicaoGeografica": "Brasil, Guianas, Venezuela e Trinidad.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/enconcidioides.htm", "https://si.gardenexplorer.org/taxon-25636.aspx",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

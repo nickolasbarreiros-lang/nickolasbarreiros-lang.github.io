@@ -21,10 +21,10 @@ export const dichaeaCogniauxiana = {
         "imagens/Dichaea cogniauxiana/Dichaea cogniauxiana3.jpg",
         "imagens/Dichaea cogniauxiana/Dichaea cogniauxiana4.jpg"
     ],
-    descricao: "Dichaea cogniauxiana é uma pequena orquídea brasileira de caules finos e pendentes, revestidos por numerosas folhas estreitas dispostas em duas fileiras. As flores surgem isoladamente nas axilas das folhas e medem cerca de sete milímetros, com fundo claro e manchas avermelhadas ou arroxeadas. O labelo tem uma base alongada, característica útil para distinguir a espécie. Encontrada sobre troncos em florestas úmidas, ocorre em diferentes regiões do Brasil, tanto em áreas de menor altitude quanto em ambientes montanos. Sua biologia floral é especialmente curiosa: estudos documentaram a participação de pequenos gorgulhos do gênero Montella na polinização.",
+    descricao: "Dichaea cogniauxiana é uma pequena orquídea brasileira de caules finos e pendentes, revestidos por numerosas folhas estreitas dispostas em duas fileiras. As flores surgem isoladamente nas axilas das folhas e medem cerca de seis a sete milímetros, com fundo claro e manchas avermelhadas ou arroxeadas. O labelo tem uma base alongada, característica útil para distinguir a espécie. Encontrada sobre troncos em florestas úmidas, ocorre em diferentes regiões do Brasil, tanto em áreas de menor altitude quanto em ambientes montanos. Sua biologia floral é especialmente curiosa: estudos documentaram a participação de pequenos gorgulhos do gênero Montella na polinização.",
     origem: "Brasil",
     regiao: "Nordeste, Centro-Oeste, Sudeste e Sul",
-    habitat: "Florestas úmidas e sombreadas · epífita ou rupícola.",
+    habitat: "Vive em florestas muito úmidas e sombreadas, muitas vezes perto de cursos d’água, entre cerca de 400 e 1.500 metros de altitude, crescendo como epífita sobre troncos ou como rupícola sobre rochas.",
     clima: "Úmido · sombreado · intermediário a fresco.",
     climaFloracao: "Prefere clima intermediário a fresco, com sombra luminosa, umidade elevada e boa ventilação. A montanha costuma favorecer a floração; no litoral quente, procure um local protegido das noites abafadas. Mantenha as raízes hidratadas, sem deixar a planta secar por muito tempo. Noites amenas ajudam no conforto da planta, mas não é necessário provocar choque térmico nem repouso seco para estimular flores.",
         iluminacao: {
@@ -34,7 +34,7 @@ export const dichaeaCogniauxiana = {
         observacoes: "Prefere baixa luminosidade, com sombra clara e luz indireta constante, sem incidência direta de sol. Um sombrite de 70% a 80% é uma referência inicial em ambientes quentes, ajustável conforme a claridade disponível. Proteja as folhas delicadas do calor e mantenha ventilação suave. Folhagem firme e crescimento regular indicam bom equilíbrio; crescimento fraco e pouca floração podem sugerir sombra profunda demais. Amarelecimento e manchas secas pedem mais proteção. Faça mudanças de luminosidade gradualmente.",
         seloLuz: "azul"
     },
-    floracao: "Pode florescer em janeiro, fevereiro, agosto e novembro, com variações conforme o ambiente. As flores surgem isoladas nas axilas das folhas, ao longo dos caules finos e pendentes. São minúsculas, com cerca de 7 a 12 mm, geralmente brancas ou creme, translúcidas e salpicadas de castanho-vinho, com labelo de formato característico. Não costuma apresentar perfume perceptível. A duração das flores pode variar.",
+    floracao: "Floresce principalmente no verão, de dezembro a fevereiro, com variações conforme o ambiente. As flores surgem isoladas nas axilas das folhas, ao longo dos caules finos e pendentes. São minúsculas, com cerca de 6 a 7 mm, geralmente brancas ou creme, translúcidas e salpicadas de castanho-vinho, com labelo de formato característico. Não costuma apresentar perfume perceptível. A duração das flores pode variar.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Nas demais regas, use apenas água para evitar depósitos de sais nas raízes.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha raízes e suporte regularmente úmidos, evitando secagem prolongada. Regue abundantemente e permita drenagem imediata. Em montagem, a frequência pode aumentar bastante nos períodos quentes e secos. A espécie aprecia umidade superior à média, mas necessita simultaneamente de elevada oxigenação radicular e não tolera água estagnada.",
     suporte: [
@@ -96,7 +96,7 @@ export const dichaeaCogniauxiana = {
         "distribuicaoGeografica": "Nordeste, Centro-Oeste, Sudeste e Sul.",
         "cultivoPremiacao": "Nunes et al. (2018, Current Biology) estudaram polinização por gorgulhos Montella, não cultivo; sem ensaio específico de substratos identificado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2017/03/01/dichaea-cogniauxiana/", "http://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=473",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -227,7 +227,8 @@ export const dichaeaCogniauxiana = {
         litoralQuente: { texto: "É possível cultivá-la com 70% a 80% de sombreamento, alta umidade atmosférica e ventilação contínua. No verão, evite sobretudo a combinação de calor noturno, raízes saturadas e ar parado." },
         montanhaFrio: { texto: "Noites frescas, alta umidade e boa ventilação se aproximam melhor das condições montanas documentadas para a espécie. Proteja apenas de frio intenso e vento excessivamente seco." }
     },
-    mesesFloracao: [1, 2, 8, 11],
+    mesesFloracao: [12,1,2],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

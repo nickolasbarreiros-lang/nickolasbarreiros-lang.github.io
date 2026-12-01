@@ -16,7 +16,7 @@ export const dryadellaLiliputiana = {
         "Folhas carnosas",
         "Flores de cerca de 1 cm",
         "700–1.700 m",
-        "Floração de inverno"
+        "Floração de primavera"
     ],
     fotos: [
         "imagens/Dryadella lilliputiana/Dryadella lilliputiana1.jpg",
@@ -27,7 +27,7 @@ export const dryadellaLiliputiana = {
     descricao: "Uma verdadeira lilliputiana entre as orquídeas! Esta micro-orquídea forma minúsculas touceiras de folhas estreitas e carnosas, sem pseudobulbos, e produz flores de cerca de 1 cm que parecem enormes quando comparadas ao tamanho da planta. O próprio epíteto lilliputiana faz referência ao seu porte diminuto. É encontrada no Sul e Sudeste do Brasil e também na Bolívia; registros de cultivo e habitat indicam populações em torno de 700 a 1.700 m. Por isso, gosta de ambiente úmido, bem ventilado e de temperaturas intermediárias a frescas, sendo o calor noturno prolongado um dos maiores desafios no litoral.",
     origem: "Brasil e Bolívia",
     regiao: "Sul/Sudeste do Brasil · Bolívia",
-    habitat: "Epífita montana · ~700–1.700 m.",
+    habitat: "Epífita das matas úmidas da Mata Atlântica, entre cerca de 700 e 1.700 metros, encontrada em bordas de floresta e matas ciliares; no Sul, muitas vezes cresce sobre araucárias, em ambientes úmidos e arejados.",
     clima: "Intermediário a fresco · úmido e ventilado.",
     climaFloracao: "Gosta de clima intermediário a fresco, umidade elevada e noites mais amenas. A montanha oferece boas condições de floração; no litoral quente, evite raízes superaquecidas e ar parado. Mantenha luz filtrada e umidade regular, deixando a água escoar bem. Não precisa de repouso seco para florescer. O desenvolvimento de uma touceira saudável é mais importante que provocar mudanças bruscas de temperatura.",
         iluminacao: {
@@ -94,7 +94,7 @@ export const dryadellaLiliputiana = {
         "distribuicaoGeografica": "Sul/Sudeste do Brasil · Bolívia.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://scielo.br/j/rod/a/xzwL7bpkwWTscFCc8RyVYCP/?lang=en", "https://orchidspecies.com/dryaliiiputana.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

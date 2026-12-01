@@ -20,10 +20,10 @@ export const encycliaAlboxanthina = {
         "imagens/Encyclia alboxanthina/Encyclia alboxanthina3.jpg",
         "imagens/Encyclia alboxanthina/Encyclia alboxanthina4.jpg"
     ],
-    descricao: "Encyclia alboxanthina é uma brasileira de aparência luminosa e elegante. Seus pseudobulbos sustentam folhas firmes e, quando maduros, produzem uma haste longa e multifloral que exibe flores claras, combinando branco e amarelo e acompanhadas por perfume marcante. É uma Encyclia que aprecia claridade, raízes muito bem ventiladas e uma rotina de rega sem excessos. Quando bem estabelecida forma touceiras bonitas e oferece uma floração que se destaca tanto pela cor quanto pela fragrância. As flores apresentam contraste delicado entre as partes claras e o labelo, compondo um conjunto vistoso sem depender de flores muito grandes. O hábito epífito e a arquitetura dos pseudobulbos ajudam a explicar sua preferência por suportes arejados.",
+    descricao: "Encyclia alboxanthina é uma brasileira de aparência luminosa e elegante. Seus pseudobulbos sustentam folhas firmes e, quando maduros, produzem uma haste longa e multifloral que exibe flores claras, combinando branco e amarelo e acompanhadas por perfume marcante. É uma Encyclia que aprecia claridade, raízes muito bem ventiladas e uma rotina de rega sem excessos. Quando bem estabelecida forma touceiras bonitas e oferece uma floração que se destaca tanto pela cor quanto pela fragrância. As flores apresentam contraste delicado entre as partes claras e o labelo, compondo um conjunto vistoso sem depender de flores muito grandes. O crescimento sobre rochas ou árvores e a arquitetura dos pseudobulbos ajudam a explicar sua preferência por suportes arejados.",
     origem: "Brasil",
     regiao: "Bahia e Sergipe",
-    habitat: "Epífita e também registrada sobre rochas em ambientes tropicais sazonalmente secos.",
+    habitat: "Registrada principalmente sobre rochas em campos rupestres, caatinga e cerrado, às vezes em areia branca; também é classificada como epífita de ambientes tropicais sazonalmente secos, em locais que recebem muita claridade.",
     clima: "Quente a intermediário, claro e ventilado.",
     climaFloracao: "Prefere clima quente a intermediário, bastante claridade e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegida de frio intenso. A floração depende de pseudobulbos maduros e raízes saudáveis. Regue bem durante o crescimento e permita uma secagem mais nítida depois da maturação. Não precisa de repouso seco rigoroso, mas raízes constantemente molhadas podem prejudicar a formação das flores.",
         iluminacao: {
@@ -33,7 +33,7 @@ export const encycliaAlboxanthina = {
         observacoes: "Exige luminosidade alta e filtrada para formar pseudobulbos vigorosos e florescer bem. Um sombrite de 40% a 50% é uma referência inicial em ambientes quentes, com boa ventilação. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte que aquece folhas e pseudobulbos. Folhas firmes e crescimento compacto sugerem equilíbrio; folhas muito escuras e floração escassa podem indicar pouca luz. Amarelecimento brusco e manchas secas pedem mais proteção. Aumente a exposição aos poucos.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente de outubro a fevereiro. As hastes altas surgem dos pseudobulbos maduros e podem se ramificar, formando cachos com numerosas flores de aproximadamente 4 cm. Sépalas e pétalas verde-claras a amareladas contrastam com o labelo branco, largo e arredondado, às vezes marcado de amarelo. O perfume é forte e agradável, especialmente pela manhã, podendo lembrar laranja ou tangerina. As flores podem adquirir tons mais alaranjados com o envelhecimento.",
+    floracao: "Floresce principalmente de outubro a fevereiro. As hastes altas surgem dos pseudobulbos maduros e podem se ramificar, formando cachos com numerosas flores de aproximadamente 4 cm. Sépalas e pétalas verde-claras a amareladas contrastam com o labelo branco, largo e arredondado, às vezes marcado de amarelo. O perfume é forte e agradável, especialmente pela manhã.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante crescimento ativo, regue bem e deixe o substrato perder boa parte da umidade antes de molhar novamente. Após a maturação dos pseudobulbos, aumente moderadamente os intervalos. Tolera leve secagem melhor que raízes permanentemente saturadas.",
     suporte: [
@@ -45,7 +45,7 @@ export const encycliaAlboxanthina = {
     formasCultivo: {
         perfilVisual: "encyclia-epifita-rupicola-clara",
         destaque: "Cachepô de Madeira",
-        resumo: "Encyclia de ambientes claros, epífita e ocasionalmente rupícola, que exige raízes muito aeradas, alta luminosidade filtrada e leve secagem entre regas, sem repouso seco prolongado.",
+        resumo: "Encyclia de ambientes claros, rupícola e também epífita, que exige raízes muito aeradas, alta luminosidade filtrada e leve secagem entre regas, sem repouso seco prolongado.",
         metodos: [
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Preferência técnica provisória", texto: "Cachepô bem ventilado e proporcional à touceira, com mistura grossa e secagem perceptível entre regas." },
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Alternativa provisória", texto: "Vaso bem perfurado e ajustado ao tamanho das raízes, favorecendo estabilidade e evaporação." },
@@ -57,7 +57,7 @@ export const encycliaAlboxanthina = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Mistura para cachepô ou vaso proporcional à touceira",
         resumo: "Substrato de granulometria média a grossa, com excelente aeração e leve secagem entre regas.",
-        justificativa: "Encyclia alboxanthina é uma orquídea epífita, ocasionalmente rupícola, de ambientes claros e raízes que precisam de boa ventilação e secagem perceptível entre regas. No cachepô de madeira bem vazado, as cascas de macadâmia e pinus oferecem estrutura, enquanto a perlita e o carvão favorecem a drenagem. Mantenha a base dos pseudobulbos acima da mistura e evite tanto o encharcamento quanto períodos prolongados de seca.",
+        justificativa: "Encyclia alboxanthina é uma orquídea rupícola e também epífita, de ambientes claros e raízes que precisam de boa ventilação e secagem perceptível entre regas. No cachepô de madeira bem vazado, as cascas de macadâmia e pinus oferecem estrutura, enquanto a perlita e o carvão favorecem a drenagem. Mantenha a base dos pseudobulbos acima da mistura e evite tanto o encharcamento quanto períodos prolongados de seca.",
         receitaTexto: "35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa compatível com o cachepô + 15% carvão vegetal médio.",
         perfil: ["Epífita ou rupícola", "Pseudobulbos firmes", "Alta luminosidade filtrada", "Raízes aeradas", "Leve secagem entre regas"],
         comportamento: [
@@ -95,7 +95,7 @@ export const encycliaAlboxanthina = {
         "distribuicaoGeografica": "Brasil, estados da Bahia e Sergipe segundo POWO/Kew. Levantamentos florísticos documentam localidades rupestres na Chapada Diamantina (Bahia); não extrapolar o habitat dessas populações para toda a espécie.",
         "cultivoPremiacao": "Não foi localizado ensaio comparativo específico dos quatro suportes ou da receita 35% macadâmia, 30% pinus, 20% perlita e 15% carvão. A exposição a sol pleno foi observada em campo para populações rupícolas, mas não deve ser generalizada para o cultivo. AOS/SITF confirmou em junho de 2012 que um exemplar premiado em 2012 como Encyclia pachyantha era na verdade E. alboxanthina; esse dado não prova desempenho relativo de substratos.",
         "confianca": "Taxonomia e distribuição: alta (POWO/IPNI). Hábito rupícola e época de floração de populações locais: alta (artigos florísticos). Dimensões e perfume: moderada (IOSPE). MACS 1.1 quantitativa: evidência insuficiente, Classe D.",
-        "fontes": [
+        "fontes": ["https://seer.ufrgs.br/index.php/rbrasbioci/article/download/115596/62881/476185", "https://core.ac.uk/download/478532585.pdf",
             "POWO/Kew, Encyclia alboxanthina aceita — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276526-2",
             "POWO/Kew, Encyclia pachyantha distinta — https://powo.science.kew.org/taxon/90848-2",
             "IPNI, publicação e duplicidade bibliográfica — https://www.ipni.org/n/939272-1",
