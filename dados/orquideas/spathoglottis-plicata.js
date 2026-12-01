@@ -37,7 +37,7 @@ export const spathoglottisPlicata = {
         "observacoes": "Exige luminosidade alta para florescer bem e pode crescer a sol pleno depois de aclimatada, com boa ventilação e umidade adequada. Um sombrite de 30% a 50% é uma referência inicial para a transição, podendo ser reduzido em plantas adaptadas. Folhas firmes e hastes florais frequentes sugerem equilíbrio; folhas muito escuras e poucas flores podem indicar sombra excessiva. Amarelecimento brusco e manchas secas pedem proteção temporária, sobretudo no calor intenso da tarde. Aumente a exposição gradualmente.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Pode florescer durante grande parte do ano em ambientes quentes e úmidos, com maior intensidade entre setembro e abril. As hastes eretas surgem junto à base dos pseudobulbos e produzem flores sucessivas, geralmente rosa, lilás ou roxas, com aproximadamente 3,5 a 5,5 cm. Cada flor dura poucos dias, mas novos botões mantêm a haste florida por semanas. O perfume pode ser suave ou imperceptível, conforme o exemplar.",
+    "floracao": "Floresce quase o ano todo em ambientes quentes e úmidos, com mais intensidade no calor. As hastes eretas surgem junto à base dos pseudobulbos e produzem flores sucessivas, geralmente rosa, lilás ou roxas, com aproximadamente 3,5 a 5,5 cm. Cada flor dura poucos dias, mas novos botões mantêm a haste florida por semanas. O perfume pode ser suave ou imperceptível, conforme o exemplar.",
     "rega": "Mantenha umidade regular durante emissão de brotos, folhas e hastes, sempre com drenagem imediata. No frio ou em períodos muito chuvosos, reduza a frequência, mas não deixe o vaso secar totalmente durante crescimento ativo. Nunca mantenha prato com água.",
     "adubacao": "🌿 Orgânica: Bokashi 3 g por vaso de 1 L, em porta-adubo; alternativa: composto maturado, 3 g por vaso de 1 L, em cobertura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 3 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Terra vegetal + Casca de pinus + Perlita + Composto orgânico","Terra vegetal + Casca de pinus + Perlita + Composto orgânico + Casca de arroz carbonizada"],
@@ -93,7 +93,7 @@ export const spathoglottisPlicata = {
         "distribuicaoGeografica": "Sul/Sudeste da Ásia, Malesia, Austrália e ilhas do Pacífico.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.esalq.usp.br/d-plant/node/1338", "https://orchidspecies.com/spathplicata.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -224,16 +224,7 @@ export const spathoglottisPlicata = {
         "litoralQuente": "Em Litoral de clima quente, a adaptação é excelente. Tolera calor e umidade, desde que receba sol matinal, drenagem forte e proteção contra encharcamento prolongado.",
         "montanhaFrio": "Cultive em local claro e protegido de geadas. Reduza regas no inverno sem deixar a mistura totalmente seca."
     },
-    "mesesFloracao": [
-        9,
-        10,
-        11,
-        12,
-        1,
-        2,
-        3,
-        4
-    ],
+    "mesesFloracao": [1,2,3,4,5,6,7,8,9,10,11,12],
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

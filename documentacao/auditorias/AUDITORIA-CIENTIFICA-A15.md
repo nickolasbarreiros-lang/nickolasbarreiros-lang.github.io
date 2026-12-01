@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A15 (141ª à 156ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** propostas aprovadas e aplicadas em 01/12/2026. Altitude da *Spathoglottis* e região da *Rodriguezia lanceolata* mantidas; calendário do *Zygopetalum maculatum* mantido como indicativo. As tabelas abaixo descrevem o texto anterior.
 
 Esta é a última rodada: com ela, as 156 fichas passam pela auditoria.
 

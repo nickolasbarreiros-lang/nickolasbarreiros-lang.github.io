@@ -226,6 +226,7 @@ export const rodrigueziaLanceolata = {
         "montanhaFrio": "Tolera noites amenas; proteja de geadas, frio intenso e substrato permanentemente úmido no inverno."
     },
     "mesesFloracao": [1, 2, 3, 4, 7, 10, 11, 12],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "quente" }

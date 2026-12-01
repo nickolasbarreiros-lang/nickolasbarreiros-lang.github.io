@@ -226,6 +226,7 @@ export const oncidiumPumilum = {
         "montanhaFrio": "Muito favorável; proteja apenas de geadas e encharcamento prolongado no inverno."
     },
     "mesesFloracao": [1, 2, 3, 4, 9, 10, 11, 12],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente" }

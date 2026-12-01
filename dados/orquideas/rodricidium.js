@@ -227,6 +227,7 @@ export const rodricidium = {
         "montanhaFrio": "Cultivo favorável; proteja de geadas e evite substrato frio e encharcado."
     },
     "mesesFloracao": [6, 7, 10, 11],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "moderada" },
         "climaFloracao": { "faixa": "quente" }

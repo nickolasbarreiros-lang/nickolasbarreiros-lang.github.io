@@ -8,7 +8,7 @@ export const stelisCfAprica = {
     dificuldade: "Fácil",
     origem: "América do Sul tropical; espécie registrada no Brasil",
     regiao: "Brasil (incluindo ES, MG, RJ, SP, PR, SC e BA); florestas tropicais úmidas",
-    habitat: "Epífita de florestas tropicais úmidas, estabelecendo-se sobre cascas e ramos onde há umidade atmosférica elevada, luz filtrada e circulação de ar. Musgos e líquens podem acompanhar o micro-habitat, mas isso não significa raízes permanentemente encharcadas: a água chega com frequência e o excesso escoa rapidamente.",
+    habitat: "Epífita de florestas úmidas, sobre cascas e ramos com luz filtrada e ar em movimento.",
     descricao: "Pequena e delicada, Stelis cf. aprica forma touceiras compactas de folhas coriáceas e produz racemos finos com numerosas flores amarelo-esverdeadas, de poucos milímetros. Quando várias hastes florescem juntas, o conjunto cria um efeito leve, quase rendado. A espécie Stelis aprica ocorre em áreas tropicais da América do Sul, associada a florestas úmidas e sombreadas. A identificação deste exemplar permanece provisória: espécies de Stelis podem ser muito semelhantes, e a confirmação exige examinar detalhes das sépalas, pétalas e do labelo. Como outras micro-orquídeas epífitas de raízes finas, aprecia umidade atmosférica regular, luz filtrada e circulação de ar, sem permanecer encharcada.",
     caracteristicas: [
     "Micro-orquídea",
@@ -34,6 +34,7 @@ export const stelisCfAprica = {
     "raridade": 3
 },
     mesesFloracao: [6],
+    mesesFloracaoIndicativos: true,
     clima: "Quente a intermediário, úmido, sombreado e bem ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, sombra luminosa, umidade elevada e ventilação constante. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. Mantenha as raízes hidratadas e bem arejadas, sem alternar seca forte com encharcamento. Noites um pouco mais amenas podem ajudar, mas frio intenso não é necessário. Plantas estáveis e bem estabelecidas tendem a produzir mais hastes.",
     iluminacao: {

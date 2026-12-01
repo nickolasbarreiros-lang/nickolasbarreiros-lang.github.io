@@ -37,7 +37,7 @@ export const speckliniaGrobyi = {
         "observacoes": "Prefere baixa luminosidade, com sombra clara e luz indireta constante, sem sol direto. Um sombrite de 60% a 70% é uma referência inicial, com ventilação suave para evitar aquecimento. Folhas pequenas, firmes e crescimento compacto sugerem equilíbrio; sombra profunda demais pode reduzir a brotação e a floração. Amarelecimento e manchas secas pedem maior proteção, pois a planta é sensível ao sol forte. Ajuste a claridade gradualmente.",
         "seloLuz": "azul"
     },
-    "floracao": "Pode florescer em diferentes épocas do ano, com registros ao longo dos doze meses. As hastes finas, geralmente mais longas que as folhas, produzem pequenas flores amarelo-claras a amarelo-esverdeadas, às vezes com nuances rosadas ou arroxeadas. As sépalas medem aproximadamente 4 a 7 mm, e as laterais são parcialmente unidas. As flores podem abrir em sequência ou simultaneamente, conforme o exemplar. Não costuma apresentar perfume perceptível. Cada flor pode durar cerca de 15 dias.",
+    "floracao": "Pode florescer em diferentes épocas do ano, com registros ao longo dos doze meses. As hastes finas, geralmente mais longas que as folhas, produzem pequenas flores amarelo-claras a amarelo-esverdeadas, às vezes com nuances rosadas ou arroxeadas. As flores são minúsculas, com menos de 4 mm. As flores podem abrir em sequência ou simultaneamente, conforme o exemplar. Não costuma apresentar perfume perceptível. Cada flor pode durar cerca de 15 dias.",
     "adubacao": "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; lave placa e raízes regularmente.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Em placas, regue diariamente nos dias quentes e permita que a superfície seque em poucas horas. Em recipientes diminutos, regue quando o material começar a perder umidade, sem chegar à secagem total. Durante períodos frios e chuvosos, reduza a água e aumente a ventilação. O objetivo é umidade frequente com oxigênio constante.",
     "suporte": "🥇 Placa de cortiça, madeira dura ou galho fino — simula o hábito natural e dá máxima oxigenação.\n🥈 Cachepô diminuto e muito vazado — útil em ambiente quente.\n🥉 Vaso de barro muito pequeno e perfurado — opção para locais mais secos.\nUma camada mínima de esfagno é suficiente; o suporte não deve ficar abafado.",
@@ -93,7 +93,7 @@ export const speckliniaGrobyi = {
         "distribuicaoGeografica": "México, América Central e ampla faixa da América do Sul.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/pleurgrobyi.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

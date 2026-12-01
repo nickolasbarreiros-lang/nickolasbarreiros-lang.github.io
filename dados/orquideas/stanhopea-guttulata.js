@@ -226,6 +226,7 @@ export const stanhopeaGuttulata = {
         "montanhaFrio": "Boa adaptação a noites amenas. Proteja de geadas e reduza ligeiramente a água em semanas frias e muito chuvosas."
     },
     "mesesFloracao": [2],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno" }

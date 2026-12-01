@@ -92,7 +92,7 @@ export const renantheraCoccinea = {
         "distribuicaoGeografica": "China meridional · Myanmar · Laos · Vietnã · Tailândia.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/rencoccinea.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -224,6 +224,7 @@ export const renantheraCoccinea = {
         "montanhaFrio": "Boa, desde que protegida de frio intenso. Abaixo de cerca de 15 °C, reduza regas e mantenha a planta mais seca durante a noite."
     },
     "mesesFloracao": [9, 10, 11, 12],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "intermediario" }

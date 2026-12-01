@@ -206,7 +206,7 @@ export const stelisCiliaris = {
     "raridade": 4
   },
   "statusRevisao": "V4.06 — integridade estrutural auditada; galeria incompleta e validação externa pendente",
-  "sinonimo": "Apatostelis ciliaris (combinação histórica; verificar autoria)",
+  "sinonimo": "Apatostelis ciliaris",
   "caracteristicas": [
     "Pleurothallidinae",
     "Flores pequenas de margens ciliadas",
