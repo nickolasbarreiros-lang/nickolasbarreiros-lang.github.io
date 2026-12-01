@@ -43,7 +43,7 @@ export const cyrtopodiumPodophyllum = {
     "formasCultivo": {
         "perfilVisual": "terrestre-rupicola",
         "destaque": "Vaso de Barro",
-        "resumo": "Espécie terrestre ou rupícola de grande porte, consolidada nesta ficha como Cyrtopodium flavum. Requer muita luminosidade, suporte firme, drenagem rápida e redução sazonal das regas após a maturação dos pseudobulbos.",
+        "resumo": "Espécie terrestre ou rupícola de grande porte, tratada como Cyrtopodium flavum. Requer muita luminosidade, suporte firme, drenagem rápida e redução sazonal das regas após a maturação dos pseudobulbos.",
         "metodos": [
             { "nome": "Vaso de Barro", "asset": "vaso-barro", "estrelas": 5, "status": "Mais recomendado na ficha", "texto": "Vaso grande, largo e pesado, com drenagem abundante e estabilidade para hastes altas. Nunca manter água acumulada no fundo." },
             { "nome": "Vaso plástico", "asset": "vaso-plastico", "estrelas": 4, "status": "Alternativa com lastro", "texto": "Recipiente grande e muito perfurado, estabilizado para evitar tombamento. Redobrar atenção à retenção hídrica no repouso." },

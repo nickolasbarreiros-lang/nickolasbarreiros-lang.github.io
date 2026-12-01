@@ -213,7 +213,7 @@ export const blcChiaLin = {
             "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
         }
     ],
-    "alerta": "A receita ilustrada é uma hipótese horticultural para planta adulta, não uma formulação comprovada para este híbrido. Observar secagem e manter drenagem.",
+    "alerta": "A receita ilustrada é um ponto de partida para planta adulta; ajuste conforme a resposta da planta. Observar secagem e manter drenagem.",
     "notaEvidencia": "MACS 1.1 — revisão documental: Rhyncholaeliocattleya Chia Lin é grex híbrido sem habitat natural próprio; orientar substrato pela fisiologia epífita da aliança Cattleya, porte e manejo. Vaso de barro como proposta principal; métodos têm estrelas null e não constituem ranking experimental. Receita visual e textual coincidem: 35% macadâmia média + 30% pinus médio/grosso + 20% brita pequena/média + 15% carvão vegetal médio = 100%. Exatamente duas alternativas editoriais qualitativas, sem percentuais, preservando os materiais de cada composição; as antigas proporções hipotéticas das alternativas foram retiradas por padronização MACS 1.1. Não há homologação quantitativa específica para o grex nem consulta individualizada a até 25 produtores brasileiros; percentuais e suportes NÃO HOMOLOGADOS",
     },
     errosComuns: [

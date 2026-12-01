@@ -48,12 +48,12 @@ export const maxillariaJohannis = {
   "regiao": "Sul e Sudeste do Brasil",
   "habitat": "Florestas tropicais úmidas, incluindo matas montanas da Mata Atlântica · epífita sobre árvores. Faixa altitudinal específica ainda não estabelecida.",
   "clima": "Tropical a intermediário, úmido e ventilado.",
-  "climaFloracao": "O verão é uma referência para a floração. Mantenha crescimento vigoroso, umidade regular e luz filtrada. No litoral, proteja do calor excessivo; na montanha, ajuste a rega durante noites frias. Como referência de cultivo, procure dias entre 20 e 28 °C e noites entre 14 e 20 °C, sem impor choque térmico ou repouso seco, cuja necessidade não está comprovada. Uma diferença moderada entre dia e noite pode ser testada, sem tratá-la como condição obrigatória.",
+  "climaFloracao": "O verão é uma referência para a floração. Mantenha crescimento vigoroso, umidade regular e luz filtrada. No litoral, proteja do calor excessivo; na montanha, ajuste a rega durante noites frias. Como referência de cultivo, procure dias entre 20 e 28 °C e noites entre 14 e 20 °C, sem impor choque térmico ou repouso seco. Uma diferença moderada entre dia e noite é bem-vinda, mas não obrigatória.",
   "iluminacao": {
     "sombrite": "60% a 70% (referência inicial); 70% a 80% no calor intenso",
     "solDireto": "Permitido com restrição",
     "horario": "Somente início da manhã",
-    "observacoes": "Cultive em meia-sombra, com luz filtrada. Os percentuais são referências práticas, não limites medidos para a espécie. Em ambiente quente, aumente a proteção conforme o aquecimento das folhas. Aclimate gradualmente antes de oferecer sol suave no início da manhã. Queimaduras indicam excesso de exposição; brotação fraca pode indicar luz insuficiente.",
+    "observacoes": "Cultive em meia-sombra, com luz filtrada. Os percentuais são uma orientação prática; ajuste conforme a resposta da planta. Em ambiente quente, aumente a proteção conforme o aquecimento das folhas. Aclimate gradualmente antes de oferecer sol suave no início da manhã. Queimaduras indicam excesso de exposição; brotação fraca pode indicar luz insuficiente.",
     "seloLuz": "laranja"
   },
   "floracao": "Cada pseudobulbo pode emitir várias inflorescências mais curtas que as folhas. As flores amarelas, sem ornamentação evidente, medem cerca de 2 cm e possuem pétalas menores que as sépalas e labelo amarelo trilobado. Não apresentam recompensa floral aparente, como néctar ou secreções; isso não significa ausência de perfume. A floração pode ocorrer no verão, com duração de cerca de 15 dias; dezembro a fevereiro são meses indicativos. Perfume, duração de cada flor e reflorescimento da haste ainda são pouco conhecidos.",
@@ -176,7 +176,7 @@ export const maxillariaJohannis = {
     "Aplicar adubo concentrado.",
     "Replantar fora do início do enraizamento."
   ],
-  "dica": "🏆 Observe a direção dos novos brotos e deixe espaço livre acima da planta para os novos crescimentos. Se cultivar em placa, uma camada fina e solta de esfagno junto às raízes ajuda quando a secagem é rápida, sem cobrir os brotos. Regue conforme a umidade real do suporte e evite replantios desnecessários. Anote as datas de floração, a temperatura e a duração das flores: esses registros ajudam a ajustar o manejo desta espécie pouco documentada.",
+  "dica": "🏆 Observe a direção dos novos brotos e deixe espaço livre acima da planta para os novos crescimentos. Se cultivar em placa, uma camada fina e solta de esfagno junto às raízes ajuda quando a secagem é rápida, sem cobrir os brotos. Regue conforme a umidade real do suporte e evite replantios desnecessários. Anote as datas de floração, a temperatura e a duração das flores: esses registros ajudam a ajustar o manejo.",
   "selosCultivo": {
     "rega": {
       "nivel": "frequente"

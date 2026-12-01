@@ -208,7 +208,7 @@ export const prosthecheaFragrans = {
     "Flores potencialmente perfumadas",
     "Identificação comparativa com P. aemula",
     "Brotos e raízes sazonais",
-    "Sem repouso seco obrigatório comprovado"
+    "Sem repouso seco obrigatório"
   ],
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",

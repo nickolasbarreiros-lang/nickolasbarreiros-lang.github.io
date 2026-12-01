@@ -8,7 +8,7 @@ export const masdevalliaInfracta = {
     dificuldade: "Fácil",
     origem: "Brasil e Bolívia",
     regiao: "Brasil Nordeste, Sudeste e Sul; registros confirmados para Espírito Santo e outros estados do Sudeste",
-    habitat: "Epífita de florestas tropicais úmidas, com registros brasileiros em Mata Atlântica e ambientes serranos. Cresce fixada a troncos e ramos, recebendo água frequente, elevada umidade atmosférica e ventilação constante. Referências de cultivo e literatura especializada situam muitas ocorrências em condições intermediárias a montanas; o denominador comum é raiz úmida e oxigenada, não substrato compacto.",
+    habitat: "Epífita de florestas tropicais úmidas, com registros brasileiros em Mata Atlântica e ambientes serranos. Cresce fixada a troncos e ramos, recebendo água frequente, elevada umidade atmosférica e ventilação constante. Muitas ocorrências são em condições intermediárias a montanas; o denominador comum é raiz úmida e oxigenada, não substrato compacto.",
     descricao: "Masdevallia infracta é uma epífita compacta, sem pseudobulbos, que forma touceiras de folhas coriáceas sustentadas por ramicaules curtos. Das laterais surgem inflorescências eretas ou arqueadas, geralmente com uma flor vistosa de cada vez. As sépalas unidas formam uma estrutura tubular com caudas, em tonalidades que variam do amarelo e alaranjado ao vermelho, vinho e púrpura. Distribui-se do Brasil à Bolívia, em ambientes úmidos, inclusive na Mata Atlântica. Tolera condições intermediárias melhor que muitas espécies andinas do gênero, mas depende de raízes continuamente funcionais. No cultivo, combine hidratação frequente com ventilação e evite calor excessivo junto às raízes.",
     caracteristicas: [
     "Miniatura a pequena",
@@ -57,7 +57,7 @@ export const masdevalliaInfracta = {
         "asset": "masdevallia-infracta-placa",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "É coerente com o cultivo documentado pelo Orquidário Aparecida e oferece aeração alta, importante em clima quente."
+        "texto": "Oferece aeração alta, importante em clima quente."
     },
     {
         "nome": "Cachepô de Madeira",

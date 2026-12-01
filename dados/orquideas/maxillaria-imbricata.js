@@ -8,14 +8,14 @@ export const maxillariaImbricata = {
   "origem": "América do Sul tropical, incluindo o Brasil",
   "habitat": "Epífita de florestas tropicais úmidas, incluindo florestas nebulares entre 100 e 1.000 metros de altitude, conforme registros horticulturais. Apresenta rizoma alongado, pseudobulbos achatados e folhas basais sobrepostas. Cresce sobre árvores, em condições de umidade regular e ventilação; a faixa altitudinal registrada não constitui uma exigência rígida de cultivo.",
   "iluminacao": {
-    "observacoes": "Comece com claridade filtrada e circulação de ar, evitando exposição direta intensa enquanto a planta se adapta. Se houver sol suave no início da manhã, observe a resposta antes de aumentar a exposição. Crescimento pouco vigoroso associado a folhas muito escuras pode indicar iluminação insuficiente; manchas secas nas áreas expostas pedem investigação do calor e da luz. O sombreamento indicado é uma referência inicial de cultivo, pois não há medição específica suficiente para definir um limite rígido.",
+    "observacoes": "Comece com claridade filtrada e circulação de ar, evitando exposição direta intensa enquanto a planta se adapta. Se houver sol suave no início da manhã, observe a resposta antes de aumentar a exposição. Crescimento pouco vigoroso associado a folhas muito escuras pode indicar iluminação insuficiente; manchas secas nas áreas expostas pedem investigação do calor e da luz. O sombreamento indicado é um ponto de partida; ajuste conforme a resposta da planta.",
     "sombrite": "60–70% no litoral; 50–60% na montanha, como referência",
     "seloLuz": "laranja",
     "solDireto": "Somente suave após aclimatação",
     "horario": "Início da manhã"
   },
   "rega": "Hidrate completamente as raízes e deixe o excesso escorrer. Em placa, acompanhe diariamente a velocidade de secagem no calor; se a madeira secar depressa demais, ajuste a frequência ou use uma pequena reserva de esfagno solto. Em recipiente, examine a umidade interna antes de regar novamente, evitando saturação prolongada. No frio, espace as regas conforme a evaporação. Pseudobulbos progressivamente enrugados podem indicar falta de água ou raízes danificadas, portanto confira ambas as condições. Não imponha um período de seca prolongada, pois a necessidade de repouso seco não está estabelecida para esta espécie.",
-  "floracao": "Pode florescer em diferentes estações, com registros brasileiros em março, julho e dezembro e registro equatoriano em outubro, sob um sinônimo taxonômico. Não há pico anual comprovado. As flores creme a amarelas, de aproximadamente 3 cm, apresentam labelo trilobado e surgem individualmente em hastes basais de cerca de 4–5 cm. Há relato de néctar e odor desagradável, de intensidade não quantificada. Duração floral e reflorescência na mesma haste permanecem desconhecidas.",
+  "floracao": "Pode florescer em diferentes estações, com registros brasileiros em março, julho e dezembro e registro equatoriano em outubro, sob um sinônimo taxonômico. Não há um pico anual definido. As flores creme a amarelas, de aproximadamente 3 cm, apresentam labelo trilobado e surgem individualmente em hastes basais de cerca de 4–5 cm. Há relato de néctar e odor desagradável, de intensidade não quantificada. Duração floral e reflorescência na mesma haste permanecem desconhecidas.",
   "fotos": [
     "https://www.orchidspecies.com/orphotdir/maxiimbricata.jpg",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB0r_zfutIlVE2QEO76k7wSnP3fwb7lepMN2tsHHtRC-0aAYax_Wx0B8o2&s=10",
@@ -120,7 +120,7 @@ export const maxillariaImbricata = {
     "Flores solitárias de cerca de 3 cm"
   ],
   "descricao": "Maxillaria imbricata é uma orquídea sul-americana de arquitetura vegetativa peculiar, caracterizada pelos crescimentos pendentes e pseudobulbos sobrepostos. Essa disposição confere à planta um aspecto ornamental mesmo quando está sem flores. As folhas alongadas acompanham os segmentos vegetativos, enquanto as flores claras ou amareladas aparecem individualmente em hastes próximas aos pseudobulbos. Seu hábito epífito sugere a importância de raízes bem ventiladas e de um suporte que permita a expansão natural dos crescimentos. Em cultivo, convém oferecer luminosidade filtrada e hidratação regular, observando a resposta individual da planta. A documentação disponível sobre suas exigências específicas e a duração das flores ainda é limitada.",
-  "climaFloracao": "Priorize a continuidade do crescimento, maturação dos pseudobulbos e umidade regular, com luz filtrada e ventilação. Dias de 23–30 °C e noites de 17–23 °C constituem uma referência inicial de manejo, não uma faixa experimental de indução floral. No litoral, evite calor abafado e raízes saturadas; na montanha, proteja de frio prolongado. Não há confirmação de altitude obrigatória, queda térmica mínima ou repouso seco necessário para a floração.",
+  "climaFloracao": "Priorize a continuidade do crescimento, maturação dos pseudobulbos e umidade regular, com luz filtrada e ventilação. Dias de 23–30 °C e noites de 17–23 °C são um ponto de partida para o manejo, ajustável conforme a planta. No litoral, evite calor abafado e raízes saturadas; na montanha, proteja de frio prolongado. Não force queda térmica nem repouso seco para estimular a floração.",
   "mesesFloracao": [
     3,
     7,
@@ -332,7 +332,7 @@ export const maxillariaImbricata = {
     },
     "documentacao": "documentacao/IRR-1.0-INDICE-RARIDADE-RELATIVA.md"
   },
-  "dica": "Instale a planta em uma placa suspensa ou outro suporte que permita aos crescimentos se alongarem sem obstáculos. Evite dobrar os rizomas ou cobrir os pseudobulbos com substrato. Em ambientes quentes, acompanhe diariamente a velocidade de secagem e ajuste a rega à umidade real das raízes. Registre a época de abertura das flores, a temperatura e sua duração, pois essas observações ajudam a aperfeiçoar o cultivo de uma espécie pouco documentada.",
+  "dica": "Instale a planta em uma placa suspensa ou outro suporte que permita aos crescimentos se alongarem sem obstáculos. Evite dobrar os rizomas ou cobrir os pseudobulbos com substrato. Em ambientes quentes, acompanhe diariamente a velocidade de secagem e ajuste a rega à umidade real das raízes. Registre a época de abertura das flores, a temperatura e sua duração, pois essas observações ajudam a ajustar o manejo.",
   "errosComuns": [
     "Enterrar pseudobulbos",
     "Dobrar rizomas pendentes",
@@ -369,7 +369,7 @@ export const maxillariaImbricata = {
     "fenologia": "UFC 2024 pp. 74–75: Lima-Verde 3498 (EAC), 08.VII.2008, flores e frutos; coleta 08.X.2008 sem indicação floral. Barbosa Rodrigues 1877: dezembro, Petrópolis, corroborado Blanco 2008. IOSPE indica quatro estações. Abril Instagram não confirmado; excluir fevereiro colombiano por divergência taxonômica. Revisão bibliográfica anterior: Blanco (2008), DOI 10.3100/1043-4534-13.2.241, registra março no Brasil sob M. carinata e outubro no Equador sob M. bomboizensis. Outubro é indicativo para cultivo brasileiro; abril permanece não confirmado. Texto integral não reconferido nesta edição.",
     "auditoriaGaleria": "Quatro links fornecidos pelo usuário; identidade, licença individual e carregamento ainda pendentes. IOSPE alerta que registros do Equador podem representar M. ferruginea. Galeria provisória."
   },
-  "regiao": "América do Sul tropical; ocorrência no Brasil e Bolívia documentada nas referências consultadas.",
+  "regiao": "América do Sul tropical; com ocorrência no Brasil e na Bolívia.",
   "clima": "Tropical úmido, quente",
   "adaptacaoRegional": {
     "litoralQuente": {

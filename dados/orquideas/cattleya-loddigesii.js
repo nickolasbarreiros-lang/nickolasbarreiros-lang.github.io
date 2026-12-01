@@ -86,8 +86,8 @@ export const cattleyaLoddigesii = {
         "Drenagem rápida"
     ],
     "itens": [
-        { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "50%", "nota": "estrutura e suporte", "finalidade": "Material avaliado em ensaio com mudas da espécie, isolado ou combinado à casca de arroz carbonizada." },
-        { "asset": "casca-arroz-carbonizada", "nome": "Casca de arroz carbonizada", "proporcao": "50%", "nota": "porosidade e drenagem", "finalidade": "Componente da mistura 1:1 testada em plântulas da espécie." }
+        { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "50%", "nota": "estrutura e suporte", "finalidade": "Pode ser usado puro ou combinado à casca de arroz carbonizada, sobretudo em mudas." },
+        { "asset": "casca-arroz-carbonizada", "nome": "Casca de arroz carbonizada", "proporcao": "50%", "nota": "porosidade e drenagem", "finalidade": "Compõe a mistura 1:1 indicada para plantas jovens." }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
     "notaEvidencia": "MACS 1.1 — receita principal corrigida com evidência experimental direta: Sorace (2008), dissertação UEL, 8 tratamentos, 12 repetições, 17 meses, em plântulas de Cattleya loddigesii, encontrou bons resultados com pinus isolado e pinus + casca de arroz carbonizada (1:1 v/v). Receita visual e textual agora 50% pinus + 50% arroz carbonizado = 100%. Schnitzer et al. (2015), Revista Ceres, usaram fibra de coco + pinus + arroz carbonizado (1:1:1) como substrato-base de experimento sobre extrato pirolenhoso; esse estudo NÃO comparou a mistura-base com outros substratos. Não extrapolar resultados de plântulas para adultas nem considerar os percentuais homologados para todo ambiente. Fontes: https://repositorio.uel.br/handle/123456789/10648 ; https://ojs.ceres.ufv.br/ceres/article/view/4222 . Produtores brasileiros com receita quantitativa específica verificada: zero; meta de 25 não atingida. Estrelas dos suportes permanecem nulas, sem ranking experimental."

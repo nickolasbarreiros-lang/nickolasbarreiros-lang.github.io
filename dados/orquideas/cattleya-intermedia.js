@@ -89,7 +89,7 @@ export const cattleyaIntermedia = {
     ],
     "itens": [
         { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "50%", "nota": "estrutura", "finalidade": "Componente de mistura 1:1 estudada na aclimatização de plântulas." },
-        { "asset": "fibra-coco", "nome": "Fibra de coco preparada para cultivo", "proporcao": "50%", "nota": "retenção hídrica", "finalidade": "Componente do ensaio com plântulas; usar material apropriado, lavado e sem excesso de sais." }
+        { "asset": "fibra-coco", "nome": "Fibra de coco preparada para cultivo", "proporcao": "50%", "nota": "retenção hídrica", "finalidade": "Complementa a mistura; usar material apropriado, lavado e sem excesso de sais." }
     ],
     "alerta": "A fibra de coco pode reter mais água que misturas grossas; evitar saturação em cachepô e observar a secagem das raízes.",
     "notaEvidencia": "MACS 1.1: Lone et al. (2008), DOI 10.4025/actasciagron.v30i4.5299, testaram especificamente Cattleya intermedia na ACLIMATIZAÇÃO de plântulas e identificaram fibra de coco e pinus + coco 1:1 como alternativas promissoras. Schnitzer et al. (2010), DOI 10.4025/actasciagron.v32i1.714, avaliaram plântulas com pinus, coco, arroz carbonizado e carvão submetido a tratamento experimental com extrato pirolenhoso; NÃO recomendar o tratamento como manejo doméstico. Dorneles e Trevelin também estudaram plântulas em esfagno e pinus. Receita 50/50 possui evidência experimental específica para a fase juvenil, mas sua recomendação para plantas adultas é extrapolação técnica, NÃO HOMOLOGAÇÃO experimental para adultos. Duas alternativas são qualitativas e não possuem percentuais validados para adultos. Escores de suportes 91/82/80 são heurísticos; meta de 25 produtores brasileiros não comprovada."

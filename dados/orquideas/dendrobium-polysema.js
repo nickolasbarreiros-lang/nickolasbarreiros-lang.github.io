@@ -26,7 +26,7 @@ export const dendrobiumPolysema = {
     ],
     "descricao": "Uma orquídea de aparência quase exótica até entre os Dendrobium! Nativa da Nova Guiné, Dendrobium polysema chama atenção pelas flores claras densamente pintalgadas de verde, castanho e púrpura. A planta forma pseudobulbos robustos de aproximadamente 20 a 50 cm, normalmente com duas folhas coriáceas no ápice, e pode produzir inflorescências de até cerca de 45 cm. Sua origem em florestas úmidas montanas ajuda a explicar a preferência por ambiente fresco, úmido e muito ventilado — combinação que exige atenção especial quando cultivada no litoral quente. As inflorescências arqueadas destacam o desenho irregular das manchas e dão um aspecto escultórico à planta em flor.",
     "origem": "Nova Guiné",
-    "regiao": "Papua-Nova Guiné (POWO); Ilhas Salomão e Vanuatu em tratamento histórico mais amplo",
+    "regiao": "Papua-Nova Guiné; há registros antigos também nas Ilhas Salomão e em Vanuatu",
     "habitat": "Matas úmidas e musgosas de altitude.",
     "clima": "Fresco · úmido · muito ventilado.",
     "climaFloracao": "Prefere clima fresco e úmido, com boa ventilação e noites amenas. A montanha oferece condições mais favoráveis para florescer. No litoral quente, o calor acumulado nas folhas e raízes pode dificultar a floração; mantenha a planta no ponto mais fresco do orquidário. Precisa de umidade regular e hastes maduras, sem repouso seco rigoroso. No período mais frio, diminua as regas apenas se a secagem ficar lenta.",

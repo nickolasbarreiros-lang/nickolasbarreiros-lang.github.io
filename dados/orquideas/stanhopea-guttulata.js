@@ -24,7 +24,7 @@ export const stanhopeaGuttulata = {
         "imagens/Stanhopea guttulata/Stanhopea guttulata3.webp",
         "imagens/Stanhopea guttulata/Stanhopea guttulata4.jpg"
     ],
-    "descricao": "Stanhopea guttulata é uma orquídea brasileira de flores grandes, claras e salpicadas de vermelho-acastanhado, com perfume marcante. Seus pseudobulbos ovoides e sulcados sustentam uma folha ampla, pregueada e elegante. As inflorescências surgem na base dos pseudobulbos e crescem para baixo, geralmente com duas ou três flores; exemplares descritos na literatura apresentam flores com cerca de 12 cm de extensão. É uma epífita da Mata Atlântica, encontrada em árvores de florestas úmidas, inclusive próximas a cursos d’água. A combinação de folhagem exuberante, hastes descendentes e flores de aparência escultórica faz dessa espécie uma representante expressiva do gênero.",
+    "descricao": "Stanhopea guttulata é uma orquídea brasileira de flores grandes, claras e salpicadas de vermelho-acastanhado, com perfume marcante. Seus pseudobulbos ovoides e sulcados sustentam uma folha ampla, pregueada e elegante. As inflorescências surgem na base dos pseudobulbos e crescem para baixo, geralmente com duas ou três flores; há exemplares com flores com cerca de 12 cm de extensão. É uma epífita da Mata Atlântica, encontrada em árvores de florestas úmidas, inclusive próximas a cursos d’água. A combinação de folhagem exuberante, hastes descendentes e flores de aparência escultórica faz dessa espécie uma representante expressiva do gênero.",
     "origem": "Brasil",
     "regiao": "Sudeste do Brasil",
     "habitat": "Floresta tropical úmida; epífita.",

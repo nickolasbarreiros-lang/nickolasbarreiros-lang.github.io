@@ -19,7 +19,7 @@ export const leptotesUnicolor = {
         "imagens/Leptotes unicolor/Leptotes unicolor3.webp",
         "imagens/Leptotes unicolor/Leptotes unicolor4.jpeg"
     ],
-    descricao: "Uma pequena cascata de flores perfumadas! Leptotes unicolor é uma miniatura epífita de crescimento pendente, com folhas finas, quase cilíndricas e carnosas, capazes de armazenar alguma água. As flores surgem em hastes curtas, geralmente uma ou duas por inflorescência, e apresentam tons suaves de rosa a lilás, com cerca de 2 a 2,4 cm nas descrições consultadas. A espécie ocorre no Brasil, Paraguai e nordeste da Argentina, associada a árvores e ambientes de luminosidade filtrada. Seu porte delicado combina com placas pequenas, nas quais as raízes permanecem ventiladas. Em cultivo, aprecia regas frequentes seguidas de secagem, sem manter o suporte permanentemente encharcado.",
+    descricao: "Uma pequena cascata de flores perfumadas! Leptotes unicolor é uma miniatura epífita de crescimento pendente, com folhas finas, quase cilíndricas e carnosas, capazes de armazenar alguma água. As flores surgem em hastes curtas, geralmente uma ou duas por inflorescência, e apresentam tons suaves de rosa a lilás, com cerca de 2 a 2,4 cm. A espécie ocorre no Brasil, Paraguai e nordeste da Argentina, associada a árvores e ambientes de luminosidade filtrada. Seu porte delicado combina com placas pequenas, nas quais as raízes permanecem ventiladas. Em cultivo, aprecia regas frequentes seguidas de secagem, sem manter o suporte permanentemente encharcado.",
     origem: "América do Sul",
     regiao: "Brasil · Argentina",
     habitat: "Ramos de árvores · luz filtrada · epífita.",

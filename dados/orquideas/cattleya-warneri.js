@@ -44,7 +44,7 @@ export const cattleyaWarneri = {
     "formasCultivo": {
         "perfilVisual": "cattleya",
         "destaque": "Vaso de Barro",
-        "resumo": "Cattleya unifoliada de porte grande, com necessidade de suporte firme, aeração abundante e secagem equilibrada. A recomendação principal mantém a preferência por vaso de barro já documentada nesta ficha.",
+        "resumo": "Cattleya unifoliada de porte grande, com necessidade de suporte firme, aeração abundante e secagem equilibrada. A recomendação principal é o vaso de barro.",
         "metodos": [
             { "nome": "Vaso de Barro", "asset": "vaso-barro", "estrelas": 5, "status": "Mais recomendado na ficha", "texto": "Vaso firme e perfurado, dimensionado para duas ou três frentes novas. Permite estabilidade da planta grande, drenagem e secagem controlada." },
             { "nome": "Cachepô de Madeira", "asset": "cesto-madeira", "estrelas": 5, "status": "Muito recomendado", "texto": "Oferece ventilação intensa, especialmente útil em ambiente quente e úmido. Acompanhe a secagem para ajustar as regas." },
@@ -56,7 +56,7 @@ export const cattleyaWarneri = {
         "titulo": "Substrato ideal",
         "contexto": "Mistura sugerida para vaso de barro perfurado",
         "resumo": "Mistura de granulometria média a grossa, com sustentação firme, aeração e drenagem para raízes epífitas.",
-        "justificativa": "Cattleya warneri se beneficia de raízes bem ventiladas e secagem perceptível entre regas. A proporção 35/30/20/15 é hipótese horticultural não ensaiada para esta espécie. Em vaso de barro perfurado, as cascas de macadâmia e pinus oferecem apoio e estrutura, enquanto a perlita e o carvão favorecem a drenagem. Observe a secagem do recipiente e evite manter as raízes encharcadas. Replante preferencialmente quando houver emissão de novas raízes, mantendo a base dos pseudobulbos acima da mistura.",
+        "justificativa": "Cattleya warneri se beneficia de raízes bem ventiladas e secagem perceptível entre regas. A proporção 35/30/20/15 é um ponto de partida; ajuste conforme a secagem. Em vaso de barro perfurado, as cascas de macadâmia e pinus oferecem apoio e estrutura, enquanto a perlita e o carvão favorecem a drenagem. Observe a secagem do recipiente e evite manter as raízes encharcadas. Replante preferencialmente quando houver emissão de novas raízes, mantendo a base dos pseudobulbos acima da mistura.",
         "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         "perfil": ["Raízes epífitas", "Porte grande", "Boa sustentação", "Aeração alta", "Secagem equilibrada"],
         "comportamento": [

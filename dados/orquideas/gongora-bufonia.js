@@ -111,7 +111,7 @@ export const gongoraBufonia = {
         "imagens/Gongora bufonia/Gongora bufonia3.webp",
         "imagens/Gongora bufonia/Gongora bufonia4.webp"
     ],
-    descricao: "Gongora bufonia é uma orquídea epífita brasileira que chama atenção pelas inflorescências longas e pendentes. Seus pseudobulbos sulcados sustentam folhas largas e plissadas, enquanto hastes que podem alcançar dezenas de centímetros exibem numerosas flores cerosas, de formato escultural e perfume marcante. As flores, descritas em referências orquidológicas com cerca de cinco centímetros, apresentam estruturas complexas associadas à polinização por abelhas das orquídeas. Nativa de florestas tropicais úmidas do Brasil, a espécie cresce apoiada em árvores, com raízes expostas à circulação de ar. O hábito floral descendente é uma característica especialmente importante de sua arquitetura natural.",
+    descricao: "Gongora bufonia é uma orquídea epífita brasileira que chama atenção pelas inflorescências longas e pendentes. Seus pseudobulbos sulcados sustentam folhas largas e plissadas, enquanto hastes que podem alcançar dezenas de centímetros exibem numerosas flores cerosas, de formato escultural e perfume marcante. As flores, com cerca de cinco centímetros, apresentam estruturas complexas associadas à polinização por abelhas das orquídeas. Nativa de florestas tropicais úmidas do Brasil, a espécie cresce apoiada em árvores, com raízes expostas à circulação de ar. O hábito floral descendente é uma característica especialmente importante de sua arquitetura natural.",
     origem: "Brasil",
     regiao: "Leste do Brasil · Mata Atlântica",
     habitat: "Florestas úmidas · sobretudo baixas altitudes.",

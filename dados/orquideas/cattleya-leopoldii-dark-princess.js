@@ -44,7 +44,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro estável é o suporte principal para plantas adultas altas; cachepô de madeira aberto é alternativa ventilada. As avaliações de suporte são estimativas, não ensaios comparativos.",
+    "resumo": "Vaso de barro estável é o suporte principal para plantas adultas altas; cachepô de madeira aberto é alternativa ventilada. As notas dos suportes são uma orientação prática.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
@@ -92,7 +92,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
         { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "83,3%", "nota": "estrutura e drenagem", "finalidade": "Mantém espaços amplos de ar e favorece secagem entre regas." },
         { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "16,7%", "nota": "aeração complementar", "finalidade": "Complementa a estrutura na proporção institucional genérica 5:1." }
     ],
-    "alerta": "AOS recomenda drenagem central ampla e estabilidade para a espécie. Não confundir mistura genérica de Cattleyas com ensaio do cultivar; fixar pseudobulbos altos e evitar centro do vaso saturado.",
+    "alerta": "Prefira drenagem central ampla e um recipiente estável. Fixar pseudobulbos altos e evitar centro do vaso saturado.",
     "notaEvidencia": "MACS 1.1: POWO/Kew aceita Cattleya tigrina e trata C. leopoldii como sinônimo. AOS recomenda especificamente vaso de barro, drenagem central ampliada e casca/coco grosso para C. tigrina: https://www.aos.org/explore-orchids/cattleya-alliance/cattleya-tigrina . Fontes comerciais Mogi Mirim, Bioma Plantas e Matsuoka são citadas anteriormente para a espécie ou formas afins, sem reconfirmação individual nesta passagem; nenhuma receita percentual específica para o cultivar foi comprovada. A referência institucional atribuída ao Missouri Botanical Garden usa genericamente para Cattleyas cinco partes de casca de abeto média para uma de carvão horticultural; a substituição por pinus grosso nesta ficha é adaptação técnica: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . Receita 83,3/16,7 é adaptação de referência genérica de grupo, NÃO HOMOLOGAÇÃO experimental para C. tigrina ou Dark Princess. Duas alternativas qualitativas sem percentuais; escores 82/79/78 heurísticos e meta 25 produtores não atingida."
 },
     "errosComuns": [

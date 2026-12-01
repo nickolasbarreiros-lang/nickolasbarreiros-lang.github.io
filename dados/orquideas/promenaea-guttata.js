@@ -57,7 +57,7 @@ export const promenaeaGuttata = {
         titulo: "Substrato ideal",
         contexto: "Mistura leve para vaso pequeno e muito ventilado",
         resumo: "O cultivo principal em vaso exige umidade moderada e aeração constante. Mistura de chips de coco, pinus fino e perlita evita compactação junto ao rizoma.",
-        justificativa: "A receita 40/30/30 é hipótese horticultural não testada especificamente sob o conceito histórico de Promenaea guttata nem sob o táxon aceito. Esta miniatura apresenta raízes delicadas e se beneficia de vaso plástico pequeno e vasado, com umidade regular e boa ventilação. Os chips de coco pequenos lavados ajudam a conservar umidade, a casca de pinus fina oferece apoio e a perlita mantém espaços de ar. Escolha granulometria proporcional ao vaso e às raízes e observe a secagem para evitar compactação ou saturação.",
+        justificativa: "A receita 40/30/30 é um ponto de partida; ajuste conforme a secagem. Esta miniatura apresenta raízes delicadas e se beneficia de vaso plástico pequeno e vasado, com umidade regular e boa ventilação. Os chips de coco pequenos lavados ajudam a conservar umidade, a casca de pinus fina oferece apoio e a perlita mantém espaços de ar. Escolha granulometria proporcional ao vaso e às raízes e observe a secagem para evitar compactação ou saturação.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para o táxon: 40% chips de coco pequenos lavados + 30% casca de pinus fina + 30% perlita de granulometria compatível com o vaso e as raízes.",
         perfil: ["Miniatura epífita", "Raízes delicadas", "Umidade regular", "Alta aeração", "Sombra clara"],
         comportamento: [

@@ -65,7 +65,7 @@ export const coelogyneOvalisVarMiniatum = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Base orgânica arejada, conforme referência genérica AOS para Coelogyne." },
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Base orgânica arejada, indicada para Coelogyne." },
             { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Aumenta porosidade e drenagem, sem compactar o rizoma." }
         ],
         "alerta": "Não enterrar o rizoma nem compactar o esfagno. O nome ‘Miniatum’ é um rótulo horticultural, não uma variedade botânica formal; confirmar a identificação na próxima floração.",

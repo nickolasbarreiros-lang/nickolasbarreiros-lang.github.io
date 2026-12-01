@@ -121,7 +121,7 @@ export const pabstiellaTrifida = {
         "imagens/Pabstiella trifida/Pabstiella trifida3.jpg",
         "imagens/Pabstiella trifida/Pabstiella trifida4.jpg"
     ],
-    "descricao": "Pabstiella trifida é uma pequena orquídea epífita brasileira, de crescimento cespitoso, com ramicaules delicados e folhas estreitas e firmes. Suas inflorescências discretas podem apresentar até duas flores abertas simultaneamente, como documentado em levantamento botânico. O nome da espécie faz referência à forma dividida em três partes de uma estrutura floral. Encontrada em florestas úmidas do leste e sul do Brasil, ocorre inclusive em altitudes inferiores a mil metros, perto de cursos d’água em alguns registros. Sem pseudobulbos evidentes, forma touceiras compactas sobre superfícies vegetais, com raízes finas expostas à umidade do ambiente florestal.",
+    "descricao": "Pabstiella trifida é uma pequena orquídea epífita brasileira, de crescimento cespitoso, com ramicaules delicados e folhas estreitas e firmes. Suas inflorescências discretas podem apresentar até duas flores abertas simultaneamente, um detalhe que vale observar de perto. O nome da espécie faz referência à forma dividida em três partes de uma estrutura floral. Encontrada em florestas úmidas do leste e sul do Brasil, ocorre inclusive em altitudes inferiores a mil metros, perto de cursos d’água em alguns registros. Sem pseudobulbos evidentes, forma touceiras compactas sobre superfícies vegetais, com raízes finas expostas à umidade do ambiente florestal.",
     "origem": "Brasil",
     "regiao": "Leste e Sul do Brasil",
     "habitat": "Matas úmidas e sombreadas · altitudes variáveis, inclusive abaixo de 1.000 m.",

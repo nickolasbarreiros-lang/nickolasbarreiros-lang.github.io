@@ -45,7 +45,7 @@ export const cattleyaNobiliorVarAmaliae = {
     formasCultivo: {
         perfilVisual: "cattleya",
         destaque: "Placa / tronco",
-        resumo: "Montagem epífita aberta, com raízes expostas e secagem rápida. Durante o crescimento ativo requer regas suficientes; depois da maturação dos pseudobulbos, o manejo deve respeitar a estação mais seca. A preferência pelo suporte é uma recomendação técnica, não uma comparação experimental.",
+        resumo: "Montagem epífita aberta, com raízes expostas e secagem rápida. Durante o crescimento ativo requer regas suficientes; depois da maturação dos pseudobulbos, o manejo deve respeitar a estação mais seca. A preferência pelo suporte é uma orientação prática.",
         metodos: [
             { nome: "Placa / tronco", asset: "placa-tronco", estrelas: null, status: "Mais recomendado", texto: "Favorece aeração e secagem rápida, desde que a planta receba água suficiente durante a emissão de raízes e o crescimento ativo. No repouso, reduzir as regas sem permitir desidratação extrema." },
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa muito indicada", texto: "Suporte aberto e firme, com raízes ventiladas e possibilidade de uma pequena mistura grossa. Evite acúmulo de umidade no centro durante a fase seca." },

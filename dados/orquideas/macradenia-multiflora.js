@@ -30,7 +30,7 @@ export const macradeniaMultiflora = {
 
     origem: "América do Sul",
     regiao: "Brasil (Centro-Oeste · Sudeste · Sul) · Paraguai",
-    habitat: "Epífita de ambientes florestais, incluindo matas ciliares e formações úmidas associadas ao Cerrado e florestas tropicais · de terras baixas a cerca de 1.000 m nas referências horticulturais.",
+    habitat: "Epífita de ambientes florestais, incluindo matas ciliares e formações úmidas associadas ao Cerrado e florestas tropicais · de terras baixas a cerca de 1.000 m de altitude, conforme a região.",
     clima: "Intermediário a quente · úmido · boa circulação de ar.",
 
     climaFloracao: "Gosta de clima quente a intermediário, umidade regular e boa ventilação. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Mantenha luz filtrada, raízes ativas e regas regulares ao longo do ano. Plantas bem estabelecidas podem produzir novas hastes e repetir a floração. Não precisa de repouso seco nem de noites muito frias para formar flores.",
@@ -72,7 +72,7 @@ export const macradeniaMultiflora = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para cachepô pequeno e suspenso",
         resumo: "Substrato leve de secagem moderada, com raízes ventiladas e umidade regular durante o crescimento.",
-        justificativa: "Macradenia multiflora se beneficia de cachepô pequeno e suspenso, com raízes ventiladas, sombra adequada e umidade regular. A proporção 45/30/25 é uma hipótese horticultural: a fonte brasileira consultada menciona pinus, mas não valida esta mistura nem seus percentuais. A casca de pinus média oferece apoio, enquanto a perlita grossa e o carvão mantêm a mistura aberta e drenante. Observe a secagem do recipiente para ajustar as regas e evite compactação. A montagem em tronco é outra opção quando a umidade pode ser mantida.",
+        justificativa: "Macradenia multiflora se beneficia de cachepô pequeno e suspenso, com raízes ventiladas, sombra adequada e umidade regular. A proporção 45/30/25 é um ponto de partida; ajuste conforme a secagem. A casca de pinus média oferece apoio, enquanto a perlita grossa e o carvão mantêm a mistura aberta e drenante. Observe a secagem do recipiente para ajustar as regas e evite compactação. A montagem em tronco é outra opção quando a umidade pode ser mantida.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 45% casca de pinus média + 30% perlita grossa + 25% carvão vegetal.",
         perfil: ["Epífita compacta", "Inflorescência pendente", "Umidade regular", "Raízes ventiladas", "Secagem moderada"],
         comportamento: [

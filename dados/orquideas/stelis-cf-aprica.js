@@ -7,9 +7,9 @@ export const stelisCfAprica = {
     sinonimo: "Stelis catharinensis; Stelis crassifolia; Stelis microglossa",
     dificuldade: "Muito fácil",
     origem: "América do Sul tropical; espécie registrada no Brasil",
-    regiao: "Brasil (incluindo ES, MG, RJ, SP, PR, SC e BA em literatura brasileira); florestas tropicais úmidas",
+    regiao: "Brasil (incluindo ES, MG, RJ, SP, PR, SC e BA); florestas tropicais úmidas",
     habitat: "Epífita de florestas tropicais úmidas, estabelecendo-se sobre cascas e ramos onde há umidade atmosférica elevada, luz filtrada e circulação de ar. Musgos e líquens podem acompanhar o micro-habitat, mas isso não significa raízes permanentemente encharcadas: a água chega com frequência e o excesso escoa rapidamente.",
-    descricao: "Pequena e delicada, Stelis cf. aprica forma touceiras compactas de folhas coriáceas e produz racemos finos com numerosas flores amarelo-esverdeadas, de poucos milímetros. Quando várias hastes florescem juntas, o conjunto cria um efeito leve, quase rendado. A espécie Stelis aprica ocorre em áreas tropicais da América do Sul, associada a florestas úmidas e sombreadas. A identificação do exemplar desta ficha permanece provisória: espécies de Stelis podem ser muito semelhantes, e a confirmação exige examinar detalhes das sépalas, pétalas e do labelo. Como outras micro-orquídeas epífitas de raízes finas, aprecia umidade atmosférica regular, luz filtrada e circulação de ar, sem permanecer encharcada.",
+    descricao: "Pequena e delicada, Stelis cf. aprica forma touceiras compactas de folhas coriáceas e produz racemos finos com numerosas flores amarelo-esverdeadas, de poucos milímetros. Quando várias hastes florescem juntas, o conjunto cria um efeito leve, quase rendado. A espécie Stelis aprica ocorre em áreas tropicais da América do Sul, associada a florestas úmidas e sombreadas. A identificação deste exemplar permanece provisória: espécies de Stelis podem ser muito semelhantes, e a confirmação exige examinar detalhes das sépalas, pétalas e do labelo. Como outras micro-orquídeas epífitas de raízes finas, aprecia umidade atmosférica regular, luz filtrada e circulação de ar, sem permanecer encharcada.",
     caracteristicas: [
     "Micro-orquídea",
     "Epífita",
