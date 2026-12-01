@@ -25,8 +25,8 @@ export const cattleyaLeopoldiiDarkPrincess = {
     ],
     "descricao": "Alta, elegante e impossível de passar despercebida, Cattleya tigrina 'Dark Princess' chama atenção pelo porte e pelas florações vistosas. Seus longos pseudobulbos bifoliados sustentam inflorescências com várias flores cerosas, perfumadas e densamente pintalgadas. Neste cultivar, predominam tons escuros de castanho-avermelhado, bronze e vinho, em contraste com o labelo magenta intenso. A espécie também foi amplamente conhecida como Cattleya leopoldii, nome ainda encontrado em coleções. Originária de florestas costeiras e ambientes luminosos do Brasil, cresce como epífita, formando touceiras altas com raízes que apreciam ventilação. O conjunto precisa de espaço e apoio firme, especialmente quando uma planta adulta sustenta diversas flores abertas ao mesmo tempo.",
     "origem": "Brasil",
-    "regiao": "Mata Atlântica do Sul e Sudeste",
-    "habitat": "Florestas costeiras claras · copas ventiladas",
+    "regiao": "Litoral do Sudeste e do Sul, com registro no sul da Bahia",
+    "habitat": "Vive como epífita em árvores e arbustos de matas e restingas do litoral, geralmente em baixa altitude, perto de dunas ou áreas alagadiças, onde as copas recebem boa claridade e ventilação.",
     "clima": "Quente a intermediário · alta luminosidade",
     "climaFloracao": "Gosta de clima quente, muita luminosidade e excelente ventilação, sendo bem adaptada ao litoral. Na montanha, proteja do frio prolongado. Precisa formar pseudobulbos altos e fortes antes de florescer. Após a maturação, deixe as raízes secarem bem entre regas e reduza um pouco o nitrogênio. Noites ligeiramente mais amenas podem ajudar, mas não é necessário provocar frio intenso ou repouso seco severo.",
     "iluminacao": {
@@ -36,7 +36,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
         "observacoes": "Esta Cattleya bifoliada aprecia luminosidade alta para formar pseudobulbos fortes e favorecer hastes florais vigorosas. Um sombrite de 35% a 50% é uma referência inicial, com boa ventilação e atenção ao calor. Depois de aclimatada, pode receber sol direto suave no início da manhã ou no final da tarde, evitando as horas mais quentes. Folhas firmes, de verde médio, e crescimento compacto indicam bom equilíbrio. Folhas muito escuras e pseudobulbos finos podem sugerir pouca luz; amarelecimento rápido ou manchas secas pedem mais proteção. A coloração escura das flores é característica do cultivar e não deve ser usada para medir a luz.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente no verão, entre dezembro e janeiro, podendo apresentar flores até abril. As hastes surgem no alto dos pseudobulbos maduros e carregam numerosas flores cerosas de aproximadamente 7 a 10 cm. O cultivar Dark Princess se destaca pelos tons intensos de castanho ou vinho, pintas escuras e labelo magenta. O perfume costuma ser suave e adocicado, mais perceptível durante o dia. As flores podem durar cerca de 10 a 15 dias.",
+    "floracao": "Floresce principalmente no verão, entre dezembro e fevereiro. As hastes surgem no alto dos pseudobulbos maduros e carregam numerosas flores cerosas de aproximadamente 7 a 10 cm. O cultivar Dark Princess se destaca pelos tons intensos de castanho ou vinho, pintas escuras e labelo magenta. O perfume é marcante, adocicado ou lembrando especiarias. As flores podem durar cerca de 10 a 15 dias.",
     "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias; mantenha nutrição durante alongamento dos pseudobulbos.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante o crescimento, regue abundantemente e permita secagem quase completa antes da próxima aplicação. Após a maturação, aumente o intervalo, acompanhando o clima. No inverno, evite substrato frio e constantemente molhado. A planta tolera melhor breve secagem que abafamento prolongado, mas hastes em crescimento não devem sofrer desidratação repetida.",
     "suporte": "🥇 Vaso de barro pesado, largo o suficiente para estabilidade e com tutor rígido.\n🥈 Cachepô robusto de madeira, preso de forma segura à bancada.\n🥉 Cesta grande para touceiras adultas.\nUse brita ou perlita grossa na base para contrapeso, sem bloquear os furos. Tutores devem ser instalados quando o broto ainda estiver flexível.",
@@ -112,10 +112,10 @@ export const cattleyaLeopoldiiDarkPrincess = {
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
         "morfologiaDimensoes": "Alta, elegante e impossível de passar despercebida, Cattleya tigrina 'Dark Princess' chama atenção tanto pelo porte quanto pelas florações abundantes. Seus longos pseudobulbos bifoliados sustentam cachos com várias flores cerosas e perfumadas, densamente pintalgadas; neste cultivar, predominam tons profundos de castanho-avermelhado, bronze e vinho, contrastando com o labelo mag",
         "habitatAltitudeClima": "Florestas costeiras claras · copas ventiladas | Quente a intermediário · alta luminosidade",
-        "distribuicaoGeografica": "Mata Atlântica do Sul e Sudeste",
+        "distribuicaoGeografica": "Litoral do Sudeste e do Sul, com registro no sul da Bahia",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.aos.org/blog/cattleya-tigrina", "https://travaldo.blogspot.com/2022/03/cattleya-tigrina-tiger-striped-cattleya-care.html",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -246,13 +246,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
         "litoralQuente": "Em regiões litorâneas de clima quente, o calor favorece o crescimento. Forneça luz alta, muita ventilação, vaso pesado e rega matinal. Proteja apenas do sol abrasador do meio-dia.",
         "montanhaFrio": "Tolera noites amenas, mas deve ser protegida de frio intenso. Regue pela manhã para permitir secagem completa."
     },
-    "mesesFloracao": [
-        12,
-        1,
-        2,
-        3,
-        4
-    ],
+    "mesesFloracao": [12, 1, 2],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente", "quedaTermica": true }

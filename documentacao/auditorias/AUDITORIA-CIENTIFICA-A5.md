@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A5 (41ª à 50ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as propostas foram aprovadas e aplicadas na branch (não publicadas) nas 10 fichas. Na *Pumpkin Festival*, os meses 3 a 6 e 11 estão marcados como indicativos, e o link errado da RHS foi substituído pela página do OrchidRoots nos dados da revisão científica. As fichas sem campo interno de fontes continuam sem ele. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

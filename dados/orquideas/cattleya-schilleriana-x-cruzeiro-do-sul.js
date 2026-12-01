@@ -8,9 +8,8 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
     "dificuldade": "Moderada",
     "caracteristicas": [
         "Híbrido hortícola brasileiro",
-        "Mais vigoroso que Cattleya schilleriana pura",
         "Porte compacto a médio",
-        "Flores cerosas, pintalgadas e duráveis",
+        "Flores cerosas e pintalgadas",
         "Herança radicular sensível",
         "Replante somente com raízes ativas",
         "Boa adaptação a clima quente e ventilado"
@@ -34,7 +33,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         "observacoes": "Este híbrido aprecia luminosidade alta e filtrada para formar pseudobulbos compactos e favorecer boas florações. Um sombrite de 40% a 50% é uma referência inicial, com boa ventilação e proteção contra calor excessivo. Depois de aclimatada, pode receber sol direto suave no início da manhã ou no final da tarde, evitando as horas mais quentes. Folhas firmes, de verde médio a verde-claro, e crescimento compacto indicam bom equilíbrio. Folhas muito escuras e brotações alongadas podem sugerir pouca luz; amarelecimento intenso e manchas secas pedem mais proteção. Aumente a exposição gradualmente, observando a resposta da planta.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente no inverno, entre junho e agosto, conforme referência de cultivo brasileira, após a maturação dos pseudobulbos. As flores são cerosas, com sépalas e pétalas pintalgadas ou manchadas e labelo geralmente rosado a magenta. Por ser um cruzamento, cores, formato, tamanho e quantidade de flores por haste podem variar entre exemplares. O perfume e a duração das flores ainda são pouco conhecidos.",
+    "floracao": "Floresce principalmente entre o inverno e o início da primavera, de junho a setembro, após a maturação dos pseudobulbos; a época pode variar entre exemplares. As flores são cerosas, com sépalas e pétalas pintalgadas ou manchadas e labelo geralmente rosado a magenta. Por ser um cruzamento, cores, formato, tamanho e quantidade de flores por haste podem variar entre exemplares. O perfume e a duração das flores ainda são pouco conhecidos.",
     "rega": "Molhe bem durante a formação dos brotos, mas só repita quando o substrato estiver próximo da secagem. Após a maturação, aumente o intervalo entre regas, sem deixar pseudobulbos murcharem excessivamente. Evite água acumulada nas bainhas, regas noturnas e o uso de cachepôs decorativos fechados. Se a planta murchar com o substrato ainda úmido, verifique imediatamente as raízes.",
     "adubacao": "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; em clima quente, confira a duração na tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; enquanto as raízes novas tiverem menos de 2 cm, dilua apenas 0,25 g em 1 litro de água.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     substrato: ["Casca de pinus média + perlita grossa + carvão vegetal + chips de coco lavados","Casca de macadâmia média + argila expandida + carvão vegetal + casca de pinus grossa"],
@@ -82,7 +81,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         "distribuicaoGeografica": "Sem distribuição natural.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "baixa",
-        "fontes": [
+        "fontes": ["https://orchidroots.com/display/summary/orchidaceae/101058304/", "https://orchidroots.com/display/summary/orchidaceae/100925233/", "https://www.flickr.com/photos/sylvio-orquideas/30103449287",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -214,7 +213,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Use luz forte filtrada, ventilação contínua, regas matinais e recipiente que não retenha água durante as semanas chuvosas.",
         "montanhaFrio": "Proteja de frio prolongado e reduza regas nos dias nublados. Mantenha alta luminosidade para evitar brotos fracos."
     },
-    "mesesFloracao": [6, 7, 8],
+    "mesesFloracao": [6, 7, 8, 9],
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente" }

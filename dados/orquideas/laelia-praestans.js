@@ -10,9 +10,8 @@ export const laeliaPraestans = {
     dificuldade: "Difícil",
     caracteristicas: [
         "Espécie brasileira compacta",
-        "Flores grandes de ~7,5 cm",
-        "Epífita da Mata Atlântica",
-        "Floração de primavera"
+        "Flores grandes de ~7,5 a 10 cm",
+        "Epífita da Mata Atlântica"
     ],
     fotos: [
         "imagens/Laelia praestans/Laelia praestans1.jpg",
@@ -20,7 +19,7 @@ export const laeliaPraestans = {
         "imagens/Laelia praestans/Laelia praestans3.jpg",
         "imagens/Laelia praestans/Laelia praestans4.jpg"
     ],
-    descricao: "Compacta na planta e generosa na flor! Cattleya praestans é uma espécie brasileira de pequeno porte que surpreende com flores de cerca de 7,5 cm, muito grandes em relação aos seus pseudobulbos curtos. Os tons variam do lilás ao púrpura, geralmente com labelo mais intenso e garganta clara ou amarelada. Vive como epífita nas florestas úmidas do Sudeste e floresce na primavera; a altitude moderada de seus registros não implica exigência de frio intenso.esar da origem montana, registros entre aproximadamente 700 e 900 m mostram que ela não deve ser tratada como uma espécie estritamente fria.",
+    descricao: "Compacta na planta e generosa na flor! Cattleya praestans é uma espécie brasileira de pequeno porte que surpreende com flores de cerca de 7,5 a 10 cm, muito grandes em relação aos seus pseudobulbos curtos. Os tons variam do lilás ao púrpura, geralmente com labelo mais intenso e garganta clara ou amarelada. Vive como epífita nas florestas úmidas do Sudeste, com registros entre cerca de 700 e 900 metros, e não deve ser tratada como espécie estritamente fria. A época de floração pode variar, com registros que vão do outono à primavera.",
     origem: "Brasil",
     regiao: "Espírito Santo e Minas Gerais",
     habitat: "Mata Atlântica úmida · epífita · 700–900 m.",
@@ -33,7 +32,7 @@ export const laeliaPraestans = {
         observacoes: "Prefere luminosidade alta e filtrada, sem receber o mesmo sol intenso de espécies rupícolas. Um sombrite próximo de 50% é uma referência inicial, ajustável entre 40% e 60% conforme a resposta da planta. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, com boa ventilação. Folhas firmes e crescimento compacto indicam equilíbrio; folhas muito escuras e crescimento alongado podem sugerir pouca luz. Amarelecimento brusco e manchas secas pedem mais proteção. Faça mudanças gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente de maio a julho. As inflorescências curtas surgem junto aos novos crescimentos e produzem geralmente uma flor grande, ocasionalmente duas, com cerca de 7,5 cm. Sépalas e pétalas largas variam do lilás ao magenta, enquanto o labelo apresenta púrpura mais intenso e centro claro ou amarelado. As flores são levemente perfumadas. A duração pode variar conforme as condições de cultivo.",
+    floracao: "Floresce principalmente de maio a julho, embora a época registrada vá do outono à primavera. As inflorescências curtas surgem junto aos novos crescimentos e produzem geralmente uma flor grande, ocasionalmente duas, com cerca de 7,5 a 10 cm. Sépalas e pétalas largas variam do lilás ao magenta, enquanto o labelo apresenta púrpura mais intenso e centro claro ou amarelado. As flores são levemente perfumadas. A duração pode variar conforme as condições de cultivo.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias. \n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante brotação e emissão de raízes, regue abundantemente e permita que a mistura perca boa parte da umidade antes da próxima irrigação. A espécie aprecia umidade atmosférica, mas precisa de oxigênio nas raízes. Após o amadurecimento do pseudobulbo, diminua discretamente a frequência sem impor seca prolongada. Em montagem, pode exigir regas muito frequentes no verão quente.",
     suporte: "🥇 Cachepô pequeno e muito vazado.\n🥈 Vaso pequeno de barro, que ajuda a dissipar calor e acelerar a secagem.\n🥉 Placa de cortiça ou madeira, ótima para aeração, porém exigindo regas mais frequentes.\nO recipiente deve ser proporcional à planta, sem grande volume de substrato sobrando.",
@@ -86,12 +85,12 @@ export const laeliaPraestans = {
         "nome": "Cattleya praestans",
         "statusTaxonomico": "Espécie/nome infraespecífico tratado como aceito na revisão taxonômica de referência.",
         "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
-        "morfologiaDimensoes": "Compacta na planta e generosa na flor! Cattleya praestans é uma espécie brasileira de pequeno porte que surpreende com flores de cerca de 7,5 cm, muito grandes em relação aos seus pseudobulbos curtos. Os tons variam do lilás ao púrpura, geralmente com labelo mais intenso e garganta clara ou amarelada. Vive como epífita nas florestas úmidas do Sudeste e floresce na primavera; ap",
+        "morfologiaDimensoes": "Compacta na planta e generosa na flor! Cattleya praestans é uma espécie brasileira de pequeno porte que surpreende com flores de cerca de 7,5 a 10 cm, muito grandes em relação aos seus pseudobulbos curtos. Os tons variam do lilás ao púrpura, geralmente com labelo mais intenso e garganta clara ou amarelada. Vive como epífita nas florestas úmidas do Sudeste e floresce na primavera; ap",
         "habitatAltitudeClima": "Mata Atlântica úmida · epífita · 700–900 m. | Quente a intermediário · úmido e ventilado.",
         "distribuicaoGeografica": "Espírito Santo e Minas Gerais.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/laelpraestans.htm", "http://cattleyaorchidsource.blogspot.com/2010/02/laelia-praestans.html", "https://www.br-orquidea.com.br/portugues/default.asp?id=plantas_detalhes2&pd=256&ct=1",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
