@@ -13,8 +13,8 @@ export const prosthecheaFragrans = {
   ],
   "descricao": "O perfume é um dos encantos da Prosthechea fragrans! Essa orquídea apresenta pseudobulbos com folhas firmes e flores claras, de aparência delicada, que podem liberar uma fragrância agradável. O nome fragrans faz referência justamente a essa característica, muito apreciada por quem gosta de orquídeas perfumadas. Na natureza, vive em ambientes florestais, geralmente apoiada sobre árvores. Suas flores não precisam ser enormes para chamar a atenção: a combinação de formas elegantes, cores suaves e aroma faz da espécie uma presença especial na coleção. Como existem espécies parecidas, vale observar bem os detalhes da flor.",
   "origem": "América Tropical",
-  "regiao": "América tropical; identificação de exemplares brasileiros requer comparação com Prosthechea aemula.",
-  "habitat": "Vive principalmente sobre árvores em florestas tropicais, com raízes expostas à circulação de ar e à umidade ambiental. Prefere superfícies que não permaneçam encharcadas.",
+  "regiao": "México, América Central e América do Sul, chegando ao Sul do Brasil",
+  "habitat": "Epífita de florestas tropicais do México à América do Sul, incluindo o Brasil, do nível do mar até cerca de 1.200 metros de altitude. Cresce sobre árvores, com as raízes bem arejadas e boa umidade no ar.",
   "clima": "Quente a intermediário conforme procedência; evitar superaquecimento de vasos.",
   "climaFloracao": "Prefere clima quente a intermediário, luz filtrada abundante e boa ventilação. Pode florescer no litoral e na montanha, desde que protegida de temperaturas extremas. Regue durante a formação dos novos pseudobulbos e permita boa secagem entre regas. Crescimentos maduros e raízes saudáveis favorecem as flores perfumadas. Não precisa de choque térmico nem de repouso seco rigoroso.",
   "iluminacao": {
@@ -24,7 +24,7 @@ export const prosthecheaFragrans = {
     "observacoes": "Prefere luminosidade moderada e filtrada, com boa ventilação e proteção contra o calor excessivo. Um sombrite de 50% a 70% é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã. Folhas firmes e crescimento compacto sugerem equilíbrio; folhas muito escuras e pouca floração podem indicar sombra excessiva. Amarelecimento, manchas secas e aquecimento foliar pedem maior proteção. Ajuste a exposição gradualmente.",
     "seloLuz": "amarelo"
   },
-  "floracao": "Floresce principalmente entre novembro e janeiro nas regiões onde ocorre naturalmente, podendo variar em cultivo. As hastes curtas sustentam geralmente de três a dez flores, com cerca de 3 cm. Sépalas e pétalas branco-esverdeadas a creme contrastam com o labelo branco marcado por linhas arroxeadas. O perfume é doce e intenso, por vezes levemente cítrico, lembrando mel. A duração das flores varia conforme as condições de cultivo.",
+  "floracao": "Floresce principalmente no começo do outono, em março e abril. Hastes curtas, de cerca de 8 cm, sustentam geralmente de duas a cinco flores de 4 a 6 cm. Sépalas e pétalas branco-esverdeadas a creme contrastam com o labelo branco marcado por linhas arroxeadas. O perfume é doce e intenso, lembrando mel e baunilha, às vezes com toque cítrico. A floração dura cerca de 25 dias.",
   "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g/L de substrato drenante. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
   "rega": "Regue de forma regular quando surgirem brotos e raízes, molhando completamente a mistura e deixando escorrer. Em vasos de casca, carvão e componentes leves, espere o substrato perder parte da umidade antes de repetir; em placas, observe a secagem mais rápida. Depois que os pseudobulbos amadurecerem, reduza moderadamente a frequência se o crescimento desacelerar. Evite tanto raízes constantemente molhadas quanto seca severa, que pode desidratar a planta.",
   "suporte": "O vaso de barro ventilado é útil para acomodar pseudobulbos maduros e raízes ativas sem retenção excessiva no centro. Em placa, fixe a planta na direção de crescimento e aumente a frequência de rega enquanto surgirem raízes novas. Cesto de madeira é alternativa quando o ambiente tem boa umidade, mas não substitui o controle de secagem. Em árvore viva, escolha posição protegida do calor intenso e acompanhe a fixação inicial. Evite mudanças de suporte durante a formação das novas raízes.",
@@ -48,7 +48,7 @@ export const prosthecheaFragrans = {
     "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": [
+    "fontes": ["https://orquideasjph.wordpress.com/2016/10/07/anacheilium-fragrans/",
       "https://cotram.org/taxa/index.php?clid=0&taxauthid=1&tid=28538",
       "https://www.acguanacaste.ac.cr/paginas-de-especies/plantas/734-orchidaceae/6245-i-prosthechea-fragrans-i-orchidiaceae"
     ],
@@ -182,11 +182,7 @@ export const prosthecheaFragrans = {
     "montanhaFrio": "Temperaturas moderadas podem favorecer a duração floral, mas exigem menor frequência de rega se a secagem desacelerar. Evite água retida nas bainhas e mantenha ventilação durante noites frias.",
     "montanhaFria": ""
   },
-  "mesesFloracao": [
-    11,
-    12,
-    1
-  ],
+  "mesesFloracao": [3,4],
   "selosCultivo": {
     "rega": {
       "nivel": "moderada",
@@ -210,8 +206,7 @@ export const prosthecheaFragrans = {
   "caracteristicas": [
     "Epífita simpodial",
     "Pseudobulbos",
-    "Flores potencialmente perfumadas",
-    "Identificação comparativa com P. aemula",
+    "Flores perfumadas",
     "Brotos e raízes sazonais",
     "Sem repouso seco obrigatório"
   ],

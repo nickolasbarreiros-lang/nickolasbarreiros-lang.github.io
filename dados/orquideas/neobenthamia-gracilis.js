@@ -20,10 +20,10 @@ export const neobenthamiaGracilis = {
         "imagens/Neobenthamia gracilis/Neobenthamia gracilis3.jpg",
         "imagens/Neobenthamia gracilis/Neobenthamia gracilis4.jpg"
     ],
-    "descricao": "Polystachya neobenthamia, conhecida no cultivo como Neobenthamia gracilis, é uma orquídea africana de silhueta incomum. Forma touceiras de caules delgados, eretos e folhosos, semelhantes a pequenos bambus, que podem alcançar aproximadamente dois metros. No topo aparecem inflorescências densas, quase esféricas, com numerosas flores brancas e perfumadas; o labelo exibe uma região amarela delimitada por pequenas marcas rosadas. É nativa do leste da Tanzânia, onde ocupa faces rochosas expostas e saliências com musgo, em altitudes variadas. O contraste entre os caules altos e os buquês compactos torna sua floração especialmente marcante.",
+    "descricao": "Polystachya neobenthamia, conhecida no cultivo como Neobenthamia gracilis, é uma orquídea africana de silhueta incomum. Forma touceiras de caules delgados, eretos e folhosos, semelhantes a pequenos bambus, que geralmente medem de 0,5 a 1,2 metro, às vezes mais. No topo aparecem inflorescências densas, quase esféricas, com numerosas flores brancas e perfumadas; o labelo exibe uma região amarela delimitada por pequenas marcas rosadas. É nativa do leste da Tanzânia, onde ocupa faces rochosas expostas e saliências com musgo, em altitudes variadas. O contraste entre os caules altos e os buquês compactos torna sua floração especialmente marcante.",
     "origem": "Tanzânia",
     "regiao": "Leste da Tanzânia",
-    "habitat": "Faces rochosas expostas e saliências com musgo · cerca de 450–1.800 m segundo Flora of Tropical East Africa.",
+    "habitat": "Planta da Tanzânia que cresce em encostas e paredões rochosos, muitas vezes entre musgos e folhas acumuladas, de cerca de 400 a 2.000 metros de altitude, em locais com bastante claridade e boa drenagem.",
     "clima": "Quente a ameno · alta luz.",
     "climaFloracao": "Gosta de clima quente a ameno, muita claridade e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegida de frio intenso. A floração depende de caules plenamente maduros, raízes saudáveis e crescimento vigoroso. Regue bem na fase ativa e diminua um pouco a frequência depois da maturação, sem provocar seca severa. Touceiras grandes costumam produzir inflorescências mais cheias.",
     "iluminacao": {
@@ -33,7 +33,7 @@ export const neobenthamiaGracilis = {
         "observacoes": "Exige luminosidade alta para formar caules robustos e favorecer a floração, com mais claridade que muitas orquídeas epífitas. Um sombrite de 30% a 50% é uma referência inicial, com boa ventilação. Depois de aclimatada, admite sol suave somente no início da manhã, evitando o sol forte e o superaquecimento. Folhas muito escuras e caules finos podem indicar pouca luz; amarelecimento rápido e manchas secas pedem maior proteção. Aumente a exposição gradualmente.",
         "seloLuz": "vermelho"
     },
-    "floracao": "Floresce principalmente entre outubro e fevereiro, podendo apresentar floradas em outras épocas, inclusive julho. As inflorescências terminais formam buquês densos, quase esféricos, com numerosas flores brancas de aproximadamente 1 a 2,5 cm. O labelo apresenta centro amarelo e pequenas pintas rosadas ou arroxeadas. O perfume é doce, às vezes com uma leve nota refrescante. Cada flor pode durar cerca de 15 dias, e a abertura sucessiva mantém o buquê vistoso por mais tempo.",
+    "floracao": "Floresce principalmente entre outubro e fevereiro, podendo apresentar floradas em outras épocas, inclusive julho. As inflorescências terminais formam buquês densos, quase esféricos, com numerosas flores brancas de aproximadamente 1 a 2,5 cm. O labelo apresenta centro amarelo e pequenas pintas rosadas ou arroxeadas. O perfume é doce, às vezes com uma leve nota refrescante. Cada flor pode durar cerca de um mês, e a abertura sucessiva mantém o buquê vistoso por mais tempo.",
     "adubacao": "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> substitua o adubo antigo por uma nova dose a cada 90 dias.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Quando os caules novos deixarem de alongar e as folhas estiverem expandidas, passe para 20 dias e retome o intervalo de 10 dias quando surgirem novos brotos. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante o crescimento ativo, mantenha o substrato uniformemente úmido, regando abundantemente e deixando toda a água excedente escoar. Por ser terrestre, tolera mais retenção que muitas epífitas, mas não aceita solo lodoso, compactado ou sem oxigênio. No período frio, reduza a frequência e mantenha apenas umidade residual. Seca severa no verão paralisa a expansão dos caules, resseca folhas e pode abortar a formação das inflorescências apicais.",
     "suporte": "🥇 Vaso grande e pesado de barro, cerâmica ou plástico espesso: evita tombamento pelo peso da parte aérea.\n🥈 Jardineira profunda e drenada: permite formar touceiras densas e alinhadas.\n🥉 Canteiro protegido: excelente para jardins tropicais de sombra clara, desde que o solo seja solto e drenante.\nUse tutores de bambu, fibra ou madeira desde o início do alongamento, antes que os caules se inclinem ou quebrem.",
@@ -86,12 +86,12 @@ export const neobenthamiaGracilis = {
         "nome": "Polystachya neobenthamia",
         "statusTaxonomico": "Nome aceito usado na ficha: Polystachya neobenthamia.",
         "sinonimosPrincipais": "Neobenthamia gracilis (sinônimo homotípico, segundo POWO/Kew).",
-        "morfologiaDimensoes": "Polystachya neobenthamia, conhecida no cultivo como Neobenthamia gracilis, é uma orquídea africana de silhueta incomum. Forma touceiras de caules delgados, eretos e folhosos, semelhantes a pequenos bambus, que podem alcançar aproximadamente dois metros. No topo aparecem inflorescências densas, quase esféricas, com numerosas flores brancas e perfumadas; o labelo exibe uma região amarela delimitada por pequenas marcas rosadas. É nativa do leste da Tanzânia, onde ocupa faces rochosas expostas e saliências com musgo, em altitudes variadas. O contraste entre os caules altos e os buquês compactos torna sua floração especialmente marcante.",
+        "morfologiaDimensoes": "Polystachya neobenthamia, conhecida no cultivo como Neobenthamia gracilis, é uma orquídea africana de silhueta incomum. Forma touceiras de caules delgados, eretos e folhosos, semelhantes a pequenos bambus, que geralmente medem de 0,5 a 1,2 metro, às vezes mais. No topo aparecem inflorescências densas, quase esféricas, com numerosas flores brancas e perfumadas; o labelo exibe uma região amarela delimitada por pequenas marcas rosadas. É nativa do leste da Tanzânia, onde ocupa faces rochosas expostas e saliências com musgo, em altitudes variadas. O contraste entre os caules altos e os buquês compactos torna sua floração especialmente marcante.",
         "habitatAltitudeClima": "Rochas e encostas · 380–2.000 m. | Quente a ameno · alta luz.",
         "distribuicaoGeografica": "Leste da Tanzânia.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.monaconatureencyclopedia.com/neobenthamia-gracilis-2/?lang=en",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -223,6 +223,7 @@ export const neobenthamiaGracilis = {
         "montanhaFrio": "Proteja de geadas e ventos muito frios. Em semanas frias e chuvosas, reduza bastante a água, mantendo o substrato apenas levemente úmido e bem aerado."
     },
     "mesesFloracao": [7, 10, 11, 12, 1, 2],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "intermediario" }

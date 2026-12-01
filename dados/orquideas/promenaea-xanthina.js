@@ -23,8 +23,8 @@ export const promenaeaXanthina = {
     ],
     descricao: "Promenaea xanthina é uma pequena joia brasileira: planta compacta, de pseudobulbos baixos e folhas finas, capaz de produzir flores cerosas proporcionalmente grandes, amarelas e delicadamente perfumadas. As hastes surgem junto à base dos pseudobulbos e normalmente carregam uma ou duas flores que permanecem próximas à folhagem. É uma espécie de aparência delicada, mas bastante vigorosa quando encontra o equilíbrio certo entre umidade, raízes arejadas, luz filtrada e temperaturas não excessivas. Em coleções ainda é amplamente conhecida como Promenaea xanthina, embora o tratamento taxonômico atual do Kew a inclua em Promenaea stapelioides subsp. xanthina.",
     origem: "Brasil",
-    regiao: "Nordeste, Sudeste e Sul do Brasil",
-    habitat: "Epífita de florestas montanas úmidas e protegidas, chegando a cerca de 1.700 m.",
+    regiao: "Sudeste e Sul do Brasil",
+    habitat: "Pequena epífita das matas úmidas e nubladas da Serra do Mar, no Sudeste e no Sul do Brasil. Cresce sobre galhos cobertos de musgo, às vezes sobre rochas, entre cerca de 700 e 1.700 metros de altitude.",
     clima: "Intermediário a fresco, úmido e muito ventilado.",
     climaFloracao: "Gosta de clima intermediário a fresco, umidade elevada e noites amenas. A montanha oferece condições mais favoráveis à floração; no litoral quente, procure um local fresco e muito ventilado. Mantenha luz filtrada e regas regulares durante o crescimento. Depois que os pseudobulbos amadurecerem, reduza levemente a frequência, sem provocar seca prolongada. O calor noturno persistente pode dificultar a formação dos botões.",
     iluminacao: {
@@ -34,7 +34,7 @@ export const promenaeaXanthina = {
         observacoes: "Prefere baixa luminosidade, com luz indireta em sombra clara, sem sol direto sobre as folhas finas. Um sombrite de 70% a 80% é uma referência inicial em ambientes quentes, com ventilação constante. Folhas firmes e novos pseudobulbos vigorosos sugerem equilíbrio; sombra muito fechada pode reduzir crescimento e floração. Amarelecimento, pontas secas e folhas aquecidas pedem mais proteção. Ajuste a claridade gradualmente.",
         seloLuz: "azul"
     },
-    floracao: "Floresce principalmente da primavera ao verão, entre setembro e fevereiro, podendo variar conforme o cultivo. As hastes curtas surgem junto à base dos pseudobulbos e produzem geralmente uma ou duas flores cerosas, com aproximadamente 3 a 5 cm. As flores são amarelas, com pequenos pontos avermelhados no labelo. O perfume costuma ser suave e agradável, embora possa ser pouco perceptível em alguns exemplares. A floração dura cerca de 15 dias.",
+    floracao: "Floresce principalmente no começo do verão, em dezembro e janeiro. As hastes curtas, de cerca de 3 a 4 cm, surgem junto à base dos pseudobulbos e produzem geralmente uma ou duas flores cerosas, com aproximadamente 3 a 5 cm. As flores são amarelas, com pequenos pontos avermelhados no labelo, e têm perfume suave. A floração dura cerca de 15 dias.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Intercale regas com água pura para evitar depósitos de sais. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Quando os brotos ainda estão pequenos e sem raízes novas, regue com parcimônia, evitando água acumulada junto às brotações. Quando os novos crescimentos estiverem quase maduros e com raízes ativas, mantenha regas regulares, deixando o substrato apenas levemente úmido entre irrigações, sem encharcar nem permitir seca prolongada. Ajuste a frequência à secagem real do recipiente e reduza gradualmente após a maturação, sem desidratar a planta.",
     suporte: [
@@ -95,7 +95,7 @@ export const promenaeaXanthina = {
         "distribuicaoGeografica": "Brasil: regiões Nordeste, Sudeste e Sul conforme a circunscrição de Promenaea stapelioides subsp. xanthina adotada por POWO/Kew; não restringir apenas ao Sudeste e Sul.",
         "cultivoPremiacao": "A American Orchid Society recomenda para o gênero Promenaea vasos pequenos e rasos ou cestos com mistura de granulometria fina a média que drene e retenha alguma umidade; orienta pouca água enquanto brotações são pequenas e raízes novas ainda não surgiram, seguida de regas regulares no crescimento ativo. A fonte australiana OSCOV menciona cultivo de P. xanthina em vasos pequenos com mistura drenante, sem validar percentuais. Não foi encontrado ensaio específico comparando os quatro suportes ou a receita 45/40/15; premiações individuais não foram validadas em registro primário.",
         "confianca": "Taxonomia e distribuição: alta (POWO). Morfologia: moderada (monografia do gênero e diagnóstico histórico da espécie). Cultivo: recomendações de gênero AOS e fonte secundária OSCOV; evidência quantitativa de substrato/suportes insuficiente, MACS Classe D.",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2016/09/20/promenaea-xanthina/",
             "POWO/Kew, subespécie aceita — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77306839-1",
             "POWO/Kew, Promenaea xanthina como sinônimo — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:655073-1",
             "AOS, Promenaea: Care and Culture Card — https://www.aos.org/explore/promenaea",
@@ -229,7 +229,7 @@ export const promenaeaXanthina = {
         litoralQuente: { texto: "É cultivável com 70% a 80% de sombreamento, alta ventilação e substrato pequeno e aerado, mas noites muito quentes podem reduzir vigor e floração." },
         montanhaFrio: { texto: "Noites frescas e alta umidade favorecem a espécie, desde que o substrato não permaneça frio e saturado." }
     },
-    mesesFloracao: [9, 10, 11, 12, 1, 2],
+    mesesFloracao: [12,1],
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "ameno", "quedaTermica": true }

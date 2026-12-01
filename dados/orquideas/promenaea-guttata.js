@@ -27,7 +27,7 @@ export const promenaeaGuttata = {
     "descricao": "Promenaea guttata é o nome histórico de uma miniatura brasileira hoje incluída em Promenaea stapelioides subsp. xanthina. Forma pequenas touceiras de pseudobulbos arredondados, cada um com folhas finas e delicadas. Suas inflorescências curtas geralmente apresentam uma ou duas flores vistosas, grandes em relação à planta, com fundo amarelado ou esverdeado e desenhos castanhos de intensidade variável. A combinação das manchas e do labelo destacado tornou esse nome conhecido entre colecionadores. O grupo ocorre como epífita em florestas úmidas do leste e sul do Brasil, onde a aparência floral pode variar bastante entre populações.",
     "origem": "Brasil",
     "regiao": "Leste e Sul do Brasil",
-    "habitat": "Florestas tropicais úmidas · epífita.",
+    "habitat": "Pequena epífita brasileira de florestas úmidas do leste e do sul do país. Cresce sobre troncos e galhos, em clima de quente a fresco, com sombra luminosa, umidade alta e ar circulando ao redor das raízes.",
     "clima": "Quente a ameno · úmido · sombreado.",
     "climaFloracao": "Prefere clima intermediário a ameno, com sombra luminosa, umidade elevada e boa ventilação. A montanha costuma favorecer a floração; no litoral quente, proteja principalmente das noites abafadas. Mantenha as raízes hidratadas, mas não deixe o substrato constantemente encharcado. Pseudobulbos maduros e temperaturas moderadas ajudam a produzir flores. Não precisa de repouso seco prolongado nem de frio intenso.",
     "iluminacao": {
@@ -94,7 +94,7 @@ export const promenaeaGuttata = {
         "distribuicaoGeografica": "Leste e Sul do Brasil.",
         "cultivoPremiacao": "Recomendações de vaso e substrato são inferências horticulturais; não há ensaio quantitativo específico nem premiação confirmada nesta matriz.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/promguttata.htm",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -226,6 +226,7 @@ export const promenaeaGuttata = {
         "montanhaFrio": "Adaptação muito boa; apenas reduza regas conforme a evaporação diminuir para evitar saturação prolongada no frio."
     },
     "mesesFloracao": [11, 12, 1, 2],
+    "mesesFloracaoIndicativos": true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "ameno" }
