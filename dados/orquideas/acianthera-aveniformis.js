@@ -8,7 +8,7 @@ export const aciantheraAveniformis = {
     dificuldade: "Muito fácil",
     origem: "Brasil",
     regiao: "Mata Atlântica do Sul do Brasil, em ambientes florestais úmidos",
-    habitat: "Micro-orquídea epífita de crescimento reptante, registrada em floresta tropical úmida. Há referência de ocorrência em baixa altitude, em torno de 400 metros, em condições quentes. Para o cultivo, isso indica sombra luminosa, ar úmido, ventilação suave e proteção contra o ressecamento das raízes finas.",
+    habitat: "Micro-orquídea epífita de crescimento reptante, de floresta tropical úmida. Ocorre em baixa altitude, em torno de 400 metros, em condições quentes. Para o cultivo, isso indica sombra luminosa, ar úmido, ventilação suave e proteção contra o ressecamento das raízes finas.",
     descricao: "Uma verdadeira miniatura da nossa flora! Esta micro-orquídea brasileira, atualmente aceita por Kew como Pabstiella aveniformis, cresce horizontalmente sobre cascas de árvores em ambientes florestais úmidos. Seu porte é diminuto, com segmentos vegetativos delicados e flores de aproximadamente 3 mm, discretas à primeira vista e fascinantes quando observadas de perto. O epíteto aveniformis faz referência à semelhança com grãos de aveia. Registros em altitudes relativamente baixas, em torno de 400 m, mostram que não deve ser tratada automaticamente como planta de clima frio. Em cultivo, o desafio é manter umidade frequente, luz difusa e circulação de ar sem deixar as raízes finas desidratarem.",
     caracteristicas: ["Micro-orquídea", "Crescimento reptante", "Flores ~3 mm", "Sul do Brasil", "~400 m", "Quente a intermediária", "Pleurothallidinae"],
     fotos: [

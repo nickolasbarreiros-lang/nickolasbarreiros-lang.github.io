@@ -216,7 +216,7 @@ export const aciantheraTeres = {
     "raridade": 3
   },
   "statusRevisao": "V4.06 — integridade estrutural auditada; galeria incompleta e validação externa pendente",
-  "sinonimo": "Pleurothallis teres (combinação histórica; autoria a verificar)",
+  "sinonimo": "Pleurothallis teres",
   "caracteristicas": [
     "Folhas carnosas quase cilíndricas",
     "Hábito rupícola documentado",

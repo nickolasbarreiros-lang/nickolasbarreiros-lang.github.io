@@ -23,7 +23,7 @@ export const dichaeaPendula = {
         "imagens/Dichaea pendula/Dichaea pendula3.jpeg",
         "imagens/Dichaea pendula/Dichaea pendula4.webp"
     ],
-    descricao: "Dichaea pendula forma longas hastes flexíveis que se arqueiam e pendem, revestidas por pequenas folhas em duas fileiras. Sem pseudobulbos, a planta lembra uma delicada cortina verde, pontuada por flores solitárias que surgem nas axilas das folhas. As flores são discretas, geralmente amareladas, com cerca de 1 a 2 cm e labelo de formato característico. Seus frutos podem apresentar pequenas projeções na superfície, detalhe útil para reconhecer a espécie. Distribui-se amplamente pela América tropical, em florestas úmidas de diferentes altitudes. No Brasil, há registros tanto em ambientes amazônicos quanto em florestas da Mata Atlântica.",
+    descricao: "Dichaea pendula forma longas hastes flexíveis que se arqueiam e pendem, revestidas por pequenas folhas em duas fileiras. Sem pseudobulbos, a planta lembra uma delicada cortina verde, pontuada por flores solitárias que surgem nas axilas das folhas. As flores são discretas, geralmente amareladas, com cerca de 1 a 2 cm e labelo de formato característico. Seus frutos podem apresentar pequenas projeções na superfície, detalhe útil para reconhecer a espécie. Distribui-se amplamente pela América tropical, em florestas úmidas de diferentes altitudes. No Brasil, ocorre na Amazônia e na Mata Atlântica.",
     origem: "América Tropical",
     regiao: "Caribe · América Central · América do Sul",
     habitat: "Florestas úmidas tropicais · epífita ou rupícola · altitude variável.",

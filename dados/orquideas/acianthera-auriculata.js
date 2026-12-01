@@ -8,7 +8,7 @@ export const aciantheraAuriculata = {
     dificuldade: "Muito fácil",
     origem: "Brasil e Bolívia",
     regiao: "Brasil — Nordeste, Sudeste e Sul; também registrada na Bolívia",
-    habitat: "Epífita de florestas estacionais e outros ambientes florestais tropicais. Há registros brasileiros em floresta mesófila semidecidual e em capões de mata montanos; na Serra do Ouro Branco foi coletada em torno de 1.400 m, e no Paraná há registro ecológico próximo de 1.169 m.",
+    habitat: "Epífita de florestas estacionais e outros ambientes florestais tropicais. No Brasil, ocorre em floresta mesófila semidecidual e em capões de mata montanos; na Serra do Ouro Branco foi coletada em torno de 1.400 m, e no Paraná, perto de 1.169 m.",
     descricao: "Pequena, elegante e fácil de subestimar fora da floração, Acianthera auriculata revela seu caráter quando as hastes curtas surgem junto às folhas coriáceas e carregam várias flores de poucos milímetros. A literatura brasileira descreve plantas com cerca de 7–10 cm de altura, folhas estreitas e inflorescências sublaxas com 4–7 flores. A coloração não é absolutamente uniforme entre exemplares e fotografias: materiais botânicos descrevem flores amarelas, enquanto registros fotográficos mostram também tons amarelados, alaranjados e vináceos. É uma epífita de ampla distribuição brasileira, mas vários registros estudados vêm de ambientes de altitude moderada a elevada.",
     caracteristicas: ["Miniatura", "Epífita", "7–10 cm", "4–7 flores por inflorescência", "Folhas coriáceas e estreitas", "Pleurothallidinae", "Brasil e Bolívia", "Registros montanos"],
     fotos: [
