@@ -19,10 +19,10 @@ export const lockhartiaLunifera = {
         "imagens/Lockhartia lunifera/Lockhartia lunifera3.jpeg",
         "imagens/Lockhartia lunifera/Lockhartia lunifera4.jpg"
     ],
-    descricao: "Uma orquídea que parece ter sido trançada à mão! Lockhartia lunifera forma caules finos, eretos ou pendentes, inteiramente revestidos por pequenas folhas achatadas e sobrepostas, como escamas organizadas em duas fileiras. Essa arquitetura incomum faz a planta parecer uma trança verde e dispensa pseudobulbos volumosos. Entre as folhas superiores surgem inflorescências discretas, geralmente com uma flor por haste, de coloração amarelada e delicadas marcas castanhas no labelo. As flores são pequenas, com cerca de 1 cm de largura nos exemplares descritos em estudos florísticos. Nativa do Brasil, cresce sobre árvores, inclusive em trechos de floresta próximos a cursos de água, onde os ramos recebem luz filtrada e circulação de ar.",
+    descricao: "Uma orquídea que parece ter sido trançada à mão! Lockhartia lunifera forma caules finos, eretos ou pendentes, inteiramente revestidos por pequenas folhas achatadas e sobrepostas, como escamas organizadas em duas fileiras. Essa arquitetura incomum faz a planta parecer uma trança verde e dispensa pseudobulbos volumosos. Entre as folhas superiores surgem inflorescências discretas, geralmente com uma a três flores por haste, de coloração amarelada e delicadas marcas castanhas no labelo. As flores são pequenas, com cerca de 1 cm de largura nos exemplares descritos em estudos florísticos. Nativa do Brasil, cresce sobre árvores, inclusive em trechos de floresta próximos a cursos de água, onde os ramos recebem luz filtrada e circulação de ar.",
     origem: "Brasil",
     regiao: "Brasil tropical e subtropical",
-    habitat: "Epífita em florestas úmidas · galhos ventilados.",
+    habitat: "Epífita em florestas úmidas e estacionais e também no Cerrado, geralmente perto de rios, lagos ou riachos, do Norte ao Sul do Brasil, em galhos ventilados que recebem luz filtrada.",
     clima: "Quente a intermediário · úmido e ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade regular e boa ventilação, sendo adequada ao litoral. Na montanha, proteja do frio prolongado. A floração surge em caules maduros e pode continuar com flores sucessivas nas pontas. Mantenha luz filtrada abundante e regas regulares durante o crescimento. Não faça repouso seco e preserve os caules verdes, que ainda podem produzir flores.",
     iluminacao: {
@@ -32,7 +32,7 @@ export const lockhartiaLunifera = {
         observacoes: "Prefere luminosidade moderada a intensa e filtrada, com ventilação constante para evitar o superaquecimento das folhas sobrepostas. Um sombrite de 50% a 60% é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã, evitando o sol forte. Caules firmes e crescimento regular sugerem equilíbrio; caules muito alongados e frágeis podem indicar pouca luz. Amarelecimento brusco, manchas secas e folhas aquecidas pedem mais proteção. Ajuste a exposição gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer em janeiro, fevereiro, abril, junho, novembro e dezembro, conforme o ambiente. As pequenas inflorescências surgem perto das pontas dos caules de folhas sobrepostas, semelhantes a tranças, e produzem geralmente uma ou duas flores. Cada flor mede aproximadamente 1 a 2 cm, com sépalas e pétalas amarelas e labelo recortado, marcado de castanho. O perfume costuma ser imperceptível. O conjunto da floração pode durar de 15 dias a três semanas.",
+    floracao: "Floresce principalmente da primavera ao verão, entre novembro e fevereiro. As pequenas inflorescências surgem perto das pontas dos caules de folhas sobrepostas, semelhantes a tranças, e produzem geralmente de uma a três flores. Cada flor mede aproximadamente 1 a 2 cm, com sépalas e pétalas amarelas e labelo recortado, marcado de castanho. O perfume ainda é pouco documentado. O conjunto da floração pode durar de 15 dias a três semanas.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; uma vez por mês, lave o suporte com água sem fertilizante para remover sais acumulados.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Regue com frequência durante crescimento e calor, sobretudo em plantas montadas. Depois de cada irrigação, permita boa aeração e perda do excesso de água antes da próxima. A espécie não tolera seca prolongada, mas raízes permanentemente saturadas também se deterioram. Regue preferencialmente pela manhã para que as bainhas foliares não permaneçam molhadas durante a noite.",
     suporte: "🥇 Placa inclinada de cortiça, galho rugoso ou madeira dura: acompanha o hábito pendente e facilita o escoamento da água.\n🥈 Cesto pequeno e suspenso, muito ventilado.\n🥉 Vaso pequeno e raso com mistura extremamente aberta, sem forçar os caules a permanecerem eretos.",
@@ -89,7 +89,7 @@ export const lockhartiaLunifera = {
         "distribuicaoGeografica": "Brasil tropical e subtropical.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://www.scielo.br/j/hoehnea/a/WSxwFWtMWhZMNkjBJnmCqyp/?lang=pt",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -220,7 +220,7 @@ export const lockhartiaLunifera = {
         litoralQuente: { texto: "Adapta-se a regiões litorâneas quentes quando montada ou cultivada em cesto, com sombra clara e ventilação constante. Evite calor abafado, regas noturnas e esfagno em excesso." },
         montanhaFrio: { texto: "Em regiões serranas, desde que protegida de frio intenso e geadas. Ajuste a rega à menor evaporação e mantenha as bainhas secas durante noites frias." }
     },
-    mesesFloracao: [1, 2, 4, 6, 11, 12],
+    mesesFloracao: [11,12,1,2],
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }

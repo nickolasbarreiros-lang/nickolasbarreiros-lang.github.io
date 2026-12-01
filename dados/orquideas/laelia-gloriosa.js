@@ -33,7 +33,7 @@ export const laeliaGloriosa = {
         observacoes: "Exige luminosidade alta para formar pseudobulbos vigorosos e favorecer a floração. Um sombrite de 30% a 50% é uma referência inicial, com ventilação constante e proteção contra calor excessivo. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde, evitando o sol forte prolongado. Folhas firmes e verde-claras indicam bom equilíbrio; folhas muito escuras e floração escassa podem sugerir falta de luz. Amarelecimento intenso, manchas secas e folhas superaquecidas pedem mais proteção. Ajuste a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Pode florescer em maio, junho e novembro, conforme o ambiente. As hastes terminais podem alcançar cerca de um metro e carregar de oito a quinze flores cerosas. Sépalas e pétalas castanhas, com margens onduladas, contrastam com o labelo branco a rosado. O perfume apresenta notas cítricas e atrai abelhas polinizadoras. As flores são relativamente pouco duradouras, com variações conforme as condições de cultivo.",
+    floracao: "Floresce principalmente em maio e junho, no outono e início do inverno. As hastes terminais podem alcançar cerca de um metro e carregar de oito a quinze flores cerosas. Sépalas e pétalas castanhas, com margens onduladas, contrastam com o labelo branco a rosado. O perfume apresenta notas cítricas e atrai abelhas; a polinização é feita pela abelha sem ferrão Trigona spinipes. As flores são relativamente pouco duradouras, com variações conforme as condições de cultivo.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante, distribuído na superfície, longe dos brotos e raízes. <strong>Período:</strong> avalie a reposição após cinco meses da aplicação; confira a duração na tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e as folhas expandidas, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante a emissão de brotos e raízes novas, regue abundantemente e permita secagem rápida antes da próxima irrigação. Após a maturação dos pseudobulbos, aumente moderadamente o intervalo, especialmente em períodos frios ou nublados, sem causar enrugamento severo.",
     suporte: "🥇 Cesto grande e robusto de madeira, firmemente suspenso ou fixado.\n🥈 Vaso de barro pesado, largo e muito furado.\n🥉 Fixação definitiva em tronco de árvore, apenas onde não haja geadas e seja possível regar durante o estabelecimento.",
@@ -91,7 +91,7 @@ export const laeliaGloriosa = {
         "distribuicaoGeografica": "América do Sul tropical; no Brasil, registros nas cinco macrorregiões segundo POWO e Flora do Brasil 2020.",
         "cultivoPremiacao": "Suporte robusto e receita de substrato são inferências horticulturais; não há ensaio específico de proporções nem premiação documentada nesta matriz.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://proflora.jbrj.gov.br/html/Schomburgkia%20gloriosa_2012.html", "https://link.springer.com/article/10.1007/s00114-024-01941-5",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -222,7 +222,7 @@ export const laeliaGloriosa = {
         litoralQuente: { texto: "Ao calor de litoral quente quando recebe luminosidade elevada, ventilação constante, rega abundante durante o crescimento e secagem rápida. Fixe firmemente o recipiente contra vento e tombamento." },
         montanhaFrio: { texto: "Tolera noites amenas, mas deve ser protegida de geadas e de períodos frios prolongados com raízes molhadas. Mantenha alta luminosidade mesmo no inverno." }
     },
-    mesesFloracao: [5, 6, 11],
+    mesesFloracao: [5,6],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

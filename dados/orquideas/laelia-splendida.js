@@ -24,7 +24,7 @@ export const laeliaSplendida = {
     descricao: "Laelia splendida é uma orquídea de presença marcante, conhecida por muitos colecionadores pelo antigo nome Schomburgkia splendida. Forma pseudobulbos robustos e, quando adulta, lança hastes florais longas que elevam as flores bem acima da folhagem. As flores são grandes, vistosas e de aspecto tropical, fazendo desta uma espécie especialmente interessante para espaços claros e bem ventilados. Apesar do porte imponente, seu cultivo é relativamente direto quando recebe bastante luz, raízes arejadas e uma boa alternância entre rega abundante e secagem. As inflorescências podem reunir várias flores e criar um efeito de destaque acima da planta, especialmente quando observadas à distância. Seu porte exige espaço para que as hastes se desenvolvam livremente e possam ser apreciadas por inteiro.",
     origem: "América do Sul",
     regiao: "Colômbia e Equador",
-    habitat: "Epífita ou rupícola de ambientes tropicais claros e ventilados.",
+    habitat: "Epífita ou rupícola em matas secas da Colômbia e do Equador, muitas vezes à beira de rios, em locais claros, expostos e ventilados, geralmente entre cerca de 600 e 1.500 metros, com registros de até 3.300 metros.",
     clima: "Quente a intermediário, luminoso e ventilado.",
     climaFloracao: "Gosta de clima quente a intermediário, bastante claridade e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegida do frio intenso. Pseudobulbos maduros e raízes saudáveis favorecem hastes fortes. Regue bem durante o crescimento e permita boa secagem entre regas, especialmente quando a atividade diminuir. Não precisa de noites muito frias nem de seca rigorosa para florescer.",
     iluminacao: {
@@ -34,7 +34,7 @@ export const laeliaSplendida = {
         observacoes: "Exige luminosidade alta para formar pseudobulbos fortes e favorecer a floração. Um sombrite de 30% a 50% é uma referência inicial, ajustável conforme a intensidade do calor e a ventilação. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde; evite sol forte sobre folhas não adaptadas. Folhas firmes e crescimento compacto indicam bom equilíbrio; crescimento verde-escuro e ausência de flores podem sugerir sombra excessiva. Amarelecimento rápido e manchas secas pedem mais proteção. Aumente a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente de fevereiro a abril e de outubro a novembro em registros de coleções botânicas, podendo variar no cultivo brasileiro. As hastes terminais podem alcançar cerca de um metro e produzir de oito a quinze flores grandes, cerosas e brilhantes, com aproximadamente 6 a 10 cm. Sépalas e pétalas púrpura-escuras apresentam margens muito onduladas, contrastando com o labelo rosado de centro claro. O perfume é pouco conhecido. O conjunto da floração pode durar cerca de quatro semanas.",
+    floracao: "Floresce principalmente de fevereiro a abril e de outubro a novembro em registros de coleções botânicas, podendo variar no cultivo brasileiro. As hastes terminais podem alcançar cerca de um metro e produzir de oito a quinze flores grandes, cerosas e brilhantes, com aproximadamente 6 a 10 cm. Sépalas e pétalas púrpura-escuras apresentam margens muito onduladas, contrastando com o labelo rosado de centro claro. O perfume é pouco conhecido. As flores são descritas como duradouras.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g por litro de substrato drenante. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação, conferindo a tabela térmica do fabricante. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os novos brotos estiverem completamente desenvolvidos e as folhas expandidas, passe para 30 dias. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Regue abundantemente enquanto novos brotos e raízes estiverem ativos, deixando o suporte secar parcialmente antes da próxima irrigação. Com pseudobulbos maduros, aumente moderadamente o intervalo entre regas. Evite raízes permanentemente molhadas.",
     suporte: [
@@ -230,7 +230,8 @@ export const laeliaSplendida = {
         litoralQuente: { texto: "Muito boa adaptação. Calor não costuma ser o principal problema; ofereça muita luz, circulação de ar e secagem relativamente rápida das raízes." },
         montanhaFrio: { texto: "Boa adaptação. Tolera noites mais frescas, mas deve ser protegida de frio intenso e de substrato frio e constantemente saturado." }
     },
-    mesesFloracao: [2, 3, 4, 10, 11],
+    mesesFloracao: [2,3,4,10,11],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }

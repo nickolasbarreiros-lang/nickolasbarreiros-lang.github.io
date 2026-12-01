@@ -27,7 +27,7 @@ export const howearaLavaBurst = {
         observacoes: "Prefere luminosidade moderada a intensa, bem filtrada, para formar pseudobulbos firmes e hastes florais vigorosas. Um sombrite de 50% a 60% é uma referência inicial, com boa ventilação e proteção contra calor excessivo. Depois de aclimatada, admite sol direto muito suave somente no início da manhã. Folhas firmes e crescimento compacto sugerem equilíbrio; folhas muito escuras e pseudobulbos pequenos podem indicar pouca luz. Amarelecimento rápido e manchas secas pedem mais proteção. Ajuste gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer mais de uma vez ao ano, após a maturação dos novos pseudobulbos. Há registros de outubro em cultivo internacional, sem época fixa definida para o Brasil. As hastes finas e ramificadas carregam numerosas flores estreladas, com cerca de 2 a 3 cm, em tons vermelho-vivos a vermelho-alaranjados e detalhes claros ou amarelos no centro. O cultivar Puanani geralmente não apresenta perfume perceptível. A inflorescência pode permanecer vistosa por até cerca de dois meses em condições favoráveis.",
+    floracao: "Pode florescer mais de uma vez ao ano, após a maturação dos novos pseudobulbos. Há registros de outubro em cultivo internacional, sem época fixa definida para o Brasil. As hastes finas e ramificadas carregam numerosas flores pequenas e estreladas, em tons vermelho-vivos a vermelho-alaranjados e detalhes claros ou amarelos no centro. O cultivar Puanani geralmente não apresenta perfume perceptível. A duração da floração ainda é pouco documentada.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Uma vez por mês, irrigue o substrato abundantemente apenas com água para remover sais acumulados.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Regue quando a superfície começar a secar, mantendo umidade leve e regular sem deixar o miolo do vaso saturado. Os pseudobulbos pequenos guardam pouca água e não devem enrugar repetidamente. No inverno ou em períodos chuvosos, reduza apenas de acordo com a evaporação real.",
     suporte: "🥇 Vaso plástico pequeno e muito perfurado.\n🥈 Cachepô pequeno e bem ventilado.\n🥉 Vaso de barro pequeno em ambientes onde a secagem não seja rápida demais.",
@@ -85,7 +85,7 @@ export const howearaLavaBurst = {
         "distribuicaoGeografica": "Ancestrais tropicais americanos.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchids.org/grexes/87845", "https://www.orchidweb.com/orchids/oncidiinae/hybrids/howeara-lava-burst-puanani-am-aos-hwra-mini-primi-x-rdza-secunda",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -219,6 +219,7 @@ export const howearaLavaBurst = {
         montanhaFrio: { texto: "Reduza as regas apenas nos períodos frios de baixa evaporação e proteja de temperaturas muito baixas." }
     },
     mesesFloracao: [10],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "quente" }

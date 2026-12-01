@@ -1,6 +1,14 @@
 # Auditoria científica — grupo A10 (91ª à 100ª ficha em ordem alfabética)
 
-Data: 01/12/2026. Índices (IDC/IAR) fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as propostas foram aprovadas e aplicadas em 01/12/2026, com a regra do autor do site: **quando não houver época de floração encontrada, manter o calendário original do Orquidário.** Desvios em relação às propostas:
+
+- **Laelia splendida:** mantidos o calendário (fevereiro a abril e outubro a novembro) e a frase de época, agora com a marca de calendário indicativo. Não há época com fonte brasileira; os meses originais coincidem com os que o Smithsonian informa para o hemisfério norte.
+- **Leomesezia Lava Burst:** mantido outubro e a frase de época, com a marca de indicativo. Não há fonte brasileira.
+- **Jacquiniella globosa:** mantidos os meses originais, marcados como indicativos, como já proposto.
+
+As demais propostas foram aplicadas, pois há época de floração em fonte brasileira. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

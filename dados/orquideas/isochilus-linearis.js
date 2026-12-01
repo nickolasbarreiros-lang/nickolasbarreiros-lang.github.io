@@ -17,7 +17,7 @@ export const isochilusLinearis = {
     descricao: "À primeira vista, parece quase uma pequena touceira de capim — até que as pontas dos caules se enchem de flores! Isochilus linearis forma touceiras densas, com caules finos, agrupados, eretos a arqueados e sem pseudobulbos. As folhas são estreitas, lineares a lanceoladas, distribuídas ao longo dos caules. É predominantemente epífita ou rupícola, habitando florestas tropicais úmidas; algumas referências também registram ocorrência terrestre. As inflorescências são curtas e terminais, reunindo pequenas flores tubulares, geralmente orientadas para o mesmo lado. A coloração é frequentemente rosada a violácea, mas pode variar entre populações. As flores apresentam forte tendência à autopolinização e à cleistogamia, podendo permanecer pouco abertas. A espécie possui distribuição extremamente ampla, do México a grande parte da América tropical, inclusive no Brasil, e ocorre desde altitudes relativamente baixas até montanhas elevadas, o que ajuda a explicar a grande variação de resposta à temperatura em cultivo.",
     origem: "América Tropical",
     regiao: "Caribe · América Central · América do Sul",
-    habitat: "Florestas tropicais úmidas · hábito principalmente epífito ou rupícola · 300–3.900 m.",
+    habitat: "Florestas tropicais úmidas, muito comum à beira de cursos d’água na Mata Atlântica, em locais protegidos do sol direto. É principalmente epífita ou rupícola, às vezes terrestre, do nível do mar até cerca de 3.000 metros de altitude.",
     clima: "Intermediário a quente · ampla tolerância.",
     climaFloracao: "Adapta-se a diferentes altitudes, mas prefere umidade regular, luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, conforme a procedência da planta; em regiões quentes, evite principalmente noites abafadas. Seus caules têm pouca reserva de água, por isso não devem passar por seca prolongada. Mantenha os novos crescimentos saudáveis e maduros, sem provocar choque térmico para estimular flores.",
     iluminacao: {
@@ -27,7 +27,7 @@ export const isochilusLinearis = {
         observacoes: "Prefere luminosidade moderada e filtrada, sem sombra profunda nem sol forte. Um sombrite de 50% a 70% é uma referência inicial, com boa ventilação e proteção contra calor excessivo. Depois de aclimatada, admite sol muito suave somente no início da manhã. Caules firmes e crescimento regular indicam equilíbrio; caules excessivamente longos e moles podem sugerir pouca luz. Folhas amareladas e pontas secas podem indicar excesso de sol, baixa umidade ou outros fatores; observe o conjunto da planta antes de ajustar. Faça mudanças gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer em março e de julho a outubro, com destaque para o inverno. As inflorescências curtas surgem nas pontas dos caules maduros e reúnem geralmente de três a oito flores pequenas e tubulares, com cerca de 1 a 1,3 cm, em tons rosados, lilases ou esbranquiçados. Algumas flores permanecem parcialmente fechadas e podem se autopolinizar. Geralmente não apresenta perfume perceptível. A floração pode durar aproximadamente 20 a 25 dias.",
+    floracao: "Floresce principalmente na primavera; o período de setembro a novembro é uma referência indicativa. As inflorescências curtas surgem nas pontas dos caules maduros e reúnem geralmente de três a oito flores pequenas e tubulares, com cerca de 1 a 1,3 cm, em tons rosados, lilases ou esbranquiçados. Algumas flores permanecem parcialmente fechadas e podem se autopolinizar. Geralmente não apresenta perfume perceptível. A floração pode durar aproximadamente 20 a 25 dias.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Lave o suporte mensalmente com água pura.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha umidade regular e volte a regar antes que a touceira permaneça seca por muito tempo. Ao mesmo tempo, permita a entrada de ar no substrato entre as regas. As plantas deste gênero não devem secar por completo. No inverno, apenas acompanhe a menor evaporação e reduza proporcionalmente a frequência.",
     suporte: "🥇 Cachepô de madeira bem vazado.\n🥈 Vaso de barro pequeno e raso.\n🥉 Vaso plástico pequeno e bem perfurado.\n🏅 Placa de cortiça em ambiente de alta umidade, com regas frequentes.",
@@ -84,7 +84,7 @@ export const isochilusLinearis = {
         "distribuicaoGeografica": "Caribe, América Central e América do Sul.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orquideasjph.wordpress.com/2017/05/21/isochilus-linearis/", "http://orquideasgauchas.net/P_desc_especie.php?cod_especie=259",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -215,7 +215,8 @@ export const isochilusLinearis = {
         litoralQuente: { texto: "Muito boa para procedências adaptadas a temperaturas intermediárias ou quentes. Mantenha luz filtrada, umidade regular e forte ventilação, evitando calor abafado no centro da touceira." },
         montanhaFrio: { texto: "Excelente para muitas procedências. Ajuste a água à menor evaporação e proteja contra geadas; não deixe o substrato secar completamente." }
     },
-    mesesFloracao: [3, 7, 8, 9, 10],
+    mesesFloracao: [9,10,11],
+    mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente" }

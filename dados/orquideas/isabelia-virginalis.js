@@ -16,7 +16,7 @@ export const isabeliaVirginalis = {
     descricao: "Isabelia virginalis é uma miniatura de crescimento rastejante que forma delicados tapetes de pseudobulbos minúsculos. Cada pseudobulbo é envolvido por bainhas de fibras entrelaçadas, semelhantes a uma pequena cesta, e sustenta uma folha fina como agulha. As flores solitárias ou em pares são discretas, geralmente branco-creme a róseo-claras, com labelo branco, medindo cerca de um centímetro. Essa arquitetura singular permite reconhecer a planta mesmo fora da floração. Nativa de florestas da Mata Atlântica e regiões vizinhas da América do Sul, cresce sobre árvores e rochas, formando colônias de aparência rendada.",
     origem: "América do Sul",
     regiao: "Sul e Sudeste do Brasil · Paraguai · Argentina (Misiones)",
-    habitat: "Epífita ou rupícola · ambientes sazonais claros.",
+    habitat: "Epífita ou rupícola em matas ciliares, capões e outras formações da Mata Atlântica, geralmente em locais bem iluminados, no alto das copas e nas bordas da floresta, em ambientes de ritmo sazonal.",
     clima: "Intermediário · ventilado, com secagem rápida.",
     climaFloracao: "Gosta de clima intermediário, bastante claridade filtrada e raízes que sequem rapidamente após as regas. Pode florescer no litoral e na montanha, desde que não enfrente frio intenso ou abafamento constante. Os pequenos pseudobulbos precisam amadurecer em um ambiente bem ventilado. Quando o crescimento diminuir, espace um pouco as regas conforme a secagem. Não é necessário impor uma longa seca para estimular flores.",
     iluminacao: {
@@ -26,7 +26,7 @@ export const isabeliaVirginalis = {
         observacoes: "Prefere luminosidade moderada a intensa, sempre filtrada, sem sol direto sobre a folhagem delicada. Um sombrite de 40% a 60% é uma referência inicial, ajustável conforme o calor e a ventilação. Touceiras compactas e folhas firmes sugerem bom equilíbrio; folhas muito escuras, crescimento frouxo e floração escassa podem indicar pouca luz. Amarelecimento intenso e pontas secas podem sinalizar excesso de luz, calor ou desidratação. Ajuste a claridade gradualmente, sem expor a planta ao sol direto.",
         seloLuz: "amarelo"
     },
-    floracao: "Floresce principalmente entre abril e junho, podendo também florir em fevereiro. As hastes muito curtas produzem geralmente uma flor, às vezes duas, de aproximadamente 0,5 a 1 cm e textura cerosa. Sépalas branco-creme a rosa-pálidas contrastam com pétalas claras e labelo branco, por vezes levemente lilás. Não costuma apresentar perfume perceptível. A floração dura cerca de 14 a 15 dias.",
+    floracao: "Floresce principalmente entre maio e junho, no início do inverno. As hastes muito curtas produzem geralmente uma flor, às vezes duas, de aproximadamente 0,5 a 1 cm e textura cerosa. Sépalas branco-creme a rosa-pálidas contrastam com pétalas claras e labelo branco, por vezes levemente lilás. O perfume ainda é pouco documentado. A floração dura cerca de 14 a 15 dias.",
     adubacao: "🌿 Orgânica: Adubação orgânica não é recomendada para essa planta.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Entre aplicações, lave o suporte com água sem fertilizante para remover sais acumulados.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "No calor e durante a brotação, molhe completamente e permita secagem rápida antes da próxima rega. Plantas montadas podem precisar de água quase diária em dias secos e ventilados. No frio, aumente o intervalo, mas não deixe a colônia murchar por períodos prolongados.",
     suporte: "🥇 Placa de cortiça ou galho de casca rugosa.\n🥈 Madeira dura e durável, instalada horizontal ou levemente inclinada.\n🥉 Cesto muito raso e largo, com mistura grosseira e rizoma totalmente exposto.",
@@ -83,7 +83,7 @@ export const isabeliaVirginalis = {
         "distribuicaoGeografica": "Sul e Sudeste do Brasil · Paraguai · nordeste da Argentina.",
         "cultivoPremiacao": "AOS e orquidários Matsuoka e Hang indicam cultivo montado em madeira; Orquidário Aniela informa 70% de sombreamento; sem receita quantitativa específica validada.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.scielo.br/j/rod/a/Ftpz4RB6xQwsQ4xJB3ZyBDj/?lang=pt", "https://orquideasjph.wordpress.com/2016/10/05/isabelia-virginalis/",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -214,7 +214,7 @@ export const isabeliaVirginalis = {
         litoralQuente: { texto: "Desde que montada ou em recipiente muito raso e ventilado. Dê luz forte filtrada, regas frequentes no verão e secagem rápida entre elas." },
         montanhaFrio: { texto: "As noites amenas favorecem a espécie; apenas evite geadas e longos períodos de umidade fria sem ventilação." }
     },
-    mesesFloracao: [2, 4, 5, 6],
+    mesesFloracao: [5,6],
     "selosCultivo": {
         "rega": { "nivel": "moderada" },
         "climaFloracao": { "faixa": "intermediario" }
