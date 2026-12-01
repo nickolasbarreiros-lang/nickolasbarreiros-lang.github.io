@@ -50,7 +50,7 @@ Fontes: [sinopse do gênero (Embrapa)](https://www.alice.cnptia.embrapa.br/alice
 | Palmeiras e troncos, estação seca marcada | Confirma (Cerrado, Caatinga e Amazônia) |
 | Cerca de 4 cm; centenas de flores | Confirma |
 | Agosto a outubro | Confirma |
-| Pouco perfume | Confirma (blog: sem perfume) |
+| Pouco perfume | Compatível, em fonte fraca (o blog diz que não perfuma) |
 | **Flor 20–25 dias; inflorescência 45–60 dias** | Sem fonte (o artigo que pode conter o dado não abriu); o blog cita cerca de 30 dias de floração |
 
 **Proposta:** retirar a Argentina; informar “a floração dura cerca de um mês, conforme relato de cultivo”.
