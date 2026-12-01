@@ -12,13 +12,12 @@ Esta é a última rodada: com ela, as 156 fichas passam pela auditoria.
 
 ## Alcance desta rodada
 
-Pesquisa concentrada em floração, habitat, medidas, perfume e, nos híbridos, ano de registro e pais. Não acessadas: POWO (erro de acesso), Reflora, Tropicos, Swiss Orchid Foundation, IPNI, BHL e OrchidPro. Para *Renanthera coccinea*, *Rodriguezia* e *Trichocentrum* não achei época de floração em fonte brasileira.
+Pesquisa concentrada em floração, habitat, medidas, perfume e, nos híbridos, ano de registro e pais. Segunda tentativa feita: abri o POWO só para *Specklinia grobyi* (o de *Rodriguezia lanceolata* deu erro). Não acessadas: Reflora (bloqueia leitura), Tropicos, IPNI, BHL, OrchidPro e Swiss Orchid Foundation (não apareceram nas buscas). Para *Renanthera coccinea*, *Rodriguezia* e *Trichocentrum* não achei época de floração em fonte brasileira.
 
 ## Decisões que são suas
 
-1. ***Rodriguezia lanceolata*:** uma fonte brasileira ([Orquídeas JPH](https://orquideasjph.wordpress.com/2018/12/30/rodriguezia-decora/)) trata espécies próximas de *Rodriguezia* com floração na primavera e não confirma ocorrência da *R. lanceolata* no Brasil. Não achei fonte que confirme "Brasil" na região da ficha. Proposta: manter como está e marcar o calendário como indicativo. Se quiser tirar "Brasil" da região, é só dizer.
-2. ***Zygopetalum maculatum*:** a única fonte brasileira que abri ([Jardineiro.net](https://www.jardineiro.net/plantas/zygopetalum-maculatum.html)) diz floração na primavera e no verão, não em maio e julho. É um site de jardinagem, não de botânica. Proposta abaixo segue a fonte brasileira; se preferir, mantenho maio e julho como indicativo.
-3. ***Spathoglottis plicata*:** a ficha dá 700–2.000 m, mas não achei altitude em nenhuma fonte. Proposta: tirar a altitude.
+1. ***Rodriguezia lanceolata*:** a [Wikipedia](https://en.wikipedia.org/wiki/Rodriguezia_lanceolata) lista o Brasil na distribuição. O POWO deu erro. Mantenho a região como está. O calendário fica indicativo (sem fonte de época).
+2. ***Zygopetalum maculatum*:** o [IOSPE](https://orchidspecies.com/zygmaculatum.htm) diz floração na primavera e 8 a 12 flores por haste; o [Jardineiro.net](https://www.jardineiro.net/plantas/zygopetalum-maculatum.html) diz primavera e verão. Maio e julho não têm apoio em nenhuma. Proposta: manter maio e julho como indicativo e corrigir só o número de flores (8 a 12). Se preferir, mudo o calendário para setembro–dezembro (primavera).
 
 ## Calendários
 
@@ -28,7 +27,7 @@ Pesquisa concentrada em floração, habitat, medidas, perfume e, nos híbridos, 
 | Rlc. Chia Lin | mar–mai | manter, indicativo | híbrido; sem época registrada |
 | Rodricidium | jun, jul, out, nov | manter, indicativo | grupo de híbridos; sem fonte |
 | Rodriguezia bracteata (venusta) | set–fev | **dez–mar** | fontes brasileiras: verão |
-| Rodriguezia lanceolata | jan–abr, jul, out–dez | manter, indicativo | sem fonte brasileira confirmando |
+| Rodriguezia lanceolata | jan–abr, jul, out–dez | manter, indicativo | sem fonte de época |
 | Spathoglottis plicata | set–abr | **ano todo** | fonte brasileira (ESALQ): quase o ano todo |
 | Specklinia grobyi | ano todo | manter | IOSPE: quase o ano todo |
 | Stanhopea Assidensis | dez–fev | manter, indicativo | sem fonte brasileira; verão |
@@ -39,17 +38,17 @@ Pesquisa concentrada em floração, habitat, medidas, perfume e, nos híbridos, 
 | Trichocentrum fuscum | nov–set | manter | levantamento brasileiro |
 | Trichocentrum pumilum | set–abr | manter, indicativo | sem fonte brasileira de época |
 | Zygolum Louisendorf | jun–ago | manter, indicativo | híbrido; sem época registrada |
-| Zygopetalum maculatum | mai, jul | **set–mar** (decisão 2) | fonte brasileira: primavera e verão |
+| Zygopetalum maculatum | mai, jul | manter, indicativo (decisão 2) | IOSPE e fonte brasileira: primavera |
 
 ## 141. Renanthera coccinea — **marcar calendário como indicativo**
 
-Fontes: IOSPE (consulta anterior, página não reaberta nesta rodada)
+Fontes: [IOSPE](https://orchidspecies.com/rencoccinea.htm)
 
 | Afirmação | Resultado |
 |---|---|
 | Flores vermelho-alaranjadas de 5 a 6 cm, hastes de 60 a 90 cm | Confirma |
 | 100–1.200 m, sobre árvores e rochas | Confirma |
-| Setembro a dezembro | Sem fonte brasileira |
+| Setembro a dezembro | O IOSPE diz primavera (do hemisfério norte); sem fonte brasileira |
 
 **Proposta:**
 - Calendário: marcar como indicativo.
@@ -100,7 +99,7 @@ Fontes: [Orquídeas JPH](https://orquideasjph.wordpress.com/2018/12/30/rodriguez
 | Afirmação | Resultado |
 |---|---|
 | Flores de 1 a 3 cm, rosa a vermelho-púrpura | Sem fonte nova |
-| Ocorrência no Brasil | Sem fonte (decisão 1) |
+| Ocorrência no Brasil | Confirma na Wikipedia; sem fonte brasileira |
 | Floração em oito meses do ano | Sem fonte brasileira |
 
 **Proposta:**
@@ -108,17 +107,17 @@ Fontes: [Orquídeas JPH](https://orquideasjph.wordpress.com/2018/12/30/rodriguez
 
 ## 146. Spathoglottis plicata — **corrigir calendário e altitude**
 
-Fontes: [ESALQ d-plant](https://www.esalq.usp.br/d-plant/node/1338) · [Wikipedia](https://en.wikipedia.org/wiki/Spathoglottis_plicata)
+Fontes: [ESALQ d-plant](https://www.esalq.usp.br/d-plant/node/1338) · [IOSPE](https://orchidspecies.com/spathplicata.htm) · [Wikipedia](https://en.wikipedia.org/wiki/Spathoglottis_plicata)
 
 | Afirmação | Resultado |
 |---|---|
 | Floração de setembro a abril | Diverge: a fonte brasileira diz quase o ano todo, mais intensa no calor úmido |
 | Flores de 3,5 a 5,5 cm | Confirma (35 a 55 mm) |
-| 700–2.000 m | Sem fonte |
+| 700–2.000 m | Confirma ([IOSPE](https://orchidspecies.com/spathplicata.htm)) |
 | Campos e bordas | Parcial: áreas úmidas e ensolaradas, perto de brejos e córregos |
 
 **Proposta:**
-- Habitat: "Terrestre, em áreas úmidas e ensolaradas, campos e bordas de mata."
+- Habitat: manter a altitude de 700 a 2.000 m (confirmada pelo IOSPE).
 - Floração: trocar "Pode florescer durante grande parte do ano em ambientes quentes e úmidos, com maior intensidade entre setembro e abril." por "Floresce quase o ano todo em ambientes quentes e úmidos, com mais intensidade no calor."
 - Calendário: todos os meses.
 
@@ -236,25 +235,25 @@ Fontes: [RHS](https://apps.rhs.org.uk/horticulturaldatabase/orchidregister/orchi
 - Descrição: trocar "e reúne quatro espécies em sua genealogia, com forte influência de Zygosepalum labiosum e Zygopetalum maculatum" por "e tem várias espécies de Zygopetalum na genealogia".
 - Calendário: marcar como indicativo.
 
-## 156. Zygopetalum maculatum — **corrigir o calendário** (decisão 2)
+## 156. Zygopetalum maculatum — **ajustar número de flores** (decisão 2)
 
-Fontes: [Jardineiro.net](https://www.jardineiro.net/plantas/zygopetalum-maculatum.html)
+Fontes: [IOSPE](https://orchidspecies.com/zygmaculatum.htm) · [Jardineiro.net](https://www.jardineiro.net/plantas/zygopetalum-maculatum.html)
 
 | Afirmação | Resultado |
 |---|---|
-| Maio e julho | Diverge: a fonte brasileira diz primavera e verão |
-| 4 a 12 flores | Diverge: a fonte brasileira dá 8 a 12 |
-| Flores de 4 a 8 cm | Confirma |
-| Terrestre ou rupícola | Parcial: também epífita, até 2.250 m, Caatinga, Cerrado e Mata Atlântica |
+| Maio e julho | Diverge: as duas fontes dizem primavera (decisão 2) |
+| 4 a 12 flores | Diverge: as duas fontes dão 8 a 12 |
+| Flores de 4 a 8 cm | Confirma (Jardineiro.net); o IOSPE dá cerca de 3,75 cm |
+| Terrestre ou rupícola | Parcial: o IOSPE a descreve como epífita pequena em áreas musgosas; o Jardineiro.net diz epífita, rupícola ou terrestre. Altitude de 1.100 a 2.250 m |
 
 **Proposta:**
-- Habitat: "Terrestre, rupícola ou epífita, em locais úmidos e musgosos, até cerca de 2.250 metros de altitude."
-- Floração: trocar "Há registros de floração em maio e julho no Brasil." por "Floresce na primavera e no verão."
-- Calendário: setembro a março.
+- Floração: trocar "geralmente de quatro a doze flores" por "geralmente de oito a doze flores".
+- Habitat: "Terrestre, rupícola ou epífita, em locais úmidos e musgosos, entre cerca de 1.100 e 2.250 metros de altitude."
+- Calendário: manter, indicativo.
 
 ## Resumo de prioridade
 
-1. **Calendário:** *Rodriguezia bracteata*, *Spathoglottis plicata*, *Zygopetalum maculatum*.
-2. **Texto quebrado ou de auditoria:** *Stanhopea hernandezii*, *Stelis ciliaris* (sinônimo), *Rlc.* Chia Lin, *Stanhopea* Assidensis, *Stelis* cf. *aprica*, *Zygolum* Louisendorf.
+1. **Calendário:** *Rodriguezia bracteata*, *Spathoglottis plicata*.
+2. **Texto quebrado ou de auditoria:** *Stanhopea hernandezii*, *Stelis ciliaris* (sinônimo), *Rlc.* Chia Lin, *Stanhopea* Assidensis, *Stelis* cf. *aprica*, *Zygolum* Louisendorf, *Zygopetalum maculatum*.
 3. **Marcar como indicativo:** *Renanthera coccinea*, Chia Lin, *Rodricidium*, *Rodriguezia lanceolata*, *Stanhopea* (três fichas), *Stelis* cf. *aprica*, *Trichocentrum pumilum*, *Zygolum* Louisendorf.
 4. **Medida:** *Specklinia grobyi*.
