@@ -27,7 +27,7 @@ export const bulbophyllumRothschildianum = {
         observacoes: "Prefere meia-sombra clara, com luz filtrada e boa circulação de ar. Um sombrite de 60% a 70% é uma referência inicial para proteger folhas e rizoma do calor. Depois de bem aclimatada, pode receber um pouco de sol direto suave somente no início da manhã, desde que as folhas não aqueçam; evite o sol forte. Pseudobulbos firmes e folhas de verde médio indicam bom equilíbrio. Folhas muito escuras, crescimento fraco e pouca floração podem sugerir sombra excessiva, enquanto amarelecimento rápido e manchas secas pedem mais proteção. Faça ajustes gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer do outono à primavera, entre março e novembro, com variações conforme o cultivo. As hastes formam um leque de quatro a seis flores, às vezes mais, em tons vermelho-escuros a púrpuras. As sépalas laterais alongadas podem alcançar cerca de 17 cm. O aroma varia entre exemplares, podendo lembrar frutas, como pêssego, ou ser desagradável. A floração costuma durar de uma a duas semanas.",
+    floracao: "Floresce principalmente em duas épocas, no outono (março a maio) e na primavera (setembro a novembro), com variações conforme o cultivo. As hastes formam um leque de quatro a seis flores, às vezes mais, em tons vermelho-escuros a púrpuras. As sépalas laterais alongadas podem alcançar cerca de 17 cm. O aroma varia entre exemplares, podendo lembrar frutas, como pêssego, ou ser desagradável. A floração costuma durar de uma a três semanas.",
     rega: "Durante brotação e enraizamento, ofereça água abundante e regular, sempre com drenagem rápida. Não deixe o meio secar completamente por vários dias. Em períodos mais frios ou de crescimento lento, reduza moderadamente a frequência, mas mantenha alguma umidade.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 1 g/L de substrato drenante, longe dos brotos. <strong>Período:</strong> avalie a reposição cinco meses após a aplicação; consulte a tabela térmica do fabricante antes de repor. Não sobreponha doses.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; mantenha umidade regular sem acumular sais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     formasCultivo: {
@@ -144,7 +144,7 @@ export const bulbophyllumRothschildianum = {
         distribuicaoGeografica: "POWO/Kew: Assam, Himalaia oriental, sul-centro da China (Yunnan) e Myanmar. Não estender automaticamente a distribuição a outros países da Ásia.",
         cultivoPremiacao: "AOS Bulbophyllum Culture Sheet recomenda luz filtrada, umidade geralmente 60–90% e rega liberal com leve secagem entre regas, em nível de gênero. Isso não demonstra superioridade quantitativa de cachepô, placa, vaso plástico ou barro. Receita 35% pinus + 20% carvão + 25% chips de coco + 20% esfagno permanece hipótese técnica; nenhum ensaio de percentuais, comparação de suportes, premiação AOS específica ou levantamento de 25 produtores brasileiros foi comprovado.",
         confianca: "Taxonomia e distribuição: alta (POWO/IPNI). Morfologia: alta (Flora of China/WFO). Cultivo: moderada, orientação genérica AOS. MACS 1.1 Classe D, sem validação quantitativa.",
-        fontes: [
+        fontes: ["https://orchidspecies.com/bulbrothchildsianum.htm", "https://travaldo.blogspot.com/2018/01/bulbophyllum-rothschildianum-care-and-culture.html",
             "POWO/Kew — https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:620046-1",
             "IPNI — https://www.ipni.org/n/620046-1",
             "World Flora Online/Flora of China — https://www.worldfloraonline.org/taxon/wfo-0000606373",
@@ -270,7 +270,7 @@ export const bulbophyllumRothschildianum = {
         litoralQuente: { texto: "É possível cultivar bem, mas noites muito quentes exigem ventilação constante, sombra clara e drenagem rápida." },
         montanhaFrio: { texto: "Especialmente com noites amenas; proteja apenas de geada e de encharcamento sob frio prolongado." }
     },
-    mesesFloracao: [3, 4, 5, 6, 7, 8, 9, 10, 11],
+    mesesFloracao: [3, 4, 5, 9, 10, 11],
     "selosCultivo": {
         "rega": { "nivel": "muito-frequente" },
         "climaFloracao": { "faixa": "intermediario" }

@@ -9,7 +9,7 @@ export const catasetumMattosianum = {
     caracteristicas: [
         "Endêmica do Brasil",
         "Endêmica da Mata Atlântica",
-        "Flores de aproximadamente 4 cm",
+        "Flores de cerca de 3 a 4,5 cm",
         "Folhagem caduca",
         "Dimorfismo sexual",
         "Dormência sazonal"
@@ -33,9 +33,9 @@ export const catasetumMattosianum = {
         observacoes: "Durante o crescimento ativo, precisa de bastante claridade para formar pseudobulbos fortes e bem desenvolvidos. Um sombrite de 40% a 50% é uma referência inicial, com boa ventilação e atenção ao calor. Depois de aclimatada, pode receber sol direto suave no início da manhã ou no final da tarde, evitando as horas mais quentes. Folhas verde-médias a verde-claras e pseudobulbos robustos indicam bom equilíbrio; folhas muito escuras e crescimento fraco podem sugerir pouca luz, enquanto manchas secas apontam excesso de sol. A intensidade luminosa também pode influenciar a formação de flores masculinas ou femininas, junto de outros fatores. Ajuste a exposição gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente no verão, entre dezembro e março, conforme a maturação dos pseudobulbos. As hastes eretas ou levemente arqueadas concentram as flores na extremidade. A coloração é variável e as flores medem aproximadamente 3,8 a 4,5 cm quando distendidas. Flores masculinas e femininas podem ter formatos bastante diferentes. O aroma específico e a duração das flores ainda são pouco conhecidos.",
+    floracao: "Floresce principalmente no verão, entre dezembro e março, conforme a maturação dos pseudobulbos. As hastes eretas ou levemente arqueadas concentram as flores na extremidade. A coloração é variável e as flores medem aproximadamente 3 a 4,5 cm quando distendidas. Flores masculinas e femininas podem ter formatos bastante diferentes. Pseudobulbos bem formados na fase de crescimento sustentam a floração.",
     adubacao: "🌿 Orgânica: Bokashi 2 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 2 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior. Inicie com raízes novas de cerca de 10 cm; retire o porta-adubo quando as folhas amarelecerem naturalmente no fim do ciclo; retome somente quando as raízes do próximo broto atingirem cerca de 10 cm.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 10 dias. Inicie somente quando as raízes do novo broto atingirem cerca de 10 cm; suspenda quando as folhas amarelecerem naturalmente no fim do ciclo e retome somente quando as raízes do próximo broto atingirem cerca de 10 cm. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente). Inicie somente com raízes novas de cerca de 10 cm e suspenda no repouso.",
-    rega: "Divida o manejo em fases. Broto recém-surgido: mantenha o vaso predominantemente seco e evite encharcar. Quando várias raízes novas atingirem aproximadamente 5 a 8 cm, aumente a água gradualmente. Durante o crescimento explosivo e o engrossamento do pseudobulbo, regue abundantemente. Quando as folhas amarelecerem e caírem, reduza fortemente ou suspenda as regas regulares; hidrate apenas de forma mínima se os pseudobulbos entrarem em desidratação excessiva.",
+    rega: "Divida o manejo em fases. Broto recém-surgido: mantenha o vaso predominantemente seco e evite encharcar. Quando várias raízes novas atingirem aproximadamente 8 a 12 cm, aumente a água gradualmente. Durante o crescimento explosivo e o engrossamento do pseudobulbo, regue abundantemente. Quando as folhas amarelecerem e caírem, reduza fortemente ou suspenda as regas regulares; hidrate apenas de forma mínima se os pseudobulbos entrarem em desidratação excessiva.",
     suporte: "🥇 O vaso plástico bem perfurado mas capaz de conservar a umidade necessária durante o verão, sendo também uma excelente opção para o cultivo em semi-hidroponia.\n🥈 Cachepô ou cesto de madeira para manejo com regas frequentes.\n🥉 Cesta plástica ou vaso tipo cuia, combinando ventilação e retenção moderada.",
     formasCultivo: {
         "perfilVisual": "catasetum",
@@ -155,7 +155,7 @@ export const catasetumMattosianum = {
         "distribuicaoGeografica": "Bahia ao Espírito Santo.",
         "cultivoPremiacao": "Orquidário Durval Ferreira orienta manejo sazonal para o gênero Catasetum, sem receita quantitativa específica desta espécie; premiação não verificada.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/catmattosianum.htm", "https://sunsetvalleyorchids.com/htm/culture_catasetinae.html",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",

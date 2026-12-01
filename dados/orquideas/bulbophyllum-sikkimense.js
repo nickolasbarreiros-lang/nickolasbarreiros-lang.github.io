@@ -29,7 +29,7 @@ export const bulbophyllumSikkimense = {
         observacoes: "Prefere meia-sombra clara, com luminosidade filtrada e boa circulação de ar. Um sombrite de 60% a 70% é uma referência inicial para proteger as folhas e o rizoma do aquecimento. Não exponha a planta ao sol direto. Pseudobulbos firmes e crescimento compacto indicam boas condições; folhas muito escuras, brotações fracas e pouca floração podem sugerir sombra excessiva. Amarelecimento rápido ou manchas secas pedem mais proteção. Se precisar de mais luz, aumente a claridade indireta aos poucos, sem colocar a planta ao sol.",
         seloLuz: "amarelo"
     },
-    floracao: "Floresce principalmente no verão e no outono, entre dezembro e maio. As hastes eretas sustentam grupos circulares de aproximadamente dez a doze flores, lembrando pequenas sombrinhas. Cada flor mede cerca de 2 cm e apresenta tons amarelados a ocre, marcas castanho-avermelhadas, detalhes pilosos e sépalas laterais alongadas. Geralmente não apresenta perfume perceptível. As flores costumam durar de sete a dez dias.",
+    floracao: "Floresce principalmente da primavera ao início do verão, entre setembro e dezembro. As hastes eretas sustentam grupos circulares de aproximadamente dez a doze flores, lembrando pequenas sombrinhas. Cada flor mede cerca de 2 cm e apresenta tons amarelados a ocre, marcas castanho-avermelhadas, detalhes pilosos e sépalas laterais alongadas. Geralmente não apresenta perfume perceptível. As flores costumam durar de sete a dez dias.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Quando os pseudobulbos novos estiverem firmes e não houver novas raízes em expansão, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos ou raízes. Intercale regas com água pura para remover sais. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Irrigue regularmente durante brotação e enraizamento, sempre com drenagem rápida. Depois da maturação, reduza apenas moderadamente a frequência se o clima ficar mais fresco. Não imponha seca prolongada.",
     suporte: "🥇 Vaso plástico vasado, baixo e largo.\n🥈 Cachepô de madeira raso e largo.\n🥉 Placa de cortiça ou madeira com pequena reserva de esfagno.\nDeixe espaço para o crescimento horizontal.",
@@ -151,7 +151,7 @@ export const bulbophyllumSikkimense = {
         "distribuicaoGeografica": "Nepal oriental a Bangladesh (conceito aceito em POWO/Kew); registros históricos em Sikkim.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "media",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/cirrsikhimense.htm", "https://travaldo.blogspot.com/2018/01/bulbophyllum-sikkimense-care-and-culture.html",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -277,7 +277,7 @@ export const bulbophyllumSikkimense = {
         litoralQuente: { texto: "A faixa histórica de 300–500 m é compatível com cultivo quente e úmido bem ventilado." },
         montanhaFrio: { texto: "Desde que protegida de frio intenso e de encharcamento persistente em baixas temperaturas." }
     },
-    mesesFloracao: [12, 1, 2, 3, 4, 5],
+    mesesFloracao: [9, 10, 11, 12],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-inverno" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }

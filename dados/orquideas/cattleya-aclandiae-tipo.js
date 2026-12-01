@@ -34,7 +34,7 @@ export const cattleyaAclandiaeTipo = {
         observacoes: "Aprecia luminosidade alta e é uma das Cattleyas que melhor toleram ambientes muito claros, desde que haja boa ventilação. Um sombrite de 30% a 50% é uma referência; em locais muito quentes, comece com 40% a 50% e ajuste gradualmente. Depois de aclimatada, pode receber sol direto suave no início da manhã ou no final da tarde, evitando o calor intenso. Folhas firmes e pseudobulbos compactos indicam bom equilíbrio. As pintas avermelhadas ou púrpuras podem ser naturais da espécie; já manchas secas, amarelecimento rápido e folhas excessivamente quentes pedem proteção. Folhas muito escuras e pouca floração podem sugerir falta de luz.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente na primavera, em setembro e outubro, podendo repetir a floração após a maturação de novos pseudobulbos. As hastes curtas produzem geralmente de uma a três flores de 6 a 10 cm. Sépalas e pétalas verde-oliva ou amareladas, com pintas castanhas, contrastam com o labelo rosa a magenta. O perfume costuma ser suave e levemente picante. As flores podem permanecer vistosas por uma a várias semanas.",
+    floracao: "Floresce principalmente na primavera e no verão, entre setembro e fevereiro, e pode repetir no outono, após a maturação de novos pseudobulbos. As hastes curtas produzem geralmente de uma a três flores de 6 a 10 cm. Sépalas e pétalas verde-oliva ou amareladas, com pintas castanhas, contrastam com o labelo rosa a magenta. O perfume costuma ser suave e levemente picante. As flores podem permanecer vistosas por uma a várias semanas.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,5 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. \n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante crescimento ativo, regue generosamente e permita secagem muito rápida, com forte circulação de ar. Plantas montadas podem exigir regas frequentes no verão quente. No período de menor atividade, aumente os intervalos e reproduza uma estação relativamente mais seca, mas não deixe pseudobulbos desidratarem severamente. A regra é água abundante quando ativa e secagem rápida sempre.",
     suporte: "🥇 Cachepô/cesto de madeira pequeno, raso e muito aberto, com raízes ventiladas e regas monitoradas.\n🥈 Placa de cortiça natural ou galho de casca rugosa, especialmente com regas frequentes.\n🥉 Árvore viva de casca rugosa, em posição luminosa e ventilada.",
@@ -113,7 +113,7 @@ export const cattleyaAclandiaeTipo = {
         "distribuicaoGeografica": "Bahia · endêmica.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://www.orchidspecies.com/cataclandiae.htm", "https://en.wikipedia.org/wiki/Cattleya_aclandiae",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -239,7 +239,7 @@ export const cattleyaAclandiaeTipo = {
         litoralQuente: { texto: "O calor e a sazonalidade são compatíveis com o habitat baiano; luz alta, ventilação e raízes livres são determinantes." },
         montanhaFrio: { texto: "Possível, mas proteja de frio prolongado e de umidade noturna quando a secagem ficar lenta." }
     },
-    mesesFloracao: [9, 10],
+    mesesFloracao: [9, 10, 11, 12, 1, 2],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente" }

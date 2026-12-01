@@ -34,7 +34,7 @@ export const bulbophyllumElassonotum = {
         observacoes: "Prefere meia-sombra clara, com luz filtrada, boa ventilação e proteção contra o aquecimento das folhas. Um sombrite de 60% a 70% é uma referência inicial. Não exponha a planta ao sol direto, especialmente em períodos quentes. Folhas firmes e crescimento compacto são bons sinais; folhas muito escuras, brotações alongadas ou pouca floração podem indicar sombra excessiva. Amarelecimento repentino e manchas secas sugerem luz intensa demais. Ajuste a claridade indireta gradualmente, sem passar a planta para o sol.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer em diferentes estações, com março a maio como referência no calendário. As hastes arqueadas ou pendentes, de cerca de 15 a 20 cm, carregam numerosas flores pequenas, com aproximadamente 1 cm, amarelas a alaranjadas e detalhes mais intensos no labelo. O aroma varia entre exemplares: algumas flores não apresentam cheiro perceptível, enquanto outras podem ter odor discreto semelhante a peixe. A duração pode variar conforme o cultivo.",
+    floracao: "Floresce principalmente do fim do outono ao inverno, aproximadamente entre maio e julho. As hastes arqueadas ou pendentes, de cerca de 5 a 20 cm, carregam numerosas flores pequenas, com aproximadamente 1 cm, amarelas a alaranjadas e detalhes mais intensos no labelo. O aroma varia entre exemplares: algumas flores não apresentam cheiro perceptível, enquanto outras podem ter odor discreto semelhante a peixe. A duração pode variar conforme o cultivo.",
     adubacao: "🌿 Orgânica: Bokashi 1 g por vaso de 1 L, em porta-adubo, longe dos brotos e raízes; alternativa: torta de mamona + farinha de osso (1:1 em volume), 1 g da mistura. <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Adubação mineral de liberação lenta não é recomendada para essa planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20 (0,25 g por litro de água). Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Se não houver brotos ou pontas radiculares em expansão, passe para 30 dias e retome o intervalo de 15 dias quando surgirem novos brotos ou raízes; não suspenda apenas por estar no inverno. Escolha uma modalidade de adubação por vez; não some doses integrais.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Mantenha umidade regular enquanto houver crescimento, molhando bem e drenando rapidamente. Entre regas, permita perda parcial de umidade, sem secagem total prolongada. No período mais fresco, ajuste a frequência à evaporação real. Populações de habitat sazonal toleram alguma redução hídrica, mas isso não equivale a repouso seco obrigatório.",
     suporte: "🥇 Cesto raso e largo, muito perfurado.\n🥈 Placa de cortiça ou madeira com fina camada de esfagno.\n🥉 Vaso baixo e amplo, com espaço para expansão horizontal.\nDeixe a inflorescência com área livre para arquear e pender.",
@@ -163,7 +163,7 @@ export const bulbophyllumElassonotum = {
         "distribuicaoGeografica": "Assam, Myanmar, Tailândia, Camboja e Vietnã",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "alta",
-        "fontes": [
+        "fontes": ["https://orchidspecies.com/bulbelasonatum.htm", "https://www.orchidcambodia.com/bulbophyllum-elassonotum-2014", "https://www.orchids-flowers.com/bulbophyllum-elassonotum/",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -289,7 +289,7 @@ export const bulbophyllumElassonotum = {
         litoralQuente: { texto: "Boa sobretudo para procedências de baixa altitude. Compense noites quentes com ventilação constante e meio muito arejado." },
         montanhaFrio: { texto: "Boa a muito boa para procedências de altitude intermediária; evite frio intenso e substrato molhado por longos períodos em baixa evaporação." }
     },
-    mesesFloracao: [3, 4, 5],
+    mesesFloracao: [5, 6, 7],
     "selosCultivo": {
         "rega": { "nivel": "frequente" },
         "climaFloracao": { "faixa": "intermediario" }

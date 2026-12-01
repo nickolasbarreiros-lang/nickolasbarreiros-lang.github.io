@@ -1,6 +1,8 @@
 # Auditoria científica — grupo A3 (21ª à 30ª ficha em ordem alfabética)
 
-Data: 30/11/2026. **Nenhuma ficha deste grupo foi alterada.** Índices (IDC/IAR) fora do escopo.
+Data: 30/11/2026. Índices (IDC/IAR) fora do escopo.
+
+**Situação:** as correções propostas foram aprovadas e aplicadas na branch (não publicadas) em 8 fichas. *B. falcatum* e *Calanthe* não foram alterados. As tabelas abaixo descrevem o texto anterior às correções.
 
 ## Como ler
 

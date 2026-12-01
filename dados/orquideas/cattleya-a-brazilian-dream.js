@@ -106,7 +106,6 @@ export const cattleyaABrazilianDream = {
     caracteristicas: [
         "C. nobilior × C. loddigesii",
         "Híbrido primário",
-        "Registro informado como 2019, pendente de confirmação primária",
         "Bifoliada brasileira",
         "Raízes muito aeradas",
         "Grande variação entre seedlings"
