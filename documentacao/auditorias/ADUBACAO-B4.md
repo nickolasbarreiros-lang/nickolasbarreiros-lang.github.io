@@ -19,3 +19,9 @@ Sugestão: usar os textos já aprovados ("as raízes finas desta planta queimam 
 
 ## Sem mudança
 62 a 65 e 67 (orgânica e foliar), 68, 69, 76, 77, 79, 80.
+
+## Decisões e o que foi aplicado
+- **78 encyclia-bracteata:** foliar 1 g (½ colher de café rasa) e Cote 2 g (½ colher).
+- **66 dendrobium-loddigesii:** foliar mantido em 2 g.
+- **Mineral liberada em plantas decíduas ou com repouso:** 62, 63, 64, 65, 66 e 67 com Cote 4 g (1 colher de café) por vaso; 70 (foliar 1 g, porte fino) com 2 g (½ colher).
+- **Motivos escritos em 71 a 75:** orgânica e mineral com os textos aprovados para raízes finas.
