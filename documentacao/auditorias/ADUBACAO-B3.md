@@ -1,6 +1,6 @@
 # Adubação — lote 3 (fichas 41ª a 60ª em ordem alfabética)
 
-Data: 02/12/2026. Bioestimulantes ficam como estão. IDC/IAR fora do escopo. **Nenhuma ficha foi alterada neste lote.**
+Data: 02/12/2026. Bioestimulantes ficam como estão. IDC/IAR fora do escopo. **Situação:** correções aprovadas e aplicadas em 02/12/2026 (ver "Decisões e o que foi aplicado" no fim).
 
 ## Regra de dose (sua)
 
@@ -49,3 +49,14 @@ Dose sempre pelo menos 25% abaixo da do fabricante. Conferido nas 20 fichas:
 - **Decisões suas:** foliar de 1 g para 1,5 g em 43, 48 e 49 (recomendo); 46 fica em 1 g.
 - **Sem mudança:** 42, 44, 45, 46, 47, 52, 54, 55, 56, 57, 59 e 60.
 - **Não conferido:** dose do bokashi (a embalagem não informa).
+
+## Decisões e o que foi aplicado
+
+- **Cattleya walkeriana (50) e f. alba (51):** mineral liberada nas duas, com 1 g por litro (a 51 já era assim). Na 51 acrescentei à orgânica a instrução de retirar o porta-adubo no repouso.
+- **Foliar de 1 g para 1,5 g:** 43, 48 e 49. A 46 ficou em 1 g.
+- **Texto de "não recomendada" com o motivo:** 41 e 53 (miniaturas); 43 e 58 (mineral, por causa do repouso).
+- **Atenção:** o motivo do repouso usado em 43 e 58 também vale para a 50, que você liberou. Se quiser coerência total, libero a mineral também em 43 e 58.
+
+## Himitsu (consulta feita depois do relatório)
+
+Única fonte com dose: [Orquidário Matsue](https://www.orquidariomatsue.com.br/kit-3-adubo-himitsu-1kg-cada), que descreve o produto como "Super Adubo" organomineral. Dose por colher, não em gramas: **1 colher de sopa em vaso grande, 1 colher de chá em vaso pequeno, sobre o substrato molhado, a cada 3 meses**. Não traz composição garantida (NPK) nem orientação específica para orquídeas. O [Orquidário Frutal](https://www.orquidariofrutal.com/cultivo/adulbos/) só lista preço, e o Orquidário Wolf bloqueia leitura. Não converti colher em gramas porque o peso depende do produto. Não incluí o Himitsu nas fichas.
