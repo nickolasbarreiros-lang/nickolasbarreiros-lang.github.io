@@ -27,3 +27,11 @@ Decisão sua: escrever o motivo ou liberar. Sugestão:
 
 ## 7. Cláusula em gramas ainda existente
 Só a ficha 42 (cattleya-schilleriana-x-cruzeiro-do-sul) tem a frase "0,25 g em 1 litro" (raízes novas com menos de 2 cm). Sugestão: manter ou trocar por "¼ de colher de café rasa em 2 litros".
+
+## Decisões e o que foi aplicado
+1. Motivos de raiz fina escritos (orgânica e mineral) nas 22 fichas da seção 2.
+2. Mineral liberada (Cote 4 g por vaso) em 108 e 109. Nas demais da seção 3, motivo escrito: raiz fina em 99, 102, 137, 146 e 147; raízes soltas, sem substrato em 132 e 143.
+3. 104, 110 e 114: foliar 1 g (½ colher de café rasa) e Cote 2 g (½ colher).
+4. Orgânica mantida como está em 99, 102, 137, 146 e 147.
+5. epidendrum-hokulea-super-red e oncidium-summer-wind passadas para o formato novo: orgânica Bokashi ou Himitsu em colheres, Cote 4 g por vaso, foliar 2 g (1 colher de café rasa) a cada 10 dias no crescimento ativo e linha de bioestimulantes padrão. A observação sobre fósforo e as fontes citadas no texto antigo saíram junto com o formato antigo.
+6. Ficha 42: "0,25 g em 1 litro" trocado por "¼ de colher de café rasa em 2 litros de água".
