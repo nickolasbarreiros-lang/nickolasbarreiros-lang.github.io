@@ -180,8 +180,8 @@ export const macradeniaMultiflora = {
     },
 
     adaptacaoRegional: {
-        litoralQuente: "Boa adaptação: produtores brasileiros relatam tolerância a temperaturas de até 35 °C, mas evite calor com substrato saturado. Floresce sem repouso seco nem frio intenso. No litoral quente, use 50% a 60% de sombreamento, ventilação constante e rega frequente com drenagem rápida.",
-        montanhaFrio: "Adaptação excelente: a amplitude térmica aceita em cultivo favorece noites mais amenas, e a floração não exige frio. No inverno, apenas ajuste a rega à menor evaporação; não imponha repouso seco. Mantenha luz filtrada, boa ventilação e raízes ativas, e proteja do frio intenso."
+        litoralQuente: "Boa adaptação: produtores brasileiros relatam tolerância a temperaturas de até 35 °C, mas evite calor com substrato encharcado. Floresce sem repouso seco nem frio intenso. No litoral quente, use 50% a 60% de sombreamento, ventilação constante e rega frequente com drenagem rápida.",
+        montanhaFrio: "Vai muito bem na montanha, e não precisa de frio para florescer. No inverno, ajuste a rega ao ritmo mais lento de secagem e não faça seca forte. Mantenha luz filtrada, boa ventilação e raízes ativas. Proteja do frio forte."
     },
 
     mesesFloracao: [3, 4, 5, 6, 11, 12],

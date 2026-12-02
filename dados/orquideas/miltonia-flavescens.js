@@ -344,7 +344,7 @@ export const miltoniaFlavescens = {
   "clima": "Tropical a intermediário",
   "adaptacaoRegional": {
     "litoralQuente": {
-      "texto": "A espécie possui boa perspectiva em regiões quentes, desde que a luminosidade seja filtrada e as raízes recebam água regularmente. Use placa se puder acompanhar a secagem ou recipiente raso e aerado quando a evaporação for intensa. Evite o sol forte sobre as folhas e o abafamento noturno."
+      "texto": "A espécie tem boa chance em regiões quentes, desde que a luminosidade seja filtrada e as raízes recebam água regularmente. Use placa se puder acompanhar a secagem ou recipiente raso e aerado quando a evaporação for intensa. Evite o sol forte sobre as folhas e o abafamento noturno."
     },
     "montanhaFrio": {
       "texto": "Noites amenas e boa luminosidade favorecem o crescimento e a maturação dos pseudobulbos. Durante períodos frios e chuvosos, reduza a frequência de rega conforme a secagem real, mantendo ventilação. Proteja de geadas e evite que o rizoma fique permanentemente molhado."

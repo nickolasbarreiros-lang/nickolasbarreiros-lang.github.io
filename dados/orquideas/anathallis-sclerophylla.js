@@ -246,8 +246,8 @@ export const anathallisSclerophylla = {
         }
     },
         adaptacaoRegional: {
-        litoral: { texto: "A ampla distribuição mostra tolerância térmica considerável, mas em clima quente é importante manter sombra clara, umidade atmosférica alta e ventilação constante. Noites muito quentes associadas a ar parado são o principal ponto de atenção. Regue cedo e confira a hidratação." },
-        montanha: { texto: "Noites frescas, alta umidade e boa circulação de ar se aproximam bastante das condições montanas e de floresta nebulosa registradas para a espécie. Proteja de geadas e de vento frio e seco. Em períodos frios e chuvosos, aumente o intervalo entre regas conforme o suporte continuar molhado." }
+        litoral: { texto: "A ampla distribuição mostra boa tolerância a variações de temperatura, mas em clima quente é importante manter sombra clara, umidade do ar alta e ventilação constante. Noites muito quentes associadas a ar parado são o principal ponto de atenção. Regue cedo e confira a hidratação." },
+        montanha: { texto: "Noites frescas, alta umidade e boa circulação de ar lembram bastante as condições montanas e de floresta nebulosa registradas para a espécie. Proteja de geadas e de vento frio e seco. Em períodos frios e chuvosos, aumente o intervalo entre regas conforme o suporte continuar molhado." }
     },
     dica: "🏆 O principal desafio desta espécie é conservar a hidratação das raízes sem criar um ambiente parado e encharcado. Prefira um suporte pequeno ou recipiente arejado, com material que retenha apenas a umidade necessária entre regas. Observe a resposta da planta antes de aumentar o esfagno: folhas firmes e raízes ativas indicam equilíbrio, enquanto bases escurecidas exigem rever a ventilação. Em períodos quentes, proteja-a do aquecimento excessivo e mantenha a umidade do ar. Não imponha repouso seco apenas para estimular flores.",
 

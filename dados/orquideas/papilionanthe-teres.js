@@ -381,10 +381,10 @@ export const papilionantheTeres = {
   },
   "adaptacaoRegional": {
     "litoralQuente": {
-      "texto": "O litoral oferece calor favorável ao crescimento, especialmente em local com luz intensa e circulação de ar. A maior atenção deve recair sobre o aquecimento das raízes e a desidratação pelo vento. Aclimate ao sol gradualmente e mantenha hidratação regular; procedências de altitude podem responder menos bem a noites constantemente quentes."
+      "texto": "O litoral oferece calor favorável ao crescimento, especialmente em local com luz intensa e circulação de ar. A maior atenção deve recair sobre o aquecimento das raízes e a desidratação pelo vento. Acostume ao sol aos poucos e mantenha hidratação regular; origens de altitude podem responder menos bem a noites constantemente quentes."
     },
     "montanhaFrio": {
-      "texto": "Noites amenas podem beneficiar plantas de procedência montana, desde que os dias ofereçam luz suficiente. Proteja de geadas, ventos frios e chuva persistente em períodos de baixa temperatura. Diminua a rega quando a montagem secar lentamente, sem deixar as raízes desidratarem por vários dias."
+      "texto": "Noites amenas podem beneficiar plantas de origem montana, desde que os dias ofereçam luz suficiente. Proteja de geadas, ventos frios e chuva persistente em períodos de baixa temperatura. Diminua a rega quando a montagem secar lentamente, sem deixar as raízes desidratarem por vários dias."
     }
   }
 };

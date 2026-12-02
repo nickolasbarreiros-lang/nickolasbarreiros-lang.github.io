@@ -283,7 +283,7 @@ export const eriaHyacinthoides = {
             }
         }
     },
-        adaptacaoRegional: { litoralQuente: { texto: "Pode ser cultivada no litoral com umidade, sombra clara e boa circulação de ar. Proteja do sol forte e do calor abafado, regue no fim da tarde e verifique se o centro do recipiente seca entre as regas, sem permitir ressecamento prolongado." }, montanhaFrio: { texto: "Boa em local protegido, evitando frio intenso e substrato encharcado no inverno. Mantenha em ambiente claro, abrigado de vento gelado e geadas, e reduza ligeiramente a frequência das regas quando o substrato secar mais devagar, acompanhando a firmeza dos pseudobulbos." } },
+        adaptacaoRegional: { litoralQuente: { texto: "Cresce no litoral com umidade, sombra clara e ar circulando. Proteja do sol forte e do calor abafado. Regue no fim da tarde e confira se o centro do vaso seca entre as regas. Não deixe ressecar por muito tempo." }, montanhaFrio: { texto: "Boa em local protegido, evitando frio intenso e substrato encharcado no inverno. Mantenha em ambiente claro, abrigado de vento gelado e geadas, e reduza ligeiramente a frequência das regas quando o substrato secar mais devagar, acompanhando a firmeza dos pseudobulbos." } },
     mesesFloracao: [1, 2, 3, 10, 11, 12],
     "selosCultivo": {
         "rega": { "nivel": "moderada", "regime": "reduzir-inverno" },

@@ -241,7 +241,7 @@ export const cattleyaAclandiaeTipo = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Excelente adaptação: o calor e a sazonalidade são compatíveis com o habitat costeiro. A floração é favorecida por pseudobulbos maduros e por um período um pouco mais seco depois do crescimento, sem deixar murchar. Luz alta, ventilação e raízes livres são determinantes." },
+        litoralQuente: { texto: "Excelente adaptação: o calor e a sazonalidade combinam com o habitat costeiro. A floração é favorecida por pseudobulbos maduros e por um período um pouco mais seco depois do crescimento, sem deixar murchar. Luz alta, ventilação e raízes livres são determinantes." },
         montanhaFrio: { texto: "Possível, mas proteja de frio prolongado e de umidade noturna quando a secagem ficar lenta. Para florescer, precisa de pseudobulbos maduros e de um período um pouco mais seco depois do crescimento. Mantenha muita claridade, excelente ventilação e reduza as regas nessa fase." }
     },
     mesesFloracao: [9, 10, 11, 12, 1, 2],

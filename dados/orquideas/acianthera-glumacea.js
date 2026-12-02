@@ -220,8 +220,8 @@ export const aciantheraGlumacea = {
         }
     },
         adaptacaoRegional: {
-        litoral: { texto: "Cultivo possível, porém mais exigente. Use 60% a 70% de sombra, máxima ventilação, recipiente pequeno e aberto e o ponto mais fresco do orquidário. O maior gargalo é a combinação de noites quentes e tecido vegetal molhado por muitas horas. Regue cedo." },
-        montanha: { texto: "Adaptação muito boa, coerente com a origem em torno de 1.300 m. Noites amenas favorecem vigor e floração; em inverno frio e úmido, apenas aumente o intervalo entre regas conforme a secagem real. Proteja de geadas e de vento frio e seco, sem fechar totalmente o ambiente." }
+        litoral: { texto: "Cultivo possível, porém mais exigente. Use 60% a 70% de sombra, máxima ventilação, recipiente pequeno e aberto e o ponto mais fresco do orquidário. O maior problema é a combinação de noites quentes e tecido vegetal molhado por muitas horas. Regue cedo." },
+        montanha: { texto: "Adaptação muito boa, combina com a origem em torno de 1.300 m. Noites amenas favorecem vigor e floração; em inverno frio e úmido, apenas aumente o intervalo entre regas conforme a secagem real. Proteja de geadas e de vento frio e seco, sem fechar totalmente o ambiente." }
     },
     dica: "🏆 Nesta espécie, um mesmo ramicaule pode produzir novas inflorescências em anos diferentes. Por isso, não retire caules e folhas ainda verdes depois que as flores caírem: eles continuam ativos e podem florescer novamente. Preserve a touceira, evite divisões frequentes e mantenha raízes finas hidratadas em substrato arejado. Como ocorre em ambientes montanos, proteja a planta do calor excessivo, sobretudo à noite. A estabilidade do cultivo favorece tanto o enraizamento quanto a repetição das florações."
 };

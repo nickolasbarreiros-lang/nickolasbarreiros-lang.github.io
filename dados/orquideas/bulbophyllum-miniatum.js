@@ -279,8 +279,8 @@ export const bulbophyllumMiniatum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "O litoral quente oferece temperaturas favoráveis e permite manter a planta hidratada ao longo do ano. No verão, a montagem pode secar rapidamente, enquanto noites quentes e abafadas favorecem problemas radiculares. Mantenha luz filtrada, ventilação contínua e umidade regular. A floração é possível quando os pseudobulbos amadurecem em boas condições." },
-        montanhaFrio: { texto: "Em regiões de montanha, noites amenas podem ser compatíveis com registros naturais de altitude, mas a tolerância ao frio intenso não está estabelecida. Proteja a planta de temperaturas baixas prolongadas e correntes frias. Quando a evaporação diminuir, espace as regas sem impor seca completa. A floração depende da maturação saudável dos pseudobulbos." }
+        litoralQuente: { texto: "O litoral quente oferece temperaturas favoráveis e permite manter a planta hidratada ao longo do ano. No verão, a montagem pode secar rapidamente, enquanto noites quentes e abafadas favorecem problemas nas raízes. Mantenha luz filtrada, ventilação contínua e umidade regular. A floração é possível quando os pseudobulbos amadurecem em boas condições." },
+        montanhaFrio: { texto: "Em regiões de montanha, noites amenas lembram os lugares de altitude onde ela vive, mas a tolerância ao frio intenso não está estabelecida. Proteja a planta de temperaturas baixas prolongadas e correntes frias. Quando a evaporação diminuir, espace as regas sem impor seca completa. A floração depende da maturação saudável dos pseudobulbos." }
     },
     mesesFloracao: [6, 7, 8],
     "selosCultivo": {

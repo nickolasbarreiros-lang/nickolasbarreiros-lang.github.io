@@ -226,8 +226,8 @@ export const promenaeaXanthina = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo difícil: dá-se com 70% a 80% de sombreamento, alta ventilação e substrato pequeno e aerado, mas noites muito quentes reduzem vigor e floração. Escolha o ponto mais fresco e ventilado, com raízes hidratadas no crescimento e leve redução das regas depois que os pseudobulbos amadurecem." },
-        montanhaFrio: { texto: "Excelente adaptação: noites frescas e alta umidade favorecem a espécie e a floração. Cuide para o substrato não permanecer frio e saturado. Mantenha luz filtrada, ventilação muito boa e regas regulares no crescimento, reduzindo levemente a frequência depois que os pseudobulbos amadurecerem." }
+        litoralQuente: { texto: "Difícil no litoral quente. Noites muito quentes tiram o vigor e a floração. Escolha o ponto mais fresco e ventilado, com 70% a 80% de sombra e substrato fino e arejado. Mantenha as raízes úmidas no crescimento e regue menos depois que os pseudobulbos amadurecerem." },
+        montanhaFrio: { texto: "Excelente adaptação: noites frescas e alta umidade favorecem a espécie e a floração. Cuide para o substrato não permanecer frio e encharcado. Mantenha luz filtrada, ventilação muito boa e regas regulares no crescimento, reduzindo levemente a frequência depois que os pseudobulbos amadurecerem." }
     },
     mesesFloracao: [12,1],
     "selosCultivo": {

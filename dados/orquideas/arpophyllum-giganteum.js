@@ -223,8 +223,8 @@ export const arpophyllumGiganteum = {
         }
     },
         adaptacaoRegional: {
-        litoral: { texto: "O cultivo vegetativo é possível em clima quente, mas a floração pode ser mais sensível ao calor noturno. Use o setor mais claro e ventilado, com 50% a 60% de sombreamento e substrato muito aberto. Regue bem durante o crescimento; após a maturação, reduza as regas apenas quando houver queda real de temperatura e evaporação, sem desidratar a touceira. A floração pode exigir noites mais frescas." },
-        montanha: { texto: "A amplitude térmica e as noites amenas podem favorecer as condições frescas de parte de sua distribuição montana. Durante o inverno, reduza regas somente conforme a evaporação real cair, evitando a combinação de frio com encharcamento. Mantenha a claridade e a ventilação durante todo o ano." }
+        litoral: { texto: "A planta cresce no litoral quente, mas pode florescer menos por causa do calor da noite. Use o ponto mais claro e ventilado, com 50% a 60% de sombra e substrato bem aberto. Regue bem durante o crescimento e, depois de amadurecer, regue menos só quando esfriar. Não deixe a touceira desidratar. A floração pode pedir noites mais frescas." },
+        montanha: { texto: "Gosta das noites amenas da montanha. No inverno, regue menos só quando o substrato demorar a secar, e nunca deixe frio e água juntos. Mantenha muita claridade e ventilação o ano todo. Proteja de geada. Evite deixar o substrato frio e molhado." }
     },
     dica: "🏆 O diferencial é deixar a touceira ganhar porte antes de pensar em dividi-la. Exemplares maduros e bem estabelecidos tendem a produzir florações mais expressivas, pois acumulam reservas em vários crescimentos. Ofereça bastante luz filtrada, ventilação e regas regulares durante o desenvolvimento; reduza a frequência quando o crescimento desacelerar, sem desidratar a planta. Evite vasos com substrato velho e compactado. Se a divisão for indispensável, preserve conjuntos robustos de pseudobulbos para não comprometer o vigor e a próxima floração."
 };

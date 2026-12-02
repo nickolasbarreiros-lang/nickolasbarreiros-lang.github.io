@@ -221,7 +221,7 @@ export const laeliaCaulencens = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo difícil a moderado: o principal desafio é o calor noturno combinado com umidade residual, e o calor acumulado nos recipientes dificulta o cultivo. Priorize o ponto mais ventilado e claro, sem superfícies quentes ao redor, com raízes bem drenadas e pseudobulbos maduros." },
+        litoralQuente: { texto: "Difícil a média no litoral quente. O problema é a noite quente com vaso ainda úmido, e o calor que os recipientes acumulam. Escolha o ponto mais ventilado e claro, longe de superfícies quentes, com raízes bem drenadas e pseudobulbos maduros." },
         montanhaFrio: { texto: "Boa adaptação com alta luminosidade e boa ventilação. Proteja apenas de geadas e de longos períodos frios com vaso encharcado. Depois do crescimento, reduza um pouco as regas conforme a secagem; os pseudobulbos precisam amadurecer com boa luz, e as raízes, de boa drenagem." }
     },
     mesesFloracao: [5, 6, 7, 8, 9],

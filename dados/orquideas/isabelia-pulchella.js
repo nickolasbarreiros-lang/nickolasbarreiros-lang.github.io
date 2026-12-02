@@ -182,8 +182,8 @@ export const isabeliaPulchella = {
     }
   },
   "adaptacaoRegional": {
-    "litoralQuente": "Principal limitação potencial: noites continuamente quentes podem permitir crescimento sem assegurar indução floral. Evite aumentar o sol como compensação automática. Teste posição ventilada com redução natural da temperatura noturna, preservando raízes hidratadas e observando a floração por mais de um ciclo.",
-    "montanhaFrio": "Excelente adaptação: noites mais frescas oferecem condições mais próximas às dos registros montanos e favorecem a floração, desde que o suporte não permaneça frio e saturado. Reduza as regas somente quando a secagem ficar lenta; não imponha dormência seca. Mantenha luz filtrada e boa ventilação.",
+    "litoralQuente": "Limitação principal: noites sempre quentes fazem a planta crescer, mas podem não florescer. Não compense com mais sol. Teste um lugar ventilado, onde a noite esfrie naturalmente, com raízes úmidas, e observe a floração por mais de um ano. Mantenha boa ventilação.",
+    "montanhaFrio": "Vai muito bem: noites frescas lembram o lugar de origem e ajudam a floração, desde que o suporte não fique frio e encharcado. Regue menos só quando a secagem ficar lenta, sem seca forçada. Mantenha luz filtrada e boa ventilação.",
     "montanhaFria": ""
   },
   "mesesFloracao": [

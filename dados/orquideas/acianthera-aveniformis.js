@@ -221,7 +221,7 @@ export const aciantheraAveniformis = {
     },
         adaptacaoRegional: {
         tituloMontanha: "Regiões de montanha e noites frescas",
-        litoral: { texto: "Adaptação possível e potencialmente boa, coerente com a indicação de crescimento quente a ameno em baixa/média elevação. Use sombra clara, alta umidade atmosférica e ventilação constante. O principal risco não é o calor isolado, mas calor + ar parado + raízes saturadas." },
+        litoral: { texto: "Pode ser cultivada no litoral. Use sombra clara, umidade alta e ventilação constante. O risco não é o calor sozinho, e sim calor com ar parado e raízes encharcadas. Mantenha o ar circulando e a água escorrendo. Regue sem deixar água parada." },
         montanha: { texto: "Adapta-se bem às noites mais frescas, desde que não seja mantida fria e encharcada por longos períodos. Em sequências frias e úmidas, reduza a frequência de rega conforme a secagem real do suporte. Proteja também do vento frio e seco." }
     },
     dica: "🏆 Nesta miniatura de crescimento rastejante, o segredo é proteger as raízes delicadas sem impedir a expansão lateral da planta. Prefira uma placa pequena e rugosa, com uma camada fina de esfagno apenas sob as raízes, deixando o rizoma livre para avançar. Mantenha umidade regular e ventilação suave, pois um suporte completamente seco por muitas horas pode comprometer o enraizamento. Evite transferências frequentes: a estabilidade do microambiente e a formação gradual de uma touceira são mais importantes que adubações fortes."

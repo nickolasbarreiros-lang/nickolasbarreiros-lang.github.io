@@ -371,7 +371,7 @@ export const maxillariaImbricata = {
   "clima": "Tropical úmido, quente",
   "adaptacaoRegional": {
     "litoralQuente": {
-      "texto": "Ambientes quentes e úmidos são compatíveis com o hábito epifítico conhecido, desde que exista circulação de ar. Mantenha luz filtrada e acompanhe a hidratação dos segmentos em crescimento. O maior cuidado é evitar a combinação de calor, mistura saturada e pouca ventilação; a facilidade de floração local ainda precisa de confirmação."
+      "texto": "Ambientes quentes e úmidos combinam com o hábito de epífita, desde que exista circulação de ar. Mantenha luz filtrada e acompanhe a hidratação dos segmentos em crescimento. O maior cuidado é evitar a combinação de calor, mistura encharcada e pouca ventilação; a facilidade de floração local ainda precisa de confirmação."
     },
     "montanhaFrio": {
       "texto": "Em regiões de noites frescas, utilize local protegido do frio persistente e de geadas. Como a secagem pode ser lenta no inverno, mantenha a montagem ventilada e ajuste a água pela umidade real. Ainda não se sabe se a altitude é indispensável para a floração."

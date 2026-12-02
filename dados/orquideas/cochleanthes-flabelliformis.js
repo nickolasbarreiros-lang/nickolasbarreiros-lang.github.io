@@ -274,7 +274,7 @@ export const cochleanthesFlabelliformis = {
       "texto": "Adapta-se com cuidado: prefere clima intermediário a fresco e sofre com calor abafado e noites quentes. Não há exigência de frio publicada para florescer; a floração acompanha a planta sem estresse. Mantenha em ponto fresco, sombreado e ventilado, e regue no fim da tarde, molhando só o substrato."
     },
     "montanhaFrio": {
-      "texto": "Boa adaptação: o clima intermediário a fresco e a umidade combinam com a espécie, e não há dado de que precise de repouso frio ou seco para florescer. Proteja de geada e correntes de ar frio, que favorecem doenças, e regue de manhã nos dias frios."
+      "texto": "Boa adaptação: o clima ameno e úmido combina com ela, e não há dado de que precise de frio ou seca para florescer. Proteja de geada e de vento frio, que favorecem doenças, e regue de manhã nos dias frios."
     }
   },
   "mesesFloracao": [

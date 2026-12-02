@@ -222,7 +222,7 @@ export const stanhopeaGuttulata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adaptação moderada: em clima quente, mantenha em setor sombreado, bem ventilado e com alta umidade ambiental, protegida do calor abafado. Regue no fim da tarde, molhando só o substrato, e evite manter a cesta saturada em noites quentes. Use cesto aberto, com espaço livre abaixo para as hastes.",
+        "litoralQuente": "Adaptação moderada: em clima quente, mantenha em setor sombreado, bem ventilado e com alta umidade ambiental, protegida do calor abafado. Regue no fim da tarde, molhando só o substrato, e evite manter a cesta encharcada em noites quentes. Use cesto aberto, com espaço livre abaixo para as hastes.",
         "montanhaFrio": "Boa adaptação a noites amenas, sem exigir frio intenso para florescer. Proteja de geadas e reduza ligeiramente a água em semanas frias e muito chuvosas. Pseudobulbos maduros e raízes saudáveis favorecem a floração; use cesto aberto, com espaço abaixo, e mantenha sombra luminosa."
     },
     "mesesFloracao": [2],

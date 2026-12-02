@@ -182,7 +182,7 @@ export const aciantheraSonderiana = {
 
         litoral: { texto: "Cultivo possível com atenção ao calor noturno. Escolha o ponto mais fresco e sombreado, com sombrite de 60% a 70% e ventilação constante. Regue cedo e confira a umidade, pois raízes finas secam depressa. Evite água parada junto à base durante noites quentes e abafadas." },
 
-        montanha: { texto: "As noites amenas tendem a favorecer esta miniatura de florestas montanas úmidas. Mantenha claridade filtrada, umidade regular e ventilação suave. Em períodos frios e chuvosos, aumente o intervalo entre regas conforme o suporte continuar molhado. Proteja de geadas e de vento frio e seco." }
+        montanha: { texto: "As noites amenas favorecem esta miniatura de florestas montanas úmidas. Mantenha claridade filtrada, umidade regular e ventilação suave. Em períodos frios e chuvosos, aumente o intervalo entre regas conforme o suporte continuar molhado. Proteja de geadas e de vento frio e seco." }
 
     },
 

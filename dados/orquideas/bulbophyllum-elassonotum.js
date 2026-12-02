@@ -291,8 +291,8 @@ export const bulbophyllumElassonotum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Boa adaptação, sobretudo para procedências de baixa altitude, e o litoral pode oferecer boas condições de floração. Compense noites quentes com ventilação constante e meio muito arejado. Mantenha luz filtrada e umidade regular, regue conforme a secagem do suporte e deixe os pseudobulbos amadurecerem." },
-        montanhaFrio: { texto: "Boa a muito boa adaptação para procedências de altitude intermediária. Evite frio intenso e substrato molhado por longos períodos em baixa evaporação. Mantenha luz filtrada, ventilação e umidade regular, regando conforme a secagem do suporte, sem impor uma longa estação seca." }
+        litoralQuente: { texto: "Boa adaptação, sobretudo para origens de baixa altitude, e o litoral pode oferecer boas condições de floração. Compense noites quentes com ventilação constante e meio muito arejado. Mantenha luz filtrada e umidade regular, regue conforme a secagem do suporte e deixe os pseudobulbos amadurecerem." },
+        montanhaFrio: { texto: "Boa a muito boa adaptação para origens de altitude intermediária. Evite frio intenso e substrato molhado por longos períodos em baixa evaporação. Mantenha luz filtrada, ventilação e umidade regular, regando conforme a secagem do suporte, sem impor uma longa estação seca." }
     },
     mesesFloracao: [5, 6, 7],
     "selosCultivo": {

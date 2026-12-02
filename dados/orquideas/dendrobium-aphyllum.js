@@ -356,7 +356,7 @@ export const dendrobiumAphyllum = {
   "clima": "Tropical sazonal a intermediário",
   "adaptacaoRegional": {
     "litoralQuente": {
-      "texto": "O crescimento vegetativo pode ser vigoroso no litoral, mas noites persistentemente quentes podem dificultar a indução floral. Cultive suspenso, com luz filtrada e circulação de ar. Aproveite a estação mais amena para reduzir a rega após a maturação das canas, protegendo a planta de chuva contínua sem provocar desidratação intensa."
+      "texto": "O crescimento vegetativo pode ser vigoroso no litoral, mas noites persistentemente quentes podem dificultar a floração. Cultive suspenso, com luz filtrada e circulação de ar. Aproveite a estação mais amena para reduzir a rega após a maturação das canas, protegendo a planta de chuva contínua sem provocar desidratação intensa."
     },
     "montanhaFrio": {
       "texto": "Noites mais frescas e uma estação de menor disponibilidade hídrica favorecem a transição para o repouso. Proteja a planta de geadas e de chuvas frias persistentes. Como o substrato seca mais lentamente nessas condições, ajuste a rega pela umidade real e retome a hidratação quando o crescimento reiniciar."

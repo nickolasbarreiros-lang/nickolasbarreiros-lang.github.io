@@ -1022,8 +1022,8 @@ export const huntleyaMeleagris = {
     "status": "estimativa técnica provisória"
 },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em litoral quente, a umidade ambiental favorece a hidratação, mas noites abafadas podem dificultar a indução floral. Reserve um local arejado, com luz filtrada e raízes protegidas do superaquecimento. Ajuste as regas ao calor, sem saturar o recipiente, e observe o crescimento antes de intensificar a adubação." },
-        montanhaFrio: { texto: "Em montanha com noites amenas, a redução térmica pode favorecer a indução floral. Mantenha luz filtrada e umidade regular, evitando correntes frias, geadas e água acumulada nas folhas. Durante períodos nublados, reduza a frequência das regas conforme a secagem do substrato, preservando a ventilação." }
+        litoralQuente: { texto: "No litoral quente, a umidade ajuda, mas noite abafada pode atrapalhar a floração. Reserve um local arejado, com luz filtrada e raízes protegidas do calor. Regue conforme o calor, sem encharcar o vaso, e só aumente a adubação depois de ver a planta crescendo bem." },
+        montanhaFrio: { texto: "Na montanha, com noites amenas, a queda de temperatura pode ajudar a floração. Mantenha luz filtrada e umidade regular. Evite vento frio, geada e água parada nas folhas. Em períodos nublados, regue menos, conforme o substrato seca, e mantenha o ar circulando." }
     },
     mesesFloracao: [11,12,1,2],
     mesesFloracaoIndicativos: true,

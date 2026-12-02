@@ -219,8 +219,8 @@ export const miltoniaCandida = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adapta-se bem ao litoral quente, desde que não enfrente calor abafado. Use 60% a 70% de sombra, ventilação forte e regas no fim da tarde, molhando só o substrato. Evite noites abafadas com brotos molhados e substrato saturado. A haste surge depois que o pseudobulbo amadurece.",
-        "montanhaFrio": "Excelente desempenho, desde que não enfrente frio intenso. Reduza a água em semanas frias e nubladas, mas não suspenda a hidratação nem deixe os brotos ativos secarem. A haste surge depois que o pseudobulbo amadurece e acumula reservas; mantenha luz filtrada abundante e boa ventilação."
+        "litoralQuente": "Adapta-se bem ao litoral quente, desde que não enfrente calor abafado. Use 60% a 70% de sombra, ventilação forte e regas no fim da tarde, molhando só o substrato. Evite noites abafadas com brotos molhados e substrato encharcado. A haste surge depois que o pseudobulbo amadurece.",
+        "montanhaFrio": "Excelente resultado, desde que não enfrente frio intenso. Reduza a água em semanas frias e nubladas, mas não suspenda a hidratação nem deixe os brotos ativos secarem. A haste surge depois que o pseudobulbo amadurece e acumula reservas; mantenha luz filtrada abundante e boa ventilação."
     },
     "mesesFloracao": [10, 11],
     "mesesFloracaoIndicativos": true,

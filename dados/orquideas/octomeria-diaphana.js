@@ -218,7 +218,7 @@ export const octomeriaDiaphana = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "Em clima quente, cultive no setor mais fresco e sombreado do orquidário, sob 70–75% de sombrite, com ventilação constante. Regue pela manhã; em dias muito quentes, aumente a umidade ao redor sem engrossar o esfagno nem manter a base abafada.",
-        "montanhaFrio": "Excelente adaptação, com proteção contra frio intenso e calor abafado. Proteja de geadas e ventos ressecantes. Em semanas frias e nubladas, reduza a frequência das regas, mas não permita seca total. Mantenha sombra luminosa, umidade elevada e ventilação constante, sem repouso seco nem choque térmico para florescer."
+        "montanhaFrio": "Excelente adaptação, com proteção contra frio intenso e calor abafado. Proteja de geadas e ventos ressecantes. Em semanas frias e nubladas, reduza a frequência das regas, mas não permita seca total. Mantenha sombra luminosa, umidade elevada e ventilação constante, sem repouso seco nem choque de temperatura para florescer."
     },
     "mesesFloracao": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
     "selosCultivo": {

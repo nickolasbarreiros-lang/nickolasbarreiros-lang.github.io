@@ -227,7 +227,7 @@ export const phalaenopsisPulcherrima = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Excelente adaptação. Calor combina bem com a espécie, e ela não precisa de noites frias para florescer. Use luz filtrada relativamente alta, boa ventilação e excelente drenagem, com regas regulares sem manter o vaso saturado. Mantenha as raízes ativas durante o crescimento." },
+        litoralQuente: { texto: "Excelente adaptação. Calor combina bem com a espécie, e ela não precisa de noites frias para florescer. Use luz filtrada relativamente alta, boa ventilação e excelente drenagem, com regas regulares sem manter o vaso encharcado. Mantenha as raízes ativas durante o crescimento." },
         montanhaFrio: { texto: "Boa adaptação, mas precisa de proteção contra frio prolongado e noites muito frias. Não exige frio para florescer, e luz boa favorece hastes longas. Evite raízes molhadas em temperatura baixa: espace as regas nos dias frios e mantenha o ponto mais quente e claro do orquidário." }
     },
     mesesFloracao: [2, 3, 5],

@@ -129,7 +129,7 @@ export const cattleyaViolaceaFFlamea = {
       "texto": "Excelente adaptação ao litoral quente: gosta de calor e umidade, inclusive com noites quentes. Floresce bem com boa claridade, ventilação e umidade regular. Evite apenas sombra demais e ar parado, e mantenha as raízes sempre úmidas durante o crescimento dos brotos."
     },
     "montanhaFrio": {
-      "texto": "Adaptação difícil na montanha: a planta vem de clima quente e úmido, e a queda de temperatura pode atrapalhar a floração. Proteja do frio e das noites frias, mantenha o ponto mais quente e claro e espace as regas em dias frios e chuvosos."
+      "texto": "Difícil na montanha. Ela vem de clima quente e úmido, e a queda de temperatura pode atrapalhar a floração. Proteja do frio e das noites frias e mantenha no ponto mais quente e claro. Nos dias frios e chuvosos, regue menos."
     }
   },
     "dica": "🏆 Esta Cattleya de florestas tropicais quentes não deve receber o mesmo repouso seco aplicado a espécies de ambientes mais sazonais. Mantenha calor, boa umidade atmosférica e circulação de ar, com regas frequentes durante o crescimento e secagem adequada das raízes entre elas. Prefira cesto ventilado ou vaso com drenagem eficiente. Evite noites frias e substrato constantemente encharcado. A coloração flamea é característica genética do exemplar: o manejo correto favorece vigor e floração, mas não cria o padrão floral.",

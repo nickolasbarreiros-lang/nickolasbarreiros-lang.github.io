@@ -222,7 +222,7 @@ export const cyrtopodiumSaintlegerianum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Excelente adaptação: o calor é compatível com a espécie, e a mudança de ritmo para a estação mais seca favorece a floração, sem depender de frio intenso. Mantenha em posição alta, muito clara e ventilada. O principal desafio é a chuva de inverno: uma cobertura ajuda a reduzir a água.",
+        "litoralQuente": "Excelente adaptação: o calor combina com a espécie, e a mudança de ritmo para a estação mais seca favorece a floração, sem depender de frio intenso. Mantenha em posição alta, muito clara e ventilada. O principal desafio é a chuva de inverno: uma cobertura ajuda a reduzir a água.",
         "montanhaFrio": "Boa adaptação: noites mais frescas são bem toleradas e podem reforçar a sazonalidade que favorece a floração. Proteja de geadas e, sobretudo, de frio associado a raízes constantemente molhadas. Depois do crescimento, reduza as regas para acompanhar a estação mais seca."
     },
     "mesesFloracao": [

@@ -212,7 +212,7 @@ export const gomesaRecurva = {
     },
         adaptacaoRegional: {
         litoralQuente: { texto: "Adapta-se bem ao litoral quente quando cultivada no ponto mais fresco, claro e ventilado, embora a montanha favoreça mais a floração. Evite calor parado, vaso grande e excesso de esfagno. Regue normalmente enquanto os pseudobulbos crescem e aumente os intervalos depois da maturação." },
-        montanhaFrio: { texto: "Boa adaptação: as noites naturalmente frescas favorecem a indução floral. Proteja apenas contra geadas e excesso de água no inverno. Regue normalmente enquanto os pseudobulbos crescem, aumente moderadamente os intervalos depois da maturação e mantenha boa luminosidade filtrada e ventilação." }
+        montanhaFrio: { texto: "Boa adaptação: as noites naturalmente frescas favorecem a floração. Proteja apenas contra geadas e excesso de água no inverno. Regue normalmente enquanto os pseudobulbos crescem, aumente moderadamente os intervalos depois da maturação e mantenha boa luz filtrada, ventilação e raízes saudáveis." }
     },
     mesesFloracao: [12,1,2],
     mesesFloracaoIndicativos: true,

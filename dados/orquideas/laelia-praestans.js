@@ -218,8 +218,8 @@ export const laeliaPraestans = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo exige cuidado: no litoral pode florescer se ficar protegida do calor abafado, e a montanha favorece a floração. Use sombra luminosa, ventilação constante e raízes muito aeradas. No verão, mantenha no ponto mais fresco do orquidário e evite substrato quente e saturado à noite." },
-        montanhaFrio: { texto: "Excelente resposta em clima intermediário de altitude, onde as noites amenas favorecem a floração. Proteja de geadas e de longos períodos de frio úmido com substrato saturado. Deixe os pseudobulbos amadurecerem e reduza um pouco as regas depois do crescimento, com boa luz filtrada." }
+        litoralQuente: { texto: "Cultivo exige cuidado: no litoral pode florescer se ficar protegida do calor abafado, e a montanha favorece a floração. Use sombra luminosa, ventilação constante e raízes muito aeradas. No verão, mantenha no ponto mais fresco do orquidário e evite substrato quente e encharcado à noite." },
+        montanhaFrio: { texto: "Excelente em clima intermediário de altitude, onde as noites amenas favorecem a floração. Proteja de geadas e de longos períodos de frio úmido com substrato encharcado. Deixe os pseudobulbos amadurecerem e reduza um pouco as regas depois do crescimento, com boa luz filtrada." }
     },
     mesesFloracao: [5, 6, 7],
     "selosCultivo": {

@@ -220,8 +220,8 @@ export const aciantheraPubescens = {
         }
     },
         adaptacaoRegional: {
-        litoral: { texto: "Adaptação variável. Exemplares de baixa e média altitude podem responder bem ao calor desde que haja sombra filtrada e vento; clones de origem montana devem ficar no setor mais fresco e arejado e podem reduzir crescimento durante noites persistentemente quentes." },
-        montanha: { texto: "Em geral, adaptação muito boa, especialmente para procedências montanas. Em períodos frios e nublados, reduza a rega apenas conforme a evaporação cair, sem deixar as raízes desidratarem. Proteja de geadas e de vento frio e seco, mantendo claridade filtrada e ventilação suave." }
+        litoral: { texto: "Depende da origem da planta. As de baixa e média altitude vão bem no calor, com sombra filtrada e vento. As de origem montana pedem o ponto mais fresco e arejado, e podem crescer menos em noites quentes seguidas. Observe a planta e ajuste o local." },
+        montanha: { texto: "Em geral, adaptação muito boa, especialmente para origens montanas. Em períodos frios e nublados, reduza a rega apenas conforme a evaporação cair, sem deixar as raízes desidratarem. Proteja de geadas e de vento frio e seco, mantendo claridade filtrada e ventilação suave." }
     },
     dica: "🏆 Para esta espécie, a chave é combinar umidade frequente com raízes bem oxigenadas, sem confundir ventilação com secura prolongada. Em placa ou recipiente raso, deixe espaço para o crescimento do rizoma e use pouco material retentor, ajustando-o à velocidade de secagem do ambiente. Nos dias quentes, confira as raízes antes de repetir a rega: a superfície pode secar rapidamente enquanto o interior permanece úmido. Evite tanto o abafamento quanto a desidratação persistente; ambos podem comprometer brotações e futuras florações."
 };

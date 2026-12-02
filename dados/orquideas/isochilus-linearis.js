@@ -212,8 +212,8 @@ export const isochilusLinearis = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Muito boa adaptação para procedências adaptadas a temperaturas intermediárias ou quentes. Mantenha luz filtrada, umidade regular e forte ventilação, evitando calor abafado no centro da touceira e noites abafadas. Os caules têm pouca reserva de água e não devem passar por seca prolongada." },
-        montanhaFrio: { texto: "Excelente adaptação para muitas procedências. Ajuste a água à menor evaporação e proteja contra geadas; não deixe o substrato secar completamente, porque os caules têm pouca reserva de água. Mantenha luz filtrada, umidade regular e boa ventilação. Evite ar parado." }
+        litoralQuente: { texto: "Muito boa adaptação para origens adaptadas a temperaturas intermediárias ou quentes. Mantenha luz filtrada, umidade regular e forte ventilação, evitando calor abafado no centro da touceira e noites abafadas. Os caules têm pouca reserva de água e não devem passar por seca prolongada." },
+        montanhaFrio: { texto: "Excelente adaptação para muitas origens. Ajuste a água à menor evaporação e proteja contra geadas; não deixe o substrato secar completamente, porque os caules têm pouca reserva de água. Mantenha luz filtrada, umidade regular e boa ventilação. Evite ar parado." }
     },
     mesesFloracao: [9,10,11],
     mesesFloracaoIndicativos: true,

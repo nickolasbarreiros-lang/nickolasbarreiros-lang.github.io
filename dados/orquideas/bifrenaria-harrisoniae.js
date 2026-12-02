@@ -156,7 +156,7 @@ export const bifrenariaHarrisoniae = {
     }
   },
     adaptacaoRegional: {
-        litoralQuente: "Prefira cesto de madeira, vaso de barro ou vaso plástico vasado, sempre com forte circulação de ar, 40% a 50% de sombra e regas no fim da tarde, molhando só o substrato. Evite calor abafado e mantenha a mistura de secagem rápida sem impor seca prolongada, acompanhando a firmeza dos pseudobulbos.",
+        litoralQuente: "Prefira cesto de madeira, vaso de barro ou plástico vazado, com muito ar, 40% a 50% de sombra e rega no fim da tarde, molhando só o substrato. Evite calor abafado e mantenha a mistura de secagem rápida, sem deixar secar por muito tempo. Olhe a firmeza dos pseudobulbos.",
         montanhaFrio: "Proteja de geadas e evite que o substrato permaneça frio e encharcado por vários dias. Não é preciso forçar frio intenso para tentar induzir as flores; mantenha boa claridade e ventilação, retomando regas mais frequentes quando surgirem os brotos novos."
     },
     mesesFloracao: [9, 10, 11],

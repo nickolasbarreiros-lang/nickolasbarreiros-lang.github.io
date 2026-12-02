@@ -220,8 +220,8 @@ export const dryadellaAviceps = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Adaptação de moderada a boa, principalmente para plantas de procedência mais baixa. Cultive em local fresco e ventilado, protegido do abafamento e longe de telhas e paredes quentes. Mantenha umidade regular nas raízes e deixe a touceira amadurecer. Não precisa de frio intenso nem de seca prolongada." },
-        montanhaFrio: { texto: "Adaptação muito boa em clima intermediário a fresco: a montanha costuma facilitar a floração, sem exigir frio intenso nem seca prolongada. Proteja apenas de geada e de saturação prolongada do substrato. Mantenha ambiente úmido, sombreado e bem ventilado, com umidade regular nas raízes." }
+        litoralQuente: { texto: "Adaptação de moderada a boa, principalmente para plantas de origem mais baixa. Cultive em local fresco e ventilado, protegido do abafamento e longe de telhas e paredes quentes. Mantenha umidade regular nas raízes e deixe a touceira amadurecer. Não precisa de frio intenso nem de seca prolongada." },
+        montanhaFrio: { texto: "Adaptação muito boa em clima intermediário a fresco: a montanha costuma facilitar a floração, sem exigir frio intenso nem seca prolongada. Proteja apenas de geada e de encharcamento prolongada do substrato. Mantenha ambiente úmido, sombreado e bem ventilado, com umidade regular nas raízes." }
     },
     mesesFloracao: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
     "selosCultivo": {

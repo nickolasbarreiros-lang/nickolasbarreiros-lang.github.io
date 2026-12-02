@@ -224,8 +224,8 @@ export const dichaeaCogniauxiana = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo possível com cuidado: a montanha favorece a floração, e o calor noturno do litoral atrapalha. Use 70% a 80% de sombreamento, alta umidade atmosférica e ventilação contínua. No verão, evite sobretudo a combinação de calor noturno, raízes saturadas e ar parado." },
-        montanhaFrio: { texto: "Excelente adaptação: noites frescas, alta umidade e boa ventilação se aproximam das condições montanas da espécie. Proteja apenas de frio intenso e de vento excessivamente seco. Mantenha sombra luminosa e raízes hidratadas, sem deixar a planta secar por muito tempo." }
+        litoralQuente: { texto: "Cultivo possível com cuidado: a montanha favorece a floração, e o calor noturno do litoral atrapalha. Use 70% a 80% de sombreamento, alta umidade do ar e ventilação contínua. No verão, evite sobretudo a combinação de calor noturno, raízes encharcadas e ar parado." },
+        montanhaFrio: { texto: "Excelente adaptação: noites frescas, alta umidade e boa ventilação lembram as condições montanas da espécie. Proteja apenas de frio intenso e de vento excessivamente seco. Mantenha sombra luminosa e raízes hidratadas, sem deixar a planta secar por muito tempo nem o substrato encharcar." }
     },
     mesesFloracao: [12,1,2],
     mesesFloracaoIndicativos: true,

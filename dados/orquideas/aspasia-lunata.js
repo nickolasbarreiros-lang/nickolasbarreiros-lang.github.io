@@ -222,7 +222,7 @@ export const aspasiaLunata = {
     },
         adaptacaoRegional: {
         litoralQuente: { texto: "Adapta-se bem quando recebe ventilação forte, luz filtrada e substrato de secagem rápida. No litoral quente, evite calor abafado, sol forte da tarde e excesso de água durante períodos nublados. Regue no fim da tarde e confira se o vaso está secando antes de molhar novamente." },
-        montanhaFrio: { texto: "Tolera noites frescas e pode florescer muito bem. Reduza a frequência das regas nos períodos frios, mas proteja de geadas e de substrato saturado por muitos dias. Mantenha a planta em local claro e abrigado de ventos gelados, retomando regas mais frequentes quando surgirem novos brotos." }
+        montanhaFrio: { texto: "Tolera noites frescas e pode florescer muito bem. Reduza a frequência das regas nos períodos frios, mas proteja de geadas e de substrato encharcado por muitos dias. Mantenha a planta em local claro e abrigado de ventos gelados, retomando regas mais frequentes quando surgirem novos brotos." }
     },
     mesesFloracao: [9, 10, 11, 1, 3],
     "selosCultivo": {

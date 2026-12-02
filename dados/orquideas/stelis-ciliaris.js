@@ -179,7 +179,7 @@ export const stelisCiliaris = {
   },
   "adaptacaoRegional": {
     "litoralQuente": "O habitat inclui ambientes tropicais quentes e úmidos, portanto não é correto classificá-la automaticamente como planta de frio. No litoral, o risco maior é a combinação de calor, ar parado e raízes desidratadas. Favoreça umidade ambiental estável, sombra filtrada e ventilação; monitore se a planta floresce, não apenas se vegeta.",
-    "montanhaFrio": "Boa adaptação: a temperatura mais amena pode reduzir o estresse hídrico, mas o substrato demora mais a secar. Preserve umidade regular sem manter o esfagno constantemente encharcado; a aeração das raízes continua essencial. Não precisa de repouso seco nem de choque térmico para florescer; mantenha sombra luminosa.",
+    "montanhaFrio": "Boa adaptação: a temperatura mais amena pode reduzir o estresse hídrico, mas o substrato demora mais a secar. Preserve umidade regular sem manter o esfagno constantemente encharcado; a aeração das raízes continua essencial. Não precisa de repouso seco nem de choque de temperatura para florescer; mantenha sombra luminosa.",
     "montanhaFria": ""
   },
   "mesesFloracao": [

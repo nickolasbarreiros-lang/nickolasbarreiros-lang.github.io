@@ -230,7 +230,7 @@ export const aciantheraBragae = {
     },
         adaptacaoRegional: {
         litoral: { texto: "Quando recebe sombra clara, ventilação máxima e suporte raso/aberto. A indicação de crescimento quente ajuda, mas a origem a 700–1.000 m recomenda atenção especial às noites muito abafadas do verão. Prefira regar cedo e confira se o suporte não permanece quente e encharcado durante a noite." },
-        montanha: { texto: "Condições geralmente favoráveis, sobretudo pela amplitude térmica. Em períodos frios e úmidos, reduza as regas conforme o suporte permanecer molhado por mais tempo, sem impor seca prolongada. Proteja de geadas e de vento frio e seco, mantendo a ventilação suave e a claridade filtrada." }
+        montanha: { texto: "Em geral vai bem, principalmente pela diferença entre dia e noite. Nos períodos frios e úmidos, regue menos enquanto o suporte demorar a secar, sem fazer seca longa. Proteja de geada e de vento frio e seco. Mantenha ventilação suave e claridade filtrada." }
     },
     dica: "🏆 Aproveite o crescimento rastejante desta espécie: em vez de acomodá-la profundamente em um vaso, ofereça uma superfície larga, rasa e arejada onde o rizoma possa avançar. Placas de madeira ou recipientes baixos facilitam esse desenvolvimento, desde que as raízes finas recebam umidade regular. Não cubra o rizoma com substrato compacto, pois isso favorece abafamento e prejudica novos brotos. Observe as pontas das raízes para ajustar as regas: o objetivo é hidratação frequente, sem manter água parada na base da touceira."
 };

@@ -222,7 +222,7 @@ export const colmanaraWildcat = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "No litoral, pode florescer se ficar longe do calor abafado; a montanha facilita a floração. Mantenha 60% a 70% de sombreamento, ventilação contínua e substrato mais mineral. Evite noites abafadas em canto fechado e água parada nas bainhas. O híbrido adapta-se bem quando as raízes permanecem saudáveis.",
-        "montanhaFrio": "Excelente desempenho: noites amenas melhoram a firmeza das hastes, a intensidade das cores e a duração das flores, e a montanha facilita a floração. Proteja apenas de geadas. Mantenha luz filtrada abundante, boa ventilação e regas regulares, ajustando a água à secagem depois da maturação."
+        "montanhaFrio": "Excelente resultado: noites amenas melhoram a firmeza das hastes, a intensidade das cores e a duração das flores, e a montanha facilita a floração. Proteja apenas de geadas. Mantenha luz filtrada abundante, boa ventilação e regas regulares, ajustando a água à secagem depois da maturação."
     },
     "mesesFloracao": [4, 5, 6, 7],
     "mesesFloracaoIndicativos": true,

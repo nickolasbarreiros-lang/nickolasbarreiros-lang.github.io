@@ -218,7 +218,7 @@ export const ornithocephalusMyrticola = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Boa adaptação ao litoral quente, desde que protegido de temperaturas extremas. Mantenha luz filtrada, excelente ventilação e umidade regular, com as raízes hidratadas, sem deixar água acumulada no centro das folhas. Não precisa de repouso seco nem de choque térmico para florescer.",
+        "litoralQuente": "Boa adaptação ao litoral quente, desde que protegido de temperaturas extremas. Mantenha luz filtrada, excelente ventilação e umidade regular, com as raízes hidratadas, sem deixar água acumulada no centro das folhas. Não precisa de repouso seco nem de choque de temperatura para florescer.",
         "montanhaFrio": "Tolera bem clima ameno e floresce sem exigir frio. Reduza borrifos no inverno, sem permitir seca prolongada, e proteja de vento frio ressecante e geada. Mantenha luz filtrada, excelente ventilação e raízes hidratadas, sem deixar água acumulada no centro das folhas."
     },
     "mesesFloracao": [1, 2, 11, 12],

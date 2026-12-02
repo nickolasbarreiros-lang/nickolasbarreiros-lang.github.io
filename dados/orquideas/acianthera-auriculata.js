@@ -144,8 +144,8 @@ export const aciantheraAuriculata = {
     },
     adaptacaoRegional: {
         tituloMontanha: "Regiões de montanha e noites frescas",
-        litoral: { texto: "Pode adaptar-se, mas a margem de erro diminui nos períodos mais quentes. Priorize sombra luminosa, montagem ou vaso muito aerado e movimento constante de ar. O maior risco é a combinação de noite quente, substrato saturado e ventilação insuficiente; calor isolado é menos problemático quando as raízes permanecem oxigenadas e conseguem perder calor após a rega." },
-        montanha: { texto: "O conjunto é muito favorável porque se aproxima de vários registros brasileiros em altitude moderada a elevada. No frio úmido, porém, a secagem desacelera: mantenha a ventilação e reduza a frequência de rega conforme o suporte realmente permanecer molhado por mais tempo." }
+        litoral: { texto: "Pode se adaptar, mas o risco aumenta nos períodos mais quentes. Use sombra clara, montagem ou vaso bem arejado e ar sempre circulando. O pior é noite quente com substrato encharcado e pouco vento. O calor sozinho incomoda menos quando as raízes respiram." },
+        montanha: { texto: "Muito favorável: lembra vários locais de altitude moderada a alta. No frio úmido o suporte demora a secar: mantenha a ventilação e regue menos, só enquanto o suporte realmente demorar a secar. Proteja de geada. Mantenha luz filtrada e sombra clara." }
     },
     dica: "🏆 O diferencial desta espécie é hidratar as raízes sem deixar o suporte quente e encharcado. Regue no verão no fim da tarde e no inverno de manhã, permitindo que a água escorra e o ar circule entre as raízes. Se estiver montada em placa, use uma película solta de esfagno, suficiente para retardar a desidratação sem cobrir o rizoma. Nos dias quentes, observe se a madeira aquece excessivamente e aumente a proteção. Raízes ativas e folhas firmes são melhores indicadores de equilíbrio do que um intervalo fixo de regas."
 };

@@ -216,7 +216,7 @@ export const ornithophoraRadicans = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Ao litoral quente quando cultivada em meia-sombra clara, posição elevada e ventilação constante. Como há registros naturais próximos da costa, do nível do mar até cerca de 600 m, o problema maior não é o calor em si, e sim calor abafado somado a raízes permanentemente molhadas." },
+        litoralQuente: { texto: "Vai bem no litoral quente, em meia-sombra clara, em local alto e ventilado. O problema não é o calor, e sim calor abafado com raízes sempre molhadas. Deixe a água escorrer e o ar circular ao redor das raízes. Use raízes bem arejadas." },
         montanhaFrio: { texto: "Desenvolve-se com vigor em clima intermediário e serrano. Proteja de geadas e do frio prolongado, reduza a rega quando o frio diminuir a atividade das raízes e evite noites frias com a touceira encharcada. Touceiras maduras e raízes bem arejadas favorecem a formação das hastes." }
     },
     mesesFloracao: [12,1,2],

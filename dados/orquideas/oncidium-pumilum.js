@@ -222,7 +222,7 @@ export const oncidiumPumilum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, adapta-se muito bem montada em madeira ou cachepô vazado, com vento constante, luz alta filtrada e secagem rápida após as regas. Não precisa de frio forte para florescer; uma discreta redução de água após a maturação é suficiente.",
+        "litoralQuente": "Vai muito bem no litoral quente. Cultive montada em madeira ou em cachepô vazado, com vento constante, luz alta filtrada e secagem rápida depois da rega. Não precisa de frio forte para florescer: basta regar um pouco menos depois que os pseudobulbos amadurecem.",
         "montanhaFrio": "Muito favorável na montanha, desde que protegido de frio prolongado, de geadas e de encharcamento no inverno. Touceiras adultas, com vários crescimentos maduros, produzem mais hastes. Mantenha muita claridade filtrada e boa ventilação, e aumente um pouco os intervalos entre regas quando o crescimento diminuir."
     },
     "mesesFloracao": [1, 2, 3, 4, 9, 10, 11, 12],

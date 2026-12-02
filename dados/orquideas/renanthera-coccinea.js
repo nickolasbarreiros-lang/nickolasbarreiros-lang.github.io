@@ -220,7 +220,7 @@ export const renantheraCoccinea = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Excelente adaptação: calor, umidade e sol da manhã favorecem muito a floração, que exige muita luz e raízes ativas. Garanta vento constante, raízes livres e água frequente nos meses mais quentes, deixando as raízes respirarem entre as regas. Faça a aclimatação gradual ao sol.",
+        "litoralQuente": "Excelente adaptação: calor, umidade e sol da manhã favorecem muito a floração, que exige muita luz e raízes ativas. Garanta vento constante, raízes livres e água frequente nos meses mais quentes, deixando as raízes respirarem entre as regas. Acostume a planta ao sol aos poucos.",
         "montanhaFrio": "Boa adaptação, desde que protegida de frio prolongado e intenso. Abaixo de cerca de 15 °C, reduza as regas e mantenha a planta mais seca durante a noite. Para formar hastes florais, precisa de muita luminosidade, raízes ativas e excelente ventilação."
     },
     "mesesFloracao": [9, 10, 11, 12],

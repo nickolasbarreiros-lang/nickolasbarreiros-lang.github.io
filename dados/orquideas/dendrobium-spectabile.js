@@ -225,7 +225,7 @@ export const dendrobiumSpectabile = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Excelente adaptação. A origem tropical e a ocorrência em baixas elevações combinam com o clima quente, e o litoral favorece o crescimento e a floração. Dê muita ventilação, boa luminosidade e drenagem, e deixe as hastes amadurecerem antes de reduzir as regas." },
+        litoralQuente: { texto: "Excelente adaptação. A origem tropical e a presença em baixas altitudes combinam com o clima quente, e o litoral favorece o crescimento e a floração. Dê muita ventilação, boa luminosidade e drenagem, e deixe as hastes amadurecerem antes de reduzir as regas." },
         montanhaFrio: { texto: "Boa adaptação em condições intermediárias, desde que protegido de frio intenso e prolongado. Uma fase um pouco mais fresca, com regas moderadamente reduzidas, pode ajudar a floração depois que as hastes amadurecem. Evite raízes molhadas em temperatura baixa e mantenha muita ventilação e luz." }
     },
     mesesFloracao: [6, 7, 8, 9, 10],

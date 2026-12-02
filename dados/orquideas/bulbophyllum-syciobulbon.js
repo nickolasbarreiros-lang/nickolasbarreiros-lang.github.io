@@ -286,8 +286,8 @@ export const bulbophyllumSyciobulbon = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo possível com cuidado: noites quentes persistentes tendem a reduzir o vigor e a regularidade da floração. Use o microclima mais fresco, sombreado e ventilado disponível, mantendo luz filtrada e raízes saudáveis. A montanha oferece melhores condições de floração. Evite ar parado." },
-        montanhaFrio: { texto: "Boa adaptação quando há umidade atmosférica, boa ventilação e proteção contra geada ou saturação fria prolongada. A montanha oferece melhores condições de floração. Luz filtrada, raízes saudáveis e pseudobulbos maduros favorecem as flores; evite substrato frio e saturado. Evite ar parado." }
+        litoralQuente: { texto: "Cultivo possível com cuidado: noites quentes persistentes reduzem o vigor e a floração. Use o microclima mais fresco, sombreado e ventilado disponível, mantendo luz filtrada e raízes saudáveis. A montanha oferece melhores condições de floração. Evite ar parado e substrato sempre molhado." },
+        montanhaFrio: { texto: "Boa adaptação quando há umidade, boa ventilação e proteção contra geada e frio com substrato encharcado. A montanha ajuda a floração. Luz filtrada, raízes saudáveis e pseudobulbos maduros favorecem as flores. Evite ar parado. Mantenha o substrato bem drenado, sem ficar frio e molhado por muito tempo." }
     },
     mesesFloracao: [1, 3],
     "selosCultivo": {

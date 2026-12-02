@@ -161,7 +161,7 @@ export const maxillariaCamaridii = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Condições muito favoráveis. A ampla ocorrência em florestas tropicais quentes e úmidas, inclusive em terras baixas brasileiras, combina bem com o litoral. Priorize 60–70% de sombra, ventilação forte e raízes muito arejadas; regue com frequência sem deixar o substrato permanecer encharcado.",
+        "litoralQuente": "Condições muito favoráveis. A ampla presença em florestas tropicais quentes e úmidas, inclusive em terras baixas brasileiras, combina bem com o litoral. Priorize 60–70% de sombra, ventilação forte e raízes muito arejadas; regue com frequência sem deixar o substrato permanecer encharcado.",
         "montanhaFrio": "Boa adaptação, pois a espécie tem ampla faixa de altitude. Proteja de frio prolongado, reduza a frequência das regas quando a evaporação cair e mantenha a planta em posição luminosa e ventilada. Não imponha repouso seco. A floração depende de crescimento maduro e raízes ativas."
     },
     "mesesFloracao": [1,2,3,4],

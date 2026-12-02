@@ -189,8 +189,8 @@ export const aciantheraTeres = {
     }
   },
   "adaptacaoRegional": {
-    "litoralQuente": "Em clima quente, a sobrevivência pode ser boa se o suporte não superaquecer; para florescer, priorize maturação dos brotos e luminosidade filtrada alta. Sombra excessiva pode favorecer folhas sem indução floral, enquanto sol forte sobre rocha ou madeira seca pode danificar raízes.",
-    "montanhaFrio": "A maior amplitude térmica pode reduzir o aquecimento radicular e facilitar aclimatação à luz, mas não substitui rega ajustada ao suporte. Em períodos frios e chuvosos, prolongue o intervalo de secagem sem criar repouso seco obrigatório. Regue de preferência pela manhã.",
+    "litoralQuente": "Aguenta o calor se o suporte não esquentar demais. Para florescer, deixe os brotos amadurecerem e dê luz filtrada forte. Sombra demais dá folhas, mas pouca flor. Sol forte sobre rocha ou madeira seca pode machucar as raízes. Deixe o ar circular.",
+    "montanhaFrio": "A diferença maior entre dia e noite ajuda a esfriar as raízes e a planta se acostuma melhor à luz. Mesmo assim, ajuste a rega ao suporte. Em períodos frios e chuvosos, deixe secar com mais intervalo, sem seca forçada. Regue de preferência de manhã.",
     "montanhaFria": ""
   },
   "mesesFloracao": [

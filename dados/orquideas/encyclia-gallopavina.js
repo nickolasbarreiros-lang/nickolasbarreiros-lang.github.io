@@ -222,7 +222,7 @@ export const encycliaGallopavina = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Excelente adaptação ao litoral quente, desde que receba ventilação contínua, alta luminosidade filtrada e secagem rápida do substrato. Evite calor parado e noites com raízes saturadas. A floração costuma acompanhar o amadurecimento dos pseudobulbos, sem exigir frio intenso. Mantenha raízes arejadas." },
+        litoralQuente: { texto: "Excelente adaptação ao litoral quente, desde que receba ventilação contínua, alta luminosidade filtrada e secagem rápida do substrato. Evite calor parado e noites com raízes encharcadas. A floração costuma acompanhar o amadurecimento dos pseudobulbos, sem exigir frio intenso. Mantenha raízes arejadas." },
         montanhaFrio: { texto: "Boa adaptação, com proteção contra frio intenso. Em períodos frios e nublados, reduza a frequência das regas para acompanhar a menor evaporação. A floração costuma acompanhar o amadurecimento dos pseudobulbos; mantenha luz filtrada e boa ventilação, sem deixar a planta passar muito tempo seca." }
     },
     mesesFloracao: [1, 2, 9, 10, 11, 12],

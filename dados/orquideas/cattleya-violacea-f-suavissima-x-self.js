@@ -129,7 +129,7 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
       "texto": "Excelente adaptação ao litoral quente: gosta de calor constante, umidade equilibrada e muita luz filtrada. Floresce bem com pseudobulbos maduros e raízes saudáveis. Evite sombra demais e ar parado, não deixe passar por seca prolongada e mantenha as raízes sempre arejadas durante o crescimento."
     },
     "montanhaFrio": {
-      "texto": "Adaptação difícil na montanha: gosta de calor constante, e as noites frias atrapalham o crescimento e a floração. Proteja do frio, mantenha o ponto mais quente e claro e espace as regas em dias frios e chuvosos, sem deixar a planta secar por muito tempo."
+      "texto": "Difícil na montanha. Gosta de calor constante, e a noite fria atrapalha o crescimento e a floração. Proteja do frio e mantenha no ponto mais quente e claro. Nos dias frios e chuvosos, regue menos, sem deixar a planta secar por muito tempo."
     }
   },
     "dica": "🏆 Nesta progênie de Cattleya violacea, preserve raízes ativas e evite o repouso seco típico de espécies de regiões sazonais. Mantenha calor, umidade atmosférica e ventilação, com regas frequentes durante o crescimento e secagem adequada entre elas. Use água de baixa salinidade e adubação diluída, lavando periodicamente o substrato para evitar acúmulo de sais. Como as plantas resultam de autofecundação, podem apresentar diferenças de vigor e floração. Ajuste o manejo à resposta do exemplar, não apenas ao nome do cruzamento.",

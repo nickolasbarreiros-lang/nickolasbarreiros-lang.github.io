@@ -264,7 +264,7 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
     },
         adaptacaoRegional: {
         litoralQuente: { texto: "Adapta-se muito bem. Use luz forte filtrada, sol suave da manhã, ventilação constante e substrato de secagem rápida. Regue no fim da tarde, molhando só o substrato, e proteja do sol forte do meio-dia. Em períodos chuvosos, mantenha o vaso em local arejado, que permita escoar e secar." },
-        montanhaFrio: { texto: "Proteja de frio intenso e reduza as regas durante períodos frios, sem permitir desidratação prolongada dos pseudobulbos. Prefira um local claro e abrigado de ventos gelados e geadas, retomando as regas regulares quando surgirem raízes e brotos novos e o substrato voltar a secar mais depressa." }
+        montanhaFrio: { texto: "Proteja do frio forte. Prefira um local claro e abrigado de vento gelado e de geada. Nos dias frios, regue menos, mas não deixe os pseudobulbos murcharem. Quando surgirem raízes e brotos novos e o substrato secar mais rápido, volte às regas normais." }
     },
     mesesFloracao: [11, 12],
     "selosCultivo": {

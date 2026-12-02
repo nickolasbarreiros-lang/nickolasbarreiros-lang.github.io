@@ -228,7 +228,7 @@ export const laeliaSplendida = {
     },
         adaptacaoRegional: {
         litoralQuente: { texto: "Muito boa adaptação. Calor não costuma ser o principal problema, e ela floresce no litoral sem precisar de frio. Ofereça muita luz, circulação de ar e secagem relativamente rápida das raízes, e deixe o substrato secar bem entre as regas quando o crescimento diminuir." },
-        montanhaFrio: { texto: "Boa adaptação, desde que protegida de frio intenso e de substrato frio e constantemente saturado. Floresce na montanha com pseudobulbos maduros e raízes saudáveis. Ofereça bastante claridade e excelente ventilação, e permita boa secagem entre as regas quando a atividade da planta diminuir." }
+        montanhaFrio: { texto: "Boa adaptação, desde que protegida de frio intenso e de substrato frio e constantemente encharcado. Floresce na montanha com pseudobulbos maduros e raízes saudáveis. Ofereça bastante claridade e excelente ventilação, e permita boa secagem entre as regas quando a atividade da planta diminuir." }
     },
     mesesFloracao: [2,3,4,10,11],
     mesesFloracaoIndicativos: true,

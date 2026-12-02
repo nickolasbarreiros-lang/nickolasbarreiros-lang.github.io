@@ -293,8 +293,8 @@ export const bulbophyllumAmbrosia = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "A espécie possui populações de baixa a média altitude e pode crescer bem no litoral, mas exige ventilação intensa e meio aberto para compensar noites quentes. Mantenha luz filtrada e regue no fim da tarde, conferindo a umidade da montagem nos dias secos." },
-        montanhaFrio: { texto: "Muito boa em condições intermediárias a frescas, desde que protegida de frio extremo e de secagem prolongada. Mantenha claridade filtrada e ventilação suave, abrigando a planta de geadas e de vento gelado, e ajuste as regas à secagem do suporte durante o inverno." }
+        litoralQuente: { texto: "Pode ir bem no litoral, com plantas de baixa e média altitude. Precisa de muita ventilação e meio aberto por causa das noites quentes. Mantenha luz filtrada e regue no fim da tarde, conferindo a umidade da montagem nos dias secos." },
+        montanhaFrio: { texto: "Muito boa em clima ameno e fresco, longe de frio extremo e de seca longa. Mantenha claridade filtrada e ventilação suave, proteja de geada e de vento gelado e regue conforme o suporte seca durante o inverno. Não deixe o substrato encharcado." }
     },
     mesesFloracao: [6, 7, 8, 9],
     "selosCultivo": {

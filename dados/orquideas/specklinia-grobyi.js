@@ -221,8 +221,8 @@ export const speckliniaGrobyi = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adapta-se muito bem, embora a resposta ao calor varie com a procedência. Mantenha no setor sombreado e muito ventilado, com regas frequentes no fim da tarde, molhando só o substrato, e umidade ambiental elevada. Evite concentrar água no suporte durante a noite. Não precisa de repouso seco.",
-        "montanhaFrio": "Desenvolve-se muito bem em temperaturas amenas, sem precisar de repouso seco nem de choque térmico para florescer. Proteja de geadas e não mantenha o suporte frio e saturado por períodos longos. Mantenha sombra luminosa, umidade frequente, excelente ventilação e raízes arejadas."
+        "litoralQuente": "Adapta-se muito bem, embora a reação ao calor varie com a origem. Mantenha no setor sombreado e muito ventilado, com regas frequentes no fim da tarde, molhando só o substrato, e umidade ambiental elevada. Evite concentrar água no suporte durante a noite. Não precisa de repouso seco.",
+        "montanhaFrio": "Vai muito bem em temperaturas amenas. Não precisa de seca nem de choque de temperatura para florescer. Proteja de geada e não deixe o suporte frio e encharcado por muito tempo. Mantenha sombra clara, umidade, boa ventilação e raízes arejadas."
     },
     "mesesFloracao": [
         1,

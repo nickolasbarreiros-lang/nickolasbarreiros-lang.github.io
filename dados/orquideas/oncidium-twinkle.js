@@ -222,7 +222,7 @@ export const oncidiumTwinkle = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "Cultivo exige cuidado no litoral quente: prefere clima intermediário e noites amenas, e a montanha favorece a floração. Escolha um local fresco, especialmente à noite, com luz filtrada abundante e boa ventilação. Mantenha as raízes saudáveis e regas regulares, sem seca prolongada.",
-        "montanhaFrio": "Desempenho excelente. Noites frescas favorecem pseudobulbos compactos, perfume e emissão de hastes. Reduza apenas o volume de água nos períodos frios. Touceiras com vários pseudobulbos maduros produzem mais hastes; mantenha luz filtrada abundante e boa ventilação. Evite substrato frio e encharcado."
+        "montanhaFrio": "Resultado excelente. Noites frescas favorecem pseudobulbos compactos, perfume e emissão de hastes. Reduza apenas o volume de água nos períodos frios. Touceiras com vários pseudobulbos maduros produzem mais hastes; mantenha luz filtrada abundante e boa ventilação. Evite substrato frio e encharcado."
     },
     "mesesFloracao": [
         4,
