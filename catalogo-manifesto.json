@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "catalogo": "Orquidário Digital",
-  "quantidade_esperada": 156,
+  "quantidade_esperada": 157,
   "arquivos_esperados": [
     "acianthera-auriculata.js",
     "acianthera-aveniformis.js",
@@ -49,6 +49,7 @@
     "cattleya-walkeriana.js",
     "cattleya-warneri.js",
     "cattlianthe-ctt-jewel-box.js",
+    "cochleanthes-flabelliformis.js",
     "coelogyne-asperata.js",
     "coelogyne-cristata.js",
     "coelogyne-fimbriata.js",
@@ -160,9 +161,5 @@
     "zygolum-louisendorf.js",
     "zygopetalum-maculatum.js"
   ],
-  "observacao": "O índice define as fichas publicadas. Os arquivos fora do catálogo são preservados no repositório, mas não importados.",
-  "arquivos_fora_catalogo": [
-    "epidendrum-hokulea-super-red.js",
-    "oncidium-summer-wind.js"
-  ]
+  "observacao": "Atualizado pelo verificador; faça commit junto com nova ficha e index.js."
 }

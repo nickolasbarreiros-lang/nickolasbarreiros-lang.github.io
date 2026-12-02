@@ -19,6 +19,7 @@ import { oncidiumSphacelatum } from "./oncidium-sphacelatum.js";
 import { pholidotaChinensis } from "./pholidota-chinensis.js";
 import { pinaliaElata } from "./pinalia-elata.js";
 import { stelisCfAprica } from "./stelis-cf-aprica.js";
+import { cochleanthesFlabelliformis } from "./cochleanthes-flabelliformis.js";
 // ÍNDICE ÚNICO E OFICIAL DAS FICHAS DO ORQUIDÁRIO.
 // Cada orquídea deve existir em apenas um arquivo dentro desta pasta.
 
@@ -258,6 +259,7 @@ zygolumLouisendorf,
     stanhopeaGuttulata,
     isabeliaVirginalis,
     huntleyaMeleagris,
+    cochleanthesFlabelliformis,
     miltoniaSpectabilisVarMoreliana,
     oncidiumPubes,
     miltoniaCandida,
