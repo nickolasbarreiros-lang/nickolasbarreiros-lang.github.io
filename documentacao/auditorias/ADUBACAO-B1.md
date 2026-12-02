@@ -1,6 +1,6 @@
 # Adubação — lote 1 (fichas 1ª a 20ª em ordem alfabética)
 
-Data: 01/12/2026. Bioestimulantes ficam como estão (iguais para todas). IDC/IAR fora do escopo. **Nenhuma ficha foi alterada.**
+Data: 01/12/2026. Bioestimulantes ficam como estão (iguais para todas). IDC/IAR fora do escopo. **Situação:** correções aprovadas e aplicadas em 01/12/2026 (ver "Decisões" no fim).
 
 ## O que foi conferido
 
@@ -10,8 +10,8 @@ Fontes abertas: [Curso de orquídeas da Prefeitura de São Paulo](https://prefei
 
 ## Achados que valem para o catálogo inteiro
 
-1. **Nome do produto foliar.** As fichas dizem "FORTH Orquídeas Manutenção 20-20-20" com dose em gramas. Existem dois produtos parecidos: o **líquido** "Forth Orquídeas Manutenção" (frasco de 60 mL, 5 mL por litro, a cada 7 dias, sem NPK informado) e o **solúvel** "Forth Manutenção para Orquídeas 20-20-20" (100 g ou 400 g, 20-20-20). As doses em gramas só servem para o solúvel. Proposta: trocar o nome nas fichas por "FORTH Manutenção para Orquídeas 20-20-20". **Decisão sua:** confirme que o produto que você usa é o solúvel.
-2. **Dose foliar.** O curso da Prefeitura de SP indica 0,5 a 1,0 g por litro de adubo sólido solúvel, com foliar semanal. As fichas usam 0,5 g (plantas maiores) ou 0,25 g (miniaturas), a cada 10 ou 15 dias. É mais conservador que a fonte brasileira. Mantenho.
+1. **Nome do produto foliar (resolvido).** A [página do fabricante](https://forthjardim.com.br/produto/forth-orquideas-manutencao-20-20-20) confirma que "FORTH Orquídeas Manutenção 20-20-20" é um mineral misto farelado, solúvel em água (400 g e 100 g), e não o líquido. O nome e as doses em gramas das fichas estão corretos. Dose do fabricante: foliar 2 g por litro, semanal, "parte de cima e de baixo das folhas"; fertirrigação 1 g por litro, a cada 15 dias.
+2. **Dose foliar.** O fabricante indica 2 g por litro no foliar, semanal; as fichas usam 0,25 g ou 0,5 g, a cada 10 ou 15 dias, de 1/8 a 1/4 da dose do fabricante. O curso da Prefeitura de SP indica 0,5 a 1,0 g por litro de adubo sólido solúvel, com foliar semanal. As fichas usam 0,5 g (plantas maiores) ou 0,25 g (miniaturas), a cada 10 ou 15 dias. É bem mais conservador que as duas fontes. Mantenho; é uma escolha sua, não um erro.
 3. **Forth Cote 15-09-12 (5 meses).** A embalagem indica cerca de 4 g por litro de substrato, repondo a cada 5 meses. As fichas usam 1 a 2 g por litro, de 25% a 50% da dose da embalagem. Mantenho e não aumento.
 4. **Orgânica a cada 90 dias.** Confere com o curso da Prefeitura de SP (a cada três meses, longe das raízes novas e dos brotos).
 5. **"Não recomendada" em miniaturas.** O curso da Prefeitura de SP descreve o bokashi em sachê preso acima da planta montada em placa, trocado a cada três meses, e não traz orientação específica para miniaturas. Ou seja, "não recomendada" é uma escolha prudente do site, não uma regra da fonte. Dose sólida para miniaturas eu não tenho de onde tirar, então não invento. **Proposta:** manter a escolha e trocar a frase padrão por uma que explique o motivo, em linguagem simples.
@@ -50,6 +50,13 @@ Fontes abertas: [Curso de orquídeas da Prefeitura de São Paulo](https://prefei
 
 - **Trocar só o texto de "não recomendada":** fichas 1 a 7, 10 e 20 (e 8 e 9 conforme sua decisão).
 - **Corrigir:** foliar da 9 (contradição) e doses da 16 (placa x vaso).
-- **Nome do produto foliar:** nas 20 fichas (e no catálogo inteiro), depois da sua confirmação.
 - **Sem mudança:** 11 a 15 e 17 a 19 nas doses.
 - **Não conferido:** bula do fabricante do Forth Cote e do foliar, e se as doses menores que a da embalagem rendem o suficiente na prática.
+
+## Decisões e o que foi aplicado
+
+- **Acianthera teres:** orgânica e mineral liberadas, com 1 g (como a *Aspasia lunata*).
+- **Miniaturas (1 a 7, 10 e 20):** frase padrão trocada pelo texto com o motivo.
+- **Aerides odorata:** motivo no texto e "molhando bem as folhas" no foliar.
+- **Brassavola perrinii:** frase sobre uso em placa na orgânica e na mineral.
+- **Produto foliar:** nome mantido (confirmado pelo fabricante).
