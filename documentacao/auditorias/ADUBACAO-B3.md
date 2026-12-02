@@ -60,3 +60,7 @@ Dose sempre pelo menos 25% abaixo da do fabricante. Conferido nas 20 fichas:
 ## Himitsu (consulta feita depois do relatório)
 
 Única fonte com dose: [Orquidário Matsue](https://www.orquidariomatsue.com.br/kit-3-adubo-himitsu-1kg-cada), que descreve o produto como "Super Adubo" organomineral. Dose por colher, não em gramas: **1 colher de sopa em vaso grande, 1 colher de chá em vaso pequeno, sobre o substrato molhado, a cada 3 meses**. Não traz composição garantida (NPK) nem orientação específica para orquídeas. O [Orquidário Frutal](https://www.orquidariofrutal.com/cultivo/adulbos/) só lista preço, e o Orquidário Wolf bloqueia leitura. Não converti colher em gramas porque o peso depende do produto. Não incluí o Himitsu nas fichas.
+
+## Mineral liberada em 43 e 58
+
+Conforme sua decisão, a mineral (FORTH Cote, 1 g por litro de substrato) foi liberada em **cattleya-nobilior-var-amaliae (43)** e **coelogyne-cristata (58)**, com o mesmo texto da 50. A 53 (miniatura) continua "não recomendada".
