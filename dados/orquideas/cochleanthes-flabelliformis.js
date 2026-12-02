@@ -158,12 +158,12 @@ export const cochleanthesFlabelliformis = {
     "Usar substrato fino e compacto, que encharca.",
     "Deixar água parada entre as folhas, à noite.",
     "Expor a planta a corrente de ar frio ou gotejamento.",
-    "Dar sol direto.",
+    "Expor as folhas ao sol direto.",
     "Deixar o vaso em local abafado e quente.",
     "Usar água com muito sal ou adubar em excesso.",
     "Esperar muitas flores de uma vez: cada haste dá uma só."
   ],
-  "dica": "🏆 Como a Cochleanthes não tem pseudobulbos, a folhagem é a reserva da planta: folhas enrugadas ou caindo indicam que a raiz já sofreu. Use vaso raso e bem perfurado, com pouca altura de substrato, para que a água escorra logo e o ar circule, e mantenha a umidade do ar alta ao redor. Na dúvida, prefira rega regular em substrato aberto, nunca substrato fino e encharcado. Evite correntes de ar e gotejamento: a AOS alerta que o gênero adoece com facilidade.",
+  "dica": "🏆 Como a Cochleanthes não tem pseudobulbos, a folhagem é a reserva da planta: folhas enrugadas ou caindo indicam que a raiz já sofreu. Use vaso raso e bem perfurado, com pouca altura de substrato, para que a água escorra logo e o ar circule, e mantenha o ar úmido. Na dúvida, prefira rega regular em substrato aberto, nunca substrato fino e encharcado. Evite correntes de ar e gotejamento: a AOS alerta que o gênero adoece com facilidade.",
   "revisaoCientificaIAR": {
     "nome": "Cochleanthes flabelliformis",
     "statusTaxonomico": "Cochleanthes flabelliformis (Sw.) R.E.Schult. & Garay (1959), espécie-tipo do gênero e nome aceito em POWO; basiônimo Epidendrum flabelliforme Sw. (1788).",

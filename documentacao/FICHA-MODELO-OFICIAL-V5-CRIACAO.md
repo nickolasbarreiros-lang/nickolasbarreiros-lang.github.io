@@ -1,5 +1,5 @@
 # ORQUIDÁRIO DIGITAL — FICHA MODELO OFICIAL PARA CRIAÇÃO DE NOVAS FICHAS
-**Padrão editorial:** V4.9 | **Protocolo de criação:** FMO 1.0 (2026-11-04) | **Métodos:** IDC 3.2, IAR 2.0, MACS 1.1.
+**Padrão editorial:** V4.9 | **Protocolo de criação:** FMO 1.0 (2026-11-04) | **Métodos:** IDC 3.2, IAR 2.0, MACS 1.1/1.2, MANA 1.0. Faixas de palavras: prevalece o Protocolo V4.9 de 29/11/2026 (PDF do responsável), que é mais recente que as tabelas abaixo.
 **Finalidade:** documento-mestre reutilizável em novos chats. É um roteiro de criação, NÃO uma espécie real nem uma ficha cientificamente homologada.
 **Comando:** "Com base em documentacao/FICHA-MODELO-OFICIAL-V5-CRIACAO.md, crie e homologue integralmente a ficha de [ESPÉCIE OU HÍBRIDO], sem pular etapas; confira as metodologias originais no GitHub, registre fontes, publique somente após auditoria funcional."
 
@@ -36,10 +36,10 @@
 | `substratoVisual.itens[].finalidade` | **15–35 por ingrediente** | Função física, limite e preparo quando necessário; nomes e percentuais coincidem com receita |
 | `substratoVisual.alerta` | **35–70** | Erros críticos, degradação, calor, compactação, manejo do suporte |
 | `substrato` — Outras misturas | **2 alternativas**, sem % no site | Alternativas realmente distintas, não duplicar principal; fundamento e limitações na matriz científica |
-| `errosComuns` | **5–8 itens**, 10–25 palavras | Erros específicos, não conselhos genéricos |
-| `adaptacaoRegional.litoral.texto` | **80–120** | Dificuldades e ajustes em litoral quente; evitar nomes de cidades/estados |
-| `adaptacaoRegional.montanha.texto` | **80–120** | Benefícios/risco de frio e umidade; ventilação, secagem e floração |
-| `dica` — Dica de Ouro | **65–100** | Uma orientação diferenciada e operacional, com motivo fisiológico; não repetir rega/substrato |
+| `errosComuns` | **exatamente 8 itens**, mínimo 5 palavras cada, frases curtas | Erros específicos e preventivos, simples e diretos; sem alongar nem repetir alertas genéricos. Um erro por frase, sem justificativa científica |
+| `adaptacaoRegional.litoralQuente.texto` | **mínimo 40; alvo 40–65** | Ver seção 2.1: como a planta se adapta ao litoral quente, o que ela precisa para florescer e o que fazer. Sem cidades/estados |
+| `adaptacaoRegional.montanhaFrio.texto` | **mínimo 40; alvo 40–65** | Ver seção 2.1: adaptação a montanha e noites frias, exigência de frio para florescer e o que fazer |
+| `dica` — Dica de Ouro | **60–80 (limite máximo)** | Uma orientação diferenciada e operacional, com motivo fisiológico; não repetir rega/substrato |
 | `revisaoCientificaIAR` | campos técnicos, sem mínimo | Taxonomia, sinônimos, morfologia, habitat/altitude, distribuição, confiança, fontes e incertezas |
 | `substratoVisual.notaEvidencia` | **120–250**, ou documento externo mais extenso | Estado MACS, origem de percentuais, níveis A–D separados, limitações, fontes, número real de produtores, decisão e rastreabilidade |
 | `fotos` | **4 imagens verificadas** | Identificação segura, origem, licença/permissão, crédito, URL original, arquivo local e conferência visual |
@@ -58,6 +58,21 @@ Não confundir dificuldade e facilidade, nem converter estrelas MACS em IDC.
 Ler `documentacao/indices/IAR-METODOLOGIA.js`. Para litoral quente e montanha/noites frescas atribuir notas de compatibilidade de **0 a 5** para cada fator: habitat/altitude 30, temperatura 30, água/umidade 5, ventilação 5, luminosidade 5, sazonalidade 5, probabilidade de floração 20.
 **IAR = Σ[(nota/5) × peso]**, de 0 a 100. Selos: 0–20 ★☆☆☆☆; 21–40 ★★☆☆☆; 41–60 ★★★☆☆; 61–80 ★★★★☆; 81–100 ★★★★★.
 Notas fundamentadas por fontes, não por palavras do texto da ficha. IDC e IAR são independentes.
+
+### 2.1 Menu "Adaptação regional" — finalidade e como escrever
+**Finalidade:** dizer, segundo as fontes, se a orquídea se adapta bem ao litoral quente e à montanha/noites frescas, o que ela precisa para florescer em cada um e o que o cultivador deve fazer para adaptá-la. Não é o menu de cultivo: luz, rega, vaso e substrato já têm menu próprio e não devem ser repetidos aqui, exceto no que muda por causa do clima.
+**Estrelas:** vêm do `indiceAdaptacaoRegional` (IAR 2.0), uma nota por cenário, litoral e montanha. O texto e as estrelas precisam concordar: planta que não floresce no calor (ex.: *Coelogyne cristata* e *Cymbidium*) fica com poucas estrelas no litoral e o texto diz o motivo.
+**Cada texto (40–65 palavras) responde, nesta ordem:** (1) vai bem ou mal nessa região; (2) o que a floração exige (frio noturno, amplitude térmica, repouso) ou "sem exigência publicada"; (3) a ação prática para adaptar. Frases curtas e diretas, sem cidades ou estados, sem citar o IAR, fontes ou metodologia no texto público.
+**Exemplos:** *Coelogyne cristata* (litoral 2★: "o cultivo é difícil, sem noites frias pode crescer sem florescer…"; montanha 5★). Quando as fontes não trazem gatilho de floração, escrever isso e usar nota neutra (3) no fator de floração, marcada como provisória.
+**Ao alterar textos de cultivo em várias fichas**, conferir também este menu: ele repete regras de rega, e a rega deve seguir a regra vigente (seção 2.2).
+
+### 2.2 Decisões vigentes do responsável (prevalecem sobre exemplos antigos)
+- Fontes brasileiras prevalecem. Sem época de floração achada, manter o calendário original do orquidário como indicativo (`mesesFloracaoIndicativos: true`).
+- Textos simples e objetivos; nada de tom de defesa científica. Se não achou referência, não remover o que já existe.
+- Adubação em colheres, nunca em "siga a embalagem": foliar FORTH 20-20-20 a 2 g (1 colher de café rasa) por litro, ou 1 g (½ colher) em porte pequeno; mineral FORTH Cote 15-09-12 5M, 4 g (1 colher de café) por vaso, em porta-adubo ou longe das raízes e dos brotos; orgânica Bokashi ou Himitsu, 1 colher de chá (vaso até cerca de 0,5 L) ou 1 colher de sopa (1 L ou mais), alternativa torta de mamona + farinha de osso (1:1 em volume). Sem marca em tom de propaganda.
+- Rega: no verão, fim da tarde; no inverno e nos dias frios, de manhã. Plantas que acumulam água na coroa, nas bainhas ou nos brotos mantêm a ressalva "molhar só o substrato, sem água parada na base à noite".
+- IDC fica de fora até nova ordem; o IAR é calculado em toda ficha nova. Não alterar índices e avaliações de fichas existentes sem pedido.
+- Fluxo: relatar primeiro, o responsável decide, só então aplicar em branch, validar, esperar o CI e publicar.
 
 ### MACS 1.1 — matriz de adequação de substrato
 Ler `auditorias/MACS-1.1-METODOLOGIA-HOMOLOGACAO.md`. Pesos: adequação hídrica 30, aeração 25, suporte/volume 20, estabilidade/decomposição/salinidade 15, clima 10.
