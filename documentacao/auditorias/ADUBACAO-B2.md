@@ -66,4 +66,4 @@ A *Bulbophyllum rothschildianum* é planta grande, mas o foliar está em 1 g. Se
 - **Bulbophyllum rothschildianum (23):** foliar de 1 g para 1,5 g.
 - **Cattleya aclandiae (30):** foliar de 1,5 g para 1 g.
 - **Texto de "não recomendada" com o motivo:** 21, 24, 28, 30, 32, 33, 35 e 40.
-- **Bulbophyllum syciobulbon (26):** não foi decidida; ficou "não recomendada", com o texto simples (opção A). Se quiser liberar a orgânica, é só dizer.
+- **Bulbophyllum syciobulbon (26):** orgânica e mineral liberadas com 1 g (decisão sua, depois do relatório).
