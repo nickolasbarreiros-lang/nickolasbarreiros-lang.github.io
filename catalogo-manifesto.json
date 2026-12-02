@@ -161,5 +161,9 @@
     "zygolum-louisendorf.js",
     "zygopetalum-maculatum.js"
   ],
-  "observacao": "Atualizado pelo verificador; faça commit junto com nova ficha e index.js."
+  "observacao": "O índice define as fichas publicadas. Os arquivos fora do catálogo são preservados no repositório, mas não importados.",
+  "arquivos_fora_catalogo": [
+    "epidendrum-hokulea-super-red.js",
+    "oncidium-summer-wind.js"
+  ]
 }
