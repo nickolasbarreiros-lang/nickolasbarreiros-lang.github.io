@@ -2,7 +2,7 @@
 
 Análise de todas as fichas que faltavam, sem alteração nas fichas. Padrão atual: foliar 2 g (1 colher de café rasa) por litro, ou 1 g (½ colher) em porte pequeno; Cote 4 g por vaso (2 g em porte pequeno); orgânica Bokashi ou Himitsu em colheres.
 
-## 1. Já no padrão (35 fichas)
+## 1. Já no padrão (42 fichas)
 Orgânica e mineral liberadas com doses coerentes com o porte: 81, 82, 83, 85, 86, 87, 89, 90, 91, 96, 97, 101, 105, 106, 107, 111, 113, 115, 117, 118, 119, 120, 121, 122, 126, 128, 129, 135, 136, 138, 141, 142, 144, 145, 148, 150, 151, 152, 155, 156, 157, 158 (alguns com foliar de 7 a 10 dias, que seguem o rótulo ou ficam abaixo dele).
 
 ## 2. Orgânica e mineral "não recomendadas" sem motivo escrito (22 fichas)
@@ -26,4 +26,4 @@ Decisão sua: escrever o motivo ou liberar. Sugestão:
 84 epidendrum-hokulea-super-red e 127 oncidium-summer-wind ainda estão no formato antigo (bokashi em pequena quantidade; "Foliar/mineral: NPK equilibrado"). Sugestão: passar para o padrão em colher, com foliar 2 g (127) e 2 g ou 4 g conforme o porte, e orgânica "Bokashi ou Himitsu". Você decide as doses de cada uma.
 
 ## 7. Cláusula em gramas ainda existente
-A frase "0,25 g em 1 litro" (raízes novas com menos de 2 cm) segue em gramas nas fichas que a têm. Sugestão: converter para "¼ de colher de café rasa em 2 litros de água" ou manter.
+Só a ficha 42 (cattleya-schilleriana-x-cruzeiro-do-sul) tem a frase "0,25 g em 1 litro" (raízes novas com menos de 2 cm). Sugestão: manter ou trocar por "¼ de colher de café rasa em 2 litros".
