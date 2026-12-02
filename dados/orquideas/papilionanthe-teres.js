@@ -14,7 +14,7 @@ export const papilionantheTeres = {
     "solDireto": "Permitido após aclimatação",
     "horario": "Começar antes das 9h; ampliar progressivamente"
   },
-  "rega": "Molhe completamente as raízes aéreas pela manhã, permitindo que o excesso escorra. Em montagem exposta ao vento, confira novamente a hidratação durante dias quentes; uma segunda rega pode ser útil se as raízes secarem rapidamente. Em recipiente, examine a mistura antes de repetir, pois a superfície pode secar antes do interior. No frio ou em tempo nublado, espace as regas conforme a evaporação. Raízes ativas e folhas cilíndricas firmes ajudam a avaliar o equilíbrio, enquanto enrugamento persistente pede investigação da hidratação e da saúde radicular. Não mantenha a base saturada nem imponha seca prolongada para estimular flores.",
+  "rega": "Molhe completamente as raízes aéreas, no verão no fim da tarde e no inverno de manhã, permitindo que o excesso escorra. Em montagem exposta ao vento, confira novamente a hidratação durante dias quentes; uma segunda rega pode ser útil se as raízes secarem rapidamente. Em recipiente, examine a mistura antes de repetir, pois a superfície pode secar antes do interior. No frio ou em tempo nublado, espace as regas conforme a evaporação. Raízes ativas e folhas cilíndricas firmes ajudam a avaliar o equilíbrio, enquanto enrugamento persistente pede investigação da hidratação e da saúde radicular. Não mantenha a base saturada nem imponha seca prolongada para estimular flores.",
   "floracao": "Floresce principalmente na primavera e no começo do verão, podendo ocorrer em outras épocas. Hastes laterais de cerca de 15 a 30 cm surgem nos caules maduros, geralmente com três a seis flores perfumadas de 6 a 10 cm. As flores são rosadas ou lilases, bem abertas e vistosas, com o labelo em tom mais intenso.",
   "fotos": [
     "https://commons.wikimedia.org/wiki/Special:FilePath/Stellenbosch%20University%20Botanical%20Garden%20-%20Vanda%20teres.jpg",
@@ -341,7 +341,7 @@ export const papilionantheTeres = {
     "classificacao": "Muito comum",
     "documentacao": "documentacao/IRR-1.0-INDICE-RARIDADE-RELATIVA.md"
   },
-  "dica": "Instale a planta junto a um suporte vertical resistente, deixando espaço para os caules e as raízes aéreas. Aumente a exposição solar progressivamente, acompanhando o aquecimento das folhas e a velocidade de secagem. Em dias quentes, molhe bem as raízes pela manhã e repita somente se necessário. Caso a planta cresça vigorosamente sem florescer, avalie a luminosidade e a temperatura noturna antes de aumentar a adubação.",
+  "dica": "Instale a planta junto a um suporte vertical resistente, deixando espaço para os caules e as raízes aéreas. Aumente a exposição solar progressivamente, acompanhando o aquecimento das folhas e a velocidade de secagem. Em dias quentes, molhe bem as raízes no fim da tarde e repita somente se necessário. Caso a planta cresça vigorosamente sem florescer, avalie a luminosidade e a temperatura noturna antes de aumentar a adubação.",
   "errosComuns": [
     "Manter em sombra profunda",
     "Expor ao sol sem aclimatação",

@@ -213,7 +213,7 @@ export const encycliaOncidioides = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em clima quente, use mistura muito drenante, ventilação constante e regas pela manhã, protegendo do sol forte da tarde e de chuvas contínuas quando o crescimento estiver maduro." },
+        litoralQuente: { texto: "Em clima quente, use mistura muito drenante, ventilação constante e regas no fim da tarde, protegendo do sol forte das horas mais quentes e de chuvas contínuas quando o crescimento estiver maduro." },
         montanhaFrio: { texto: "Mantenha luminosidade alta, proteja contra geadas e reduza proporcionalmente as regas em períodos frios, chuvosos ou de baixa evaporação." }
     },
     mesesFloracao: [9, 10, 11, 12, 1, 2],

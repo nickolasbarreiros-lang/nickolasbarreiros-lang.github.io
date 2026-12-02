@@ -218,7 +218,7 @@ export const leptotesUnicolor = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Quando montada em local muito ventilado, com regas matinais frequentes e proteção contra sol forte após o início da manhã. Evite retenção de água junto ao rizoma e aumente a circulação de ar em noites quentes." },
+        litoralQuente: { texto: "Quando montada em local muito ventilado, com regas frequentes no fim da tarde e proteção contra sol forte após o início da manhã. Evite retenção de água junto ao rizoma e aumente a circulação de ar em noites quentes." },
         montanhaFrio: { texto: "Em noites frescas. Reduza as regas em períodos frios e úmidos, mantendo boa luminosidade e circulação de ar." }
     },
     mesesFloracao: [4,5,6],

@@ -80,7 +80,7 @@ export const ornithocephalusMyrticola = {
     "Deixar a planta molhada durante a noite.",
     "Elevar umidade sem circulação de ar."
 ],
-    "dica": "🏆 Esta miniatura sem pseudobulbos exige umidade frequente, mas não tolera água parada no centro das folhas sobrepostas. Prefira montagem inclinada, com camada mínima de esfagno solto e ventilação constante. Regue pela manhã, permitindo que a folhagem seque antes da noite. Em dias quentes, aumente a frequência de hidratação conforme a secagem, sem engrossar excessivamente o material retentor. Observe o centro dos leques: escurecimento persistente pode indicar excesso de umidade e pouca circulação de ar.",
+    "dica": "🏆 Esta miniatura sem pseudobulbos exige umidade frequente, mas não tolera água parada no centro das folhas sobrepostas. Prefira montagem inclinada, com camada mínima de esfagno solto e ventilação constante. Regue no verão no fim da tarde e no inverno de manhã, molhando só o substrato e sem deixar o leque molhado à noite. Em dias quentes, aumente a frequência de hidratação conforme a secagem, sem engrossar excessivamente o material retentor. Observe o centro dos leques: escurecimento persistente pode indicar excesso de umidade e pouca circulação de ar.",
     revisaoCientificaIAR: {
         "nome": "Ornithocephalus myrticola",
         "statusTaxonomico": "Ornithocephalus myrticola Lindl. (1840), espécie aceita em POWO; nativa do Brasil.",

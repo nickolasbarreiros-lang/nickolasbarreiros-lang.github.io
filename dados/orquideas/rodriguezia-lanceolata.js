@@ -84,7 +84,7 @@ export const rodrigueziaLanceolata = {
     "Cortar hastes antes de secarem.",
     "Replantar fora da emissão de raízes novas."
 ],
-    "dica": "🏆 Nesta Rodriguezia de raízes finas e hastes arqueadas, a montagem ventilada facilita oferecer água frequente sem manter o suporte encharcado. Prefira madeira rugosa ou cesto pequeno suspenso, com sombra clara e boa circulação de ar. Regue pela manhã, ajustando a frequência à secagem real, especialmente em dias quentes. Preserve a touceira e evite deslocá-la quando as inflorescências estiverem se formando. Reserve espaço para os cachos se projetarem livremente, sem encostar em vasos ou prateleiras.",
+    "dica": "🏆 Nesta Rodriguezia de raízes finas e hastes arqueadas, a montagem ventilada facilita oferecer água frequente sem manter o suporte encharcado. Prefira madeira rugosa ou cesto pequeno suspenso, com sombra clara e boa circulação de ar. Regue no verão no fim da tarde e no inverno de manhã, ajustando a frequência à secagem real, especialmente em dias quentes. Preserve a touceira e evite deslocá-la quando as inflorescências estiverem se formando. Reserve espaço para os cachos se projetarem livremente, sem encostar em vasos ou prateleiras.",
     revisaoCientificaIAR: {
         "nome": "Rodriguezia lanceolata",
         "statusTaxonomico": "Nome aceito em POWO/Kew: Rodriguezia lanceolata Ruiz & Pav.; Rodriguezia secunda é sinônimo.",

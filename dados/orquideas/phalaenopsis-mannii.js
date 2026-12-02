@@ -12,7 +12,7 @@ export const phalaenopsisMannii = {
     "Aplicar adubo concentrado nas raízes."
 ],
 
-    dica: "🏆 Esta Phalaenopsis de crescimento naturalmente inclinado ou pendente precisa de raízes arejadas e umidade regular, sem substrato compacto. Prefira vaso ventilado ou montagem que permita observar a secagem das raízes, com luz filtrada e proteção contra sol forte. Regue pela manhã e evite água parada na coroa das folhas. Não corte hastes ainda verdes automaticamente após a queda das flores: observe se permanecem ativas antes de removê-las. A estabilidade da planta favorece enraizamento e novas florações.",
+    dica: "🏆 Esta Phalaenopsis de crescimento naturalmente inclinado ou pendente precisa de raízes arejadas e umidade regular, sem substrato compacto. Prefira vaso ventilado ou montagem que permita observar a secagem das raízes, com luz filtrada e proteção contra sol forte. Regue no verão no fim da tarde e no inverno de manhã, e evite água parada na coroa das folhas. Não corte hastes ainda verdes automaticamente após a queda das flores: observe se permanecem ativas antes de removê-las. A estabilidade da planta favorece enraizamento e novas florações.",
     "id": "phalaenopsis-mannii",
     "nome": "Phalaenopsis mannii",
     "genero": "Phalaenopsis",

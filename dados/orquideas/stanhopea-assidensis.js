@@ -213,7 +213,7 @@ export const stanhopeaAssidensis = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultive em sombra clara, cesta suspensa e local com circulação permanente de ar. Regue preferencialmente pela manhã, evitando encharcamento prolongado e água acumulada em brotos ou flores no fim do dia." },
+        litoralQuente: { texto: "Cultive em sombra clara, cesta suspensa e local com circulação permanente de ar. Regue preferencialmente no fim da tarde, molhando só o substrato e evitando encharcamento prolongado e água acumulada em brotos ou flores durante a noite." },
         montanhaFrio: { texto: "Em regiões mais frescas, proteja de frio intenso e reduza as regas nos períodos de menor atividade, sem deixar os pseudobulbos desidratarem em excesso." }
     },
     "mesesFloracao": [1, 2, 12],

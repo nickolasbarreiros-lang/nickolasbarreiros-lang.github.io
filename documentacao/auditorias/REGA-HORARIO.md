@@ -78,3 +78,9 @@ Plantas que acumulam água na coroa, nas bainhas ou nos brotos (os textos atuais
 - **Cattleya Pumpkin Festival** (cattleya-pumpkin-festival): Ofereça luminosidade intensa filtrada, introduzindo gradualmente o sol suave da manhã, e mantenha ventilação constante.
 - **Rodriguezia lanceolata** (rodriguezia-lanceolata): Regue pela manhã, ajustando a frequência à secagem real, especialmente em dias quentes.
 - **Spathoglottis plicata** (spathoglottis-plicata): Acostume gradualmente ao sol suave da manhã e mantenha regas regulares durante a brotação, sem deixar água estagnada.
+
+## Decisões e o que foi aplicado
+- Regra: verão, rega no fim da tarde; inverno, de manhã. Nas plantas que acumulam água na coroa, nas bainhas ou nos brotos, vale o fim da tarde com a ressalva de molhar só o substrato e evitar água parada na base à noite.
+- 66 frases trocadas em 52 fichas: 44 no campo `rega`, 10 na dica e 12 no texto de adaptação regional para litoral quente, que também mandava regar de manhã.
+- Mantidas por serem coerentes com a regra ou tratarem de outro assunto: ressalvas sobre água parada à noite (Bifrenaria verboonenii, Cattlianthe Ctt Jewel Box, Cattleya Chocolate Drop, Phalaenopsis mannii, Renanthera coccinea, Trichocentrum fuscum), "regue de manhã" em períodos frios (Laelia Trick or Treat, Bulbophyllum syciobulbon, adaptação de montanha de Aerides odorata e Cochleanthes flabelliformis), e nebulização/borrifo (Ornithocephalus myrticola, Sophronitis cernua e wittigiana).
+- A Cochleanthes flabelliformis já estava no padrão.
