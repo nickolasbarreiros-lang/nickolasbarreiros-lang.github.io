@@ -181,12 +181,99 @@ export const cochleanthesFlabelliformis = {
     ],
     "lacunas": "Sem meses de floração publicados, sem receita de substrato específica, sem dose de adubação para a espécie e sem fonte de cultivo de produtor brasileiro com detalhes. Altitude e tamanho variam entre as fontes."
   },
-  "adaptacaoRegional": {
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir de AOS, IOSPE e dados de habitat; a nota de floração é neutra por falta de gatilho publicado.",
     "litoralQuente": {
-      "texto": "Prefira o ponto mais fresco e ventilado, com sombra de 70% a 80%, longe de telhas e paredes quentes. No calor, regue com mais frequência, no fim da tarde, molhando só o substrato. Evite estufa fechada e noites abafadas."
+      "indice": 57,
+      "estrelas": 3,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 3,
+          "peso": 30,
+          "justificativa": "Floresta úmida de baixa a média altitude; cobre só parte do litoral quente."
+        },
+        "temperatura": {
+          "nota": 2,
+          "peso": 30,
+          "justificativa": "AOS indica temperatura intermediária a fresca; calor abafado e noites quentes são desfavoráveis."
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5,
+          "justificativa": "Ar úmido o ano todo; boa umidade no litoral."
+        },
+        "ventilacao": {
+          "nota": 3,
+          "peso": 5,
+          "justificativa": "Precisa de ar em movimento; calor parado favorece doenças."
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5,
+          "justificativa": "Sombra clara é fácil de dar."
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5,
+          "justificativa": "Sem repouso seco exigido."
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20,
+          "justificativa": "Sem gatilho de floração publicado; floração em qualquer época."
+        }
+      }
     },
     "montanhaFrio": {
-      "texto": "Tolera bem noites frescas, mas proteja de geada e correntes de ar frio. Nos dias frios, espace as regas e regue de manhã, para a planta não passar a noite molhada. Mantenha luz clara, sem sol direto."
+      "indice": 77,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30,
+          "justificativa": "Ocorre em florestas úmidas, inclusive de média altitude."
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30,
+          "justificativa": "Temperatura intermediária a fresca combina; frio intenso e geada são desfavoráveis."
+        },
+        "aguaUmidade": {
+          "nota": 5,
+          "peso": 5,
+          "justificativa": "Ambiente úmido e fresco favorece."
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5,
+          "justificativa": "Boa ventilação, mas sem correntes de ar frio (AOS)."
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5,
+          "justificativa": "Sombra clara é fácil de dar."
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5,
+          "justificativa": "Sem repouso seco; o frio intenso reduz o crescimento."
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20,
+          "justificativa": "Sem gatilho de floração publicado; floração em qualquer época."
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se com cuidado: prefere clima intermediário a fresco e sofre com calor abafado e noites quentes. Não há exigência de frio publicada para florescer; a floração acompanha a planta sem estresse. Mantenha em ponto fresco, sombreado e ventilado, e regue no fim da tarde, molhando só o substrato."
+    },
+    "montanhaFrio": {
+      "texto": "Boa adaptação: o clima intermediário a fresco e a umidade combinam com a espécie, e não há dado de que precise de repouso frio ou seco para florescer. Proteja de geada e correntes de ar frio, que favorecem doenças, e regue de manhã nos dias frios."
     }
   },
   "mesesFloracao": [
