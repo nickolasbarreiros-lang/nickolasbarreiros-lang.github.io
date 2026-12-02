@@ -154,13 +154,14 @@ export const cochleanthesFlabelliformis = {
     "notaEvidencia": "MACS 1.2 provisório. Não há receita publicada específica para esta espécie. Os percentuais (35/30/20/15) são uma proposta nossa, não ensaiada, montada a partir de orientações gerais: a AOS, para o gênero, indica vasos ou cestos com mistura de granulometria média, rega constante com secagem das raízes entre as regas e cuidado com excesso de água; o Brazilplants (fonte brasileira) indica umidade alta e raízes que apodrecem se ficarem encharcadas. Nenhum produtor brasileiro com receita foi localizado. A mistura deve ser confirmada na prática, com ajuste da rega, e pode mudar quando houver relato de cultivo específico."
   },
   "errosComuns": [
-    "Deixar as raízes secarem por muitos dias, pois a planta não tem pseudobulbos para guardar água.",
-    "Usar substrato fino e compacto, que encharca e sufoca as raízes finas.",
-    "Deixar água parada entre as folhas do leque, principalmente à noite.",
-    "Expor a planta a correntes de ar frio ou a gotejamento sobre as folhas, que favorecem doenças.",
-    "Dar sol direto ou deixar o vaso aquecer em local abafado.",
-    "Usar água com muito sal ou adubar em excesso, o que queima as raízes finas.",
-    "Esperar muitas flores de uma só vez: cada haste leva apenas uma flor, de vida curta."
+    "Deixar as raízes secarem por vários dias.",
+    "Usar substrato fino e compacto, que encharca.",
+    "Deixar água parada entre as folhas, à noite.",
+    "Expor a planta a corrente de ar frio ou gotejamento.",
+    "Dar sol direto.",
+    "Deixar o vaso em local abafado e quente.",
+    "Usar água com muito sal ou adubar em excesso.",
+    "Esperar muitas flores de uma vez: cada haste dá uma só."
   ],
   "dica": "🏆 Como a Cochleanthes não tem pseudobulbos, a folhagem é a reserva da planta: folhas enrugadas ou caindo indicam que a raiz já sofreu. Use vaso raso e bem perfurado, com pouca altura de substrato, para que a água escorra logo e o ar circule, e mantenha a umidade do ar alta ao redor. Na dúvida, prefira rega regular em substrato aberto, nunca substrato fino e encharcado. Evite correntes de ar e gotejamento: a AOS alerta que o gênero adoece com facilidade.",
   "revisaoCientificaIAR": {
