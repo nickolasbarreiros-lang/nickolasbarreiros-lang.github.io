@@ -221,7 +221,7 @@ export const dendrobiumAggregatum = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "No litoral quente, use a parte mais clara, alta e ventilada do orquidário. Proteja de chuvas persistentes no inverno e use a redução hídrica como principal sinal sazonal. Noites naturalmente um pouco mais amenas ajudam, mas não compense calor com excesso de seca.",
-        "montanhaFrio": "Adaptação excelente. A combinação de noites frescas, bastante luz e inverno seco aproxima-se mais do ciclo natural. Proteja apenas de geada e de encharcamento prolongado."
+        "montanhaFrio": "Adaptação excelente: noites frescas, bastante luz e um inverno mais fresco e seco aproximam-se do ciclo natural e favorecem a floração. Depois do crescimento, reduza as regas e a adubação, com água só para evitar murcha excessiva. Proteja de geada e de encharcamento prolongado."
     },
     "mesesFloracao": [
         9,

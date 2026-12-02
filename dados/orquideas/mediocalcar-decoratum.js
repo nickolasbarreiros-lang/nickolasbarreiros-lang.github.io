@@ -214,8 +214,8 @@ export const mediocalcarDecoratum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Cultivo difícil no litoral quente sem microclima. Use o setor mais fresco, 70–80% de sombra, ventilação permanente e rega pela manhã. Evite borrifação pesada em noites quentes.",
-        "montanhaFrio": "Adaptação muito superior. Mantenha umidade regular, proteja de geadas e de ventos frios que ressequem rapidamente a montagem."
+        "litoralQuente": "Cultivo difícil no litoral quente sem microclima: o calor noturno prolongado pode impedir a formação dos botões. Use o setor mais fresco, 70% a 80% de sombra e ventilação permanente. Evite borrifação pesada em noites quentes e mantenha as raízes hidratadas durante todo o ano.",
+        "montanhaFrio": "Adaptação muito superior: o clima intermediário a fresco e as noites amenas favorecem a floração. Mantenha umidade regular, luz filtrada e boa ventilação, sem repouso seco. Proteja de geadas e de ventos frios que resseque rapidamente a montagem. Evite água parada no substrato."
     },
     "mesesFloracao": [5, 6, 7, 8, 9, 10, 11],
     "mesesFloracaoIndicativos": true,

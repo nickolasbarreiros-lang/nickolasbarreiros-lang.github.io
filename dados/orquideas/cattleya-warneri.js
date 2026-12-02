@@ -222,8 +222,8 @@ export const cattleyaWarneri = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, a adaptação é excelente por ser espécie regional. Use substrato aberto, vaso protegido do superaquecimento e circulação constante. Reduza água no inverno sem secar completamente.",
-        "montanhaFrio": "As noites frescas favorecem a maturação. Proteja de geadas e de substrato frio e saturado."
+        "litoralQuente": "Excelente adaptação ao litoral quente, por ser espécie regional. Use substrato aberto, vaso protegido do superaquecimento e circulação constante. Reduza a água no inverno sem secar completamente. Noites um pouco mais amenas e muita claridade favorecem a floração; os botões podem aparecer em espatas aparentemente secas.",
+        "montanhaFrio": "Boa adaptação: as noites frescas favorecem a maturação dos pseudobulbos, que antecede a floração. Proteja de geadas e de substrato frio e saturado. Depois da maturação, espace as regas e mantenha boa luminosidade e ventilação na fase menos ativa, sem frio intenso."
     },
     "mesesFloracao": [
         9,

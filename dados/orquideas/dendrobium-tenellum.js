@@ -222,8 +222,8 @@ export const dendrobiumTenellum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, mantenha em local alto, claro e ventilado, protegido da chuva no inverno. O maior desafio é obter noites frescas sem desidratar as hastes.",
-        "montanhaFrio": "Adaptação muito boa; proteja apenas de geadas e evite repouso seco exagerado."
+        "litoralQuente": "Cultivo difícil no litoral quente: pode ter dificuldade para florescer se as noites permanecerem abafadas. Mantenha em local alto, claro e ventilado, protegido da chuva no inverno. O maior desafio é obter noites frescas sem desidratar as hastes, que não devem enrugar demais.",
+        "montanhaFrio": "Adaptação muito boa: o clima fresco e as noites amenas favorecem a floração. Espere as hastes amadurecerem e reduza as regas e a adubação no inverno, sem repouso seco exagerado. Proteja de geadas e mantenha bastante luz filtrada e umidade no ambiente."
     },
     "mesesFloracao": [1, 2, 12],
     "selosCultivo": {

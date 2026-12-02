@@ -218,8 +218,8 @@ export const miltoniaClowesii = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Boa adaptação no litoral quente sob 60–70% de sombra, ventilação forte e substrato estrutural. O maior risco é calor associado a noites abafadas e raízes permanentemente molhadas.",
-        "montanhaFrio": "Excelente adaptação. Ofereça mais luz no inverno e aumente o intervalo entre regas nas semanas frias e chuvosas, sem impor seca total."
+        "litoralQuente": "Boa adaptação sob 60% a 70% de sombra, ventilação forte e substrato estrutural; a montanha favorece mais a floração. O maior risco é calor com noites abafadas e raízes permanentemente molhadas. A haste aparece depois que o pseudobulbo amadurece; evite seca prolongada.",
+        "montanhaFrio": "Excelente adaptação: noites amenas favorecem a floração, que aparece depois da maturação completa do pseudobulbo. Ofereça mais luz no inverno e aumente o intervalo entre regas nas semanas frias e chuvosas, sem impor seca total. Mantenha luz filtrada e boa ventilação."
     },
     "mesesFloracao": [2, 3],
     "selosCultivo": {

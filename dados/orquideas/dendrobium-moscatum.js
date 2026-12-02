@@ -219,8 +219,8 @@ export const dendrobiumMoscatum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adapta-se muito bem. Use luz forte, ventilação e proteção contra chuvas repetidas no inverno. Não imponha seca extrema.",
-        "montanhaFrio": "Bom desenvolvimento. Proteja de geadas e de chuva fria prolongada."
+        "litoralQuente": "Adapta-se muito bem ao litoral quente. Uma fase sazonal um pouco mais seca favorece a floração, mas não exige repouso extremo. Use luz forte e ventilação, proteja de chuvas repetidas no inverno e regue bem enquanto as hastes crescem, espaçando as regas só depois que amadurecerem.",
+        "montanhaFrio": "Bom desenvolvimento na montanha, desde que fique protegido do frio intenso. Proteja de geadas e de chuva fria prolongada. Uma fase sazonal um pouco mais seca favorece a floração, sem exigir repouso extremo. Mantenha bastante claridade e boa ventilação, e espace as regas depois que as hastes amadurecerem."
     },
     "mesesFloracao": [
         9,

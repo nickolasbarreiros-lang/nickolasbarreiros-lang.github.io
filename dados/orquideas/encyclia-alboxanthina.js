@@ -227,8 +227,8 @@ export const encycliaAlboxanthina = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Excelente adaptação. Sua origem nordestina e preferência por condições quentes e claras tornam a espécie muito promissora, desde que as raízes tenham drenagem e ventilação." },
-        montanhaFrio: { texto: "Boa adaptação. Tolera noites frescas, mas reduza as regas quando a evaporação cair e proteja de frio intenso." }
+        litoralQuente: { texto: "Excelente adaptação. A preferência por condições quentes e claras torna a espécie muito promissora no litoral, desde que as raízes tenham drenagem e ventilação. Floresce com pseudobulbos maduros e raízes saudáveis, sem repouso seco rigoroso; depois da maturação, deixe o substrato secar melhor entre as regas." },
+        montanhaFrio: { texto: "Boa adaptação. Tolera noites frescas, mas reduza as regas quando a evaporação cair e proteja de frio intenso. Floresce na montanha se os pseudobulbos amadurecerem e as raízes estiverem saudáveis. Mantenha bastante claridade e excelente ventilação, e não deixe o substrato frio e encharcado." }
     },
     mesesFloracao: [10, 11, 12, 1, 2],
     "selosCultivo": {

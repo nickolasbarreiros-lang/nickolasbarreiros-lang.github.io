@@ -237,7 +237,7 @@ export const maxillariaJohannis = {
   },
   "adaptacaoRegional": {
     "litoralQuente": {
-      "texto": "Proteja do calor intenso com sombra filtrada, ventilação e regas ajustadas à secagem."
+      "texto": "Boa adaptação ao litoral quente, desde que proteja do calor intenso com sombra filtrada e ventilação. Não precisa de repouso seco nem de choque térmico para florescer; o verão é a referência. Ajuste as regas à secagem do suporte e mantenha o crescimento vigoroso."
     },
     "montanhaFrio": {
       "texto": "A ocorrência em florestas montanas favorece o cultivo em ambiente ameno, mas não comprova resistência a frio intenso. Mantenha luz filtrada, circulação de ar e ajuste a rega à secagem mais lenta em períodos frios e nublados. Evite geada e saturação das raízes."

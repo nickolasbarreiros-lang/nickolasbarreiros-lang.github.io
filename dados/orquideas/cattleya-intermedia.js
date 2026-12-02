@@ -242,8 +242,8 @@ export const cattleyaIntermedia = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em regiões litorâneas de clima quente, cerca de 50% de sombreamento, ventilação constante, boa água durante o crescimento e substrato aberto tornam esta uma das Cattleyas botânicas mais seguras para o litoral." },
-        montanhaFrio: { texto: "Adapta-se muito bem a noites frescas. Reduza a rega apenas quando a evaporação realmente cair e proteja de geadas e longos períodos de chuva fria." }
+        litoralQuente: { texto: "Excelente adaptação, uma das Cattleyas botânicas mais seguras para o litoral quente. Use cerca de 50% de sombreamento, ventilação constante, boa água durante o crescimento e substrato aberto. A floração depende de pseudobulbos bem maduros e raízes vigorosas, sem repouso seco." },
+        montanhaFrio: { texto: "Adapta-se muito bem a noites frescas. Reduza a rega apenas quando a evaporação realmente cair e proteja de geadas e de longos períodos de chuva fria. A floração depende de pseudobulbos bem maduros e raízes vigorosas, com muita claridade e ventilação." }
     },
     mesesFloracao: [8, 9, 10],
     "selosCultivo": {

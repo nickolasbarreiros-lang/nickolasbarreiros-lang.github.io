@@ -219,8 +219,8 @@ export const epicattleyaReneMarques = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em regiões litorâneas quentes, Garanta ventilação forte, luz alta filtrada e substrato de secagem rápida. O porte pode ultrapassar 1,20 m, por isso reserve espaço e use tutor quando necessário." },
-        montanhaFrio: { texto: "Proteja de geadas e ventos muito frios, reduza a rega em dias de baixa temperatura e evite deixar raízes molhadas durante a noite." }
+        litoralQuente: { texto: "Boa adaptação ao litoral quente. Garanta ventilação forte, luz alta filtrada e substrato de secagem rápida. A floração depende de caules maduros, raízes saudáveis e crescimento vigoroso. O porte pode ultrapassar 1,20 m, por isso reserve espaço e use tutor quando necessário." },
+        montanhaFrio: { texto: "Boa adaptação, desde que não passe frio intenso. Proteja de geadas e de ventos muito frios, reduza a rega em dias de baixa temperatura e evite deixar raízes molhadas durante a noite. A floração depende de caules maduros, raízes saudáveis e bastante claridade." }
     },
     mesesFloracao: [4,5,6,7,8],
     mesesFloracaoIndicativos: true,

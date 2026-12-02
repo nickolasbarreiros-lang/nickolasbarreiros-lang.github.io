@@ -218,8 +218,8 @@ export const maxillariaLeucaimata = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em regiões litorâneas quentes, Use 60% a 70% de sombra, vaso justo, mistura predominantemente mineral e ventilação contínua. Regue cedo e acompanhe a secagem real do vaso." },
-        montanhaFrio: { texto: "Em regiões serranas, As noites frescas favorecem o ciclo; em semanas frias, nubladas ou chuvosas, aumente o intervalo entre regas sem deixar a planta desidratar." }
+        litoralQuente: { texto: "Boa adaptação ao litoral quente, sem precisar de repouso seco. Use 60% a 70% de sombra, vaso justo, mistura predominantemente mineral e ventilação contínua. Acompanhe a secagem real do vaso e permita que as raízes respirem entre as regas, com boa claridade filtrada." },
+        montanhaFrio: { texto: "Boa adaptação: as noites frescas favorecem o ciclo, com proteção contra temperaturas extremas. Em semanas frias, nubladas ou chuvosas, aumente o intervalo entre regas sem deixar a planta desidratar. Mantenha boa claridade filtrada, raízes arejadas e vaso com secagem adequada." }
     },
     mesesFloracao: [2, 3, 4, 5],
     mesesFloracaoIndicativos: true,

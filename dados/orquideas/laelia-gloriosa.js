@@ -219,8 +219,8 @@ export const laeliaGloriosa = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Ao calor de litoral quente quando recebe luminosidade elevada, ventilação constante, rega abundante durante o crescimento e secagem rápida. Fixe firmemente o recipiente contra vento e tombamento." },
-        montanhaFrio: { texto: "Tolera noites amenas, mas deve ser protegida de geadas e de períodos frios prolongados com raízes molhadas. Mantenha alta luminosidade mesmo no inverno." }
+        litoralQuente: { texto: "Adapta-se bem ao calor do litoral quente, com luminosidade elevada, ventilação constante, rega abundante durante o crescimento e secagem rápida. Floresce sem noites frias, com pseudobulbos maduros e raízes vigorosas. Fixe firmemente o recipiente contra vento e tombamento. Mantenha boa claridade." },
+        montanhaFrio: { texto: "Tolera noites amenas, mas deve ser protegida de geadas e de períodos frios prolongados com raízes molhadas. Também pode florescer na montanha se protegida do frio intenso. Mantenha alta luminosidade mesmo no inverno e aumente os intervalos entre regas depois da maturação." }
     },
     mesesFloracao: [5,6],
     "selosCultivo": {

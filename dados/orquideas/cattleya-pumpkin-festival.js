@@ -213,8 +213,8 @@ export const cattleyaPumpkinFestival = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em clima quente, use sombrite de aproximadamente 50%, substrato de secagem rápida e ventilação constante. Em vasos plásticos, evite superaquecimento e excesso de umidade." },
-        montanhaFrio: { texto: "Desenvolve-se muito bem com luminosidade elevada. No inverno, reduza discretamente as regas e proteja a planta quando houver temperaturas persistentes abaixo de aproximadamente 10 a 12 °C." }
+        litoralQuente: { texto: "Boa adaptação ao litoral quente, e floresce sem precisar de frio. Use sombrite de cerca de 50%, substrato de secagem rápida e ventilação constante. Em vasos plásticos, evite superaquecimento e excesso de umidade. O principal passo para os botões é formar pseudobulbos maduros." },
+        montanhaFrio: { texto: "Boa adaptação, e floresce sem precisar de frio. Desenvolve-se muito bem com luminosidade elevada. No inverno, reduza discretamente as regas e proteja a planta quando houver temperaturas persistentes abaixo de cerca de 10 a 12 °C, com ventilação para o substrato secar." }
     },
     mesesFloracaoIndicativos: true,
     mesesFloracao: [3, 4, 5, 6, 11],

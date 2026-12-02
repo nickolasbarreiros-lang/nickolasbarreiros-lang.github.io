@@ -218,8 +218,8 @@ export const leptotesUnicolor = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Quando montada em local muito ventilado, com regas frequentes no fim da tarde e proteção contra sol forte após o início da manhã. Evite retenção de água junto ao rizoma e aumente a circulação de ar em noites quentes." },
-        montanhaFrio: { texto: "Em noites frescas. Reduza as regas em períodos frios e úmidos, mantendo boa luminosidade e circulação de ar." }
+        litoralQuente: { texto: "Boa adaptação quando montada em local muito ventilado, com regas frequentes no fim da tarde e proteção contra sol forte após o início da manhã. Evite retenção de água junto ao rizoma e aumente a circulação de ar em noites quentes. A montagem deve permitir secagem rápida." },
+        montanhaFrio: { texto: "Muito boa adaptação, e as noites frescas favorecem a planta, desde que não passe por frio intenso. Reduza as regas em períodos frios e úmidos, sem deixar desidratar por muitos dias. Mantenha boa luminosidade filtrada, circulação de ar e secagem rápida da montagem." }
     },
     mesesFloracao: [4,5,6],
     "selosCultivo": {

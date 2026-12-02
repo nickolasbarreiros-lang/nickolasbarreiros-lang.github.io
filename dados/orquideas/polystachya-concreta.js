@@ -181,8 +181,8 @@ export const polystachyaConcreta = {
     },
 
     adaptacaoRegional: {
-        litoralQuente: "Adaptação excelente. Há registros naturais brasileiros inclusive em restinga da Bahia e florestas amazônicas de terras baixas. Use 60–70% de sombreamento, regas regulares e ventilação constante; evite sol direto e substrato permanentemente saturado.",
-        montanhaFrio: "Adaptação muito boa. A espécie ocorre naturalmente até cerca de 1.600 m e está documentada no Sul/Sudeste brasileiro. Em períodos frios, reduza as regas conforme a evaporação e proteja apenas de frio excessivo e prolongado; não imponha seca completa."
+        litoralQuente: "Adaptação excelente ao litoral quente, e não precisa de noites frias para florescer. Use 60% a 70% de sombreamento, regas regulares e ventilação constante; evite sol direto e substrato permanentemente saturado. As hastes surgem com os novos crescimentos, por isso mantenha raízes saudáveis durante a brotação.",
+        montanhaFrio: "Adaptação muito boa: a espécie ocorre naturalmente em altitudes de até cerca de 1.600 m. Em períodos frios, reduza as regas conforme a evaporação e proteja apenas de frio excessivo e prolongado; não imponha seca completa. Boa luz filtrada ajuda a formar flores."
     },
 
     mesesFloracao: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],

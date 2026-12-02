@@ -217,8 +217,8 @@ export const maxillariaPicta = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em regiões litorâneas quentes, mantenha vaso pequeno, ventilação forte e o ponto mais fresco do orquidário. A mistura experimental com vermiculita retém umidade: monitore a secagem e evite saturação e calor noturno abafado.",
-        "montanhaFrio": "Em regiões serranas mais frescas, a amplitude térmica natural pode favorecer a floração. Reduza a rega em semanas frias e chuvosas, sem impor seca completa."
+        "litoralQuente": "Boa adaptação com cuidado: mantenha vaso pequeno, ventilação forte e o ponto mais fresco do orquidário, protegido do calor noturno. A mistura experimental com vermiculita retém umidade: monitore a secagem e evite saturação. A montanha favorece a floração. Mantenha boa luz filtrada.",
+        "montanhaFrio": "Excelente adaptação em locais mais frescos: a amplitude térmica natural, com noites mais frescas, favorece a floração. Reduza a rega em semanas frias e chuvosas, sem impor seca completa. Pseudobulbos maduros e uma redução moderada das temperaturas podem estimular os botões."
     },
     "mesesFloracao": [6,7,8],
     "selosCultivo": {

@@ -219,8 +219,8 @@ export const coelogyneOvalisVarMiniatum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, mantenha no setor mais fresco e ventilado do orquidário, com sombra luminosa e umidade do ar elevada. Evite vasos escuros, profundos e locais onde o calor fique represado à noite.",
-        "montanhaFrio": "Adapta-se muito bem a noites mais frescas. Mantenha umidade regular e proteja apenas de geada, vento extremamente seco e encharcamento frio prolongado."
+        "litoralQuente": "Adaptação menor no litoral quente: a montanha favorece a floração. Mantenha no setor mais fresco e ventilado, com sombra luminosa e umidade do ar elevada. Evite vasos escuros e profundos e locais onde o calor fique represado à noite. Não precisa de seca rigorosa nem de frio intenso.",
+        "montanhaFrio": "Adapta-se muito bem a noites mais frescas, que favorecem a floração, sem exigir frio intenso nem seca rigorosa. Mantenha umidade regular, luz filtrada e pseudobulbos maduros. Proteja apenas de geada, de vento extremamente seco e de encharcamento frio prolongado. Evite água parada."
     },
     "mesesFloracao": [3,4,5,6,7,8],
     "mesesFloracaoIndicativos": true,

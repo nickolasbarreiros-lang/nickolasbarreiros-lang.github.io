@@ -217,8 +217,8 @@ export const dendrobiumPolysema = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, o cultivo é desafiador. Use o ponto mais fresco e ventilado, sombra de 50% a 60%, vasos claros e umidade ambiental alta.",
-        "montanhaFrio": "Adaptação excelente, desde que haja umidade regular, ventilação e proteção contra geadas."
+        "litoralQuente": "Cultivo desafiador no litoral quente: o calor acumulado nas folhas e raízes pode dificultar a floração. Use o ponto mais fresco e ventilado, sombra de 50% a 60%, vasos claros e umidade ambiental alta. Precisa de umidade regular e hastes maduras, sem repouso seco rígido.",
+        "montanhaFrio": "Adaptação excelente: o clima fresco e úmido, com noites amenas, favorece o crescimento e a floração. Mantenha umidade regular, ventilação e hastes maduras, sem repouso seco rígido. Proteja apenas de geadas e de ventos frios que resseque a planta. Mantenha também luz filtrada."
     },
     "mesesFloracao": [3,4,5,6,7,8,9,10,11],
     "mesesFloracaoIndicativos": true,

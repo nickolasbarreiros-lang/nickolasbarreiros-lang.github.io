@@ -215,8 +215,8 @@ export const howearaLavaBurst = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Proteja do sol forte da tarde, mantenha circulação de ar contínua e evite recipientes grandes que permaneçam quentes e molhados por muito tempo." },
-        montanhaFrio: { texto: "Reduza as regas apenas nos períodos frios de baixa evaporação e proteja de temperaturas muito baixas." }
+        litoralQuente: { texto: "Boa adaptação ao litoral quente. Proteja do sol forte da tarde, mantenha circulação de ar contínua e evite recipientes grandes que permaneçam quentes e molhados. Pequenos pseudobulbos e raízes finas pedem umidade regular, sem encharcar. Não provoque seca; a floração acompanha o amadurecimento dos novos crescimentos." },
+        montanhaFrio: { texto: "Boa adaptação, com proteção do frio intenso e de temperaturas muito baixas. Reduza as regas apenas nos períodos frios de baixa evaporação. Pequenos pseudobulbos e raízes finas pedem umidade regular, sem encharcar, e a floração acompanha o amadurecimento dos novos crescimentos." }
     },
     mesesFloracao: [10],
     mesesFloracaoIndicativos: true,

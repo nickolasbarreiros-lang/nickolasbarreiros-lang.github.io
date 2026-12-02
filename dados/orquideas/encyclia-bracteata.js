@@ -222,8 +222,8 @@ export const encycliaBracteata = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Sua ocorrência em 10–500 m favorece o cultivo em clima quente, desde que haja ventilação, luz alta filtrada e secagem rápida das raízes." },
-        montanhaFrio: { texto: "Reduzindo regas em períodos frios e nublados e protegendo de geada." }
+        litoralQuente: { texto: "Excelente adaptação: a ocorrência natural em baixa altitude favorece o cultivo em clima quente, desde que haja ventilação, luz alta filtrada e secagem rápida das raízes. Floresce sem noites frias nem seca intensa. Depois da maturação, aumente um pouco o intervalo entre regas." },
+        montanhaFrio: { texto: "Boa adaptação na montanha, se protegida do frio prolongado e de geada. Reduza as regas em períodos frios e nublados. Não precisa de noites frias para florescer; ofereça muita claridade filtrada e boa ventilação para formar pseudobulbos fortes. Evite substrato encharcado." }
     },
     mesesFloracao: [9,10,11],
     mesesFloracaoIndicativos: true,

@@ -222,8 +222,8 @@ export const dryadellaLiliputiana = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "O principal problema é o calor noturno prolongado. Use o ponto mais fresco e ventilado do orquidário e controle a umidade com pouca massa de substrato." },
-        montanhaFrio: { texto: "Em clima intermediário a fresco, protegendo de geada e de frio excessivo associado a encharcamento." }
+        litoralQuente: { texto: "Cultivo difícil: o principal problema é o calor noturno prolongado, que prejudica raízes e floração. Use o ponto mais fresco e ventilado do orquidário e controle a umidade com pouca massa de substrato. Evite raízes superaquecidas e ar parado. Não precisa de repouso seco para florescer." },
+        montanhaFrio: { texto: "Adaptação muito boa em clima intermediário a fresco, onde as noites amenas favorecem a floração. Proteja de geada e de frio excessivo associado a encharcamento. Mantenha luz filtrada, umidade regular e boa drenagem, sem repouso seco. Evite água parada no substrato." }
     },
     mesesFloracao: [10, 11, 12],
     "selosCultivo": {

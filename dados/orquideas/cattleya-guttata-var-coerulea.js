@@ -269,8 +269,8 @@ export const cattleyaGuttataVarCoerulea = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Clima quente combina calor e umidade atmosférica favoráveis à espécie; o principal cuidado é evitar substrato velho, centro encharcado e falta de ventilação em noites quentes." },
-        montanhaFrio: { texto: "Mantenha luminosidade elevada e proteção contra geadas; reduza as regas quando o frio diminuir a evaporação." }
+        litoralQuente: { texto: "Excelente adaptação: calor e umidade atmosférica favorecem a espécie, que aprecia bastante luz e circulação de ar. O principal cuidado é evitar substrato velho, centro encharcado e falta de ventilação em noites quentes. Pseudobulbos altos e maduros sustentam as hastes florais." },
+        montanhaFrio: { texto: "Boa adaptação, desde que não enfrente frio prolongado. Mantenha luminosidade elevada e proteção contra geadas; reduza as regas quando o frio diminuir a evaporação. Pseudobulbos altos e maduros são essenciais para sustentar as hastes florais, com boa ventilação. Evite substrato encharcado." }
     },
     mesesFloracao: [2, 3, 4, 5],
     "selosCultivo": {

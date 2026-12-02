@@ -292,8 +292,8 @@ export const bulbophyllumFalcatum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Muito boa a boa. A espécie é predominantemente quente e ocorre em baixas altitudes, mas necessita ventilação forte para evitar superaquecimento e hipóxia radicular." },
-        montanhaFrio: { texto: "Boa em clima intermediário; proteja de frio intenso e reduza água apenas na medida em que a evaporação cair." }
+        litoralQuente: { texto: "Muito boa a boa adaptação: a espécie é predominantemente quente e ocorre em baixas altitudes, mas precisa de ventilação forte para evitar superaquecimento e falta de oxigênio nas raízes. Mantenha umidade constante e luz filtrada; pseudobulbos maduros ajudam a floração." },
+        montanhaFrio: { texto: "Boa adaptação em clima intermediário. Proteja de frio intenso e reduza a água apenas na medida em que a evaporação cair. Pseudobulbos maduros e luz filtrada ajudam a floração; mantenha umidade constante e boa ventilação, e espace as regas nos dias frios." }
     },
     mesesFloracao: [6, 7, 8, 9, 10, 11],
     "selosCultivo": {

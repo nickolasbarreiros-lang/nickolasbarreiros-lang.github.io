@@ -221,8 +221,8 @@ export const dichaeaPendula = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Boa compatibilidade potencial com litoral quente e úmido; mantenha sombra clara, umidade regular e ventilação, evitando calor noturno abafado e secagem das raízes." },
-        montanhaFrio: { texto: "Boa adaptação potencial em condições intermediárias e frescas, desde que não haja geada, vento seco ou secagem prolongada." }
+        litoralQuente: { texto: "Boa adaptação potencial ao litoral quente e úmido, dependendo da procedência. Mantenha sombra clara, umidade regular e ventilação, evitando calor noturno abafado e secagem das raízes finas. A floração depende de crescimento saudável, não de noites frias nem de repouso seco." },
+        montanhaFrio: { texto: "Boa adaptação potencial em condições intermediárias e frescas, dependendo da procedência; plantas montanas toleram condições mais frescas. Evite geada, vento seco e secagem prolongada das raízes finas. A floração depende de crescimento saudável, com luz filtrada e umidade regular. Evite raízes secas." }
     },
     mesesFloracao: [11,12,1,2],
     mesesFloracaoIndicativos: true,

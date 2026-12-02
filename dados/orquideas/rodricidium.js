@@ -223,8 +223,8 @@ export const rodricidium = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em clima quente, adapta-se muito bem com luz filtrada alta, ventilação constante e substrato de secagem rápida.",
-        "montanhaFrio": "Cultivo favorável; proteja de geadas e evite substrato frio e encharcado."
+        "litoralQuente": "Adaptação moderada ao litoral quente, com luz filtrada alta, ventilação constante e substrato de secagem rápida. Floresce com pseudobulbos novos maduros e raízes saudáveis, sem exigir frio, e pode dar hastes mais de uma vez ao ano. Mantenha regas regulares durante o crescimento.",
+        "montanhaFrio": "Adaptação moderada em clima mais fresco: cultivo favorável, com proteção de geadas e de frio intenso. Evite substrato frio e encharcado. Pseudobulbos novos maduros e raízes saudáveis favorecem as hastes, que podem surgir mais de uma vez ao ano, com boa luminosidade filtrada e ventilação."
     },
     "mesesFloracao": [6, 7, 10, 11],
     "mesesFloracaoIndicativos": true,

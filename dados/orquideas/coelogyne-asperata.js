@@ -223,8 +223,8 @@ export const coelogyneAsperata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, a adaptação é excelente. Mantenha sombra clara, ventilação, umidade regular e recipiente amplo. Evite apenas abafamento, água parada e sol forte nas folhas largas.",
-        "montanhaFrio": "Precisa de proteção térmica. Temperaturas persistentes abaixo de 14 °C reduzem a atividade e podem danificar brotos."
+        "litoralQuente": "Excelente adaptação ao litoral quente, e não precisa de noites frias para florescer. Mantenha sombra clara, ventilação, umidade regular e recipiente amplo. Evite apenas abafamento, água parada e sol forte nas folhas largas. Não faça repouso seco; touceiras grandes produzem mais hastes.",
+        "montanhaFrio": "Boa adaptação, mas precisa de proteção térmica: temperaturas persistentes abaixo de 14 °C reduzem a atividade e podem danificar brotos. Não precisa de frio para florescer. Mantenha luz filtrada, raízes regularmente úmidas e o ponto mais quente e protegido do orquidário."
     },
     "mesesFloracao": [9,10,11,12,1,2],
     "mesesFloracaoIndicativos": true,

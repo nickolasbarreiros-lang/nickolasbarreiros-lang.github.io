@@ -223,8 +223,8 @@ export const phaiusTankervilleaeAlba = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adaptação muito boa. Use meia-sombra clara, ventilação, regas frequentes e vaso amplo; o calor não é o principal problema desde que as raízes permaneçam úmidas e oxigenadas.",
-        "montanhaFrio": "Adaptação muito boa; proteja de geadas e reduza a frequência das regas quando o crescimento desacelerar."
+        "litoralQuente": "Adaptação muito boa ao litoral quente: o calor não é o principal problema, desde que as raízes permaneçam úmidas e oxigenadas. Use meia-sombra clara, ventilação, regas frequentes e vaso amplo. A floração depende das reservas de folhas e pseudobulbos, por isso regue e adube bem no crescimento.",
+        "montanhaFrio": "Adaptação boa, com proteção contra geadas e frio intenso. Reduza a frequência das regas quando o crescimento desacelerar. A floração depende das reservas de folhas e pseudobulbos formadas no crescimento, com meia-sombra e substrato úmido, porém arejado. Evite substrato encharcado."
     },
     "mesesFloracao": [8, 9, 10, 11, 12],
     "selosCultivo": {

@@ -221,8 +221,8 @@ export const coelogyneFlaccida = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, use o ponto mais fresco, sombreado e ventilado. Noites quentes contínuas podem reduzir a floração. Mantenha elevada, longe de telhas quentes e com regas no fim da tarde.",
-        "montanhaFrio": "Apresenta excelente adaptação. Proteja de geadas e de chuva fria persistente, mantendo leve redução de água no inverno."
+        "litoralQuente": "Boa adaptação com cuidado: noites quentes contínuas podem reduzir a floração, e a montanha favorece mais. Use o ponto mais fresco, sombreado e ventilado, elevada, longe de telhas quentes, com regas no fim da tarde. Os pseudobulbos precisam amadurecer com luz filtrada.",
+        "montanhaFrio": "Excelente adaptação: noites amenas favorecem a floração. Proteja de geadas e de chuva fria persistente, e mantenha leve redução de água no inverno, depois do crescimento, sem desidratar. Os pseudobulbos precisam amadurecer com luz filtrada e umidade equilibrada, com boa ventilação."
     },
     "mesesFloracao": [11,12,1,2],
     "mesesFloracaoIndicativos": true,

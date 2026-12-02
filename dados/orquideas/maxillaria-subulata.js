@@ -218,8 +218,8 @@ export const maxillariaSubulata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, use ventilação contínua, vaso justo, mistura drenante e regas no fim da tarde. Monitore o calor acumulado e o tempo real de secagem.",
-        "montanhaFrio": "Em Santa Teresa/ES, as noites frescas favorecem a planta. Em semanas frias e chuvosas, aumente o intervalo entre regas sem impor seca total."
+        "litoralQuente": "Boa adaptação ao litoral quente, sem exigir frio para florescer. Use ventilação contínua, vaso justo, mistura drenante e regas no fim da tarde. Monitore o calor acumulado e o tempo real de secagem; a floração depende de crescimentos maduros e raízes saudáveis.",
+        "montanhaFrio": "Boa adaptação: as noites frescas favorecem a planta, com proteção contra temperaturas extremas. Em semanas frias e chuvosas, aumente o intervalo entre regas sem impor seca total. A floração depende de crescimentos maduros e raízes saudáveis; mantenha luz filtrada abundante e boa ventilação."
     },
     "mesesFloracao": [5, 6, 7, 8, 9, 11, 12],
     "mesesFloracaoIndicativos": true,

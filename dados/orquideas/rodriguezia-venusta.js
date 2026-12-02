@@ -222,8 +222,8 @@ export const rodrigueziaVenusta = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Prefira cultivo suspenso, meia-sombra clara, regas no fim da tarde e ventilação contínua. Em semanas de chuva, reduza a retenção do suporte em vez de acrescentar água.",
-        "montanhaFrio": "Tolera noites amenas. Proteja de geadas, vento frio ressecante e substrato molhado por longos períodos."
+        "litoralQuente": "Adapta-se muito bem ao litoral quente e não precisa de repouso seco rigoroso para florescer. Prefira cultivo suspenso, meia-sombra clara, regas no fim da tarde e ventilação contínua. Em semanas de chuva, reduza a retenção do suporte em vez de acrescentar água. Touceiras adultas e pouco divididas florescem melhor.",
+        "montanhaFrio": "Tolera noites amenas e floresce sem exigir frio. Proteja de geadas, de vento frio ressecante e de substrato molhado por longos períodos. Regue regularmente enquanto os pseudobulbos crescem, aumente um pouco os intervalos depois da maturação e mantenha luz filtrada abundante e boa ventilação."
     },
     "mesesFloracao": [12,1,2,3],
     "selosCultivo": {

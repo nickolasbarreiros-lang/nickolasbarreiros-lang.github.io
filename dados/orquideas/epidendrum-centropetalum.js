@@ -225,8 +225,8 @@ export const epidendrumCentropetalum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Pode crescer bem com 50% a 60% de sombreamento, umidade alta e ventilação constante, mas noites muito quentes e abafadas podem reduzir vigor e floração." },
-        montanhaFrio: { texto: "Noites frescas e boa umidade se aproximam bastante das condições montanas onde a espécie ocorre naturalmente." }
+        litoralQuente: { texto: "Pode crescer bem com 50% a 60% de sombreamento, umidade alta e ventilação constante, mas noites muito quentes e abafadas reduzem vigor e floração. Escolha o ponto mais fresco do orquidário e mantenha as raízes hidratadas enquanto os caules crescem." },
+        montanhaFrio: { texto: "Excelente adaptação: noites frescas e boa umidade se aproximam das condições montanas onde a espécie vive, e a montanha favorece a floração. Mantenha luz filtrada abundante e raízes hidratadas, e proteja de geada e vento frio que resseque a planta." }
     },
     mesesFloracao: [8,9,10,11,12],
     mesesFloracaoIndicativos: true,

@@ -211,8 +211,8 @@ export const isabeliaVirginalis = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Desde que montada ou em recipiente muito raso e ventilado. Dê luz forte filtrada, regas frequentes no verão e secagem rápida entre elas." },
-        montanhaFrio: { texto: "As noites amenas favorecem a espécie; apenas evite geadas e longos períodos de umidade fria sem ventilação." }
+        litoralQuente: { texto: "Excelente adaptação, desde que montada ou em recipiente muito raso e ventilado. Dê luz forte filtrada, regas frequentes no verão e secagem rápida entre elas. Os pequenos pseudobulbos precisam amadurecer em ambiente bem ventilado, e o abafamento constante atrapalha a floração." },
+        montanhaFrio: { texto: "Excelente adaptação: as noites amenas favorecem a espécie. Evite geadas e longos períodos de umidade fria sem ventilação. Quando o crescimento diminuir, espace um pouco as regas. Mantenha bastante claridade filtrada e raízes que sequem rapidamente após as regas. Mantenha boa ventilação." }
     },
     mesesFloracao: [5,6],
     "selosCultivo": {

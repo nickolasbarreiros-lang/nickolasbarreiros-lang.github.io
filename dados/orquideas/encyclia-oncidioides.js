@@ -213,8 +213,8 @@ export const encycliaOncidioides = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em clima quente, use mistura muito drenante, ventilação constante e regas no fim da tarde, protegendo do sol forte das horas mais quentes e de chuvas contínuas quando o crescimento estiver maduro." },
-        montanhaFrio: { texto: "Mantenha luminosidade alta, proteja contra geadas e reduza proporcionalmente as regas em períodos frios, chuvosos ou de baixa evaporação." }
+        litoralQuente: { texto: "Excelente adaptação ao litoral quente, que favorece a floração. Use mistura muito drenante, ventilação constante e regas no fim da tarde, protegendo do sol forte das horas mais quentes e de chuvas contínuas quando o crescimento estiver maduro. Depois da maturação, aumente os intervalos entre regas." },
+        montanhaFrio: { texto: "Boa adaptação, com proteção do frio prolongado. Mantenha luminosidade alta, proteja contra geadas e reduza proporcionalmente as regas em períodos frios, chuvosos ou de baixa evaporação. Para formar pseudobulbos fortes, ofereça água e nutrição no crescimento; depois da maturação, aumente os intervalos entre regas." }
     },
     mesesFloracao: [9, 10, 11, 12, 1, 2],
     "selosCultivo": {

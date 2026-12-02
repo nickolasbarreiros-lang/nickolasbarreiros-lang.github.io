@@ -221,8 +221,8 @@ export const laeliaFournieri = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Difícil de adaptação. O maior gargalo é o calor noturno. Use o ponto comprovadamente mais fresco e ventilado, recipiente pequeno, alta aeração e proteção contra superfícies que irradiem calor." },
-        montanhaFrio: { texto: "Em ambientes luminosos e ventilados, protegendo apenas contra geadas severas e encharcamento prolongado em períodos frios." }
+        litoralQuente: { texto: "Cultivo difícil: o maior gargalo é o calor noturno, que dificulta a floração mesmo com a planta crescendo. Use o ponto comprovadamente mais fresco e ventilado, recipiente pequeno, alta aeração e proteção contra superfícies que irradiem calor, como vasos e pedras quentes." },
+        montanhaFrio: { texto: "Excelente adaptação em ambientes luminosos e ventilados, com clima ameno de montanha. Proteja apenas contra geadas severas e encharcamento prolongado em períodos frios. Mantenha as raízes bem drenadas e muita claridade; pseudobulbos compactos e maduros favorecem as flores. Evite vasos que acumulem calor." }
     },
     mesesFloracao: [12, 1],
     "selosCultivo": {

@@ -219,7 +219,7 @@ export const miltoniaRegnellii = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "No litoral quente, use 60–70% de sombrite, recipiente pequeno, substrato muito aerado e ventilação contínua. O maior risco é a combinação de calor noturno, excesso de substrato e água parada nas bainhas. Regue pela manhã e evite manter folhas molhadas durante a noite.",
-        "montanhaFrio": "Excelente adaptação. Ofereça boa luminosidade no inverno e reduza a frequência das regas em semanas frias e nubladas, sem impor seca total. Proteja de geadas e de chuvas frias prolongadas."
+        "montanhaFrio": "Excelente adaptação: noites um pouco mais amenas e leve redução das regas depois da maturação podem favorecer as flores. Ofereça boa luminosidade no inverno e reduza a frequência das regas em semanas frias e nubladas, sem impor seca total. Proteja de geadas e de chuvas frias prolongadas."
     },
     "mesesFloracao": [12,1,2,3,4],
     "selosCultivo": {

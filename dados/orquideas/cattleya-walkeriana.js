@@ -223,7 +223,7 @@ export const cattleyaWalkeriana = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "Em regiões de clima quente, cultive preferencialmente montada ou em cesto aberto, no setor mais claro e ventilado. O risco principal é a combinação de noites abafadas, chuva contínua e raízes que não secam. Regue cedo e proteja das chuvas prolongadas de inverno.",
-        "montanhaFrio": "A amplitude térmica e o inverno mais seco favorecem a floração. Proteja de geadas, frio úmido prolongado e chuva persistente."
+        "montanhaFrio": "Boa adaptação: a amplitude térmica e o inverno mais seco favorecem a floração. Depois que os pseudobulbos amadurecerem, aumente os intervalos entre regas. Proteja de geadas, frio úmido prolongado e chuva persistente. Mantenha muita claridade e boa ventilação, sem deixar a planta desidratar excessivamente."
     },
     "mesesFloracao": [
         3,

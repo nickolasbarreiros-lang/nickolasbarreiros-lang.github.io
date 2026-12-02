@@ -217,8 +217,8 @@ export const jacquiniellaGlobosa = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Muito boa em litoral quente quando montada em local ventilado, com luz filtrada clara e regas frequentes no fim da tarde. Reduza o esfagno se o ambiente já for úmido." },
-        montanhaFrio: { texto: "Proteja de geadas e aumente o intervalo entre regas em semanas frias e nubladas, sem deixar as folhas murcharem por longos períodos." }
+        litoralQuente: { texto: "Muito boa adaptação ao litoral quente quando montada em local ventilado, com luz filtrada clara e regas frequentes no fim da tarde. Não precisa de repouso seco nem de frio para florescer. Reduza o esfagno se o ambiente já for úmido e deixe os caules amadurecerem." },
+        montanhaFrio: { texto: "Boa adaptação, e plantas de altitude costumam preferir noites mais amenas. Proteja de geadas e aumente o intervalo entre regas em semanas frias e nubladas, sem deixar as folhas murcharem por longos períodos. Não precisa de frio intenso para florescer; mantenha luz filtrada e circulação constante de ar." }
     },
     mesesFloracao: [1,2,8,9,11,12],
     mesesFloracaoIndicativos: true,

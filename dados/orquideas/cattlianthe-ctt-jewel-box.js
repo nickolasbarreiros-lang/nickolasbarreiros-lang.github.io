@@ -225,8 +225,8 @@ export const cattliantheCttJewelBox = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, adapta-se muito bem ao calor. Mantenha sob luz alta filtrada, ventilação constante e substrato de secagem rápida. Durante períodos de chuva contínua, aumente o intervalo entre regas e proteja as bainhas florais.",
-        "montanhaFrio": "Também apresenta bom desenvolvimento. Proteja apenas contra geadas e reduza a água em semanas frias e chuvosas."
+        "litoralQuente": "Adapta-se muito bem ao calor do litoral quente. Mantenha sob luz alta filtrada, ventilação constante e substrato de secagem rápida. Durante períodos de chuva contínua, aumente o intervalo entre regas e proteja as bainhas florais. Floresce bem sem frio, com pseudobulbos maduros e touceira vigorosa.",
+        "montanhaFrio": "Boa adaptação, e também floresce bem na montanha. Proteja apenas contra geadas e frio intenso e reduza a água em semanas frias e chuvosas. Pseudobulbos maduros e touceiras vigorosas ajudam a produzir mais hastes; mantenha muita claridade e ventilação. Evite substrato encharcado."
     },
     "mesesFloracao": [3,4,5,9,10,11],
     "mesesFloracaoIndicativos": true,

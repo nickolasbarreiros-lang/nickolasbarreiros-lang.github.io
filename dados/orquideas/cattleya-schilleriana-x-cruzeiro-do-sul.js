@@ -210,8 +210,8 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Use luz forte filtrada, ventilação contínua, regas no fim da tarde e recipiente que não retenha água durante as semanas chuvosas.",
-        "montanhaFrio": "Proteja de frio prolongado e reduza regas nos dias nublados. Mantenha alta luminosidade para evitar brotos fracos."
+        "litoralQuente": "Adapta-se muito bem ao litoral quente, e não precisa de repouso seco. Use luz forte filtrada, ventilação contínua, regas no fim da tarde e recipiente que não retenha água nas semanas chuvosas. Depois que o pseudobulbo amadurecer, reduza um pouco a água e a adubação nitrogenada.",
+        "montanhaFrio": "Boa adaptação, desde que protegida de frio prolongado e intenso. Floresce na montanha sem repouso seco. Reduza as regas nos dias nublados e mantenha alta luminosidade para evitar brotos fracos, com boa ventilação para o substrato secar entre as regas."
     },
     "mesesFloracao": [6, 7, 8, 9],
     "selosCultivo": {

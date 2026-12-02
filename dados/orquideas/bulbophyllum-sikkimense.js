@@ -279,8 +279,8 @@ export const bulbophyllumSikkimense = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "A faixa histórica de 300–500 m é compatível com cultivo quente e úmido bem ventilado." },
-        montanhaFrio: { texto: "Desde que protegida de frio intenso e de encharcamento persistente em baixas temperaturas." }
+        litoralQuente: { texto: "Boa adaptação: a faixa histórica de 300 a 500 m é compatível com cultivo quente, úmido e bem ventilado. A floração costuma acompanhar a maturação dos pseudobulbos e não exige noites muito frias nem repouso seco severo. Ofereça luz filtrada, ventilação e umidade regular." },
+        montanhaFrio: { texto: "Boa adaptação, desde que protegida de frio intenso e de encharcamento persistente em baixas temperaturas. Não exige noites muito frias nem repouso seco severo para florescer. Mantenha luz filtrada, ventilação e umidade regular durante o crescimento, e espace as regas nos dias frios." }
     },
     mesesFloracao: [9, 10, 11, 12],
     "selosCultivo": {

@@ -218,8 +218,8 @@ export const maxillariaChrysantha = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultivo mais exigente. Use o ponto mais fresco e ventilado do orquidário, vaso pequeno e mistura muito arejada. O principal limitante é o calor noturno constante, especialmente no verão." },
-        montanhaFrio: { texto: "Em regiões serranas, as noites amenas favorecem o ciclo e a floração; evite geadas e substrato permanentemente molhado em períodos frios e nublados." }
+        litoralQuente: { texto: "Cultivo mais exigente: o principal limitante é o calor noturno constante, especialmente no verão, e a montanha favorece a floração. Use o ponto mais fresco e ventilado do orquidário, vaso pequeno e mistura muito arejada. Os pseudobulbos precisam amadurecer antes das flores." },
+        montanhaFrio: { texto: "Excelente adaptação em regiões serranas: as noites amenas favorecem o ciclo e a floração. Evite geadas e substrato permanentemente molhado em períodos frios e nublados. Mantenha raízes hidratadas, luz filtrada e boa ventilação, reduzindo um pouco as regas quando a evaporação diminuir." }
     },
     mesesFloracao: [1, 9, 10],
     mesesFloracaoIndicativos: true,

@@ -311,10 +311,10 @@ export const cattleyaAmethystoglossaVarAurea = {
   "adaptacaoRegional": {
     "tituloMontanha": "Regiões de montanha e noites frescas",
     "litoral": {
-      "texto": "O calor favorece o crescimento, desde que as raízes permaneçam ventiladas e não haja encharcamento."
+      "texto": "Excelente adaptação ao litoral quente: o calor favorece o crescimento, desde que as raízes permaneçam ventiladas e não haja encharcamento. Pseudobulbos maduros e luz forte filtrada favorecem as flores. Depois do crescimento, aumente um pouco os intervalos entre regas conforme a secagem."
     },
     "montanha": {
-      "texto": "Proteja de frio intenso e chuva fria prolongada; ajuste as regas à secagem da mistura."
+      "texto": "Boa adaptação, desde que não passe frio intenso. Proteja de frio intenso e chuva fria prolongada; ajuste as regas à secagem da mistura. Pseudobulbos maduros e luz forte filtrada favorecem as flores, e noites mais amenas podem ajudar sem serem exigência."
     }
   },
   "dica": "Observe a base dos pseudobulbos novos antes de replantar: o melhor momento é quando as pontas das raízes começam a surgir. Como esta cattleya forma caules altos e pesados, fixe bem o rizoma no recipiente para impedir movimentos que danifiquem raízes jovens. Deixe espaço para os próximos crescimentos e mantenha a base dos pseudobulbos acima do substrato. Após o replante, ajuste as regas à atividade das raízes, sem encharcar a mistura."

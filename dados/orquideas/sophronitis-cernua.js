@@ -216,8 +216,8 @@ export const sophronitisCernua = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Adapta-se muito bem. Ofereça sol suave da manhã, regas frequentes com secagem rápida e ventilação contínua." },
-        montanhaFrio: { texto: "Desenvolve-se bem, mas deve ser protegida de geadas. No inverno, reduza as regas e borrife apenas pela manhã em dias ensolarados." }
+        litoralQuente: { texto: "Adapta-se muito bem ao litoral. Floresce sem precisar de frio intenso, com pseudobulbos maduros e raízes bem arejadas. Ofereça sol suave da manhã, regas frequentes com secagem rápida e ventilação contínua, e proteja de temperaturas extremas. Mantenha as raízes sempre bem arejadas e evite deixar o substrato encharcado." },
+        montanhaFrio: { texto: "Desenvolve-se bem, mas deve ser protegida de geadas e de temperaturas extremas. Floresce com pseudobulbos maduros, e uma diferença moderada entre dia e noite pode ajudar. No inverno, reduza as regas e borrife apenas pela manhã em dias ensolarados. Mantenha muita claridade e ventilação." }
     },
     "mesesFloracao": [4, 5, 6, 7],
     "selosCultivo": {

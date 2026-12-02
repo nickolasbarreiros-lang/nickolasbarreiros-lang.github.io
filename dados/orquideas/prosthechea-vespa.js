@@ -179,8 +179,8 @@ export const prosthecheaVespa = {
     }
   },
   "adaptacaoRegional": {
-    "litoralQuente": "Boa compatibilidade estimada com ambiente quente, desde que haja ventilação, luz filtrada suficiente e raízes saudáveis. A formação de pseudobulbos completos é indicador mais útil do que apenas o número de brotos.",
-    "montanhaFrio": "Em períodos mais frios, a evaporação diminui; mantenha o substrato ventilado e reduza regas conforme a secagem. Não trate qualquer pausa de crescimento como necessidade de repouso seco rigoroso.",
+    "litoralQuente": "Boa adaptação ao litoral quente, desde que haja ventilação, luz filtrada suficiente e raízes saudáveis. Não precisa de noites frias para florescer. A formação de pseudobulbos completos, com regas e nutrição adequadas, é indicador mais útil do que apenas o número de brotos.",
+    "montanhaFrio": "Boa adaptação, com proteção contra frio intenso. Em períodos mais frios, a evaporação diminui; mantenha o substrato ventilado e reduza as regas conforme a secagem. Não trate qualquer pausa de crescimento como necessidade de repouso seco rigoroso, e deixe os pseudobulbos amadurecerem.",
     "montanhaFria": ""
   },
   "mesesFloracao": [

@@ -210,7 +210,7 @@ export const encycliaMineirinha = {
             }
         }
     },
-        adaptacaoRegional: { litoralQuente: { texto: "Desde que haja ventilação constante e secagem rápida após as regas." }, montanhaFrio: { texto: "Reduza bastante as regas nos meses frios sem crescimento ativo." } },
+        adaptacaoRegional: { litoralQuente: { texto: "Boa adaptação ao litoral quente, desde que haja ventilação constante e secagem rápida após as regas. Floresce sem precisar de frio intenso, com pseudobulbos maduros e bastante claridade. Mantenha regas e adubação durante o crescimento e aumente os intervalos depois dele." }, montanhaFrio: { texto: "Boa adaptação, com proteção contra frio intenso. Reduza bastante as regas nos meses frios, sem crescimento ativo. Floresce com pseudobulbos maduros, bastante claridade e ventilação, sem exigir frio intenso para produzir flores. Mantenha o substrato com secagem rápida. Evite substrato frio e encharcado." } },
     mesesFloracao: [8,9],
     mesesFloracaoIndicativos: true,
     "selosCultivo": {

@@ -213,8 +213,8 @@ export const dendrobiumLoddigesii = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Cultive no ponto mais fresco, alto e ventilado, protegido das chuvas de inverno. A seca controlada e a luz alta serão os principais gatilhos.",
-        "montanhaFrio": "Excelente adaptação às noites frescas. Proteja apenas de geadas e umidade fria excessiva."
+        "litoralQuente": "Cultivo difícil: prefere clima intermediário a fresco e floresce melhor com um inverno relativamente seco. Cultive no ponto mais fresco, alto e ventilado, protegido das chuvas de inverno. Deixe as hastes amadurecerem antes de reduzir regas e adubação; a seca controlada e a luz alta são os gatilhos.",
+        "montanhaFrio": "Excelente adaptação às noites frescas, que favorecem a floração. Um inverno relativamente seco ajuda a estimular os botões, mas não deixe as hastes desidratarem. Proteja de geadas e de umidade fria excessiva, e dê boa luminosidade e ventilação. Evite substrato frio e encharcado."
     },
     "mesesFloracao": [
         8,

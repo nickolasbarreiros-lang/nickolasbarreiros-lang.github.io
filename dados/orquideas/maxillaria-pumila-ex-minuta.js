@@ -219,8 +219,8 @@ export const maxillariaPumilaExMinuta = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em clima quente, busque umidade ambiental estável, sem impor limiar numérico universal, sombra clara e ventilação constante. Montagens podem exigir rega diária no verão.",
-        "montanhaFrio": "Em ambiente de montanha, adapta-se às noites frescas. Reduza a frequência apenas em semanas frias e úmidas e proteja de geada."
+        "litoralQuente": "Excelente adaptação ao litoral quente, sem precisar de frio nem de repouso seco para florescer. Busque umidade ambiental estável, sombra clara e ventilação constante; montagens podem exigir rega diária no verão. Mantenha as raízes finas bem hidratadas, sem encharcamento. Evite sol direto.",
+        "montanhaFrio": "Boa adaptação: em ambiente de montanha tolera as noites frescas, mas deve ser protegida do frio prolongado. Reduza a frequência apenas em semanas frias e úmidas e proteja de geada. Não precisa de frio nem de repouso seco para florescer; mantenha luz filtrada e ventilação constante."
     },
     "mesesFloracao": [9, 11, 12],
     "mesesFloracaoIndicativos": true,

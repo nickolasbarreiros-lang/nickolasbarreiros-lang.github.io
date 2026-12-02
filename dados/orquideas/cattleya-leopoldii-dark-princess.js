@@ -243,8 +243,8 @@ export const cattleyaLeopoldiiDarkPrincess = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em regiões litorâneas de clima quente, o calor favorece o crescimento. Forneça luz alta, muita ventilação, vaso pesado e rega no fim da tarde. Proteja apenas do sol abrasador do meio-dia.",
-        "montanhaFrio": "Tolera noites amenas, mas deve ser protegida de frio intenso. Regue pela manhã para permitir secagem completa."
+        "litoralQuente": "Excelente adaptação: o calor favorece o crescimento, e a planta precisa formar pseudobulbos altos e fortes antes de florescer. Forneça luz alta, muita ventilação, vaso pesado e rega no fim da tarde. Proteja apenas do sol abrasador do meio-dia. Deixe secar bem entre regas.",
+        "montanhaFrio": "Tolera noites amenas, mas deve ser protegida de frio intenso e prolongado. Regue de manhã nos dias frios, para permitir secagem completa antes da noite. Precisa formar pseudobulbos altos e fortes antes de florescer; mantenha muita luminosidade e excelente ventilação."
     },
     "mesesFloracao": [12, 1, 2],
     "selosCultivo": {

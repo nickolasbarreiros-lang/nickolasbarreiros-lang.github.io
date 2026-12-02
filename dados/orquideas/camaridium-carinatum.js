@@ -268,8 +268,8 @@ export const camaridiumCarinatum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Muito boa quando cultivada com ventilação constante, recipiente raso e substrato arejado. O calor é tolerável, desde que as bainhas não permaneçam molhadas à noite." },
-        montanhaFrio: { texto: "Em períodos frios e nublados, aumente os intervalos de rega conforme a menor evaporação, sem desidratar os pseudobulbos." }
+        litoralQuente: { texto: "Muito boa adaptação quando cultivada com ventilação constante, recipiente raso e substrato arejado. O calor é tolerável, desde que as bainhas não permaneçam molhadas à noite. As hastes surgem perto da base dos pseudobulbos, por isso deixe essa região livre e arejada." },
+        montanhaFrio: { texto: "Boa adaptação, desde que protegido de frio excessivo. Em períodos frios e nublados, aumente os intervalos de rega conforme a menor evaporação, sem desidratar os pseudobulbos. Mantenha luz filtrada, raízes ativas no crescimento e a base dos pseudobulbos arejada, onde surgem as hastes." }
     },
     mesesFloracao: [5],
     "selosCultivo": {

@@ -182,8 +182,8 @@ export const dinemaPolybulbon = {
     }
   },
   "adaptacaoRegional": {
-    "litoralQuente": "Tende a crescer bem em clima quente úmido quando recebe luz filtrada e ventilação; em placa, o risco é ressecar completamente as raízes superficiais. Para favorecer floração, mantenha a touceira estável até acumular pseudobulbos maduros, sem impor seca severa.",
-    "montanhaFrio": "Com evaporação mais lenta, reduza frequência de irrigação, mas não deixe a montagem passar longos períodos totalmente seca. O rizoma deve continuar superficial e ventilado; vigie manchas em períodos úmidos e frios.",
+    "litoralQuente": "Boa adaptação ao litoral quente úmido, com luz filtrada e ventilação; em placa, o risco é ressecar as raízes superficiais. Para favorecer a floração, mantenha a touceira estável até acumular vários pseudobulbos maduros, sem impor seca severa. Evite o ar parado.",
+    "montanhaFrio": "Boa adaptação, desde que não passe frio intenso. Com evaporação mais lenta, reduza a frequência de irrigação, mas não deixe a montagem totalmente seca por longos períodos. O rizoma deve continuar superficial e ventilado; vigie manchas em períodos úmidos e frios.",
     "montanhaFria": ""
   },
   "mesesFloracao": [4,5,6,7,8],

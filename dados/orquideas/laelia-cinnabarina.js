@@ -221,8 +221,8 @@ export const laeliaCinnabarina = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultive no ponto mais claro, fresco e ventilado disponível, evitando telhados, paredes e pedras que acumulem calor." },
-        montanhaFrio: { texto: "Em locais luminosos e ventilados. Proteja de geadas fortes e reduza regas quando frio e umidade prolongarem a secagem." }
+        litoralQuente: { texto: "Cultivo difícil: a montanha favorece a floração, que pede noites mais frescas e diferença moderada entre dia e noite. Cultive no ponto mais claro, fresco e ventilado disponível, protegendo as raízes do superaquecimento e evitando telhados, paredes e pedras que acumulem calor." },
+        montanhaFrio: { texto: "Excelente adaptação em locais luminosos e ventilados: noites mais frescas e diferença moderada entre dia e noite ajudam a formar flores. Proteja de geadas fortes e reduza as regas quando frio e umidade prolongarem a secagem. Pseudobulbos maduros favorecem a floração." }
     },
     mesesFloracao: [8, 9, 10, 11, 12],
     "selosCultivo": {

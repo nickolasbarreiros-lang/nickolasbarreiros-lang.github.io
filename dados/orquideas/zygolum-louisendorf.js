@@ -218,8 +218,8 @@ export const zygolumLouisendorf = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, mantenha no ponto mais fresco do orquidário, com vaso claro, ventilação forte e proteção completa do sol da tarde.",
-        "montanhaFrio": "Excelente adaptação às noites amenas; proteja de geadas e chuva fria contínua."
+        "litoralQuente": "Boa adaptação com cuidado: no litoral quente, mantenha no ponto mais fresco do orquidário, com vaso claro, ventilação forte e proteção do sol da tarde. Proteja as raízes do superaquecimento. Sem repouso seco, floresce melhor com brotos em crescimento contínuo e substrato levemente úmido.",
+        "montanhaFrio": "Excelente adaptação às noites amenas, que favorecem a floração. Proteja de geadas e de chuva fria contínua. Mantenha luz filtrada abundante, boa ventilação e substrato levemente úmido, sem repouso seco, com os brotos em crescimento contínuo. Evite que o substrato permaneça frio e encharcado."
     },
     "mesesFloracao": [6, 7, 8],
     "mesesFloracaoIndicativos": true,

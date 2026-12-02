@@ -219,8 +219,8 @@ export const miltoniaSpectabilisVarMoreliana = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Excelente adaptação no litoral quente sob 60–70% de sombra, substrato de rápida drenagem e ventilação contínua. O maior risco é umidade excessiva combinada com noites abafadas.",
-        "montanhaFrio": "Desenvolve-se muito bem. Aumente a luz no inverno e reduza regas em dias frios e nublados, sem deixar raízes ativas secarem totalmente."
+        "litoralQuente": "Excelente adaptação ao litoral quente sob 60% a 70% de sombra, substrato de rápida drenagem e ventilação contínua. O maior risco é umidade excessiva combinada com noites abafadas. A flor surge depois que o pseudobulbo amadurece; não precisa de frio intenso nem de repouso seco.",
+        "montanhaFrio": "Desenvolve-se muito bem na montanha, com proteção contra temperaturas extremas. Aumente a luz no inverno e reduza as regas em dias frios e nublados, sem deixar as raízes ativas secarem totalmente. A flor surge depois da maturação do pseudobulbo, sem exigir frio intenso."
     },
     "mesesFloracao": [2, 9, 10, 11],
     "mesesFloracaoIndicativos": true,

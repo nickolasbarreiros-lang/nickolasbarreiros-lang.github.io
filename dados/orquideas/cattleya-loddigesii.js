@@ -241,7 +241,7 @@ export const cattleyaLoddigesii = {
     },
         adaptacaoRegional: {
         litoralQuente: { texto: "No litoral quente, pode adaptar-se bem quando há luz filtrada intensa e ventilação. Mantenha luminosidade alta filtrada, substrato aberto e ventilação constante. No verão, uma planta em vaso muito aerado pode exigir bastante água; no inverno, ajuste a frequência pela secagem real, não apenas pelo calendário." },
-        montanhaFrio: { texto: "Desenvolve-se muito bem com noites frescas. Mantenha boa claridade, reduza as regas durante sequências frias e úmidas e proteja apenas contra geadas diretas." }
+        montanhaFrio: { texto: "Desenvolve-se muito bem com noites frescas e floresce sem frio intenso. Mantenha boa claridade, reduza as regas durante sequências frias e úmidas e proteja apenas contra geadas diretas. A floração vem de pseudobulbos maduros e bem nutridos, e na fase de menor crescimento os intervalos entre regas aumentam." }
     },
     mesesFloracao: [6, 7, 8, 9],
     "selosCultivo": {

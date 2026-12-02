@@ -213,8 +213,8 @@ export const stanhopeaAssidensis = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Cultive em sombra clara, cesta suspensa e local com circulação permanente de ar. Regue preferencialmente no fim da tarde, molhando só o substrato e evitando encharcamento prolongado e água acumulada em brotos ou flores durante a noite." },
-        montanhaFrio: { texto: "Em regiões mais frescas, proteja de frio intenso e reduza as regas nos períodos de menor atividade, sem deixar os pseudobulbos desidratarem em excesso." }
+        litoralQuente: { texto: "Adaptação moderada: a montanha favorece a floração, e o calor noturno do litoral quente a dificulta. Cultive em sombra clara, cesto suspenso aberto e local com circulação permanente de ar. Regue de preferência no fim da tarde, molhando só o substrato e evitando água acumulada em brotos ou flores à noite." },
+        montanhaFrio: { texto: "Excelente adaptação em regiões mais frescas: noites frescas e umidade regular favorecem a floração. Proteja de frio intenso e reduza as regas nos períodos de menor atividade, sem deixar os pseudobulbos desidratarem em excesso. Mantenha excelente ventilação e cesto aberto, onde as hastes florais crescem para baixo." }
     },
     "mesesFloracao": [1, 2, 12],
     "mesesFloracaoIndicativos": true,

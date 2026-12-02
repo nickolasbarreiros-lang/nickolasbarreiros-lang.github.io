@@ -218,8 +218,8 @@ export const ludisiaDiscolor = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em clima quente, mantenha a planta em local sombreado, claro e ventilado. Use vaso largo, substrato humícola porém arejado e evite ambientes abafados e saturados durante noites quentes." },
-        montanhaFrio: { texto: "Em clima mais frio, proteja de temperaturas excessivamente baixas e reduza a rega apenas quando a evaporação cair, sem deixar o substrato secar completamente." }
+        litoralQuente: { texto: "Excelente adaptação ao litoral quente. Mantenha a planta em local sombreado, claro e ventilado, com vaso largo e substrato humícola porém arejado. Evite ambientes abafados e saturados durante noites quentes. As hastes surgem depois que os caules amadurecem, às vezes com noites mais amenas." },
+        montanhaFrio: { texto: "Adaptação moderada: em clima mais frio, proteja de temperaturas excessivamente baixas e reduza a rega apenas quando a evaporação cair, sem deixar o substrato secar completamente. As hastes florais surgem depois da maturação dos caules, com noites um pouco mais amenas; mantenha sombra luminosa." }
     },
     mesesFloracao: [7,8,9,10],
     "selosCultivo": {

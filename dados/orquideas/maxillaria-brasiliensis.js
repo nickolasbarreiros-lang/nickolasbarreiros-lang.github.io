@@ -218,8 +218,8 @@ export const maxillariaBrasiliensis = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Em clima quente, cultivar com ventilação constante, vaso justo e substrato estrutural. Regue cedo e evite retenção prolongada no centro do vaso." },
-        montanhaFrio: { texto: "Em clima de montanha, durante semanas frias e úmidas, aumente o intervalo entre regas, mantendo circulação de ar e sem impor seca prolongada." }
+        litoralQuente: { texto: "Adaptação moderada ao litoral quente, desde que protegida de temperaturas extremas. Cultive com ventilação constante, vaso justo e substrato estrutural, e evite retenção prolongada de água no centro do vaso. A floração depende de novos crescimentos maduros e raízes saudáveis." },
+        montanhaFrio: { texto: "Excelente adaptação em clima de montanha. Durante semanas frias e úmidas, aumente o intervalo entre regas, mantendo circulação de ar e sem impor seca prolongada. A floração depende de novos crescimentos maduros e raízes saudáveis, com luz filtrada e boa ventilação." }
     },
     mesesFloracao: [11],
     mesesFloracaoIndicativos: true,

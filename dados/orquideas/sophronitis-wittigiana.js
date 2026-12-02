@@ -220,8 +220,8 @@ export const sophronitisWittigiana = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Cultivo difícil, especialmente no verão. Use o setor mais fresco e ventilado, longe do teto quente e do sol da tarde. Molhe o ambiente pela manhã, use água de baixa salinidade e não mantenha a planta molhada à noite.",
-        "montanhaFrio": "É o ambiente mais favorável. Proteja apenas de geadas, vento seco e encharcamento prolongado."
+        "litoralQuente": "Cultivo difícil, especialmente no verão, porque o calor noturno persistente pode dificultar a formação dos botões. Use o setor mais fresco e ventilado, longe do teto quente e do sol da tarde. Molhe o ambiente pela manhã, use água de baixa salinidade e não mantenha a planta molhada à noite.",
+        "montanhaFrio": "É o ambiente mais favorável: o clima intermediário a fresco e as noites amenas favorecem a floração. Mantenha claridade filtrada, raízes hidratadas e bem ventiladas no crescimento. Proteja apenas de geadas, vento seco e encharcamento prolongado, e espace as regas nos dias frios e nublados."
     },
     "mesesFloracao": [6,7,8],
     "selosCultivo": {

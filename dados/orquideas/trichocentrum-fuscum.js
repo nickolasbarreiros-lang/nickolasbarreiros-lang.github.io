@@ -222,8 +222,8 @@ export const trichocentrumFuscum = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em clima quente, adapta-se bem, especialmente montada. Ofereça luz forte filtrada, ventilação permanente e evite regas tardias ou retenção noturna.",
-        "montanhaFrio": "No inverno, ajuste o intervalo de regas à secagem real das raízes e proteja de frio intenso e ventos gelados."
+        "litoralQuente": "Boa adaptação ao litoral quente, especialmente montada. Ofereça luz forte filtrada e ventilação permanente, e evite regas tardias ou retenção de água à noite. As raízes precisam molhar bem e secar rápido entre as regas. Folhas maduras e boa luminosidade favorecem as hastes.",
+        "montanhaFrio": "Boa adaptação, com proteção contra frio intenso. No inverno, ajuste o intervalo de regas à secagem real das raízes e proteja de ventos gelados. As raízes precisam molhar bem e secar rápido entre as regas; folhas maduras e boa luminosidade favorecem as hastes."
     },
     "mesesFloracao": [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12],
     "selosCultivo": {

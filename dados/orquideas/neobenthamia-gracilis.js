@@ -219,8 +219,8 @@ export const neobenthamiaGracilis = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, o cultivo exige acompanhamento da temperatura e da secagem: ofereça 30–50% de sombra, sol fraco da manhã após aclimatação, ventilação e regas ajustadas ao crescimento. Evite calor excessivo e sol forte; prefira vaso pesado ou canteiro bem drenado.",
-        "montanhaFrio": "Proteja de geadas e ventos muito frios. Em semanas frias e chuvosas, reduza bastante a água, mantendo o substrato apenas levemente úmido e bem aerado."
+        "litoralQuente": "Adaptação moderada ao litoral quente, que pode florescer se tiver muita claridade, excelente ventilação e proteção do frio intenso. A floração depende de caules plenamente maduros, raízes saudáveis e crescimento vigoroso. Regue bem na fase ativa e diminua a frequência depois da maturação.",
+        "montanhaFrio": "Excelente adaptação, com proteção de geadas e de ventos muito frios. A floração depende de caules plenamente maduros e raízes saudáveis. Em semanas frias e chuvosas, reduza bastante a água, mantendo o substrato apenas levemente úmido e bem aerado, com muita claridade."
     },
     "mesesFloracao": [7, 10, 11, 12, 1, 2],
     "mesesFloracaoIndicativos": true,

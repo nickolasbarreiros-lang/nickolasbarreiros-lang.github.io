@@ -273,8 +273,8 @@ export const bulbophyllumRothschildianum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "É possível cultivar bem, mas noites muito quentes exigem ventilação constante, sombra clara e drenagem rápida." },
-        montanhaFrio: { texto: "Especialmente com noites amenas; proteja apenas de geada e de encharcamento sob frio prolongado." }
+        litoralQuente: { texto: "É possível cultivar bem, mas noites muito quentes exigem ventilação constante, sombra clara e drenagem rápida. Prefere clima intermediário e noites um pouco mais frescas, e a montanha costuma favorecer a floração. Proteja as raízes do superaquecimento e mantenha boa hidratação." },
+        montanhaFrio: { texto: "Boa adaptação, especialmente com noites amenas, que favorecem a floração, sem precisar provocar frio intenso. Proteja de geada e de encharcamento sob frio prolongado. Mantenha umidade regular, luz filtrada e pseudobulbos maduros com boa hidratação. Evite substrato frio e encharcado, e mantenha boa ventilação." }
     },
     mesesFloracao: [3, 4, 5, 9, 10, 11],
     "selosCultivo": {

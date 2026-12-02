@@ -221,8 +221,8 @@ export const coelogyneFimbriata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, adapta-se bem sob sombra clara, umidade regular e ventilação. Evite o calor parado junto ao teto e não deixe a placa secar por vários dias.",
-        "montanhaFrio": "Apresenta excelente adaptação. Reduza moderadamente a água nas semanas frias e proteja de geadas."
+        "litoralQuente": "No litoral quente, adapta-se bem se ficar protegida do calor abafado; a montanha favorece a floração. Mantenha sombra clara, umidade regular e ventilação. Evite o calor parado junto ao teto e não deixe a placa secar por vários dias. Deixe os pseudobulbos amadurecerem.",
+        "montanhaFrio": "Excelente adaptação: a montanha favorece a floração, sem exigir frio intenso. Reduza moderadamente a água nas semanas frias, sem secar completamente a planta, e proteja de geadas. Ofereça luz filtrada e umidade regular, e deixe os pseudobulbos amadurecerem. Mantenha boa ventilação."
     },
     "mesesFloracao": [
         3,

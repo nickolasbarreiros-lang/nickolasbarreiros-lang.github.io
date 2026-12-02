@@ -314,10 +314,10 @@ export const epidendrumFulgens = {
   "adaptacaoRegional": {
     "tituloMontanha": "Regiões de montanha e noites frias",
     "litoral": {
-      "texto": "O ambiente quente, a luminosidade e a ventilação favorecem a espécie. Em vasos, acompanhe a secagem, pois o calor e o vento podem exigir regas mais frequentes."
+      "texto": "Excelente adaptação: o ambiente quente, a luminosidade e a ventilação favorecem a espécie. Em vasos, acompanhe a secagem, pois o calor e o vento podem exigir regas mais frequentes. Caules maduros e boa luminosidade favorecem as flores; não deixe as raízes constantemente encharcadas."
     },
     "montanha": {
-      "texto": "Pode adaptar-se a locais de clima mais ameno, mas proteja de frio intenso e geadas. Em períodos frios e úmidos, reduza as regas e mantenha a mistura bem drenada; escolha o ponto mais ensolarado e ventilado disponível."
+      "texto": "Adaptação moderada: pode adaptar-se a locais de clima mais ameno, mas proteja de frio intenso e geadas. Em períodos frios e úmidos, reduza as regas e mantenha a mistura bem drenada; escolha o ponto mais ensolarado e ventilado disponível. Mantenha muita luz."
     }
   },
   "dica": "🌞 Acostume a planta ao sol gradualmente: exemplares vindos de estufas sombreadas podem queimar quando transferidos de uma vez para a exposição plena. Use recipiente firme e mistura de partículas médias a grossas, sem compactar a base dos caules. Em vasos, acompanhe a secagem após dias quentes e ventosos. Evite dividir touceiras pequenas, pois conjuntos bem estabelecidos tendem a crescer e florir com mais vigor.",

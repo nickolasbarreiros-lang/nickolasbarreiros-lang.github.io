@@ -283,8 +283,8 @@ export const catasetumMattosianum = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "O calor favorece o crescimento ativo; o principal cuidado é proteger a planta desfolhada de chuvas repetidas durante o período de dormência." },
-        montanhaFrio: { texto: "Se protegida de frio excessivo e geadas. Durante dormência fria, mantenha o vaso ainda mais seco." }
+        litoralQuente: { texto: "Excelente adaptação: o calor e o verão úmido favorecem o crescimento ativo e a formação de pseudobulbos fortes, de que depende a floração. Reduza gradualmente a água quando as folhas amarelarem e caírem. O principal cuidado é proteger a planta desfolhada de chuvas repetidas na dormência." },
+        montanhaFrio: { texto: "Boa adaptação, se protegida de frio excessivo e geadas durante o crescimento. Na dormência fria, mantenha o vaso ainda mais seco. A floração depende de pseudobulbos fortes, formados no verão úmido com regas e adubação adequadas, e de boa luminosidade." }
     },
     mesesFloracao: [12, 1, 2, 3],
     "selosCultivo": {

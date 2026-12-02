@@ -224,8 +224,8 @@ export const miltoniaRusselliana = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Boa adaptação. Tolera calor melhor que muitas Miltoniopsis, mas aprecia noites menos abafadas. Use luz filtrada, umidade regular e ventilação constante." },
-        montanhaFrio: { texto: "Muito boa adaptação. Noites frescas favorecem vigor e floração, desde que as raízes não permaneçam frias e encharcadas por longos períodos." }
+        litoralQuente: { texto: "Boa adaptação. Tolera calor melhor que muitas Miltoniopsis, mas aprecia noites menos abafadas, que ajudam a floração. Use luz filtrada, umidade regular e ventilação constante, e escolha o local mais fresco e protegido do calor noturno. Não precisa de seca rigorosa." },
+        montanhaFrio: { texto: "Muito boa adaptação. Noites frescas e amenas favorecem vigor e floração, desde que as raízes não permaneçam frias e encharcadas por longos períodos. Dê boa luminosidade filtrada, mantenha as raízes ativas no crescimento e espace as regas nos dias frios e nublados." }
     },
     mesesFloracao: [5, 6, 7],
     mesesFloracaoIndicativos: true,

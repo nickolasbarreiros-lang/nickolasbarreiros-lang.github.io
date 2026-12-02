@@ -220,8 +220,8 @@ export const coelogyneCristata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, o cultivo é difícil. Sem noites frias, pode crescer sem florescer. O melhor resultado exige microclima muito fresco, posição ventilada ou cultivo temporário em região de altitude durante o outono e inverno.",
-        "montanhaFrio": "É o ambiente mais indicado: verão úmido e ventilado, seguido por inverno frio, luminoso e mais seco."
+        "litoralQuente": "Cultivo difícil no litoral quente: a floração costuma ser muito difícil sem resfriamento adequado. Sem noites frias, pode crescer sem florescer. O melhor resultado exige microclima muito fresco, posição ventilada ou cultivo temporário em região de altitude durante o outono e o inverno.",
+        "montanhaFrio": "É o ambiente mais indicado: noites frias e inverno mais seco favorecem a floração. Depois que os pseudobulbos amadurecem, aumente a luz e reduza bastante as regas no inverno, só com água para evitar murcha excessiva. Verão úmido e ventilado, depois inverno frio, luminoso e mais seco."
     },
     "mesesFloracao": [
     7,

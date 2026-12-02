@@ -217,8 +217,8 @@ export const maxillariaTenuifolia = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Excelente adaptação em Litoral de clima quente. Use 50–60% de sombra, ventilação constante e regas matinais. Nos dias mais quentes, umedeça as raízes aéreas sem deixar a planta molhada durante a noite.",
-        "montanhaFrio": "Adapta-se muito bem. Proteja de geadas e aumente o intervalo entre regas em semanas frias e nubladas, sem impor seca prolongada."
+        "litoralQuente": "Excelente adaptação ao litoral quente. Use 50% a 60% de sombra, ventilação constante e regas no fim da tarde, molhando só o substrato. Nos dias mais quentes, umedeça as raízes aéreas, sem deixar a planta molhada durante a noite. Pseudobulbos maduros e raízes saudáveis favorecem as flores.",
+        "montanhaFrio": "Adapta-se muito bem, desde que protegida de geadas e de frio intenso. Aumente o intervalo entre regas em semanas frias e nubladas, sem impor seca prolongada. Pseudobulbos maduros e raízes saudáveis favorecem a formação das flores perfumadas, com boa claridade filtrada e ventilação."
     },
     "mesesFloracao": [9, 10, 11, 12],
     "selosCultivo": {

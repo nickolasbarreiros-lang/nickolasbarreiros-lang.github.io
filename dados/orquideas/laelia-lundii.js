@@ -219,8 +219,8 @@ export const laeliaLundii = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Quando montada no ponto mais ventilado e luminoso do orquidário. No verão, regue conforme a secagem real; no inverno, reduza apenas se atividade e evaporação diminuírem. Evite abafamento noturno e substrato úmido por muitos dias." },
-        montanhaFrio: { texto: "Adapta-se muito bem às noites frescas. Mantenha boa luz e diminua as regas em períodos frios e úmidos, protegendo contra geadas e chuva fria prolongada." }
+        litoralQuente: { texto: "Boa adaptação quando montada no ponto mais ventilado e luminoso do orquidário. No verão, regue conforme a secagem real; no inverno, reduza apenas se atividade e evaporação diminuírem. Evite abafamento noturno e substrato úmido por muitos dias. Floresce sem frio intenso nem seca rigorosa." },
+        montanhaFrio: { texto: "Adapta-se muito bem às noites frescas, desde que fique protegida de geadas e de temperaturas extremas. Mantenha boa luz e diminua as regas em períodos frios e úmidos, protegendo de chuva fria prolongada. Deixe os novos pseudobulbos amadurecerem, sem impor seca rigorosa." }
     },
     mesesFloracao: [5, 6, 7, 8, 9],
     "selosCultivo": {

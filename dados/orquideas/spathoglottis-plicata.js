@@ -221,8 +221,8 @@ export const spathoglottisPlicata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, a adaptação é excelente. Tolera calor e umidade, desde que receba sol matinal, drenagem forte e proteção contra encharcamento prolongado.",
-        "montanhaFrio": "Cultive em local claro e protegido de geadas. Reduza regas no inverno sem deixar a mistura totalmente seca."
+        "litoralQuente": "Excelente adaptação: tolera calor e umidade e não precisa de noites frias para florescer. Dê muita luminosidade e sol da manhã, regas regulares, drenagem forte e proteção contra encharcamento prolongado. Por ser terrestre, precisa de raízes saudáveis e substrato úmido, mas bem drenado.",
+        "montanhaFrio": "Boa adaptação em local claro, protegido de geadas e de frio intenso. Reduza as regas no inverno sem deixar a mistura totalmente seca. Floresce com muita luz e nutrição equilibrada, sem precisar de noites frias, e o substrato deve ficar úmido, mas bem drenado."
     },
     "mesesFloracao": [1,2,3,4,5,6,7,8,9,10,11,12],
     "selosCultivo": {

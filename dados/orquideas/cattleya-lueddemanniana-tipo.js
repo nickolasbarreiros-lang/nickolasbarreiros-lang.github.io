@@ -241,7 +241,7 @@ export const cattleyaLueddemannianaTipo = {
     },
         adaptacaoRegional: {
         litoralQuente: { texto: "Adapta-se bem a regiões litorâneas de clima quente. O calor é compatível com sua origem; o maior risco é a combinação de noites quentes, substrato fechado e raízes permanentemente molhadas. Prefira boa ventilação, vaso ou cachepô arejado e luz filtrada forte." },
-        montanhaFrio: { texto: "Tolera noites frescas, mas não aprecia frio úmido prolongado. Reduza as regas durante sequências frias e nubladas e proteja contra temperaturas extremas." }
+        montanhaFrio: { texto: "Tolera noites frescas, mas não aprecia frio úmido prolongado. Reduza as regas durante sequências frias e nubladas e proteja contra temperaturas extremas. A floração aparece depois que os pseudobulbos amadurecem; mantenha bastante luz filtrada e boa ventilação, e espace um pouco as regas depois do crescimento." }
     },
     mesesFloracao: [12, 1, 2, 3, 9, 10, 11],
     "selosCultivo": {

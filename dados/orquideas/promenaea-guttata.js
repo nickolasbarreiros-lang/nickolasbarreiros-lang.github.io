@@ -222,8 +222,8 @@ export const promenaeaGuttata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adaptação moderada. Use o setor mais fresco e ventilado do orquidário, 70–80% de sombreamento e vaso pequeno. O principal risco é calor noturno associado a raízes saturadas.",
-        "montanhaFrio": "Adaptação muito boa; apenas reduza regas conforme a evaporação diminuir para evitar saturação prolongada no frio."
+        "litoralQuente": "Adaptação moderada: a montanha favorece a floração, e o principal risco no litoral é o calor noturno associado a raízes saturadas. Use o setor mais fresco e ventilado do orquidário, 70% a 80% de sombreamento e vaso pequeno. Pseudobulbos maduros e temperaturas moderadas ajudam as flores.",
+        "montanhaFrio": "Adaptação muito boa: o clima intermediário a ameno favorece o crescimento e a floração. Reduza as regas conforme a evaporação diminuir, para evitar saturação prolongada no frio. Mantenha sombra luminosa, umidade elevada e boa ventilação, com as raízes hidratadas, sem substrato encharcado."
     },
     "mesesFloracao": [11, 12, 1, 2],
     "mesesFloracaoIndicativos": true,

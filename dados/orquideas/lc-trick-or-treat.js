@@ -215,8 +215,8 @@ export const lcTrickOrTreat = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Use luz alta filtrada, ventilação constante, substrato aberto e rega no fim da tarde, molhando só o substrato. Em períodos de chuva contínua, aumente o intervalo entre irrigações e mantenha bainhas e botões arejados." },
-        montanhaFrio: { texto: "Desenvolve-se bem com noites frescas. Proteja de geadas e reduza a água em semanas frias e chuvosas." }
+        litoralQuente: { texto: "Adapta-se muito bem ao litoral quente. Use luz alta filtrada, ventilação constante, substrato aberto e rega no fim da tarde, molhando só o substrato. Em períodos de chuva contínua, aumente o intervalo entre irrigações e mantenha bainhas e botões arejados. Cada pseudobulbo bem maduro pode dar uma haste." },
+        montanhaFrio: { texto: "Desenvolve-se bem com noites frescas, com proteção de frio intenso. Proteja de geadas e reduza a água em semanas frias e chuvosas. Reduza o nitrogênio depois da maturação. Mantenha luz alta, boa ventilação e substrato aberto para secar entre as regas." }
     },
     mesesFloracao: [7,8,9],
     mesesFloracaoIndicativos: true,

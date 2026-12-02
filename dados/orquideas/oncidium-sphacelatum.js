@@ -313,10 +313,10 @@ export const oncidiumSphacelatum = {
   "adaptacaoRegional": {
     "tituloMontanha": "Regiões de montanha e noites frescas",
     "litoral": {
-      "texto": "Adapta-se ao calor com ventilação constante e umidade ambiente elevada. Regue conforme a secagem das raízes e proteja as folhas do sol mais forte."
+      "texto": "Adapta-se ao calor com ventilação constante e umidade ambiente elevada. Regue conforme a secagem das raízes e proteja as folhas do sol mais forte. Noites mais frescas podem favorecer as hastes, mas não são exigência rígida; os pseudobulbos precisam amadurecer com regas regulares e raízes saudáveis."
     },
     "montanha": {
-      "texto": "Aproveite a luminosidade abundante e as noites mais frescas, protegendo de frio intenso. No período de crescimento lento, reduza as regas e evite substrato encharcado."
+      "texto": "Boa adaptação, protegendo de frio intenso. Aproveite a luminosidade abundante e as noites mais frescas, que podem favorecer as hastes, sem serem exigência rígida. No período de crescimento lento, reduza as regas e evite substrato encharcado, com boa ventilação. Mantenha luz filtrada."
     }
   },
   "dica": "Ao perceber novos brotos, observe também o surgimento das pontas das raízes: esse é o momento mais favorável para trocar o recipiente ou dividir a touceira. Escolha um suporte firme, com espaço para os próximos pseudobulbos, pois as hastes podem ficar muito longas e pesadas. Evite divisões pequenas e não deixe a planta balançar após o replante. Durante o crescimento, regue bem, mas confira a secagem interna antes de repetir a rega.",

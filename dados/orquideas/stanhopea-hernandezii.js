@@ -222,8 +222,8 @@ export const stanhopeaHernandezii = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em clima quente, cultive no setor sombreado e mais ventilado, elevando a umidade do ar sem saturar a cesta à noite.",
-        "montanhaFrio": "Muito favorável em clima intermediário; proteja apenas de geadas e frio extremo."
+        "litoralQuente": "Cultivo difícil no litoral quente: a montanha favorece a floração, e o calor noturno prejudica. Cultive no setor sombreado e mais ventilado, elevando a umidade do ar sem saturar a cesta à noite. Use cesto aberto, pois a haste floral cresce para baixo, e regue bem no crescimento.",
+        "montanhaFrio": "Excelente adaptação em clima intermediário a ameno, com noites frescas e boa ventilação que favorecem a floração. Proteja apenas de geadas e frio extremo. Depois da maturação dos pseudobulbos, diminua moderadamente a frequência das regas, sem seca prolongada, e use cesto aberto."
     },
     "mesesFloracao": [1, 9, 10, 11, 12],
     "mesesFloracaoIndicativos": true,

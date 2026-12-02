@@ -217,8 +217,8 @@ export const lockhartiaLunifera = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Adapta-se a regiões litorâneas quentes quando montada ou cultivada em cesto, com sombra clara e ventilação constante. Evite calor abafado, regas noturnas e esfagno em excesso." },
-        montanhaFrio: { texto: "Em regiões serranas, desde que protegida de frio intenso e geadas. Ajuste a rega à menor evaporação e mantenha as bainhas secas durante noites frias." }
+        litoralQuente: { texto: "Boa adaptação quando montada ou cultivada em cesto, com sombra clara e ventilação constante. Não precisa de repouso seco; a floração surge em caules maduros. Evite calor abafado, regas à noite e esfagno em excesso, e mantenha luz filtrada abundante." },
+        montanhaFrio: { texto: "Boa adaptação em regiões serranas, desde que protegida de frio intenso e geadas. Ajuste a rega à menor evaporação e mantenha as bainhas secas durante noites frias. Não precisa de repouso seco; a floração surge em caules maduros, com luz filtrada abundante." }
     },
     mesesFloracao: [11,12,1,2],
     "selosCultivo": {

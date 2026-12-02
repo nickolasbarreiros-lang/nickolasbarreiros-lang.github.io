@@ -179,7 +179,7 @@ export const prosthecheaFragrans = {
   },
   "adaptacaoRegional": {
     "litoralQuente": "O calor pode ser compatível com o crescimento, mas a floração depende de pseudobulbos maduros, raízes funcionais e boa claridade sem queimar folhas. Não aplique repouso seco forte para forçar flores. Confirme a identificação quando abrir a flor, especialmente diante da semelhança com P. aemula.",
-    "montanhaFrio": "Temperaturas moderadas podem favorecer a duração floral, mas exigem menor frequência de rega se a secagem desacelerar. Evite água retida nas bainhas e mantenha ventilação durante noites frias.",
+    "montanhaFrio": "Boa adaptação: temperaturas moderadas podem favorecer a duração floral, mas exigem menor frequência de rega se a secagem desacelerar. Evite água retida nas bainhas e mantenha ventilação durante noites frias, com proteção contra temperaturas extremas. Crescimentos maduros e raízes saudáveis favorecem as flores perfumadas.",
     "montanhaFria": ""
   },
   "mesesFloracao": [3,4],

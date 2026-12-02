@@ -221,7 +221,7 @@ export const cyrtopodiumPodophyllum = {
     },
     "adaptacaoRegional": {
         "litoralQuente": "É particularmente promissor no litoral quente porque existem populações costeiras de Cyrtopodium flavum muito próximas ao nível do mar. Use alta luminosidade, ventilação e substrato predominantemente mineral; o maior cuidado é evitar excesso de chuva quando a planta estiver desfolhada.",
-        "montanhaFrio": "Também se adapta a regiões mais elevadas. Proteja de geada e de frio úmido prolongado durante a dormência, mantendo excelente drenagem."
+        "montanhaFrio": "Também se adapta a regiões mais elevadas, desde que receba claridade suficiente para florescer. Proteja de geada e de frio úmido prolongado durante a dormência, mantendo excelente drenagem. Quando as folhas amarelarem e caírem, reduza gradualmente as regas e mantenha as raízes bem arejadas."
     },
     "mesesFloracao": [9,10,11,12],
     "selosCultivo": {
