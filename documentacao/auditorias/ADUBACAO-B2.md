@@ -1,6 +1,6 @@
 # Adubação — lote 2 (fichas 21ª a 40ª em ordem alfabética)
 
-Data: 02/12/2026. Bioestimulantes ficam como estão. IDC/IAR fora do escopo. **Nenhuma ficha foi alterada neste lote.**
+Data: 02/12/2026. Bioestimulantes ficam como estão. IDC/IAR fora do escopo. **Situação:** correções aprovadas e aplicadas em 02/12/2026 (ver "Decisões e o que foi aplicado" no fim).
 
 ## Regra de dose (sua)
 
@@ -58,3 +58,12 @@ A *Bulbophyllum rothschildianum* é planta grande, mas o foliar está em 1 g. Se
 - **Decisões suas:** 22 e 26 (liberar orgânica?), 34 (opção A ou B), 23 (foliar 1,5 g?).
 - **Sem mudança:** 25, 27, 29, 31, 36, 37, 38 e 39.
 - **Não conferido:** dose do bokashi (a embalagem não informa) e a bula do Forth Cote.
+
+## Decisões e o que foi aplicado
+
+- **Bulbophyllum falcatum (22):** orgânica e mineral liberadas com 1 g.
+- **Laelia cinnabarina (34):** orgânica e mineral liberadas com 1 g; foliar de 1 g para 1,5 g.
+- **Bulbophyllum rothschildianum (23):** foliar de 1 g para 1,5 g.
+- **Cattleya aclandiae (30):** foliar de 1,5 g para 1 g.
+- **Texto de "não recomendada" com o motivo:** 21, 24, 28, 30, 32, 33, 35 e 40.
+- **Bulbophyllum syciobulbon (26):** não foi decidida; ficou "não recomendada", com o texto simples (opção A). Se quiser liberar a orgânica, é só dizer.
