@@ -17,15 +17,16 @@ export const cochleanthesFlabelliformis = {
     "Sombra e alta umidade"
   ],
   "fotos": [
-    "https://inaturalist-open-data.s3.amazonaws.com/photos/610304703/original.jpg",
-    "https://inaturalist-open-data.s3.amazonaws.com/photos/670743477/original.jpg",
-    "https://inaturalist-open-data.s3.amazonaws.com/photos/106955833/original.jpeg",
-    "https://inaturalist-open-data.s3.amazonaws.com/photos/106955783/original.jpeg"
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/670743477/original.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/610304703/original.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/106955833/original.jpeg",
+      "https://media.plantsnap.com/images/2019/5/14/6208282459296943/chondrorhynchaflabelliformis.jpg"
   ],
   "referenciasFotograficas": [
-    "Foto 1: Marines Pereira, iNaturalist, observação 335779776 (Morretes, PR, Brasil), CC BY-NC, https://www.inaturalist.org/observations/335779776",
-    "Foto 2: Mario Michele De Fina, iNaturalist, observação 367294727 (Nicarágua), CC BY-NC, https://www.inaturalist.org/observations/367294727",
-    "Fotos 3 e 4: Steve Maldonado Silvestrini, iNaturalist, observação 66357770 (Río Grande, Porto Rico), CC BY-NC, https://www.inaturalist.org/observations/66357770"
+    "Foto 1 (principal): Mario Michele De Fina, iNaturalist, observação 367294727 (Nicarágua), CC BY-NC, https://www.inaturalist.org/observations/367294727",
+    "Foto 2: Marines Pereira, iNaturalist, observação 335779776 (Morretes, PR, Brasil), CC BY-NC, https://www.inaturalist.org/observations/335779776",
+    "Foto 3: Steve Maldonado Silvestrini, iNaturalist, observação 66357770 (Río Grande, Porto Rico), CC BY-NC, https://www.inaturalist.org/observations/66357770",
+    "Foto 4: PlantSnap (imagem indicada pelo responsável como Chondrorhyncha flabelliformis, sinônimo da espécie); autor e licença não confirmados, https://media.plantsnap.com/images/2019/5/14/6208282459296943/chondrorhynchaflabelliformis.jpg"
   ],
   "descricao": "Cochleanthes flabelliformis é uma orquídea epífita sem pseudobulbos, de folhas verde-claras e estreitas que se abrem em leque e formam touceiras pequenas a médias. Cada haste ereta e curta leva uma única flor grande para o tamanho da planta, de textura cerosa e perfumada, com sépalas e pétalas claras e um labelo com estrias violeta que domina a flor. Ocorre do sudeste do México e do Caribe até a América do Sul, incluindo o Brasil, em florestas úmidas e sombreadas. As flores duram pouco, por isso a graça da planta está também na folhagem fresca em leque. No cultivo, pede sombra, ar úmido e raízes bem arejadas.",
   "origem": "América tropical",
@@ -222,8 +223,8 @@ export const cochleanthesFlabelliformis = {
   "auditoriaFotograficaV49": {
     "status": "verificada visualmente",
     "caminhosDistintos": 4,
-    "autoriaLicenca": "CC BY-NC (iNaturalist), autores e observações em referenciasFotograficas",
-    "testeVisual": "imagens abertas e conferidas em 02/12/2026; identificação por observações de grau de pesquisa do iNaturalist (1 a 2 identificações cada), sem foto de produtor brasileiro",
+    "autoriaLicenca": "Fotos 1 a 3: CC BY-NC (iNaturalist). Foto 4: PlantSnap, autor e licença não confirmados",
+    "testeVisual": "fotos 1 a 3 abertas e conferidas em 02/12/2026; foto 4 não pôde ser aberta nem conferida pelo assistente; identificação por observações de grau de pesquisa do iNaturalist (1 a 2 identificações cada), sem foto de produtor brasileiro",
     "motivo": "Wikimedia Commons só tem gravuras botânicas desta espécie; as fotos vêm do iNaturalist."
   },
   "auditoriaEditorialV49": {

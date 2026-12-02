@@ -16,8 +16,10 @@ POWO/Kew, IOSPE (orchidspecies.com), AOS (gênero), Brazilplants (fonte brasilei
 - Rega: intervalos de 2–4 e 4–6 dias são ponto de partida.
 - Nota de raridade (3) e dificuldade (Moderada, segundo o Brazilplants) são provisórias.
 
-## Fotos (iNaturalist, CC BY-NC, links diretos conferidos)
-1. Marines Pereira, Morretes (PR), flor — observação 335779776.
-2. Mario Michele De Fina, Nicarágua, flor — observação 367294727.
-3 e 4. Steve Maldonado Silvestrini, Porto Rico, planta — observação 66357770.
-O Wikimedia Commons só tem gravuras botânicas da espécie. Cada observação tem 1 a 2 identificações; a identificação não é de especialista.
+## Fotos
+Ordem atual (a primeira é a principal):
+1. Mario Michele De Fina, Nicarágua, flor, iNaturalist, CC BY-NC, observação 367294727.
+2. Marines Pereira, Morretes (PR), flor, iNaturalist, CC BY-NC, observação 335779776.
+3. Steve Maldonado Silvestrini, Porto Rico, planta, iNaturalist, CC BY-NC, observação 66357770.
+4. PlantSnap (link indicado pelo responsável, rotulado Chondrorhyncha flabelliformis, sinônimo da espécie). Autor e licença não confirmados; o link não pôde ser aberto pelo assistente.
+A foto de planta número 4 do iNaturalist (observação 66357770, segunda imagem) foi retirada. O Wikimedia Commons só tem gravuras botânicas da espécie.
