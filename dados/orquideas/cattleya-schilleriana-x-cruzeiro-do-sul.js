@@ -210,7 +210,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Use luz forte filtrada, ventilação contínua, regas matinais e recipiente que não retenha água durante as semanas chuvosas.",
+        "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Use luz forte filtrada, ventilação contínua, regas no fim da tarde e recipiente que não retenha água durante as semanas chuvosas.",
         "montanhaFrio": "Proteja de frio prolongado e reduza regas nos dias nublados. Mantenha alta luminosidade para evitar brotos fracos."
     },
     "mesesFloracao": [6, 7, 8, 9],

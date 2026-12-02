@@ -222,7 +222,7 @@ export const rodrigueziaLanceolata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, adaptação excelente. Cultive suspensa, com ventilação constante, rega matinal e secagem rápida.",
+        "litoralQuente": "Em Litoral de clima quente, adaptação excelente. Cultive suspensa, com ventilação constante, rega no fim da tarde e secagem rápida.",
         "montanhaFrio": "Tolera noites amenas; proteja de geadas, frio intenso e substrato permanentemente úmido no inverno."
     },
     "mesesFloracao": [1, 2, 3, 4, 7, 10, 11, 12],

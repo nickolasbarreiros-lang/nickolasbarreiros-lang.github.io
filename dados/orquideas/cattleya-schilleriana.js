@@ -223,7 +223,7 @@ export const cattleyaSchilleriana = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, a espécie encontra temperatura e umidade compatíveis com sua origem. O principal risco é o excesso de água combinado com noites abafadas. Cultive em local muito ventilado, com luz alta filtrada, rega matinal e suporte que seque rapidamente. Cachepôs e placas funcionam particularmente bem.",
+        "litoralQuente": "Em Litoral de clima quente, a espécie encontra temperatura e umidade compatíveis com sua origem. O principal risco é o excesso de água combinado com noites abafadas. Cultive em local muito ventilado, com luz alta filtrada, rega no fim da tarde e suporte que seque rapidamente. Cachepôs e placas funcionam particularmente bem.",
         "montanhaFrio": "Em regiões de montanha, proteja de frio intenso, chuva fria prolongada e vento ressecante. Reduza a frequência de rega conforme a evaporação, sem impor seca extrema."
     },
     "mesesFloracao": [

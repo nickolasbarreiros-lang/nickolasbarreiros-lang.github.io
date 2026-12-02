@@ -221,7 +221,7 @@ export const coelogyneFlaccida = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "No litoral quente, use o ponto mais fresco, sombreado e ventilado. Noites quentes contínuas podem reduzir a floração. Mantenha elevada, longe de telhas quentes e com regas matinais.",
+        "litoralQuente": "No litoral quente, use o ponto mais fresco, sombreado e ventilado. Noites quentes contínuas podem reduzir a floração. Mantenha elevada, longe de telhas quentes e com regas no fim da tarde.",
         "montanhaFrio": "Apresenta excelente adaptação. Proteja de geadas e de chuva fria persistente, mantendo leve redução de água no inverno."
     },
     "mesesFloracao": [11,12,1,2],

@@ -83,7 +83,7 @@ export const bifrenariaHarrisoniae = {
 ],
     dica: "🏆 A diferença nesta espécie está em combinar claridade elevada com raízes que sequem sem ficar abafadas. Seus pseudobulbos robustos permitem alguma oscilação de umidade, mas não justificam abandono das regas durante o crescimento. Use vaso ou cesto estável, com substrato grosso e drenagem rápida, e evite replantar enquanto não houver novas raízes. Aumente a luz gradualmente, observando a folhagem para prevenir queimaduras. Preserve uma touceira madura: divisões frequentes reduzem o vigor e podem atrasar a floração.",
     adaptacaoRegional: {
-        litoralQuente: "Prefira cesto de madeira, vaso de barro ou vaso plástico vasado, sempre com forte circulação de ar, 40% a 50% de sombra e regas matinais. Evite calor abafado e mantenha a mistura de secagem rápida sem impor seca prolongada, acompanhando a firmeza dos pseudobulbos.",
+        litoralQuente: "Prefira cesto de madeira, vaso de barro ou vaso plástico vasado, sempre com forte circulação de ar, 40% a 50% de sombra e regas no fim da tarde, molhando só o substrato. Evite calor abafado e mantenha a mistura de secagem rápida sem impor seca prolongada, acompanhando a firmeza dos pseudobulbos.",
         montanhaFrio: "Proteja de geadas e evite que o substrato permaneça frio e encharcado por vários dias. Não é preciso forçar frio intenso para tentar induzir as flores; mantenha boa claridade e ventilação, retomando regas mais frequentes quando surgirem os brotos novos."
     },
     mesesFloracao: [9, 10, 11],

@@ -218,7 +218,7 @@ export const maxillariaSubulata = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, use ventilação contínua, vaso justo, mistura drenante e regas matinais. Monitore o calor acumulado e o tempo real de secagem.",
+        "litoralQuente": "Em Litoral de clima quente, use ventilação contínua, vaso justo, mistura drenante e regas no fim da tarde. Monitore o calor acumulado e o tempo real de secagem.",
         "montanhaFrio": "Em Santa Teresa/ES, as noites frescas favorecem a planta. Em semanas frias e chuvosas, aumente o intervalo entre regas sem impor seca total."
     },
     "mesesFloracao": [5, 6, 7, 8, 9, 11, 12],

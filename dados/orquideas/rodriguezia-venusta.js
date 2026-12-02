@@ -222,7 +222,7 @@ export const rodrigueziaVenusta = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Prefira cultivo suspenso, meia-sombra clara, regas matinais e ventilação contínua. Em semanas de chuva, reduza a retenção do suporte em vez de acrescentar água.",
+        "litoralQuente": "Em Litoral de clima quente, adapta-se muito bem. Prefira cultivo suspenso, meia-sombra clara, regas no fim da tarde e ventilação contínua. Em semanas de chuva, reduza a retenção do suporte em vez de acrescentar água.",
         "montanhaFrio": "Tolera noites amenas. Proteja de geadas, vento frio ressecante e substrato molhado por longos períodos."
     },
     "mesesFloracao": [12,1,2,3],

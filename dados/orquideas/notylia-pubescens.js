@@ -218,7 +218,7 @@ export const notyliaPubescens = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em clima quente, apresenta boa adaptação em placas ou pequenos cestos sob cerca de 70% de sombrite, com ventilação contínua e regas matinais. Em ondas de calor, aumente a frequência de irrigação, mas mantenha a montagem aberta e sem excesso de musgo.",
+        "litoralQuente": "Em clima quente, apresenta boa adaptação em placas ou pequenos cestos sob cerca de 70% de sombrite, com ventilação contínua e regas no fim da tarde. Em ondas de calor, aumente a frequência de irrigação, mas mantenha a montagem aberta e sem excesso de musgo.",
         "montanhaFrio": "Proteja de geadas e vento frio ressecante. Em semanas frias e nubladas, reduza a frequência das regas, mantendo umidade atmosférica e evitando que a folha permaneça molhada à noite."
     },
     "mesesFloracao": [9, 10, 11],

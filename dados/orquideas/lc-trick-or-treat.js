@@ -215,7 +215,7 @@ export const lcTrickOrTreat = {
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Use luz alta filtrada, ventilação constante, substrato aberto e rega matinal. Em períodos de chuva contínua, aumente o intervalo entre irrigações e mantenha bainhas e botões arejados." },
+        litoralQuente: { texto: "Use luz alta filtrada, ventilação constante, substrato aberto e rega no fim da tarde, molhando só o substrato. Em períodos de chuva contínua, aumente o intervalo entre irrigações e mantenha bainhas e botões arejados." },
         montanhaFrio: { texto: "Desenvolve-se bem com noites frescas. Proteja de geadas e reduza a água em semanas frias e chuvosas." }
     },
     mesesFloracao: [7,8,9],

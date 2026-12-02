@@ -221,7 +221,7 @@ export const speckliniaGrobyi = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em Litoral de clima quente, mantenha no setor sombreado e muito ventilado. Regas matinais frequentes e umidade ambiental elevada ajudam, mas evite concentrar água no suporte durante a noite.",
+        "litoralQuente": "Em Litoral de clima quente, mantenha no setor sombreado e muito ventilado. Regas frequentes no fim da tarde, molhando só o substrato e umidade ambiental elevada ajudam, mas evite concentrar água no suporte durante a noite.",
         "montanhaFrio": "Desenvolve-se muito bem em temperaturas amenas. Proteja de geadas e não mantenha o suporte frio e saturado por períodos longos."
     },
     "mesesFloracao": [

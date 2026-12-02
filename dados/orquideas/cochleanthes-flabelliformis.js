@@ -183,10 +183,10 @@ export const cochleanthesFlabelliformis = {
   },
   "adaptacaoRegional": {
     "litoralQuente": {
-      "texto": "Em litoral quente, a umidade ajuda, mas o calor abafado e as noites quentes estressam uma planta de florestas sombreadas de baixa a média altitude. Escolha o ponto mais fresco e ventilado do orquidário, com sombra de 70% a 80%, e mantenha o vaso longe de telhas e paredes aquecidas. Regue com mais frequência no calor, de preferência no fim da tarde, para o substrato passar a noite úmido, e umedeça o ambiente em vez de molhar as folhas. Raízes com pontas verdes e firmes indicam equilíbrio; folhas moles e raízes escuras pedem menos água e mais ventilação. Evite estufas fechadas."
+      "texto": "Prefira o ponto mais fresco e ventilado, com sombra de 70% a 80%, longe de telhas e paredes quentes. No calor, regue com mais frequência, no fim da tarde, molhando só o substrato. Evite estufa fechada e noites abafadas."
     },
     "montanhaFrio": {
-      "texto": "Em regiões de montanha, com noites frescas, a espécie tende a se adaptar bem, pois vem de florestas úmidas, inclusive de altitude. Proteja de frio intenso, geada e correntes de ar frio, que favorecem doenças. A umidade costuma ser boa, mas o substrato seca mais devagar nos dias frios e nublados: espace as regas, regue só de manhã, para a planta não passar a noite fria molhada, e deixe a água escorrer. Mantenha ventilação suave e luz clara e indireta, sem sol direto, e abrigue a planta nas noites muito frias. A floração, sem repouso seco, deve acompanhar o crescimento regular."
+      "texto": "Tolera bem noites frescas, mas proteja de geada e correntes de ar frio. Nos dias frios, espace as regas e regue de manhã, para a planta não passar a noite molhada. Mantenha luz clara, sem sol direto."
     }
   },
   "mesesFloracao": [

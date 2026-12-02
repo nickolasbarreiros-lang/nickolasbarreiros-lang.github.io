@@ -219,7 +219,7 @@ export const miltoniaCandida = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Adapta-se bem no litoral quente. Use 60–70% de sombra, ventilação forte e regas matinais. Evite noites abafadas com brotos molhados e substrato saturado.",
+        "litoralQuente": "Adapta-se bem no litoral quente. Use 60–70% de sombra, ventilação forte e regas no fim da tarde, molhando só o substrato. Evite noites abafadas com brotos molhados e substrato saturado.",
         "montanhaFrio": "Excelente desempenho. Reduza a água em semanas frias e nubladas, mas não suspenda a hidratação nem deixe os brotos ativos secarem."
     },
     "mesesFloracao": [10, 11],

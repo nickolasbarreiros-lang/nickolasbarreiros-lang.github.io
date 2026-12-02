@@ -223,7 +223,7 @@ export const oncidiumPubes = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em clima quente, cultive sob 50–60% de sombra, com ventilação forte e regas matinais. Evite vasos grandes e abafamento após chuvas prolongadas. A estabilidade do vaso é especialmente importante em locais sujeitos a vento.",
+        "litoralQuente": "Em clima quente, cultive sob 50–60% de sombra, com ventilação forte e regas no fim da tarde. Evite vasos grandes e abafamento após chuvas prolongadas. A estabilidade do vaso é especialmente importante em locais sujeitos a vento.",
         "montanhaFrio": "Adapta-se muito bem. Noites frescas favorecem crescimento compacto, coloração e hastes firmes. Proteja apenas de geada direta e reduza a água em períodos frios e nublados."
     },
     "mesesFloracao": [9,10,11,12],

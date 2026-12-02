@@ -243,7 +243,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
         }
     },
     "adaptacaoRegional": {
-        "litoralQuente": "Em regiões litorâneas de clima quente, o calor favorece o crescimento. Forneça luz alta, muita ventilação, vaso pesado e rega matinal. Proteja apenas do sol abrasador do meio-dia.",
+        "litoralQuente": "Em regiões litorâneas de clima quente, o calor favorece o crescimento. Forneça luz alta, muita ventilação, vaso pesado e rega no fim da tarde. Proteja apenas do sol abrasador do meio-dia.",
         "montanhaFrio": "Tolera noites amenas, mas deve ser protegida de frio intenso. Regue pela manhã para permitir secagem completa."
     },
     "mesesFloracao": [12, 1, 2],
