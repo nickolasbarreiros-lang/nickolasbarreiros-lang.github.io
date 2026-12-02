@@ -75,9 +75,9 @@ export const oncidiumPubes = {
     "errosComuns": [
     "Girar o vaso durante a formação da haste.",
     "Usar recipiente leve para inflorescências altas.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter substrato velho e compacto.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Forçar repouso seco após a maturação.",
     "Exagerar no nitrogênio após amadurecer brotos.",
     "Replantar fora da emissão de raízes novas."

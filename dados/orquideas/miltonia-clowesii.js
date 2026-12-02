@@ -74,7 +74,7 @@ export const miltoniaClowesii = {
     "Manter substrato velho e compactado.",
     "Usar vaso grande que retém água.",
     "Deixar secar durante a expansão das folhas.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Manter calor abafado e água nas bainhas.",
     "Replantar fora da emissão de raízes novas.",
     "Aplicar adubo concentrado nas raízes.",

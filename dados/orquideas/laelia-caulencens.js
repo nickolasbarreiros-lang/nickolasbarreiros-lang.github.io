@@ -76,10 +76,10 @@ export const laeliaCaulencens = {
     errosComuns: [
     "Usar substrato fino e compacto.",
     "Plantar em vaso grande e profundo.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Deixar pedra ou vaso superaquecer ao sol.",
     "Confundir hábito rupícola com seca extrema.",
-    "Impor repouso seco exagerado.",
+    "Impor à planta um repouso seco exagerado.",
     "Cultivar em calor abafado e sem ventilação.",
     "Acumular sais de adubo nas raízes."
 ],

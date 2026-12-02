@@ -78,12 +78,12 @@ export const promenaeaXanthina = {
     errosComuns: [
     "Expor folhas ao sol direto forte.",
     "Compactar esfagno sobre as raízes.",
-    "Manter substrato constantemente encharcado.",
+    "Manter o substrato constantemente encharcado.",
     "Deixar raízes secarem completamente no crescimento.",
     "Cultivar em noites quentes e abafadas.",
     "Usar vaso grande para a touceira pequena.",
-    "Impor repouso seco prolongado.",
-    "Aplicar adubo concentrado."
+    "Impor à planta um repouso seco prolongado.",
+    "Aplicar adubo concentrado sobre as raízes."
 ],
     dica: "🏆 Nesta Promenaea de florestas montanas, o desafio em clima quente é conservar raízes frescas sem encharcar o vaso. Prefira recipiente pequeno, substrato fino e solto, sombra clara e circulação suave de ar. Regue durante o crescimento conforme a secagem, evitando tanto a saturação prolongada quanto a desidratação repetida. Proteja a planta do calor acumulado à noite e do sol direto. Preserve a touceira, pois pseudobulbos maduros ajudam a sustentar as flores relativamente grandes para seu porte.",
     revisaoCientificaIAR: {

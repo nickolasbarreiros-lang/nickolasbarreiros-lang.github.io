@@ -71,7 +71,7 @@ export const jacquiniellaGlobosa = {
     },
     errosComuns: [
     "Expor folhas ao sol direto forte.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter ar parado ao redor dos caules.",
     "Usar vaso profundo e pouco ventilado.",
     "Compactar esfagno sobre as raízes.",

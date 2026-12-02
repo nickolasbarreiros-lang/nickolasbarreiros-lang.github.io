@@ -7,10 +7,91 @@ export const pabstiellaTrifida = {
     "Cultivar em ambiente quente e abafado.",
     "Expor a miniatura ao sol direto.",
     "Usar vaso grande com secagem lenta.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Dividir touceiras em poucos ramicaules.",
     "Cobrir com substrato as flores próximas à base."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Florestas úmidas e sombreadas, com registros entre cerca de 1.000 e 1.200 m, clima intermediário a fresco; a ficha diz que a montanha favorece a floração e que no litoral pede local protegido de noites abafadas.",
+    "litoralQuente": {
+      "indice": 52,
+      "estrelas": 3,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 2,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 2,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 93,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 5,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Cultivo difícil no litoral quente: a planta prefere clima intermediário a fresco e sofre com noites abafadas. Escolha o ponto mais fresco, sombreado e ventilado, com umidade alta e raízes sempre hidratadas, porque tem pouca reserva de água. O calor noturno pode dificultar a floração."
+    },
+    "montanhaFrio": {
+      "texto": "Excelente adaptação à montanha: o clima intermediário a fresco, com umidade elevada e ventilação constante, favorece o crescimento e a floração. Mantenha sombra luminosa e raízes hidratadas, pois tem pouca reserva de água. Proteja apenas de geada e de correntes de ar frio."
+    }
+  },
 
     dica: "🏆 Esta Pabstiella forma pequenas touceiras de folhas estreitas e raízes delicadas, que precisam de umidade regular sem abafamento. Prefira suporte rugoso com uma camada fina de esfagno solto, em local sombreado e ventilado. Regue conforme a secagem, evitando que a montagem permaneça completamente seca por longos períodos. Não cubra as bases dos caules com material compacto, pois as flores pequenas podem surgir próximas à folhagem. Preserve grupos enraizados e evite divisões frequentes, que retardam a recuperação.",
     "id": "pabstiella-trifida",

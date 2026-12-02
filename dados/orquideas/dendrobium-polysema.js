@@ -73,7 +73,7 @@ export const dendrobiumPolysema = {
     "Cultivar em local quente e abafado.",
     "Deixar raízes secarem por longos períodos.",
     "Usar vaso grande e pouco ventilado.",
-    "Manter substrato constantemente saturado.",
+    "Manter o substrato constantemente saturado.",
     "Expor folhas ao sol direto forte.",
     "Aplicar adubo em concentração alta.",
     "Impor repouso totalmente seco no inverno.",

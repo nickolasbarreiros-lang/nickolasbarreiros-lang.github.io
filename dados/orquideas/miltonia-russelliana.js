@@ -76,12 +76,12 @@ export const miltoniaRusselliana = {
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); não equivale à validação quantitativa dos percentuais ou à comparação experimental de suportes. MACS 1.1 — revisão documental: Miltonia russelliana, epífita simpodial de touceira compacta e hastes arqueadas; umidade regular, ventilação e preservação de pseudobulbos saudáveis são importantes. Cachepô de Madeira vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% pinus médio + 30% chips de coco médios preparados + 25% perlita grossa compatível com cachepô + 10% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: macadâmia/pinus/perlita/pequena fração de fibra de coco grossa preparada e pinus/perlita/argila expandida pequena/pouco esfagno de fibra longa solto. Elas não fundamentam os percentuais visuais. Monitorar retenção de chips de coco, secagem e ventilação em clima quente. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
     },
     errosComuns: [
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Usar vaso muito maior que a touceira.",
     "Manter substrato encharcado por vários dias.",
     "Deixar secar demais durante o crescimento.",
     "Sacrificar ventilação para elevar a umidade.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Dividir touceiras com poucas reservas.",
     "Expor folhas ao sol forte nas horas quentes."
 ],

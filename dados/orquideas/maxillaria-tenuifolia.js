@@ -73,7 +73,7 @@ export const maxillariaTenuifolia = {
     "Cultivar em sombra intensa e reduzir flores.",
     "Cortar rizomas aéreos sem raízes próprias.",
     "Usar vaso grande e profundo.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Encharcar raízes durante o inverno.",
     "Replantar fora da emissão de raízes novas.",
     "Dividir touceiras com poucas reservas.",

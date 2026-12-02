@@ -78,7 +78,7 @@ export const maxillariaCamaridii = {
     "errosComuns": [
     "Usar substrato fino que retém água demais.",
     "Confundir umidade elevada com encharcamento.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Expor abruptamente ao sol forte.",
     "Forçar repouso seco para induzir flores.",
     "Confinar rizoma alongado em vaso profundo.",

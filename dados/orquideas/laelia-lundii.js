@@ -74,11 +74,11 @@ export const laeliaLundii = {
     errosComuns: [
     "Usar vaso grande e profundo.",
     "Compactar esfagno sobre as raízes.",
-    "Cultivar com pouca luminosidade.",
+    "Manter a planta com pouca luminosidade.",
     "Deixar a montagem secar por muitos dias.",
-    "Impor repouso seco excessivo.",
+    "Impor à planta um repouso seco excessivo.",
     "Manter raízes encharcadas em períodos frios.",
-    "Dividir touceiras ainda pequenas.",
+    "Dividir touceiras que ainda são pequenas.",
     "Deixar a planta frouxa no suporte."
 ],
     dica: "🏆 Nesta Cattleya compacta de folhas estreitas, a estabilidade da touceira favorece enraizamento e novas frentes de floração. Prefira suporte durável ou recipiente pequeno e muito ventilado, deixando espaço para o rizoma avançar. Evite divisões frequentes: vários pseudobulbos saudáveis oferecem reservas e sustentam o crescimento. Durante a emissão de raízes, regue bem e permita secagem rápida. Quando a atividade diminuir, reduza a frequência sem desidratar excessivamente. Ofereça luz intensa filtrada, com adaptação gradual ao sol suave.",

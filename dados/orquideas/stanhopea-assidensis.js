@@ -69,7 +69,7 @@ export const stanhopeaAssidensis = {
     "Bloquear a saída inferior do cesto.",
     "Compactar esfagno entre as raízes.",
     "Deixar raízes secarem durante o crescimento.",
-    "Cultivar em ambiente abafado.",
+    "Cultivar em ambiente abafado, sem circulação de ar.",
     "Expor folhas ao sol direto forte.",
     "Encharcar o cesto no período frio.",
     "Replantar durante a formação das hastes."

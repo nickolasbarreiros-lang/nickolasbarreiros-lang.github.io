@@ -77,7 +77,7 @@ export const cattleyaWarneri = {
     "errosComuns": [
     "Cortar espata seca sem verificar os botões.",
     "Abrir a espata para procurar flores.",
-    "Cultivar com pouca luminosidade.",
+    "Manter a planta com pouca luminosidade.",
     "Deixar água acumulada dentro da espata.",
     "Manter regas excessivas no inverno.",
     "Usar vaso grande com substrato compacto.",

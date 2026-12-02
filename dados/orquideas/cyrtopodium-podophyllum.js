@@ -73,7 +73,7 @@ export const cyrtopodiumPodophyllum = {
         "notaEvidencia": "MACS 1.1: receita de cultivador brasileiro específica com 50% Areia grossa e 50% de Casca de pinus, Carvão vegetal ou Brita, isolados ou combinados. A receita visual de 50% Areia grossa + 25% Casca de pinus + 25% Carvão vegetal tem a fração areia documental B e divisão restante inferida D, NÃO homologada experimentalmente. As duas alternativas de 50/50 são documentais B, também sem ensaio. POWO classifica a espécie como epífita, enquanto literatura brasileira registra hábito terrestre/rupícola em restinga: divergência registrada na matriz. Asset de Areia grossa cadastrado na biblioteca V4. Estrelas D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-035-CYRTOPODIUM-FLAVUM.md."
     },
     "errosComuns": [
-    "Cultivar com pouca luminosidade.",
+    "Manter a planta com pouca luminosidade.",
     "Usar solo argiloso e compacto.",
     "Deixar água parada sob o recipiente.",
     "Regar igualmente durante crescimento e dormência.",

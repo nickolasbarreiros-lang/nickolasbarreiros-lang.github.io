@@ -78,11 +78,11 @@ export const phalaenopsisPulcherrima = {
     },
     errosComuns: [
     "Cultivar em sombra tão intensa quanto híbridos comuns.",
-    "Manter substrato constantemente encharcado.",
+    "Manter o substrato constantemente encharcado.",
     "Usar vaso profundo e pouco ventilado.",
     "Cortar hastes verdes que ainda florescem.",
     "Deixar água acumulada na coroa.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Manter substrato velho e compacto.",
     "Expor ao sol forte sem aclimatação."
 ],

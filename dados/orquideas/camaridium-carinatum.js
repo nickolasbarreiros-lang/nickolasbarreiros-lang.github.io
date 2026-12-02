@@ -127,7 +127,7 @@ export const camaridiumCarinatum = {
     "Deixar água parada nas bainhas dos brotos.",
     "Manter o substrato continuamente saturado.",
     "Impor seca severa durante o crescimento.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Encostar adubo de liberação lenta nos brotos."
 ],
     dica: "🏆 O diferencial desta espécie é respeitar seu rizoma alongado, que pode crescer lateralmente e pender. Ao plantar, coloque os pseudobulbos antigos próximos à borda e deixe a frente ativa voltada para o espaço livre. Prefira recipiente largo e raso ou suporte que permita expansão sem apertar brotos. Não enterre as bases dos pseudobulbos: isso favorece a ventilação e deixa livres as regiões de onde surgem as flores. Mantenha umidade regular, com drenagem rápida, evitando mudanças de posição durante o enraizamento.",

@@ -79,9 +79,9 @@ export const coelogyneAsperata = {
     "Impor seca severa durante o crescimento.",
     "Expor a frio intenso prolongado.",
     "Usar vaso pequeno para touceira grande.",
-    "Dividir touceiras com frequência.",
+    "Dividir as touceiras com muita frequência.",
     "Deixar raízes secarem durante a brotação.",
-    "Manter substrato compactado.",
+    "Manter o substrato muito compactado.",
     "Expor folhas ao sol direto forte.",
     "Bloquear o caimento natural das hastes."
 ],

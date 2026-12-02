@@ -131,8 +131,8 @@ export const stelisCfAprica = {
     "Deixar raízes finas secarem por vários dias.",
     "Compactar esfagno ao redor dos caules.",
     "Manter o vaso constantemente encharcado.",
-    "Cultivar em calor abafado.",
-    "Aplicar fertilizante concentrado.",
+    "Cultivar em local de calor abafado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Usar vaso grande para a touceira pequena.",
     "Cultivar em sombra excessiva e reduzir hastes."
 ],

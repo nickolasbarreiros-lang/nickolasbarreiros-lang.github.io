@@ -91,11 +91,11 @@ export const macradeniaMultiflora = {
     },
     errosComuns: [
     "Expor folhas ao sol direto forte.",
-    "Manter substrato permanentemente encharcado.",
+    "Manter o substrato permanentemente encharcado.",
     "Deixar a montagem secar por muitos dias.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Usar vaso grande com substrato fino.",
-    "Impor repouso seco severo.",
+    "Impor à planta um repouso seco severo.",
     "Prender a haste floral pendente.",
     "Compactar material retentor sobre as raízes."
 ],

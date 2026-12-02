@@ -73,7 +73,7 @@ export const octomeriaDiaphana = {
     "Dividir a touceira em poucos ramicaules.",
     "Deixar raízes secarem por vários dias.",
     "Usar vaso fundo e substrato compacto.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Deixar água nas axilas em noites frias.",
     "Retirar folhas antigas ainda verdes.",
     "Manipular brotos novos com frequência.",

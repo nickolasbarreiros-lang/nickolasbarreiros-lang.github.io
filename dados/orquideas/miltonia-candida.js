@@ -75,8 +75,8 @@ export const miltoniaCandida = {
     "Manter substrato decomposto e compacto.",
     "Usar vaso grande com secagem lenta.",
     "Deixar brotos secarem durante a expansão foliar.",
-    "Cultivar em sombra excessiva.",
-    "Acumular sais de fertilizante.",
+    "Manter a planta em sombra excessiva.",
+    "Deixar sais de fertilizante acumularem no substrato.",
     "Deixar água parada nos brotos à noite.",
     "Expor folhas ao sol forte do meio-dia.",
     "Replantar fora da emissão de raízes novas."

@@ -343,14 +343,14 @@ export const papilionantheTeres = {
   },
   "dica": "Instale a planta junto a um suporte vertical resistente, deixando espaço para os caules e as raízes aéreas. Aumente a exposição solar progressivamente, acompanhando o aquecimento das folhas e a velocidade de secagem. Em dias quentes, molhe bem as raízes no fim da tarde e repita somente se necessário. Caso a planta cresça vigorosamente sem florescer, avalie a luminosidade e a temperatura noturna antes de aumentar a adubação.",
   "errosComuns": [
-    "Manter em sombra profunda",
+    "Manter a planta em sombra profunda",
     "Expor ao sol sem aclimatação",
-    "Enterrar o caule",
-    "Usar suporte instável",
+    "Enterrar o caule no substrato",
+    "Usar um suporte instável para a planta",
     "Deixar raízes secas por dias",
-    "Encharcar a base",
-    "Cortar raízes aéreas saudáveis",
-    "Ignorar diferenças de procedência"
+    "Encharcar a base da planta",
+    "Cortar as raízes aéreas saudáveis",
+    "Ignorar as diferenças de procedência da planta"
   ],
   "revisaoCientificaIAR": {
     "fontes": ["https://orchidspecies.com/papiteres.htm",

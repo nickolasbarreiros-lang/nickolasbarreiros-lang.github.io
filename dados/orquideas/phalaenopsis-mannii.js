@@ -5,12 +5,93 @@ export const phalaenopsisMannii = {
     "Manter raízes em substrato compacto.",
     "Deixar água acumulada na coroa.",
     "Expor folhas ao sol direto forte.",
-    "Cultivar em ambiente abafado.",
+    "Cultivar em ambiente abafado, sem circulação de ar.",
     "Usar vaso grande com secagem lenta.",
     "Cortar hastes verdes que ainda podem florescer.",
     "Deixar a montagem secar por muitos dias.",
     "Aplicar adubo concentrado nas raízes."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Epífita de florestas úmidas entre cerca de 500 e 1.500 m, clima quente a ameno, inverno mais seco; floresce em litoral e montanha, e plantas de regiões altas podem preferir noites amenas.",
+    "litoralQuente": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 3,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Boa adaptação ao litoral quente: gosta de calor e boa umidade, com ventilação. Floresce com raízes ativas e regas regulares no crescimento; no inverno mais seco, reduza as regas quando a atividade diminuir. Evite água parada na coroa à noite e ar abafado."
+    },
+    "montanhaFrio": {
+      "texto": "Boa adaptação à montanha, de clima quente a ameno; plantas de regiões altas podem preferir noites amenas. Floresce com raízes ativas e regas regulares no crescimento. Proteja do frio forte e, em dias frios, regue só de manhã e reduza no inverno mais seco."
+    }
+  },
 
     dica: "🏆 Esta Phalaenopsis de crescimento naturalmente inclinado ou pendente precisa de raízes arejadas e umidade regular, sem substrato compacto. Prefira vaso ventilado ou montagem que permita observar a secagem das raízes, com luz filtrada e proteção contra sol forte. Regue no verão no fim da tarde e no inverno de manhã, e evite água parada na coroa das folhas. Não corte hastes ainda verdes automaticamente após a queda das flores: observe se permanecem ativas antes de removê-las. A estabilidade da planta favorece enraizamento e novas florações.",
     "id": "phalaenopsis-mannii",

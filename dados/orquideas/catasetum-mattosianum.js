@@ -140,8 +140,8 @@ export const catasetumMattosianum = {
     "Replantar com raízes novas já longas e frágeis.",
     "Reduzir água durante o crescimento vigoroso.",
     "Continuar regas normais após a queda das folhas.",
-    "Adubar durante a dormência.",
-    "Remover pseudobulbos traseiros saudáveis.",
+    "Adubar a planta durante a dormência.",
+    "Remover os pseudobulbos traseiros que estão saudáveis.",
     "Usar substrato velho e compacto.",
     "Forçar flores femininas com sol excessivo."
 ],

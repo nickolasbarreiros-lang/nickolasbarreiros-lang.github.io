@@ -67,11 +67,11 @@ export const lcTrickOrTreat = {
         notaEvidencia: "MACS 1.1: Missouri Botanical Garden documenta mistura genérica de 5 partes de casca de abeto média para 1 de carvão horticultural (83,3/16,7) no replante de Cattleyas e outras simpodiais: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . AOS recomenda casca média/grossa e meio arejado para Cattleyas adultas: https://www.aos.org/orchid-care/care-sheets/cattleya-culture-sheet . Estudo brasileiro com Cattlianthe Chocolate Drop utilizou 4 partes pinus para 3 carvão em outro híbrido e investigou adubação, não compara esta receita. Nenhuma proporção experimental específica para Trick or Treat foi identificada. A receita com pinus é uma adaptação de material da referência quantitativa de grupo, NÃO homologada experimentalmente para o grex; alternativas qualitativas sem percentuais inventados. Estrelas não validadas experimentalmente."
     },
     errosComuns: [
-    "Cultivar com pouca luminosidade.",
+    "Manter a planta com pouca luminosidade.",
     "Exagerar no nitrogênio após a maturação.",
     "Usar vaso grande com secagem lenta.",
-    "Manter substrato compacto.",
-    "Enterrar o rizoma.",
+    "Manter o substrato muito compacto.",
+    "Enterrar o rizoma no substrato.",
     "Regar sem permitir secagem adequada.",
     "Deixar hastes altas sem tutoramento.",
     "Tentar endireitar hastes já endurecidas."

@@ -75,7 +75,7 @@ export const ornithocephalusMyrticola = {
     "Encharcar o centro do leque foliar.",
     "Usar vaso profundo e pouco ventilado.",
     "Montar em madeira lisa sem fixação.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Expor folhas ao sol direto forte.",
     "Deixar a planta molhada durante a noite.",
     "Elevar umidade sem circulação de ar."

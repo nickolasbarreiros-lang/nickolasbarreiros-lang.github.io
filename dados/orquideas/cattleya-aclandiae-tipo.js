@@ -97,9 +97,9 @@ export const cattleyaAclandiaeTipo = {
     "Usar vaso grande e pouco ventilado.",
     "Compactar esfagno e manter raízes molhadas.",
     "Replantar fora do início das raízes novas.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Deixar raízes secarem demais na brotação.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Confundir pigmentação natural com doença.",
     "Manter a planta fria e molhada no repouso."
 ],

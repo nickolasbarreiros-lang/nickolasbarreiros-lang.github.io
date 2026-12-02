@@ -74,11 +74,11 @@ export const oncidiumTwinkle = {
     "Usar vaso grande com secagem lenta.",
     "Manter substrato velho e decomposto.",
     "Dividir touceiras em um ou dois pseudobulbos.",
-    "Cultivar em sombra excessiva.",
-    "Aplicar adubo concentrado.",
+    "Manter a planta em sombra excessiva.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Deixar raízes secarem totalmente no crescimento.",
     "Deixar água acumulada nos brotos à noite.",
-    "Enterrar o rizoma."
+    "Enterrar o rizoma no substrato."
 ],
     "dica": "🏆 No Oncidium Twinkle, um vaso proporcional é mais importante que manter as raízes apertadas. Escolha substrato fino, porém arejado, que permita regas regulares sem permanecer saturado. Preserve a touceira para favorecer várias hastes perfumadas ao mesmo tempo. Replante quando o material começar a degradar ou quando novas raízes estiverem surgindo, evitando perturbar botões em formação. Em dias quentes, ofereça luz filtrada, ventilação e atenção à secagem, pois raízes delicadas sofrem tanto com excesso quanto com falta de água.",
     revisaoCientificaIAR: {

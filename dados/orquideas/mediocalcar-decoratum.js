@@ -66,11 +66,11 @@ export const mediocalcarDecoratum = {
     },
     errosComuns: [
     "Deixar a montagem secar completamente.",
-    "Cultivar em calor abafado.",
+    "Cultivar em local de calor abafado.",
     "Usar vaso profundo e pouco ventilado.",
     "Manter musgo compacto e saturado.",
-    "Usar água muito salina.",
-    "Aplicar fertilizante concentrado.",
+    "Regar com água muito salina.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Expor folhas ao sol direto.",
     "Cultivar com pouca circulação de ar."
 ],

@@ -79,9 +79,9 @@ export const stanhopeaHernandezii = {
     "Bloquear a abertura inferior do cesto.",
     "Deixar raízes secarem durante a brotação.",
     "Girar a cesta com hastes em formação.",
-    "Replantar durante a floração.",
+    "Replantar a planta durante a floração.",
     "Molhar flores durante a noite.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter substrato velho e compactado."
 ],
     "dica": "🏆 Esta Stanhopea de flores grandes e perfumadas precisa de cesto suspenso com fundo livre, pois suas inflorescências atravessam o substrato e se desenvolvem para baixo. Reserve bastante espaço abaixo da planta e evite recipientes com telas apertadas. Durante a brotação, ofereça umidade regular, raízes ventiladas e luz filtrada. Quando a haste aparecer, não gire nem replante o cesto: a movimentação pode danificar botões delicados. Mantenha pseudobulbos maduros saudáveis para sustentar a floração intensa, geralmente breve.",

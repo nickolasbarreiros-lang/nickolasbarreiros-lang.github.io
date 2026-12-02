@@ -69,7 +69,7 @@ export const dendrobiumLoddigesii = {
     "Cortar hastes antigas ainda vivas.",
     "Manter substrato molhado durante o repouso.",
     "Continuar adubação nitrogenada no inverno.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande ou mistura retentiva.",
     "Impedir o caimento natural das hastes.",
     "Tentar manter crescimento contínuo o ano inteiro.",

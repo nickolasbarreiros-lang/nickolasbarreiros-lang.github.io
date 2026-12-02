@@ -77,11 +77,11 @@ export const speckliniaGrobyi = {
     "Usar vaso grande com secagem lenta.",
     "Compactar esfagno sobre raízes finas.",
     "Deixar a montagem secar por vários dias.",
-    "Cultivar em calor abafado.",
-    "Aplicar fertilizante concentrado.",
+    "Cultivar em local de calor abafado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Expor a miniatura ao sol direto.",
-    "Usar água muito salina.",
-    "Dividir a touceira repetidamente."
+    "Regar com água muito salina.",
+    "Dividir a touceira repetidamente, sem necessidade."
 ],
     "dica": "🏆 Esta micro-orquídea sem pseudobulbos precisa de hidratação frequente, mas suas raízes delicadas não toleram abafamento. Prefira placa pequena e rugosa, com camada muito fina de esfagno solto e luz filtrada. Regue conforme a secagem, permitindo que a superfície respire entre hidratações. Evite divisões pequenas e mudanças frequentes de suporte. As flores podem abrir em conjunto ao longo de hastes delicadas; por isso, não corte inflorescências verdes enquanto houver botões. Preserve a estabilidade da touceira e evite manipular os racemos.",
     revisaoCientificaIAR: {

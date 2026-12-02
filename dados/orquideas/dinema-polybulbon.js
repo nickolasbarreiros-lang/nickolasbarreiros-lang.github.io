@@ -37,7 +37,7 @@ export const dinemaPolybulbon = {
     "Enterrar o rizoma e os pseudobulbos.",
     "Manter esfagno compacto sobre os brotos.",
     "Deixar a montagem secar por muitos dias.",
-    "Dividir repetidamente touceiras pequenas.",
+    "Dividir repetidamente touceiras ainda pequenas.",
     "Expor raízes superficiais ao sol forte.",
     "Aplicar adubo concentrado em placa pequena.",
     "Deixar brotos novos crescerem contra a borda."

@@ -71,12 +71,12 @@ export const zygolumLouisendorf = {
     },
     errosComuns: [
     "Deixar raízes secarem por muitos dias.",
-    "Manter substrato constantemente encharcado.",
+    "Manter o substrato constantemente encharcado.",
     "Deixar vaso escuro superaquecer ao sol.",
-    "Cultivar em calor abafado.",
+    "Cultivar em local de calor abafado.",
     "Replantar fora da emissão de raízes novas.",
     "Usar mistura fina e compactada.",
-    "Acumular sais de fertilizante.",
+    "Deixar sais de fertilizante acumularem no substrato.",
     "Deixar brotos secarem durante a expansão foliar."
 ],
     revisaoCientificaIAR: {

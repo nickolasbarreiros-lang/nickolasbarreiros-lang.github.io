@@ -37,7 +37,7 @@ export const stelisCiliaris = {
     "Manter esfagno saturado e sem ventilação.",
     "Expor folhas ao sol direto forte.",
     "Usar vaso grande com secagem lenta.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Confundir umidade do ar com encharcamento.",
     "Reduzir drasticamente regas para induzir flores.",
     "Deixar água parada na base dos caules."

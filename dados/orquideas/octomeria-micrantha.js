@@ -8,9 +8,90 @@ export const octomeriaMicrantha = {
     "Dividir touceiras em grupos pequenos.",
     "Deixar a montagem secar por vários dias.",
     "Compactar esfagno sobre raízes finas.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Expor a miniatura ao sol direto forte."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Floresta estacional de baixa altitude, clima quente a fresco, sombra luminosa; a ficha diz que floresce em litoral e montanha, sem calor abafado nem frio intenso.",
+    "litoralQuente": {
+      "indice": 74,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 68,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 3,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se bem ao litoral quente, desde que não fique em calor abafado. Prefere sombra luminosa e boa umidade do ar. Não há exigência de frio para florescer. Mantenha as raízes arejadas, em ponto ventilado, e permita leve secagem do suporte entre as regas."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se na montanha, desde que não passe por frio intenso. Prefere sombra luminosa e boa umidade do ar. Não há exigência de frio para florescer. Em dias frios e úmidos, espace as regas e mantenha ventilação para o suporte secar de leve entre elas."
+    }
+  },
 
     dica: "🏆 As flores diminutas desta Octomeria podem passar despercebidas entre as folhas, por isso mantenha a touceira visível e evite cobrir as bases dos caules com substrato. Use montagem pequena e arejada, com umidade regular e luz filtrada. Não arranque bainhas firmes para procurar botões: isso pode ferir os tecidos. Preserve grupos de caules enraizados e evite divisões desnecessárias. Em clima quente, ajuste as regas à secagem do suporte, mantendo ventilação suave e protegendo raízes delicadas.",
     "id": "octomeria-micrantha",

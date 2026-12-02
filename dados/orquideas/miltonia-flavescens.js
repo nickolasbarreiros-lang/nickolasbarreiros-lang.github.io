@@ -316,14 +316,14 @@ export const miltoniaFlavescens = {
   },
   "dica": "Escolha uma placa alongada ou recipiente raso, deixando espaço livre na direção em que o rizoma está avançando. Durante o crescimento, acompanhe a hidratação das folhas novas e dos pseudobulbos. Folhas enrugadas em sanfona podem indicar irregularidade hídrica. Evite compensar esse problema mantendo o substrato permanentemente encharcado. Regue abundantemente, permita drenagem completa e lave periodicamente os sais acumulados, especialmente quando utilizar adubação mineral.",
   "errosComuns": [
-    "Enterrar o rizoma",
+    "Enterrar o rizoma no substrato",
     "Usar vaso profundo e estreito",
     "Expor folhas ao sol intenso",
     "Deixar raízes secas por muito tempo",
-    "Manter substrato saturado",
-    "Acumular sais de adubação",
-    "Dividir touceiras excessivamente",
-    "Impor repouso seco rigoroso"
+    "Manter o substrato saturado de água",
+    "Deixar sais de adubação acumularem no substrato",
+    "Dividir as touceiras de forma excessiva",
+    "Impor à planta um repouso seco rigoroso"
   ],
   "revisaoCientificaIAR": {
     "fontes": ["https://orquideasjph.wordpress.com/2017/01/30/miltonia-flavescens/", "https://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=276&especie=Miltonia+flavescens",

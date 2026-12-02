@@ -73,10 +73,10 @@ export const renantheraCoccinea = {
         notaEvidencia: "MACS 1.1: composição C por convergência de orientações gerais de Vanda e raízes aéreas; percentuais D inferenciais e NÃO HOMOLOGADOS para Renanthera coccinea. Não há receita específica percentual auditável nesta rodada. Apenas pequeno volume para fixação no cesto, sem preencher raízes. Estrelas D preservadas. Nomes canônicos de materiais; preparo separado. Matriz: auditorias/MACS-1.1-MATRIZ-033-RENANTHERA-COCCINEA.md."
     },
     "errosComuns": [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso pequeno para raízes vigorosas.",
     "Prender raízes aéreas em substrato compacto.",
-    "Cortar raízes aéreas saudáveis.",
+    "Cortar as raízes aéreas saudáveis.",
     "Deixar caules altos sem tutoramento.",
     "Cultivar em ambiente pouco ventilado.",
     "Aplicar adubo concentrado nas raízes secas.",

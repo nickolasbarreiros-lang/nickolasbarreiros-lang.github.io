@@ -74,9 +74,9 @@ export const maxillariaLeucaimata = {
     "Usar vaso grande com secagem lenta.",
     "Enterrar o rizoma e a base dos brotos.",
     "Manter substrato velho e saturado.",
-    "Cultivar em sombra profunda.",
-    "Impor seca prolongada.",
-    "Aplicar adubo concentrado.",
+    "Manter a planta em sombra profunda.",
+    "Impor à planta uma seca prolongada.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Deixar sais acumularem nas raízes.",
     "Replantar fora do início do enraizamento."
 ],

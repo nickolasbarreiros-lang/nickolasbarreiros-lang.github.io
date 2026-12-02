@@ -75,11 +75,11 @@ export const dendrobiumAggregatum = {
     "errosComuns": [
     "Regar igualmente durante crescimento e repouso.",
     "Iniciar repouso antes de amadurecer os pseudobulbos.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Compactar esfagno sobre as raízes.",
     "Tentar induzir flores apenas com adubo fosfatado.",
     "Cortar pseudobulbos antigos ainda firmes.",
-    "Dividir touceiras pequenas.",
+    "Dividir touceiras ainda pequenas demais.",
     "Manter chuva constante durante o repouso."
 ],
     "dica": "🏆 Para florescer bem, este Dendrobium precisa de pseudobulbos maduros, bastante claridade e um repouso mais fresco e seco. Durante o crescimento, forneça água e adubação regulares. Quando os pseudobulbos amadurecerem, suspenda a adubação, reduza bastante as regas e procure noites mais frescas, sem expor a planta a geadas. Molhe apenas o necessário para evitar enrugamento excessivo. Retome gradualmente a irrigação quando surgirem botões ou novos crescimentos. Calor constante e umidade excessiva no repouso podem impedir a floração.",

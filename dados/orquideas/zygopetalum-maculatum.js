@@ -5,13 +5,94 @@ export const zygopetalumMaculatum = {
     errosComuns: [
     "Deixar raízes secarem por vários dias no crescimento.",
     "Usar solo compacto e pouco drenante.",
-    "Manter substrato constantemente encharcado.",
+    "Manter o substrato constantemente encharcado.",
     "Expor folhas ao sol direto forte.",
     "Deixar vaso superaquecer ao sol.",
-    "Cultivar em calor abafado.",
+    "Cultivar em local de calor abafado.",
     "Replantar fora da emissão de raízes novas.",
     "Deixar água acumulada nos brotos novos."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Terrestre, rupícola ou epífita de locais úmidos entre cerca de 1.100 e 2.250 m, clima intermediário a fresco; a ficha diz que a montanha favorece a floração e que no litoral quente o calor noturno pode dificultá-la.",
+    "litoralQuente": {
+      "indice": 40,
+      "estrelas": 2,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 1,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 2,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 2,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 97,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 5,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 5,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adaptação difícil ao litoral quente: a planta vem de altitude e o calor noturno pode dificultar a floração. Se for cultivar, escolha o ponto mais fresco, com excelente ventilação, luz filtrada abundante e raízes frescas. Evite local abafado e ar parado."
+    },
+    "montanhaFrio": {
+      "texto": "Excelente adaptação à montanha: o clima intermediário a fresco, com noites amenas e ventilação, favorece a floração. Mantenha luz filtrada abundante, raízes frescas e pseudobulbos bem desenvolvidos. Proteja apenas de geada forte e de substrato frio e encharcado em dias úmidos."
+    }
+  },
 
     dica: "🏆 Esta espécie terrestre ou rupícola precisa de raízes hidratadas e ventiladas, especialmente durante a formação de novos pseudobulbos. Use vaso proporcional com mistura orgânica e mineral leve, evitando compactação e água estagnada. Ofereça luz filtrada abundante e proteja o recipiente do calor excessivo. Regue regularmente durante o crescimento, sem deixar a planta secar por longos períodos. Replante quando aparecerem raízes novas e preserve pseudobulbos antigos firmes, que ajudam a sustentar suas flores vistosas e perfumadas.",
     "id": "zygopetalum-maculatum",

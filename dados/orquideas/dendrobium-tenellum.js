@@ -77,11 +77,11 @@ export const dendrobiumTenellum = {
     "errosComuns": [
     "Expor a planta ao sol direto intenso.",
     "Impor seca extrema durante o crescimento.",
-    "Manter raízes constantemente encharcadas.",
+    "Manter as raízes constantemente encharcadas.",
     "Usar substrato fino e compactado.",
     "Forçar repouso seco excessivamente severo.",
     "Manter chuva contínua durante o inverno.",
-    "Replantar sem necessidade.",
+    "Replantar a planta sem necessidade.",
     "Aplicar adubo forte durante o repouso."
 ],
     "dica": "🏆 O segredo desta espécie de crescimento sazonal é reduzir as regas quando os caules amadurecem, sem transformar o repouso em desidratação extrema. Durante a brotação, ofereça água regular, luz filtrada abundante e boa ventilação. Quando o crescimento diminuir, suspenda adubações fortes e espace as irrigações, observando a firmeza dos caules. Se houver enrugamento excessivo, forneça um pouco de água. Evite chuva constante durante a fase menos ativa. A retomada deve acompanhar o surgimento de raízes e brotos novos.",

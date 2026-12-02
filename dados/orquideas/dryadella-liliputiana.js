@@ -76,12 +76,12 @@ export const dryadellaLiliputiana = {
     },
     errosComuns: [
     "Manter a planta em noites quentes e abafadas.",
-    "Deixar esfagno permanentemente encharcado.",
+    "Deixar o esfagno permanentemente encharcado.",
     "Deixar raízes secarem por vários dias.",
-    "Usar água muito salina.",
-    "Aplicar adubação concentrada.",
+    "Regar com água muito salina.",
+    "Aplicar uma adubação concentrada demais.",
     "Cultivar sem circulação de ar.",
-    "Dividir touceiras diminutas.",
+    "Dividir touceiras ainda muito pequenas.",
     "Expor o suporte ao sol direto."
 ],
     dica: "🏆 O porte diminuto desta espécie exige atenção especial à temperatura do suporte e à secagem das raízes. Prefira uma montagem pequena, com película fina de esfagno solto, em local sombreado, fresco e ventilado. Em dias quentes, verifique a umidade com frequência, mas não transforme o suporte em uma massa permanentemente encharcada. Evite sol direto e adubação concentrada, que podem danificar raízes delicadas. Manter condições estáveis e impedir o superaquecimento costuma ser mais importante que qualquer estímulo artificial à floração.",

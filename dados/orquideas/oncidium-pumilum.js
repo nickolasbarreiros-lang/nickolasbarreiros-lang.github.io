@@ -75,14 +75,14 @@ export const oncidiumPumilum = {
         notaEvidencia: "MACS 1.1: composição C por convergência das propriedades gerais dos materiais; percentuais D inferenciais e NÃO HOMOLOGADOS. Relatos anteriores sobre receitas específicas ainda aguardam verificação de fontes primárias; não constituem homologação. Placa/tronco continua principal e dispensa enchimento; estrelas de suporte D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-031-TRICHOCENTRUM-PUMILUM.md."
     },
     "errosComuns": [
-    "Cultivar em sombra densa.",
+    "Manter a planta em sombra densa.",
     "Usar vaso grande com secagem lenta.",
-    "Manter raízes constantemente encharcadas.",
-    "Dividir touceiras pequenas.",
-    "Enterrar o rizoma.",
-    "Aplicar adubo concentrado.",
+    "Manter as raízes constantemente encharcadas.",
+    "Dividir touceiras ainda pequenas demais.",
+    "Enterrar o rizoma no substrato.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Compactar esfagno sobre as raízes.",
-    "Replantar com frequência desnecessária."
+    "Replantar a planta com frequência desnecessária."
 ],
     "dica": "🏆 Nesta miniatura, a floração em nuvem depende de várias frentes maduras trabalhando juntas. Preserve a touceira e evite dividi-la em porções muito pequenas. Use suporte ou vaso compacto e ventilado, permitindo que as raízes sequem adequadamente após as regas. Ofereça luz filtrada abundante e adapte gradualmente a planta ao sol suave. Durante o crescimento, regue regularmente; quando a atividade diminuir, acompanhe a secagem sem impor repouso seco extremo. Uma colônia estável pode sustentar numerosas flores simultâneas.",
     revisaoCientificaIAR: {

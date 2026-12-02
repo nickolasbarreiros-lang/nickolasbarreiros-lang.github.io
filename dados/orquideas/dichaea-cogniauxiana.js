@@ -83,7 +83,7 @@ export const dichaeaCogniauxiana = {
         "Compactar esfagno em torno das raízes",
         "Cultivar em ambiente quente e abafado",
         "Usar vaso grande ou pouco ventilado",
-        "Aplicar fertilizante concentrado",
+        "Aplicar fertilizante concentrado sobre as raízes",
         "Deixar a montagem secar completamente por vários dias"
     ],
     dica: "🏆 Nesta Dichaea de caules finos e pendentes, o diferencial é manter raízes hidratadas sem abafá-las. Prefira montagem ou recipiente muito arejado, com pequena quantidade de material retentor, e deixe os caules crescerem livremente para baixo. Em ambiente quente, observe a secagem do suporte e ajuste as regas antes que as raízes desidratem por muito tempo. Ofereça sombra clara e ventilação suave, sem correntes ressecantes. Evite substrato compacto e adubação concentrada, que podem prejudicar raízes delicadas.",

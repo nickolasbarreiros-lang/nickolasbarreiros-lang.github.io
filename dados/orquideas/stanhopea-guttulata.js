@@ -79,7 +79,7 @@ export const stanhopeaGuttulata = {
     "Bloquear a saída inferior das hastes.",
     "Encostar a touceira na lateral do cesto.",
     "Deixar raízes secarem por vários dias.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter substrato velho e compactado.",
     "Mover a cesta durante a formação das hastes.",
     "Replantar fora da emissão de raízes novas."

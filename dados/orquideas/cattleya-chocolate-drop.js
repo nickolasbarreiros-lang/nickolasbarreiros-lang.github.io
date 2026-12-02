@@ -135,6 +135,87 @@ export const cattleyaChocolateDrop = {
     "Replantar antes da emissão de raízes novas.",
     "Dividir touceiras com poucas reservas."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Híbrido primário, quente a intermediário e de alta luz; floresce em litoral e montanha, protegido do frio intenso. Habitat vem dos parentais.",
+    "litoralQuente": {
+      "indice": 86,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 70,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se muito bem ao litoral quente, com muita claridade e boa ventilação. Não precisa de frio para florescer; precisa amadurecer bem os pseudobulbos para formar hastes fortes e cachos. Evite local abafado e aumente o intervalo das regas depois da floração."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se bem à montanha, desde que fique protegida do frio intenso. Floresce sem precisar de frio, se os pseudobulbos amadurecerem bem. Em dias frios e úmidos, espace as regas, mantenha boa ventilação e muita claridade para o substrato secar logo."
+    }
+  },
 
     dica: "🏆 Neste híbrido de Cattleya guttata com Guarianthe aurantiaca, a prioridade é amadurecer brotos fortes antes da floração. Ofereça luminosidade intensa, com adaptação gradual ao sol suave, e mantenha ventilação constante. Regue bem quando raízes e pseudobulbos estiverem crescendo, deixando o substrato perder parte da umidade antes de repetir. Evite vasos grandes e excesso de adubo nitrogenado, que podem prejudicar o equilíbrio entre crescimento e flores. Observe o tamanho dos pseudobulbos novos: eles ajudam a avaliar se o manejo está funcionando.",
     selosCultivo: {

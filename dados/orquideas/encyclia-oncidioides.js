@@ -67,11 +67,11 @@ export const encycliaOncidioides = {
     },
     errosComuns: [
     "Usar vaso grande ou profundo.",
-    "Cultivar em sombra excessiva.",
-    "Manter raízes constantemente molhadas.",
+    "Manter a planta em sombra excessiva.",
+    "Manter as raízes constantemente molhadas.",
     "Usar substrato fino ou decomposto.",
-    "Enterrar o rizoma.",
-    "Cortar hastes ainda verdes.",
+    "Enterrar o rizoma no substrato.",
+    "Cortar as hastes enquanto ainda estão verdes.",
     "Exagerar no nitrogênio após a maturação.",
     "Impor dormência seca rigorosa no inverno."
 ],

@@ -172,7 +172,7 @@ export const oncidiumSphacelatum = {
   "errosComuns": [
     "Expor ao sol forte sem aclimatação.",
     "Manter o centro do vaso encharcado.",
-    "Cultivar em ambiente abafado.",
+    "Cultivar em ambiente abafado, sem circulação de ar.",
     "Usar vaso instável para touceira grande.",
     "Replantar fora da emissão de raízes novas.",
     "Cultivar em sombra profunda e reduzir flores.",

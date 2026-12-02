@@ -75,14 +75,95 @@ export const cattleyaWalkerianaFAlbaGnomusXFAlbaSuprema = {
     },
     errosComuns: [
     "Cultivar em sombra excessiva e reduzir a floração.",
-    "Manter raízes constantemente úmidas.",
+    "Manter as raízes constantemente úmidas.",
     "Usar vaso grande com secagem lenta.",
     "Impor seca severa durante o crescimento.",
     "Replantar fora da emissão de raízes novas.",
     "Exagerar no nitrogênio após amadurecer brotos.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Tratar todas as mudas do cruzamento como idênticas."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Parental de cerrado e matas sazonais, até cerca de 2.000 m, clima quente a intermediário e estação seca; floresce em litoral e montanha com proteção contra frio intenso. Habitat vem do parental.",
+    "litoralQuente": {
+      "indice": 87,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 77,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se muito bem ao litoral quente, com muita claridade e circulação de ar. Para florescer, mantenha água e adubo no crescimento e, depois que os pseudobulbos amadurecerem, espace as regas. Evite local abafado e sombra, e mantenha as raízes arejadas."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se bem à montanha com proteção contra frio intenso e noites muito frias. Floresce quando os pseudobulbos amadurecem, com menos água depois do crescimento. Em dias frios e úmidos, espace as regas e dê muita claridade e ventilação para o substrato secar."
+    }
+  },
 
     dica: "🏆 Neste cruzamento entre duas Cattleyas walkerianas albas, a prioridade é formar pseudobulbos maduros sem manter as raízes permanentemente úmidas. Ofereça luz intensa, com adaptação ao sol suave, ventilação constante e regas regulares quando surgirem raízes novas. Na fase de crescimento reduzido, diminua a frequência conforme a secagem do suporte. Não tente induzir flores com desidratação severa. Como cada muda pode expressar vigor diferente, acompanhe o desenvolvimento individual antes de alterar a adubação ou o regime de água.",
     selosCultivo: {

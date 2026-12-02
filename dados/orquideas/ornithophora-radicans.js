@@ -69,12 +69,12 @@ export const ornithophoraRadicans = {
         notaEvidencia: "MACS 1.1: Gomesa radicans (sin. Ornithophora radicans) é epífita e se adapta à montagem em placa/tronco, conforme IOSPE e fontes brasileiras. Para vaso/cachepô, Orquídeas Encanto e Paixão documenta receita específica em partes iguais de Casca de pinus, Carvão vegetal e Esfagno; Nhá Mercedes indica os mesmos ingredientes sem proporções. R1 visual 34/33/33 representa 1:1:1 arredondado, evidência B quantitativa horticultural, NÃO homologação experimental. R2 e R3 são alternativas com percentuais D inferenciais; a composição com Fibra de coco tem respaldo qualitativo no Orquidário Oriental e Orquídeas no Apê. Montagem principal sem percentuais. Assets e nomes canônicos conferidos. Matriz: auditorias/MACS-1.1-MATRIZ-043-GOMESA-RADICANS.md."
     },
     errosComuns: [
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Usar vaso grande com secagem lenta.",
     "Compactar esfagno sobre raízes finas.",
     "Manter a touceira molhada toda a noite.",
     "Cultivar sem circulação de ar.",
-    "Cortar raízes finas saudáveis.",
+    "Cortar as raízes finas saudáveis.",
     "Deixar a montagem secar por vários dias.",
     "Impedir o caimento das hastes florais."
 ],

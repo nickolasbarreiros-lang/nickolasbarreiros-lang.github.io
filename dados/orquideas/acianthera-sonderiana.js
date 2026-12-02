@@ -104,6 +104,79 @@ export const aciantheraSonderiana = {
     "Usar vaso profundo para uma planta pequena.",
     "Acumular sais sem lavar o suporte."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Florestas úmidas montanas; clima intermediário a fresco; a ficha já diz que a montanha favorece a floração e o calor noturno atrapalha no litoral.",
+    "litoralQuente": {
+      "indice": 58,
+      "estrelas": 3,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 3,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 2,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 86,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
 
     adaptacaoRegional: {
 

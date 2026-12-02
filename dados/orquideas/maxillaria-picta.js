@@ -73,8 +73,8 @@ export const maxillariaPicta = {
     "Replantar fora da emissão de raízes novas.",
     "Usar vaso grande que seca lentamente.",
     "Enterrar o rizoma e as flores basais.",
-    "Cultivar em sombra profunda.",
-    "Arrancar bainhas firmemente aderidas.",
+    "Manter a planta em sombra profunda.",
+    "Arrancar as bainhas firmemente aderidas ao pseudobulbo.",
     "Regar em excesso durante o frio.",
     "Aplicar adubo concentrado nas raízes.",
     "Dividir touceiras com poucas reservas."

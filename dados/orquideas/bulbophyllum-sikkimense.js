@@ -133,11 +133,11 @@ export const bulbophyllumSikkimense = {
     substrato: ["Casca de macadâmia média + casca de pinus média + perlita grossa + pequena fração de esfagno solto","Chips de coco médios lavados + perlita grossa + carvão vegetal miúdo + pequena fração de esfagno solto"],
     errosComuns: [
     "Impor frio intenso para estimular a floração.",
-    "Forçar repouso seco severo.",
-    "Cultivar em sombra profunda.",
+    "Forçar na planta um repouso seco severo.",
+    "Manter a planta em sombra profunda.",
     "Compactar o substrato sobre as raízes.",
     "Usar recipiente estreito para o rizoma.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Enterrar a base dos pseudobulbos.",
     "Deixar a montagem secar por vários dias."
 ],

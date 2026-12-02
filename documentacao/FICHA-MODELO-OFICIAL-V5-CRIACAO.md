@@ -19,21 +19,21 @@
 | `nome`, `genero`, `tipo`, `sinonimo` | campos estruturados | Nome aceito, autoria/sinônimos principais quando comprovados, espécie x híbrido x cf.; para híbridos confirmar registro RHS/OrchidRoots |
 | `descricao` — Sobre a espécie | **90–120** | Porte/arquitetura; hábito; número/tamanho/cor das flores e perfume quando comprovados; distribuição/habitat; ligação leve com cultivo; narrativa acessível, sem receita/adubação |
 | `caracteristicas` | **6–9 itens**, 2–8 palavras cada | Traços distintivos verificáveis; evitar repetição de adjetivos |
-| `origem`, `regiao`, `habitat` | habitat **25–60** | Distribuição, bioma, altitude apenas se documentada; epífita/terrestre/rupícola e microhabitat |
+| `origem`, `regiao`, `habitat` | habitat **mínimo 30; alvo 30–60** | Distribuição, bioma, altitude apenas se documentada; epífita/terrestre/rupícola e microhabitat |
 | `clima` | **12–30** | Faixa térmica descritiva, amplitude diurna/noturna, umidade/ventilação conforme evidência |
-| `climaFloracao` | **75–120** | Maturação, estação, luz, noites, repouso e limites das inferências; não inventar gatilho de floração |
-| `iluminacao.observacoes` | **70–110** | Intensidade, sombreamento como faixa inicial e não garantia, sinais de excesso/falta, segurança de sol direto |
+| `climaFloracao` | **mínimo 60; alvo 60–100** | Maturação, estação, luz, noites, repouso e limites das inferências; não inventar gatilho de floração |
+| `iluminacao.observacoes` | **mínimo 65; alvo 65–100** | Intensidade, sombreamento como faixa inicial e não garantia, sinais de excesso/falta, segurança de sol direto |
 | `iluminacao.horario` | campo padronizado | Apenas: "Somente início da manhã"; "Início da manhã ou final da tarde"; "Não permitido". Se `solDireto` = "Não permitido", horário também deve ser "Não permitido" |
-| `floracao` e `mesesFloracao` | **55–90** | Estação e meses sustentados por fonte e hemisfério; haste, duração e recorrência se documentadas; meses numéricos consistentes |
-| `rega` | **90–140** | Regra de secagem por suporte, crescimento/repouso, risco de saturação, sintomas e manejo em clima quente/frio |
-| `adubacao` | **90–140** | Orgânica, mineral/foliar, liberação lenta se adequada, concentração conservadora, sazonalidade, lavagem e cautelas; não prescrever dose específica sem base |
+| `floracao` e `mesesFloracao` | **mínimo 50; alvo 50–90** | Estação e meses sustentados por fonte e hemisfério; haste, duração e recorrência se documentadas; meses numéricos consistentes |
+| `rega` | **mínimo 80; alvo 80–130** | Regra de secagem por suporte, crescimento/repouso, risco de saturação, sintomas e manejo em clima quente/frio |
+| `adubacao` | **mínimo 90; alvo 90–140** | Orgânica, mineral/foliar, liberação lenta se adequada, concentração conservadora, sazonalidade, lavagem e cautelas; não prescrever dose específica sem base |
 | `suporte` | **35–80** ou lista | Formas principais e condicionais, motivos físicos e restrições |
-| `formasCultivo.resumo` | **35–65** | Perfil radicular e hídrico + justificativa da forma principal |
-| `formasCultivo.metodos[].texto` | **35–65 por método** | Vantagem, limitação e condições de uso; método ideal + alternativas relevantes; estrelas apenas quando justificadas independentemente |
+| `formasCultivo.resumo` | **mínimo 35; alvo 35–55** | Perfil radicular e hídrico + justificativa da forma principal |
+| `formasCultivo.metodos[].texto` | **suporte principal 40–65; cada alternativa 25–45** | Vantagem, limitação e condições de uso; método ideal + alternativas relevantes; estrelas apenas quando justificadas independentemente |
 | `substratoVisual.contexto` e `resumo` | **12–25 / 25–50** | Tipo de suporte, aeração/retenção, situação de uso |
-| `substratoVisual.justificativa` | **75–120** | Papel de cada material, granulometria, raízes, umidade, drenagem, riscos e recipiente; sem discurso interno sobre homologação |
+| `substratoVisual.justificativa` | **mínimo 60; alvo 60–90** | Papel de cada material, granulometria, raízes, umidade, drenagem, riscos e recipiente; sem discurso interno sobre homologação |
 | `substratoVisual.receitaTexto` | fórmula concisa | Receita principal por volume totalizando 100%, salvo montagem/raízes livres, quando a mistura para vaso deve ser explicitamente opcional |
-| `substratoVisual.itens[].finalidade` | **15–35 por ingrediente** | Função física, limite e preparo quando necessário; nomes e percentuais coincidem com receita |
+| `substratoVisual.itens[].finalidade` | **mínimo 20; alvo 20–40 por ingrediente** | Função física, limite e preparo quando necessário; nomes e percentuais coincidem com receita |
 | `substratoVisual.alerta` | **35–70** | Erros críticos, degradação, calor, compactação, manejo do suporte |
 | `substrato` — Outras misturas | **2 alternativas**, sem % no site | Alternativas realmente distintas, não duplicar principal; fundamento e limitações na matriz científica |
 | `errosComuns` | **exatamente 8 itens**, mínimo 5 palavras cada, frases curtas | Erros específicos e preventivos, simples e diretos; sem alongar nem repetir alertas genéricos. Um erro por frase, sem justificativa científica |
@@ -44,7 +44,7 @@
 | `substratoVisual.notaEvidencia` | **120–250**, ou documento externo mais extenso | Estado MACS, origem de percentuais, níveis A–D separados, limitações, fontes, número real de produtores, decisão e rastreabilidade |
 | `fotos` | **4 imagens verificadas** | Identificação segura, origem, licença/permissão, crédito, URL original, arquivo local e conferência visual |
 
-Os limites são **metas de padronização novas**, não regras que já estavam implantadas em todas as fichas anteriores.
+Os mínimos acima seguem o Protocolo V4.9 de 29/11/2026 (critério de aprovação); as faixas superiores são orientativas, exceto descrição e Dica de Ouro. Os limites são **metas de padronização novas**, não regras que já estavam implantadas em todas as fichas anteriores.
 
 ## 2. Índices matemáticos — definições oficiais
 ### IDC 3.2 — dificuldade (0–100)

@@ -72,9 +72,9 @@ export const neobenthamiaGracilis = {
         notaEvidencia: "MACS 1.1 — revisão documental: a ficha usa o nome aceito Polystachya neobenthamia (sin. Neobenthamia gracilis), espécie terrestre/rupícola de caules altos, requerendo estabilidade e drenagem. Vaso de barro 5 estrelas, plástico 4, cachepô e plástico vasado 3: hipótese horticultural sem comparação controlada. Receita visual 35% macadâmia média + 25% casca de arroz carbonizada + 20% perlita grossa + 20% fibra de coco grossa = 100%. Receita principal textual e visual concordam (35% macadâmia, 25% casca de arroz carbonizada, 20% perlita, 20% fibra de coco). As duas alternativas são qualitativas e não contêm macadâmia; não há equivalência quantitativa entre elas. POWO aceita Polystachya neobenthamia, com Neobenthamia gracilis como sinônimo homotípico; Flora of Tropical East Africa descreve faces rochosas expostas e saliências musgosas entre 450–1.800 m. IOSPE recomenda mistura à base de cascas em vaso, mas não a composição cadastrada. Sem evidência específica de produtores brasileiros para estes percentuais, nem comparação de suportes; meta de até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
     },
     "errosComuns": [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar solo argiloso ou recipiente sem drenagem.",
-    "Manter substrato permanentemente encharcado.",
+    "Manter o substrato permanentemente encharcado.",
     "Impor seca severa após a maturação.",
     "Cortar caules verdes com reservas.",
     "Deixar hastes altas sem sustentação.",

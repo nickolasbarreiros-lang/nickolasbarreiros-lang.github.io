@@ -69,10 +69,10 @@ export const howearaLavaBurst = {
     "Usar vaso grande para uma planta compacta.",
     "Manter substrato velho e compacto.",
     "Impor seca para estimular a floração.",
-    "Deixar pseudobulbos enrugarem repetidamente.",
-    "Cultivar em calor abafado.",
+    "Deixar os pseudobulbos enrugarem repetidamente.",
+    "Cultivar em local de calor abafado.",
     "Exagerar no bokashi ou adubo de liberação lenta.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Deixar água parada na base da touceira."
 ],
     dica: "🏆 Neste híbrido compacto, atualmente encontrado como Leomesezia Lava Burst, a melhor estratégia é manter crescimento contínuo, sem tentar induzir flores por seca prolongada. Use vaso pequeno, substrato arejado e luz filtrada abundante. Regue quando o material começar a perder umidade, evitando tanto encharcamento quanto desidratação repetida das raízes finas. Adube de forma diluída durante a brotação e preserve pseudobulbos maduros. Uma touceira bem estabelecida pode emitir novas hastes em diferentes épocas, conforme as condições de cultivo.",

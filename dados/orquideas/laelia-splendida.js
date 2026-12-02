@@ -77,12 +77,12 @@ export const laeliaSplendida = {
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); não equivale à homologação quantitativa de percentuais ou à superioridade comprovada de suportes. MACS 1.1 — revisão documental: Laelia splendida (sin. Schomburgkia splendida), epífita/rupícola robusta de hastes longas; alta luminosidade com aclimatação, suporte estável e raízes arejadas. Cachepô de Madeira bem vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% macadâmia média + 30% pinus médio + 20% perlita grossa compatível com cesto + 15% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/perlita/carvão/pequena fração de chips de coco grossos preparados e macadâmia/argila expandida/carvão/pinus grosso. Elas não fundamentam os percentuais visuais. Monitorar secagem, estabilidade e espaço para hastes. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
     },
     errosComuns: [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso profundo e pouco ventilado.",
-    "Manter raízes permanentemente molhadas.",
+    "Manter as raízes permanentemente molhadas.",
     "Dividir touceiras com poucas reservas.",
     "Replantar fora da emissão de raízes novas.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Impedir espaço para a próxima brotação.",
     "Expor ao sol direto forte sem aclimatação."
 ],

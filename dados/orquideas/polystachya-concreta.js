@@ -93,10 +93,10 @@ export const polystachyaConcreta = {
 
     errosComuns: [
     "Expor folhas ao sol direto forte.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter substrato fino e saturado.",
     "Deixar a montagem secar durante a brotação.",
-    "Impor repouso seco severo.",
+    "Impor à planta um repouso seco severo.",
     "Cortar a haste terminal antes da floração.",
     "Replantar fora da emissão de raízes novas.",
     "Deixar água parada nas bainhas dos brotos."

@@ -124,7 +124,7 @@ export const cattleyaGuttataVarCoerulea = {
     errosComuns: [
     "Deixar a planta balançar e romper raízes novas.",
     "Usar vaso leve que tomba com pseudobulbos altos.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande com centro sempre úmido.",
     "Manter substrato velho e decomposto.",
     "Secar demais durante a formação dos brotos.",

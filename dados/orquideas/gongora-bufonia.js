@@ -70,13 +70,94 @@ export const gongoraBufonia = {
     errosComuns: [
     "Usar vaso que bloqueia as hastes pendentes.",
     "Deixar raízes secarem por vários dias.",
-    "Manter substrato constantemente encharcado.",
-    "Cultivar em sombra profunda.",
+    "Manter o substrato constantemente encharcado.",
+    "Manter a planta em sombra profunda.",
     "Expor folhas ao sol direto forte.",
     "Deixar pseudobulbos abafados por substrato compacto.",
     "Movimentar a planta durante a formação das hastes.",
     "Dividir touceiras com poucas reservas."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Mata Atlântica úmida e sombreada, de baixa altitude a cerca de 850 m; clima quente a intermediário e úmido; a ficha diz ser adequada ao litoral, pedir proteção do frio prolongado na montanha e não precisar de repouso seco.",
+    "litoralQuente": {
+      "indice": 88,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 72,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Boa adaptação ao litoral quente: gosta de calor, umidade elevada e boa ventilação. Não precisa de repouso seco para florescer. Mantenha sombra clara, regue bem durante a formação dos pseudobulbos e mantenha a umidade equilibrada depois, sem deixar água parada."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se na montanha com proteção do frio prolongado e de noites muito frias. Floresce sem repouso seco, com umidade equilibrada o ano todo. Em dias frios, espace as regas, mantenha sombra clara e boa ventilação para o substrato escorrer e secar."
+    }
+  },
 
     dica: "🏆 O segredo desta Gongora é deixar espaço livre abaixo da planta para suas longas inflorescências pendentes. Prefira cesto suspenso ou recipiente elevado, verificando se as hastes poderão atravessar a borda sem dobrar ou quebrar. Mantenha raízes úmidas e bem ventiladas, com luz filtrada e regas regulares durante o crescimento. Não deixe o substrato compactar nem acumular água junto aos pseudobulbos. Evite movimentar a planta quando os botões estiverem se formando, pois as hastes são delicadas.",
     selosCultivo: {

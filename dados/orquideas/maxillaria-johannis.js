@@ -167,13 +167,13 @@ export const maxillariaJohannis = {
     "notaEvidencia": "Proposta técnica, não ensaio específico. Meta de 25 produtores não atingida; uma fonte comercial específica confirma drenagem, sombra e floração de verão. Direitos das três primeiras fotos pendentes; quarta foto CC BY-NC 4.0, uso exclusivamente não comercial. Fontes: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155113-2 ; https://www.orchidspecies.com/maxjohannis.htm ; https://www.orquidario4e.com.br/orquidea-maxillaria-robusta-ad. Referências gerais de suporte à mistura, não específicas da espécie: https://www.esalq.usp.br/biblioteca/sites/default/files/publicacoes-a-venda/pdf/SPR_Orquideas.pdf ; https://www.sosa.org.br/dicas-de-cultivo/ ; https://www.sistemafaep.org.br/wp-content/uploads/2026/01/PR.0397-Cultivo-de-Orquideas_web.pdf. O produtor consultado classifica o cultivo como fácil; IDC 40 é estimativa conservadora do projeto, não resultado de ensaio. Revisão dos três PDFs de 22/11/2026: IOSPE confirma 2 cm e meia-sombra; Singer & Koehler (2004) confirma ausência de recompensa aparente. Medidas vegetativas, autoria Schlechter e combinação Camaridium johannis do Gemini não corroboradas; percentuais de sombra e manejo de esfagno são estimativas práticas. Receita e índices mantidos por falta de evidência comparativa. Descrição morfológica da WFO consultada: confirma hábito rastejante, duas folhas e várias inflorescências por pseudobulbo; a direção do crescimento não é necessariamente horizontal. Revisão visual: exemplar fotografado com eixo ascendente; prioridade de montagem vertical é recomendação prática, não comparação experimental."
   },
   "errosComuns": [
-    "Enterrar o rizoma.",
-    "Escolher recipiente estreito.",
-    "Expor ao sol intenso.",
-    "Deixar o substrato saturado.",
-    "Impor seca prolongada.",
+    "Enterrar o rizoma no substrato.",
+    "Escolher um recipiente estreito demais.",
+    "Expor a planta ao sol intenso.",
+    "Deixar o substrato saturado de água.",
+    "Impor à planta uma seca prolongada.",
     "Usar chips de coco sem lavagem.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Replantar fora do início do enraizamento."
   ],
   "dica": "🏆 Observe a direção dos novos brotos e deixe espaço livre acima da planta para os novos crescimentos. Se cultivar em placa, uma camada fina e solta de esfagno junto às raízes ajuda quando a secagem é rápida, sem cobrir os brotos. Regue conforme a umidade real do suporte e evite replantios desnecessários. Anote as datas de floração, a temperatura e a duração das flores: esses registros ajudam a ajustar o manejo.",

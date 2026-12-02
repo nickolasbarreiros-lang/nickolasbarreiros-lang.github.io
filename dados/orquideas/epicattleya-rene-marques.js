@@ -70,10 +70,10 @@ export const epicattleyaReneMarques = {
         notaEvidencia: "MACS 1.1 — revisão documental: grex horticultural Epicattleya René Marqués, registrado em 1979, cruzamento Epidendrum pseudepidendrum x Cattleya Claesiana; genealogia não valida substratos. Ficha recomenda vaso de barro 5 estrelas, plástico vasado e cachepô madeira 4, placa/tronco 2. Receita 35% macadâmia média + 30% pinus médio + 20% perlita grossa + 15% carvão vegetal = 100%. AOS recomenda para Cattleya recipientes drenantes e substrato epífito aberto; é extrapolação parental, não experimento com o grex. Três produtores brasileiros identificados com orientações específicas: Orquídeas & Cia recomenda pinus com um pouco de esfagno; Orquidário Mogi Mirim cita pinus, carvão e esfagno; Merten Orquídeas enumera materiais possíveis, sem receita. Nenhum dos três publica percentuais da mistura 35/30/20/15; meta até 25 produtores com receita quantitativa não atingida. Percentuais e estrelas NÃO HOMOLOGADOS. Fontes gerais: https://www.aos.org/orchid-care/care-sheets/cattleya-culture-sheet ; https://www.orchids.org/grexes/epicattleya-rene-marques ; https://www.orquideacia.com.br/epicattleya-rene-marques ; https://www.orquidariomogimirim.com.br/epicattleya-rene-marques ; https://www.mertenorquideas.com.br/epicattleya-rene-marques-adulta ."
     },
     errosComuns: [
-    "Enterrar o rizoma.",
-    "Cultivar em sombra excessiva.",
+    "Enterrar o rizoma no substrato.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande com secagem lenta.",
-    "Manter substrato constantemente encharcado.",
+    "Manter o substrato constantemente encharcado.",
     "Exagerar no nitrogênio após a maturação.",
     "Tentar compensar pouca luz com adubo forte.",
     "Replantar fora da emissão de raízes novas.",

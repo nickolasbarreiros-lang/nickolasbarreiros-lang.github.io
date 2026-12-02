@@ -77,9 +77,9 @@ export const cattleyaWalkeriana = {
     "errosComuns": [
     "Cultivar com pouca luz e prejudicar a floração.",
     "Regar por calendário sem verificar a secagem.",
-    "Manter substrato constantemente úmido.",
+    "Manter o substrato constantemente úmido.",
     "Usar vaso grande e profundo.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Confundir repouso com abandono das regas.",
     "Replantar fora da emissão de raízes novas.",
     "Exagerar no nitrogênio após a maturação."

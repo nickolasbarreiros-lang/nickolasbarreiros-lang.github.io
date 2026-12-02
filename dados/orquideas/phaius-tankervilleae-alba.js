@@ -80,9 +80,9 @@ export const phaiusTankervilleaeAlba = {
     "Plantar em substrato pobre ou compactado.",
     "Deixar secar durante a expansão das folhas.",
     "Manter água parada no fundo do recipiente.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Expor ao sol forte sem aclimatação.",
-    "Acumular sais de fertilizante.",
+    "Deixar sais de fertilizante acumularem no substrato.",
     "Enterrar profundamente a base dos brotos."
 ],
     "dica": "🏆 Esta orquídea terrestre de grande porte precisa de espaço para formar folhas largas e pseudobulbos capazes de sustentar hastes florais altas. Use recipiente amplo e estável, com substrato orgânico rico, solto e bem drenado. Durante o crescimento, mantenha umidade regular e nutrição equilibrada, sem deixar água estagnada no fundo. Ofereça luz filtrada abundante e proteja folhas do sol forte. Evite dividir a planta em fragmentos pequenos: touceiras maduras acumulam reservas para florações mais vigorosas.",

@@ -149,8 +149,8 @@ export const bulbophyllumElassonotum = {
     "Usar vaso profundo e pouco ventilado.",
     "Deixar raízes secarem por vários dias.",
     "Combinar calor, umidade e ar parado.",
-    "Cultivar em sombra profunda.",
-    "Forçar repouso seco prolongado.",
+    "Manter a planta em sombra profunda.",
+    "Forçar na planta um repouso seco prolongado.",
     "Bloquear o espaço das hastes pendentes."
 ],
     dica: "🏆 Nesta espécie de inflorescências arqueadas ou pendentes, escolha o suporte pensando também no espaço necessário para as hastes florais. Um recipiente raso ou montagem permite ao rizoma rastejar sem enterrar os pseudobulbos. Mantenha umidade regular e boa ventilação, evitando tanto substrato compacto quanto secagem prolongada. Em locais quentes, proteja o suporte do sol que aquece demais as raízes. Não imponha um repouso seco rígido: acompanhe o ritmo dos brotos e ajuste as regas à atividade da planta.",

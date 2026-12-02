@@ -96,7 +96,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
     "notaEvidencia": "MACS 1.1: POWO/Kew aceita Cattleya tigrina e trata C. leopoldii como sinônimo. AOS recomenda especificamente vaso de barro, drenagem central ampliada e casca/coco grosso para C. tigrina: https://www.aos.org/explore-orchids/cattleya-alliance/cattleya-tigrina . Fontes comerciais Mogi Mirim, Bioma Plantas e Matsuoka são citadas anteriormente para a espécie ou formas afins, sem reconfirmação individual nesta passagem; nenhuma receita percentual específica para o cultivar foi comprovada. A referência institucional atribuída ao Missouri Botanical Garden usa genericamente para Cattleyas cinco partes de casca de abeto média para uma de carvão horticultural; a substituição por pinus grosso nesta ficha é adaptação técnica: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . Receita 83,3/16,7 é adaptação de referência genérica de grupo, NÃO HOMOLOGAÇÃO experimental para C. tigrina ou Dark Princess. Duas alternativas qualitativas sem percentuais; escores 82/79/78 heurísticos e meta 25 produtores não atingida."
 },
     "errosComuns": [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso leve para pseudobulbos altos.",
     "Deixar os brotos sem tutoramento.",
     "Amarrar brotos com pressão excessiva.",

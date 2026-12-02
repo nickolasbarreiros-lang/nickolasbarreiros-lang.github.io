@@ -329,14 +329,14 @@ export const dendrobiumAphyllum = {
   },
   "dica": "Observe a maturação dos caules, e não apenas o calendário, para decidir quando reduzir a rega. Durante o crescimento, ofereça água e nutrientes regularmente. Depois da queda natural das folhas, suspenda a adubação e reduza a hidratação, evitando que os caules murchem excessivamente. Preserve as hastes antigas, pois armazenam reservas e podem produzir flores. Um cachepô suspenso permite apreciar a cascata floral sem dobrar os caules.",
   "errosComuns": [
-    "Cortar caules sem folhas",
-    "Regar excessivamente no repouso",
-    "Adubar durante o repouso",
-    "Desidratar caules em excesso",
-    "Restringir caules pendentes",
-    "Manter em sombra profunda",
-    "Usar mistura compacta",
-    "Expor a geadas"
+    "Cortar os caules que estão sem folhas",
+    "Regar excessivamente a planta no repouso",
+    "Adubar a planta durante o repouso",
+    "Deixar os caules desidratarem em excesso",
+    "Restringir o crescimento dos caules pendentes",
+    "Manter a planta em sombra profunda",
+    "Usar uma mistura muito compacta",
+    "Expor a planta a geadas"
   ],
   "revisaoCientificaIAR": {
     "nome": "Dendrobium aphyllum (Roxb.) C.E.C.Fisch.",

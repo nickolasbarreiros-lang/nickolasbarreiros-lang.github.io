@@ -72,12 +72,12 @@ export const coelogyneOvalisVarMiniatum = {
         "notaEvidencia": "MACS 1.1 — Evidência quantitativa publicada para o GÊNERO, não para esta espécie: AOS Coelogyne Culture Sheet descreve casca de pinus/perlita 3:1 (75/25), https://www.aos.org/orchid-care/care-sheets/coelogyne-culture-sheet. Quatro produtores brasileiros com orientação qualitativa para C. ovalis: Orquidário 4 Estações (pinus em cachepô/placa), Graças Garden (casca, carvão, coco, pedras e esfagno), Orquidário Aparecida (montagem em madeira) e Orquidário Mantovani (opções de recipiente); nenhum publica proporções específicas. POWO reconhece C. ovalis, mas ‘Miniatum’ não é variedade botânica formal confirmada para o exemplar. A receita principal é documentada somente em nível de gênero; não homologada experimentalmente para a espécie. Alternativas qualitativas sem percentuais inventados. Montagem e estrelas não validadas por ensaio comparativo."
     },
     "errosComuns": [
-    "Enterrar o rizoma rastejante.",
+    "Enterrar o rizoma rastejante no substrato.",
     "Usar vaso profundo com pouca ventilação.",
     "Cultivar em calor noturno abafado.",
     "Deixar raízes secarem por muitos dias.",
     "Compactar esfagno sobre as raízes.",
-    "Acumular sais de fertilizante.",
+    "Deixar sais de fertilizante acumularem no substrato.",
     "Replantar fora da emissão de raízes novas.",
     "Confundir diferenças de flores com simples variação de cor."
 ],

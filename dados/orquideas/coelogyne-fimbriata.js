@@ -75,12 +75,12 @@ export const coelogyneFimbriata = {
     },
     "errosComuns": [
     "Usar vaso profundo para rizoma rastejante.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Impedir o avanço horizontal dos brotos.",
     "Deixar raízes secarem por muitos dias.",
-    "Manter o substrato encharcado.",
-    "Cultivar em calor abafado.",
-    "Manter sombra profunda.",
+    "Manter o substrato sempre encharcado.",
+    "Cultivar em local de calor abafado.",
+    "Manter a planta em sombra profunda.",
     "Dividir a touceira em pedaços pequenos."
 ],
     "dica": "🏆 O segredo desta espécie é oferecer superfície horizontal para o rizoma rastejante avançar. Prefira placa larga, cesto raso ou recipiente baixo, deixando a frente de crescimento voltada para uma área livre. Não enterre o rizoma: as raízes devem receber umidade regular, mas também bastante oxigênio. Em ambientes quentes, acompanhe a secagem do suporte e aumente a ventilação antes de adicionar mais material retentor. Evite divisões frequentes; uma colônia estabelecida pode sustentar várias frentes de crescimento e floração.",

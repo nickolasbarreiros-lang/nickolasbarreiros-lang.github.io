@@ -45,12 +45,93 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
     "Expor a temperaturas prolongadas abaixo de 15 °C.",
     "Impor seca severa durante o crescimento.",
     "Usar água salina ou acumular sais no substrato.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Somar adubos de liberação lenta sem ajustar doses.",
     "Manter raízes abafadas em substrato degradado.",
-    "Cultivar com pouca luminosidade.",
+    "Manter a planta com pouca luminosidade.",
     "Esperar que todas as mudas self sejam idênticas."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Florestas úmidas de baixa altitude, clima quente sem seca prolongada; a ficha diz que o litoral quente favorece a floração e que a montanha pede proteção contra noites frias.",
+    "litoralQuente": {
+      "indice": 97,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 5,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 5,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 47,
+      "estrelas": 3,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 2,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 2,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 2,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Excelente adaptação ao litoral quente: gosta de calor constante, umidade equilibrada e muita luz filtrada. Floresce bem com pseudobulbos maduros e raízes saudáveis. Evite sombra demais e ar parado, não deixe passar por seca prolongada e mantenha as raízes sempre arejadas durante o crescimento."
+    },
+    "montanhaFrio": {
+      "texto": "Adaptação difícil na montanha: gosta de calor constante, e as noites frias atrapalham o crescimento e a floração. Proteja do frio, mantenha o ponto mais quente e claro e espace as regas em dias frios e chuvosos, sem deixar a planta secar por muito tempo."
+    }
+  },
     "dica": "🏆 Nesta progênie de Cattleya violacea, preserve raízes ativas e evite o repouso seco típico de espécies de regiões sazonais. Mantenha calor, umidade atmosférica e ventilação, com regas frequentes durante o crescimento e secagem adequada entre elas. Use água de baixa salinidade e adubação diluída, lavando periodicamente o substrato para evitar acúmulo de sais. Como as plantas resultam de autofecundação, podem apresentar diferenças de vigor e floração. Ajuste o manejo à resposta do exemplar, não apenas ao nome do cruzamento.",
     formasCultivo: {
         "perfilVisual": "cattleya",

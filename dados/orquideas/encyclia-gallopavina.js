@@ -75,11 +75,11 @@ export const encycliaGallopavina = {
         notaEvidencia: "MACS 1.1 — revisão documental: Encyclia gallopavina, epífita de raízes grossas e pseudobulbos robustos, exige boa aeração e secagem entre regas sem repouso seco rígido. Suportes cachepô madeira e vaso barro 5 estrelas, placa/tronco e plástico vasado 4; notas horticulturais não homologadas. Receita visual 35% macadâmia média + 30% pinus médio + 20% perlita grossa + 15% carvão = 100%; receitaTexto e itens concordam. Receita principal textual e visual coincidem; duas alternativas qualitativas distintas são apresentadas separadamente. Granulometria e secagem em cachepô versus barro carecem de validação por evidências específicas; meta até 25 produtores brasileiros específicos não atingida. POWO aceita E. gallopavina e registra E. purpurachyla como sinônimo heterotípico, além do basiônimo Epidendrum gallopavinum. Flora do Brasil 2020 descreve sépalas/pétalas verde-oliva e lobo mediano rosado de margem branca, com ocorrências confirmadas no Sudeste. IOSPE registra pseudobulbos esféricos bifoliados, inflorescência paniculada de até 90 cm, até 50 flores de 3 cm e fragrância de chá. Estudo brasileiro em Ornamental Horticulture sobre adubação e substrato examinou híbrido de Encyclia, não a espécie; não constitui homologação. Zero produtores brasileiros com receita quantitativa específica verificados nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
     },
     errosComuns: [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande para a massa radicular.",
     "Manter substrato velho e decomposto.",
-    "Deixar raízes continuamente encharcadas.",
-    "Enterrar o rizoma.",
+    "Deixar as raízes continuamente encharcadas.",
+    "Enterrar o rizoma no substrato.",
     "Reduzir água antes de amadurecer os brotos.",
     "Exagerar no nitrogênio após a maturação.",
     "Impedir espaço vertical para hastes altas."

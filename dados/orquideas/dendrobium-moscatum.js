@@ -74,7 +74,7 @@ export const dendrobiumMoscatum = {
     "errosComuns": [
     "Instalar a planta sem espaço para hastes arqueadas.",
     "Impedir o caimento natural das hastes.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Encharcar raízes durante o repouso.",
     "Cortar hastes antigas ainda firmes.",
     "Reduzir água antes da maturação dos brotos.",

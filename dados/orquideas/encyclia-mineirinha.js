@@ -64,10 +64,10 @@ export const encycliaMineirinha = {
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). Receita 35% macadâmia + 30% pinus + 20% perlita + 15% carvão = 100%, sem ensaio quantitativo. Quatro suportes sem estrelas comparativas. Orquidário Wolf confirma cruzamento E. patens × E. oliveirana e variação floral, mas não valida percentuais nem hierarquia de suportes. POWO confirma a ecologia dos parentais. Não comprovados registro RHS do nome comercial, premiação AOS específica ou confronto individualizado com 25 produtores brasileiros."
     },
     errosComuns: [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande com secagem lenta.",
-    "Manter substrato compacto.",
-    "Enterrar o rizoma.",
+    "Manter o substrato muito compacto.",
+    "Enterrar o rizoma no substrato.",
     "Deixar água acumulada no fundo do vaso.",
     "Cobrir raízes com esfagno denso.",
     "Reduzir regas durante o crescimento ativo.",

@@ -36,11 +36,11 @@ export const pinaliaElata = {
  errosComuns:[
     "Usar esfagno comprimido e vaso profundo.",
     "Deixar água parada no cachepô.",
-    "Cultivar em ambiente abafado.",
+    "Cultivar em ambiente abafado, sem circulação de ar.",
     "Expor ao sol forte sem aclimatação.",
     "Regar intensamente durante crescimento lento.",
     "Suspender toda irrigação apesar da desidratação.",
-    "Dividir touceiras pequenas.",
+    "Dividir touceiras ainda pequenas demais.",
     "Enterrar a base dos novos brotos."
 ],
  metodologiaAvaliacoes:"Cultivo: IDC 33/100 (4/5), recalculado com menor dificuldade de rega e floração à luz de relato prático de cultivo; raízes finas exigem drenagem. Floração: 4/5 por produção abundante e relato de 11 hastes em uma touceira. Perfume: 5/5 por relatos independentes de fragrância intensa, sem medição instrumental. Luz e água: 3/5 por requererem ajustes de manejo. Raridade: 3/5 como avaliação horticultural, sem levantamento amplo de mercado. Estrelas são rubricas qualitativas, enquanto IDC e IAR são cálculos ponderados com evidência limitada.",

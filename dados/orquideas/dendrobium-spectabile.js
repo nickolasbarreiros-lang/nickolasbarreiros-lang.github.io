@@ -76,11 +76,11 @@ export const dendrobiumSpectabile = {
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); receita e comparação de suportes sem validação quantitativa. AOS indica redução sazonal moderada de água e noites um pouco mais frescas para favorecer floração, não seca severa. MACS 1.1 — revisão documental: Dendrobium spectabile, epífita tropical robusta, requer suporte firme, raízes ventiladas e água regular durante o crescimento, sem repouso seco severo. Cachepô de Madeira robusto e bem vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% macadâmia grossa + 30% pinus grosso + 20% perlita grossa compatível com cachepô + 15% carvão vegetal médio/grosso = 100%. Exatamente duas outras misturas qualitativas distintas: chips de coco grossos preparados/macadamia/carvão/argila expandida e pinus grosso/carvão/brita fina-média lavada e sem pó. Não fundamentam os percentuais visuais. Monitorar secagem e peso do conjunto em plantas adultas. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
     },
     errosComuns: [
-        "Cultivar em sombra excessiva",
+        "Manter a planta em sombra excessiva",
         "Usar substrato fino e compactado",
         "Deixar novos brotos secarem durante crescimento ativo",
-        "Manter raízes permanentemente encharcadas",
-        "Forçar repouso seco severo",
+        "Manter as raízes permanentemente encharcadas",
+        "Forçar na planta um repouso seco severo",
         "Cortar hastes antigas ainda firmes",
         "Replantar fora do início da emissão de novas raízes",
         "Subestimar o tamanho e o peso da planta adulta"

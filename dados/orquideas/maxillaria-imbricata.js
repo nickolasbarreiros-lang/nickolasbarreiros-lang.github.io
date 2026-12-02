@@ -332,14 +332,14 @@ export const maxillariaImbricata = {
   },
   "dica": "Instale a planta em uma placa suspensa ou outro suporte que permita aos crescimentos se alongarem sem obstáculos. Evite dobrar os rizomas ou cobrir os pseudobulbos com substrato. Em ambientes quentes, acompanhe diariamente a velocidade de secagem e ajuste a rega à umidade real das raízes. Registre a época de abertura das flores, a temperatura e sua duração, pois essas observações ajudam a ajustar o manejo.",
   "errosComuns": [
-    "Enterrar pseudobulbos",
-    "Dobrar rizomas pendentes",
+    "Enterrar os pseudobulbos no substrato",
+    "Dobrar os rizomas pendentes ao fixar a planta",
     "Usar recipiente que bloqueie crescimento",
-    "Expor ao sol intenso",
-    "Impor seca prolongada",
-    "Compactar esfagno",
-    "Manter raízes saturadas",
-    "Cortar crescimentos saudáveis"
+    "Expor a planta ao sol intenso",
+    "Impor à planta uma seca prolongada",
+    "Compactar o esfagno ao redor das raízes",
+    "Manter as raízes saturadas de água",
+    "Cortar os crescimentos que estão saudáveis"
   ],
   "revisaoCientificaIAR": {
     "nome": "Maxillaria imbricata Barb.Rodr.",

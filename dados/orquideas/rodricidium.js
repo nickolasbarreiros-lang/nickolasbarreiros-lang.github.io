@@ -75,14 +75,14 @@ export const rodricidium = {
         notaEvidencia: "MACS 1.1 — Rodricidium é notogênero híbrido Oncidium × Rodriguezia, sem grex/parentais específicos identificados. Cachepô de Madeira pequeno e vazado é suporte sugerido, com estrelas dos suportes não atribuídas por ausência de avaliação individual fundamentada. Receita visual e textual coincidem: 35% pinus médio + 30% chips coco médios preparados + 25% perlita grossa compatível com recipiente + 10% carvão vegetal médio = 100%. Duas alternativas qualitativas sem percentuais; somente a receita principal é quantificada. Não são a origem dos percentuais visuais. Secagem em 1–2 dias é contextual, não universal. Sem identificação do grex, ensaio quantitativo ou consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS. ERRATA MACS 1.1 (2026-11-04): duas misturas alternativas sem percentuais; somente a principal totaliza 100%. Materiais escolhidos por adequação horticultural, não por disponibilidade de assets. Revisão corretiva aprovada na execução Chromium 41836563703; alterações posteriores exigem nova validação."
     },
     "errosComuns": [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande com secagem lenta.",
-    "Manter substrato compactado.",
-    "Deixar raízes constantemente encharcadas.",
-    "Impor seca prolongada.",
-    "Cortar hastes ainda verdes.",
+    "Manter o substrato muito compactado.",
+    "Deixar as raízes constantemente encharcadas.",
+    "Impor à planta uma seca prolongada.",
+    "Cortar as hastes enquanto ainda estão verdes.",
     "Replantar fora da emissão de raízes novas.",
-    "Enterrar o rizoma."
+    "Enterrar o rizoma no substrato."
 ],
     "dica": "🏆 Como Rodricidium reúne híbridos de Oncidium e Rodriguezia, observe o crescimento do exemplar antes de estabelecer uma rotina rígida. O momento mais seguro para replante costuma ser o início da emissão de raízes novas. Use recipiente proporcional e substrato aberto, mantendo luz filtrada abundante, ventilação e regas regulares durante a brotação. Deixe espaço para hastes arqueadas ou pendentes, conforme o híbrido. Evite dividir plantas pequenas: pseudobulbos maduros e raízes ativas são importantes para uma floração vigorosa.",
     revisaoCientificaIAR: {

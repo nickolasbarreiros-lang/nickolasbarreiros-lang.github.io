@@ -75,10 +75,10 @@ export const colmanaraWildcat = {
     "errosComuns": [
     "Replantar quando raízes novas já estão longas.",
     "Usar vaso grande que demora a secar.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Manter substrato velho e compactado.",
-    "Cultivar em sombra profunda.",
-    "Acumular sais de fertilizante.",
+    "Manter a planta em sombra profunda.",
+    "Deixar sais de fertilizante acumularem no substrato.",
     "Deixar água parada nos brotos.",
     "Confundir raízes perdidas com falta de rega."
 ],

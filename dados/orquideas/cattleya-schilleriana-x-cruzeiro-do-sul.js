@@ -41,9 +41,9 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
     "Replantar sem início de raízes novas.",
     "Usar vaso grande com secagem lenta.",
     "Manter substrato velho e decomposto.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Regar por calendário sem verificar a secagem.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Deixar a planta solta após o replante.",
     "Dividir touceira antes de acumular reservas."
 ],

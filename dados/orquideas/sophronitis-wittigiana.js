@@ -74,9 +74,9 @@ export const sophronitisWittigiana = {
     "Cultivar em noites quentes e abafadas.",
     "Usar vaso grande com substrato compacto.",
     "Compactar esfagno ao redor do rizoma.",
-    "Manter raízes constantemente encharcadas.",
+    "Manter as raízes constantemente encharcadas.",
     "Compensar calor com sombra profunda.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Replantar a touceira com frequência.",
     "Deixar a montagem secar por vários dias."
 ],

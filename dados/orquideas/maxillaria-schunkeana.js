@@ -67,9 +67,9 @@ export const maxillariaSchunkeana = {
     },
     errosComuns: [
     "Expor folhas ao sol direto forte.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Usar vaso grande com secagem lenta.",
-    "Manter substrato permanentemente encharcado.",
+    "Manter o substrato permanentemente encharcado.",
     "Deixar a touceira secar por muitos dias.",
     "Usar mistura fina e compactada.",
     "Cultivar em ambiente quente e abafado.",

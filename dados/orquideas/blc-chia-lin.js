@@ -129,6 +129,87 @@ export const blcChiaLin = {
     "Replantar sem observar a emissão de raízes novas.",
     "Forçar repouso seco sem considerar o ritmo do clone."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Híbrido da aliança Cattleya, quente a intermediário; floresce em litoral e montanha, protegido do frio intenso. Habitat vem dos parentais.",
+    "litoralQuente": {
+      "indice": 86,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 70,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se muito bem ao litoral quente: o calor e a luz alta combinam com a linhagem Cattleya. Não depende de frio para florescer; precisa de pseudobulbos bem maduros e muita claridade filtrada. Mantenha ventilação forte, evite abafamento e reduza a adubação depois do crescimento."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se bem à montanha se for protegida do frio intenso e de noites muito frias. Floresce sem precisar de frio, desde que os pseudobulbos amadureçam e receba muita claridade. Em dias frios e úmidos, espace as regas e mantenha ventilação para o substrato secar."
+    }
+  },
 
     dica: "🏆 Para obter flores grandes neste híbrido da aliança Cattleya, cuide primeiro da qualidade do crescimento novo. Mantenha luz forte filtrada, boa ventilação e regas abundantes quando raízes e brotos estiverem ativos, permitindo secagem parcial entre elas. Evite excesso de nitrogênio e vasos desproporcionais, que favorecem crescimento desequilibrado ou umidade persistente. Não force repouso seco sem observar a resposta do clone. Pseudobulbos firmes, folhas saudáveis e raízes novas indicam condições mais promissoras para a próxima floração.",
     selosCultivo: {

@@ -130,7 +130,7 @@ export const bulbophyllumRothschildianum = {
     "Usar vaso estreito para o rizoma rastejante.",
     "Cultivar em calor abafado e sem ventilação.",
     "Expor folhas ao sol direto forte.",
-    "Aplicar fertilizante muito concentrado.",
+    "Aplicar fertilizante muito concentrado sobre as raízes.",
     "Enterrar a base dos pseudobulbos.",
     "Impedir a abertura das flores pendentes."
 ],

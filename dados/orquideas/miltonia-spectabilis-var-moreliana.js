@@ -74,8 +74,8 @@ export const miltoniaSpectabilisVarMoreliana = {
     "errosComuns": [
     "Usar vaso fundo e substrato compacto.",
     "Deixar faltar água durante a expansão foliar.",
-    "Cultivar em sombra excessiva.",
-    "Aplicar fertilizante concentrado.",
+    "Manter a planta em sombra excessiva.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Dividir touceiras em brotos isolados.",
     "Bloquear a frente de crescimento no vaso.",
     "Manter raízes encharcadas durante noites quentes.",

@@ -42,15 +42,96 @@ export const cattleyaViolaceaFFlamea = {
     "substrato": ["Casca de pinus média + Fibra de coco lavada + Carvão vegetal médio + Casca de arroz carbonizada","Casca de macadâmia média + Casca de pinus média + Fibra de coco lavada + Carvão vegetal médio"],
 
     "errosComuns": [
-    "Expor a frio prolongado.",
-    "Impor repouso seco severo.",
+    "Expor a planta a frio prolongado.",
+    "Impor à planta um repouso seco severo.",
     "Deixar raízes secas por vários dias no crescimento.",
-    "Manter substrato permanentemente saturado.",
-    "Cultivar em sombra profunda.",
+    "Manter o substrato permanentemente saturado.",
+    "Manter a planta em sombra profunda.",
     "Manter umidade elevada sem ventilação.",
     "Deixar água acumulada no rizoma.",
     "Replantar fora da emissão de raízes novas."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Florestas quentes e úmidas do nível do mar a cerca de 700 m, noites quentes; a ficha diz ser muito adequada ao litoral e ter dificuldade para florescer na montanha se esfriar demais.",
+    "litoralQuente": {
+      "indice": 97,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 5,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 5,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 47,
+      "estrelas": 3,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 2,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 2,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 2,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Excelente adaptação ao litoral quente: gosta de calor e umidade, inclusive com noites quentes. Floresce bem com boa claridade, ventilação e umidade regular. Evite apenas sombra demais e ar parado, e mantenha as raízes sempre úmidas durante o crescimento dos brotos."
+    },
+    "montanhaFrio": {
+      "texto": "Adaptação difícil na montanha: a planta vem de clima quente e úmido, e a queda de temperatura pode atrapalhar a floração. Proteja do frio e das noites frias, mantenha o ponto mais quente e claro e espace as regas em dias frios e chuvosos."
+    }
+  },
     "dica": "🏆 Esta Cattleya de florestas tropicais quentes não deve receber o mesmo repouso seco aplicado a espécies de ambientes mais sazonais. Mantenha calor, boa umidade atmosférica e circulação de ar, com regas frequentes durante o crescimento e secagem adequada das raízes entre elas. Prefira cesto ventilado ou vaso com drenagem eficiente. Evite noites frias e substrato constantemente encharcado. A coloração flamea é característica genética do exemplar: o manejo correto favorece vigor e floração, mas não cria o padrão floral.",
     formasCultivo: {
         perfilVisual: "cattleya",

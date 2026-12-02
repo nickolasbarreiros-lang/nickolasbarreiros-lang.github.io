@@ -95,9 +95,9 @@ export const cattleyaLueddemannianaTipo = {
     "Cortar espata seca sem verificar botões internos.",
     "Deixar água acumulada dentro da espata.",
     "Manter o substrato constantemente molhado.",
-    "Cultivar com pouca luminosidade.",
-    "Usar vaso excessivamente grande.",
-    "Enterrar o rizoma.",
+    "Manter a planta com pouca luminosidade.",
+    "Usar um vaso excessivamente grande.",
+    "Enterrar o rizoma no substrato.",
     "Impor seca absoluta no repouso.",
     "Replantar fora da emissão de raízes novas."
 ],

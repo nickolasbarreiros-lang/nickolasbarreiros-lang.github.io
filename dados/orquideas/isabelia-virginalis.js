@@ -65,9 +65,9 @@ export const isabeliaVirginalis = {
     },
     errosComuns: [
     "Remover as bainhas fibrosas dos pseudobulbos.",
-    "Enterrar o rizoma rastejante.",
+    "Enterrar o rizoma rastejante no substrato.",
     "Compactar esfagno ao redor da colônia.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter a touceira constantemente molhada.",
     "Deixar raízes secarem por muitos dias.",
     "Usar vaso grande e profundo.",

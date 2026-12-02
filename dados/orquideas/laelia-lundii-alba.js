@@ -5,13 +5,94 @@ export const laeliaLundiiAlba = {
     errosComuns: [
     "Usar vaso grande e profundo.",
     "Compactar esfagno sobre raízes finas.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Deixar a montagem secar por vários dias.",
-    "Impor repouso seco severo.",
+    "Impor à planta um repouso seco severo.",
     "Manter raízes encharcadas em noites frias.",
-    "Dividir touceiras pequenas.",
+    "Dividir touceiras ainda pequenas demais.",
     "Tratar a forma alba como mais tolerante à sombra."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Matas úmidas a sazonalmente secas, cerca de 740 a 1.000 m, clima quente a intermediário e bem ventilado; floresce em litoral e montanha com proteção do frio intenso.",
+    "litoralQuente": {
+      "indice": 75,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 3,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 81,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Boa adaptação ao litoral quente, com ventilação forte e muita claridade filtrada. Não precisa de frio para florescer. Mantenha regas regulares no crescimento, reduza depois da maturação dos pseudobulbos e evite local abafado, que favorece doenças, e não deixe água parada junto à base dos pseudobulbos."
+    },
+    "montanhaFrio": {
+      "texto": "Ótima adaptação à montanha, de clima quente a intermediário, desde que proteja do frio intenso e de noites muito frias. Floresce com claridade filtrada e boa ventilação. Em dias frios e úmidos, espace as regas para o substrato secar entre uma e outra."
+    }
+  },
 
     dica: "🏆 A forma alba de Cattleya lundii precisa dos mesmos cuidados básicos da espécie, independentemente da cor clara das flores. Mantenha a touceira compacta em suporte durável ou vaso pequeno, com rizoma superficial e raízes ventiladas. Ofereça luminosidade intensa filtrada e regas regulares durante a brotação, permitindo secagem rápida. Evite separar pequenos grupos de pseudobulbos apenas para multiplicar a planta: divisões frágeis podem demorar a florescer. Preserve raízes ativas e reduza a água gradualmente quando o crescimento desacelerar.",
     id: "laelia-lundii-alba",

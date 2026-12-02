@@ -74,7 +74,7 @@ export const notyliaPubescens = {
     "Usar vaso fundo que bloqueia hastes pendentes.",
     "Encostar inflorescências em paredes ou prateleiras.",
     "Expor folhas ao sol direto.",
-    "Aplicar fertilizante concentrado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Deixar água acumulada na base das folhas.",
     "Permitir seca prolongada durante a formação dos botões.",
     "Mover a planta repetidamente na formação das hastes.",

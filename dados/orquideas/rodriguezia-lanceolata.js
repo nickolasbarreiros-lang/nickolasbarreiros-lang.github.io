@@ -75,10 +75,10 @@ export const rodrigueziaLanceolata = {
         notaEvidencia: "MACS 1.1: pinus/perlita documentados em orientação horticultural específica, esfagno/carvão por inferência; composição completa D quanto à especificidade e percentuais D, NÃO HOMOLOGADOS. Montagem em madeira documentada por produtores brasileiros; estrelas de suporte D preservadas. A receita de recipiente não deve ser aplicada à placa/tronco. Matriz: auditorias/MACS-1.1-MATRIZ-030-RODRIGUEZIA-LANCEOLATA.md."
     },
     "errosComuns": [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande com secagem lenta.",
     "Manter substrato velho e compacto.",
-    "Deixar raízes constantemente encharcadas.",
+    "Deixar as raízes constantemente encharcadas.",
     "Encostar bokashi diretamente nas raízes.",
     "Molhar flores durante a noite.",
     "Cortar hastes antes de secarem.",

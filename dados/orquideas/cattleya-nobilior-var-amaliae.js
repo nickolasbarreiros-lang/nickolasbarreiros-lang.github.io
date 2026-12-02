@@ -77,13 +77,94 @@ export const cattleyaNobiliorVarAmaliae = {
     errosComuns: [
     "Manter regas intensas após a maturação dos brotos.",
     "Impor seca extrema durante o crescimento ativo.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso fechado que retém água por dias.",
     "Manter raízes úmidas durante noites frias.",
     "Replantar fora da emissão de raízes novas.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Forçar floração com adubo concentrado."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Epífita de cerrado até cerca de 900 m, clima quente, muita luz e inverno seco; a ficha diz que o litoral favorece se o ritmo úmido e seco for respeitado e que a montanha pede proteção do frio.",
+    "litoralQuente": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 66,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 3,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 5,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 5,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se bem ao litoral quente, com muita luz e ventilação. Para florescer, precisa de estações definidas: crescimento úmido e inverno mais seco. Respeite esse ritmo, reduzindo as regas depois da maturação, e evite abafamento e sombra, que atrapalham a floração."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se na montanha com cuidados: gosta de clima quente e muita luz. Proteja do frio intenso e de noites úmidas e frias. Para florescer, mantenha o ritmo de crescimento úmido e inverno mais seco, com poucas regas no frio e ventilação constante."
+    }
+  },
 
     dica: "🏆 O diferencial desta Cattleya de ambientes sazonalmente secos é respeitar a alternância entre crescimento e maturação. Durante a emissão de raízes e brotos, ofereça água suficiente e boa ventilação. Quando o crescimento terminar, reduza gradualmente a frequência das regas, observando a firmeza dos pseudobulbos, sem provocar desidratação extrema. Prefira suporte ou recipiente que seque rapidamente e mantenha luminosidade elevada, com adaptação ao sol suave. Excesso de umidade persistente na fase de repouso pode comprometer raízes e floração.",
     selosCultivo: {

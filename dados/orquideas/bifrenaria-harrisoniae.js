@@ -82,6 +82,79 @@ export const bifrenariaHarrisoniae = {
     "Dividir touceiras pequenas antes de acumularem reservas."
 ],
     dica: "🏆 A diferença nesta espécie está em combinar claridade elevada com raízes que sequem sem ficar abafadas. Seus pseudobulbos robustos permitem alguma oscilação de umidade, mas não justificam abandono das regas durante o crescimento. Use vaso ou cesto estável, com substrato grosso e drenagem rápida, e evite replantar enquanto não houver novas raízes. Aumente a luz gradualmente, observando a folhagem para prevenir queimaduras. Preserve uma touceira madura: divisões frequentes reduzem o vigor e podem atrasar a floração.",
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Ampla variação de altitude, clima quente a intermediário com noites frescas bem-vindas; floresce nos dois com boa circulação de ar.",
+    "litoralQuente": {
+      "indice": 79,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 3,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 80,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 4,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    }
+  },
     adaptacaoRegional: {
         litoralQuente: "Prefira cesto de madeira, vaso de barro ou vaso plástico vasado, sempre com forte circulação de ar, 40% a 50% de sombra e regas no fim da tarde, molhando só o substrato. Evite calor abafado e mantenha a mistura de secagem rápida sem impor seca prolongada, acompanhando a firmeza dos pseudobulbos.",
         montanhaFrio: "Proteja de geadas e evite que o substrato permaneça frio e encharcado por vários dias. Não é preciso forçar frio intenso para tentar induzir as flores; mantenha boa claridade e ventilação, retomando regas mais frequentes quando surgirem os brotos novos."

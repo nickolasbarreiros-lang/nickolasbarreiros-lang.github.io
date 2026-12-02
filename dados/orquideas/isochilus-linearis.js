@@ -66,12 +66,12 @@ export const isochilusLinearis = {
     },
     errosComuns: [
     "Impor seca prolongada aos caules finos.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Usar vaso grande e profundo.",
     "Manter substrato velho e compactado.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Cultivar em local quente e abafado.",
-    "Deixar a touceira superaquecer.",
+    "Deixar a touceira superaquecer demais.",
     "Dividir frequentemente uma colônia saudável."
 ],
     dica: "🏆 Como esta espécie forma caules finos sem pseudobulbos volumosos, a perda de firmeza pode indicar falta de água antes que o problema seja evidente nas raízes. Mantenha umidade regular em substrato leve, com boa ventilação e sem encharcamento. Em locais quentes, proteja a touceira do sol forte e procure noites mais amenas. Evite dividir hastes saudáveis com frequência: grupos maiores conservam melhor a umidade ao redor e podem sustentar mais inflorescências terminais quando os caules amadurecem.",

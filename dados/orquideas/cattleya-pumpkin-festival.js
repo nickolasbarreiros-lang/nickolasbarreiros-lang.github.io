@@ -70,7 +70,7 @@ export const cattleyaPumpkinFestival = {
     "Manter o substrato sempre úmido.",
     "Cultivar com pouca luz e reduzir a floração.",
     "Exagerar no esfagno ou material fino.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Regar antes de a mistura perder umidade.",
     "Replantar fora do início de raízes novas.",
     "Aumentar o sol bruscamente para intensificar a cor."

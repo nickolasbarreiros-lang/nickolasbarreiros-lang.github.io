@@ -76,11 +76,11 @@ export const cattliantheCttJewelBox = {
         "notaEvidencia": "MACS 1.1 — revisão documental: Cattlianthe Jewel Box, híbrido hortícola Guarianthe aurantiaca × Cattleya Anzac, sem habitat natural próprio. Suportes vaso de barro e plástico vasado 5 estrelas, cachepô madeira 4, placa/tronco 3: julgamento horticultural, não comparação experimental. Receita visual 35% macadâmia média + 30% pinus médio + 20% perlita grossa + 15% carvão = 100%; receitaTexto e itens concordam. A receita principal textual e visual coincidem (35% macadâmia, 30% pinus, 20% perlita, 15% carvão). As duas alternativas qualitativas não reproduzem essa composição, e são apresentadas separadamente. OrchidRoots e ORCHIDS.ORG registram Stewart Inc. (1962), Guarianthe aurantiaca × Cattleya Anzac, e nome antigo Sophrolaeliocattleya Jewel Box. Manual da ESALQ/USP recomenda aeração, drenagem e materiais como pinus e carvão para orquídeas epífitas, mas NÃO testa esta grex nem a mistura 35/30/20/15. Não foi encontrada receita quantitativa brasileira específica para Jewel Box; as proporções permanecem hipóteses. Meta de até 25 produtores brasileiros com recomendações específicas não atingida; percentuais e estrelas NÃO HOMOLOGADOS."
     },
     "errosComuns": [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Dividir a touceira com frequência.",
     "Usar vaso grande com secagem lenta.",
     "Manter substrato velho e decomposto.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Exagerar no nitrogênio após amadurecer brotos.",
     "Somar fertilizantes em doses completas.",
     "Deixar água acumulada nas bainhas e espatas."

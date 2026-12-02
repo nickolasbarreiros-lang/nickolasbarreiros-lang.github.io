@@ -77,9 +77,9 @@ export const cattleyaSchilleriana = {
     "Descolar raízes aderidas sem necessidade.",
     "Usar vaso grande com secagem lenta.",
     "Deixar a planta frouxa no suporte.",
-    "Enterrar o rizoma.",
-    "Manter substrato constantemente úmido.",
-    "Cultivar em sombra profunda.",
+    "Enterrar o rizoma no substrato.",
+    "Manter o substrato constantemente úmido.",
+    "Manter a planta em sombra profunda.",
     "Dividir touceiras com poucas reservas."
 ],
     "dica": "🏆 O replantio desta Cattleya deve ser planejado para o início da emissão de raízes novas. Prepare recipiente e substrato antes de mexer na planta, pois raízes antigas aderidas ao suporte podem sofrer danos difíceis de recuperar. Preserve o máximo possível dessas raízes e fixe o rizoma firmemente, evitando movimentos. Após a troca, mantenha boa ventilação, luz filtrada e regas cuidadosas, sem encharcar. Se a planta estiver saudável e não houver raízes novas, geralmente é melhor adiar a intervenção.",

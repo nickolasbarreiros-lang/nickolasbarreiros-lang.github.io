@@ -74,7 +74,7 @@ export const leptotesUnicolor = {
     "Usar vaso grande ou substrato retentor.",
     "Cobrir o rizoma com substrato.",
     "Compactar esfagno sobre as raízes.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Aplicar adubo em dosagem alta.",
     "Molhar ao fim do dia em noites frias.",
     "Replantar fora da emissão de raízes novas.",

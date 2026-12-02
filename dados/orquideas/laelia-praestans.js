@@ -71,13 +71,13 @@ export const laeliaPraestans = {
         notaEvidencia: "MACS 1.1 — revisão documental: Cattleya praestans (sin. Laelia praestans), epífita compacta de floresta úmida, raízes ventiladas e umidade regular durante crescimento ativo, sem repouso seco severo. Cachepô de Madeira pequeno e vazado é proposta principal; estrelas dos suportes não atribuídas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% macadâmia média + 30% pinus médio + 20% perlita grossa compatível com recipiente + 15% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/perlita/carvão/pequena fração de chips de coco grossos preparados e macadâmia/argila expandida/carvão/pinus. Nenhuma fundamenta os percentuais visuais; justificativa anterior de equivalência foi corrigida. Monitorar retenção, secagem, granulometria e aquecimento do recipiente. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas de suporte omitidas. Classe D — não homologada quantitativamente"
     },
     errosComuns: [
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Expor ao sol forte sem aclimatação.",
-    "Usar substrato compactado.",
-    "Manter raízes constantemente encharcadas.",
+    "Usar um substrato muito compactado.",
+    "Manter as raízes constantemente encharcadas.",
     "Deixar secar demais durante o crescimento.",
     "Usar vaso grande com secagem lenta.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Replantar fora da emissão de raízes novas."
 ],
     dica: "🏆 Nesta Cattleya de flores grandes para o porte da planta, o segredo é manter raízes ativas sem aquecer excessivamente o recipiente. Ofereça luz filtrada abundante, ventilação constante e umidade regular durante o crescimento. Em clima quente, escolha o ponto mais ameno do orquidário e evite sol forte sobre o vaso. Replante quando aparecerem raízes novas, preservando as antigas sempre que possível. Não aumente a água indiscriminadamente se a planta murchar: verifique primeiro se as raízes estão saudáveis.",

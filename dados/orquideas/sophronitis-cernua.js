@@ -67,12 +67,12 @@ export const sophronitisCernua = {
     errosComuns: [
     "Usar vaso plástico fechado e substrato fino.",
     "Compactar esfagno sobre as raízes.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Manter a base da touceira sempre molhada.",
-    "Cultivar em calor abafado.",
-    "Regar tarde da noite.",
-    "Aplicar adubo concentrado.",
-    "Dividir touceiras pequenas."
+    "Cultivar em local de calor abafado.",
+    "Regar a planta tarde da noite.",
+    "Aplicar adubo concentrado sobre as raízes.",
+    "Dividir touceiras ainda pequenas demais."
 ],
     revisaoCientificaIAR: {
         "nome": "Cattleya cernua (Lindl.) Van den Berg",

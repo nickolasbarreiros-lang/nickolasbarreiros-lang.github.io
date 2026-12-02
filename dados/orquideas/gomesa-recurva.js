@@ -64,12 +64,12 @@ export const gomesaRecurva = {
         notaEvidencia: "MACS 1.1: Gomesa recurva possui indicação específica de Casca de pinus, Carvão vegetal e Esfagno pelo Orquidário Nhá Mercedes e cultivo em placa/tronco documentado por Orquídeas no Apê. Yassunaka também cita pinus, fibra de coco em cubos, brita e esfagno, sem proporções. Composição B qualitativa específica; percentuais R1/R2/R3 D inferenciais e NÃO HOMOLOGADOS. Duas alternativas distintas no menu; placa/tronco principal sem percentuais. Nomes e assets canônicos conferidos; estrelas D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-038-GOMESA-RECURVA.md."
     },
     errosComuns: [
-    "Cultivar em sombra excessiva.",
-    "Manter calor noturno abafado.",
+    "Manter a planta em sombra excessiva.",
+    "Manter a planta em calor noturno abafado.",
     "Usar vaso grande com secagem lenta.",
     "Deixar substrato velho e compactado.",
     "Exagerar no esfagno em clima úmido.",
-    "Impor seca severa.",
+    "Impor à planta uma seca severa.",
     "Cortar hastes antes de secarem.",
     "Impedir espaço para inflorescências arqueadas."
 ],

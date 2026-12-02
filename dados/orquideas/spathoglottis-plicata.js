@@ -75,9 +75,9 @@ export const spathoglottisPlicata = {
     },
     "errosComuns": [
     "Usar terra compacta e pouco drenante.",
-    "Enterrar profundamente os pseudobulbos.",
+    "Enterrar os pseudobulbos fundo no substrato.",
     "Deixar prato com água sob o vaso.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Aplicar matéria orgânica fresca nas raízes.",
     "Deixar secar completamente no crescimento.",
     "Manter água acumulada no colo dos brotos.",

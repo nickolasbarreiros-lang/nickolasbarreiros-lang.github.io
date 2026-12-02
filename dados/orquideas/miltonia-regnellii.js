@@ -75,8 +75,8 @@ export const miltoniaRegnellii = {
     "Usar vaso grande que conserva umidade excessiva.",
     "Deixar brotos secarem durante a expansão foliar.",
     "Confundir raízes mortas com simples falta de água.",
-    "Cultivar em sombra profunda.",
-    "Aplicar adubo concentrado.",
+    "Manter a planta em sombra profunda.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Replantar fora da emissão de raízes novas.",
     "Deixar água nas bainhas em noites abafadas."
 ],

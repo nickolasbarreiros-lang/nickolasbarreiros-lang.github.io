@@ -75,9 +75,9 @@ export const maxillariaSubulata = {
     "Manter substrato compactado e encharcado.",
     "Enterrar o rizoma e os pseudobulbos.",
     "Dividir a touceira em partes pequenas.",
-    "Cultivar em sombra profunda.",
+    "Manter a planta em sombra profunda.",
     "Impor seca intensa e prolongada.",
-    "Aplicar adubo concentrado.",
+    "Aplicar adubo concentrado sobre as raízes.",
     "Replantar fora da emissão de raízes novas."
 ],
     "dica": "🏆 As folhas estreitas desta Maxillaria não significam que ela deva permanecer seca. Durante o crescimento, mantenha regas regulares, mas escolha recipiente pequeno e bem ventilado para permitir rápida renovação do ar nas raízes. Preserve o rizoma superficial e evite cobrir a base dos pseudobulbos. Replante somente quando surgirem pontas radiculares novas, minimizando danos à touceira. Em dias quentes, ajuste a frequência de água à secagem real, sem deixar o substrato compacto ou permanentemente saturado.",

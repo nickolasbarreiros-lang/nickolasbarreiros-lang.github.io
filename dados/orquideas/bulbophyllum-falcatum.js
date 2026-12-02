@@ -145,7 +145,7 @@ export const bulbophyllumFalcatum = {
     },
     substrato: ["casca de pinus média + chips de coco médios preparados + esfagno de fibra longa solto + carvão vegetal médio","casca de macadâmia média + casca de pinus média + chips de coco médios preparados + esfagno de fibra longa solto"],
     errosComuns: [
-    "Enterrar o rizoma rastejante.",
+    "Enterrar o rizoma rastejante no substrato.",
     "Usar vaso estreito que limita o crescimento lateral.",
     "Bloquear a raque floral contra a borda do vaso.",
     "Compactar esfagno sobre as raízes.",

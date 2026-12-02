@@ -71,13 +71,13 @@ export const lockhartiaLunifera = {
     },
     errosComuns: [
     "Cortar caules verdes após a floração.",
-    "Cultivar em sombra excessiva.",
+    "Manter a planta em sombra excessiva.",
     "Deixar água nas bainhas durante a noite.",
-    "Impor seca prolongada.",
-    "Manter raízes continuamente saturadas.",
-    "Usar vaso profundo.",
-    "Aplicar adubo concentrado.",
-    "Cultivar em ambiente abafado."
+    "Impor à planta uma seca prolongada.",
+    "Manter as raízes continuamente saturadas.",
+    "Usar um vaso fundo demais.",
+    "Aplicar adubo concentrado sobre as raízes.",
+    "Cultivar em ambiente abafado, sem circulação de ar."
 ],
     dica: "🏆 Os caules desta Lockhartia são revestidos por folhas sobrepostas que podem reter água entre suas bases. Prefira montagem inclinada ou pendente, permitindo escoamento rápido após as regas e exposição livre das flores. Preserve caules verdes, mesmo quando parecem envelhecidos, e mantenha umidade regular nas raízes com ventilação contínua. Em clima quente, evite sol forte e não compense a secagem rápida com substrato compacto. A posição do suporte ajuda a reduzir água parada na folhagem sem provocar desidratação.",
     revisaoCientificaIAR: {

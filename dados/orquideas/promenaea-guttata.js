@@ -79,10 +79,10 @@ export const promenaeaGuttata = {
     "Usar vaso grande com secagem lenta.",
     "Compactar esfagno sobre as raízes.",
     "Deixar raízes secarem por vários dias.",
-    "Cultivar em calor abafado.",
-    "Aplicar fertilizante concentrado.",
+    "Cultivar em local de calor abafado.",
+    "Aplicar fertilizante concentrado sobre as raízes.",
     "Confundir umidade elevada com encharcamento.",
-    "Impor repouso seco rígido."
+    "Impor à planta um repouso seco rígido."
 ],
     "dica": "🏆 Esta Promenaea de pseudobulbos pequenos precisa de raízes hidratadas, mas não de substrato encharcado. Prefira vaso compacto e ventilado, com material de granulometria fina, porém solto, que retenha umidade sem impedir a circulação de ar. Ofereça sombra clara e proteja a planta do calor excessivo, especialmente junto ao recipiente. Durante a brotação, regue regularmente e observe a secagem real. Evite divisões pequenas e replantes frequentes: uma touceira estável tende a manter melhor o vigor e a floração.",
     revisaoCientificaIAR: {

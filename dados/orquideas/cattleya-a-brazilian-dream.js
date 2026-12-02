@@ -121,13 +121,94 @@ export const cattleyaABrazilianDream = {
     errosComuns: [
     "Cultivar em sombra excessiva e reduzir a floração.",
     "Impor repouso seco rígido sem observar o clone.",
-    "Manter raízes constantemente encharcadas.",
+    "Manter as raízes constantemente encharcadas.",
     "Usar vaso grande com secagem lenta.",
     "Reduzir água enquanto brotos ainda crescem.",
     "Replantar fora da emissão de raízes novas.",
-    "Enterrar o rizoma.",
+    "Enterrar o rizoma no substrato.",
     "Dividir touceiras antes de acumularem reservas."
 ],
+  "indiceAdaptacaoRegional": {
+    "versao": "IAR 2.0 — revisão científica",
+    "escala": "compatibilidade regional",
+    "metodo": "Estimativa provisória a partir dos campos de habitat, clima e clima para floração da própria ficha (fontes já registradas). Sem gatilho publicado, a nota de floração fica neutra. Híbrido primário, quente a intermediário e luminoso; pode florescer em litoral e montanha sem frio intenso. Habitat vem dos parentais.",
+    "litoralQuente": {
+      "indice": 86,
+      "estrelas": 5,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 5,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 4,
+          "peso": 20
+        }
+      }
+    },
+    "montanhaFrio": {
+      "indice": 70,
+      "estrelas": 4,
+      "fatores": {
+        "habitatNatural": {
+          "nota": 4,
+          "peso": 30
+        },
+        "temperatura": {
+          "nota": 3,
+          "peso": 30
+        },
+        "aguaUmidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "ventilacao": {
+          "nota": 4,
+          "peso": 5
+        },
+        "luminosidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "sazonalidade": {
+          "nota": 4,
+          "peso": 5
+        },
+        "floracao": {
+          "nota": 3,
+          "peso": 20
+        }
+      }
+    }
+  },
+  "adaptacaoRegional": {
+    "litoralQuente": {
+      "texto": "Adapta-se muito bem ao litoral quente, com luz alta e boa ventilação. Não precisa de frio para florescer: os botões dependem de pseudobulbos maduros e raízes saudáveis. Evite local abafado e aumente o intervalo das regas depois da maturação, conforme o substrato seca."
+    },
+    "montanhaFrio": {
+      "texto": "Adapta-se bem à montanha, desde que não passe por frio intenso. Floresce sem frio, se os pseudobulbos estiverem maduros e as raízes saudáveis. Em dias frios e úmidos, espace as regas, mantenha ventilação e dê muita claridade para o substrato secar com rapidez."
+    }
+  },
 
     dica: "🏆 Neste híbrido de Cattleya nobilior com Cattleya loddigesii, observe o ritmo dos brotos antes de definir as regas. Durante o crescimento e a emissão de raízes, ofereça água abundante, luz forte filtrada e excelente ventilação. Quando os pseudobulbos amadurecerem, reduza gradualmente a frequência conforme a secagem do substrato, sem impor uma dormência rígida. Prefira recipiente proporcional, que não retenha umidade por muitos dias. O objetivo é formar brotos firmes e maduros, respeitando a resposta do exemplar às condições do cultivo.",
     selosCultivo: {
