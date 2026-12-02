@@ -8,8 +8,8 @@ Decisões: foliar 2 g (1 colher de café rasa) por litro, ou 1 g (½ colher) par
 - Mineral: 81 fichas com 4 g por vaso.
 - Orgânica: 113 fichas em colheres.
 
-## Aguardando sua aprovação (mineral mantida em g/L)
-Porte pequeno, mineral liberada: acianthera-teres, bulbophyllum-falcatum, bulbophyllum-syciobulbon, cattleya-schilleriana, coelogyne-fimbriata, coelogyne-ovalis-var-miniatum, epidendrum-centropetalum, maxillaria-schunkeana, oncidium-pumilum, oncidium-twinkle, zygopetalum-maculatum.
+## Porte pequeno com mineral liberada (aprovado: 2 g)
+FORTH Cote 2 g (½ colher de café) por vaso em: acianthera-teres, bulbophyllum-falcatum, bulbophyllum-syciobulbon, cattleya-schilleriana, coelogyne-fimbriata, coelogyne-ovalis-var-miniatum, epidendrum-centropetalum, maxillaria-schunkeana, oncidium-pumilum, oncidium-twinkle, zygopetalum-maculatum.
 
 ## Não alterados
 - epidendrum-hokulea-super-red e oncidium-summer-wind (fora do índice, texto de adubação em outro formato).
