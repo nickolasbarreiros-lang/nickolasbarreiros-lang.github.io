@@ -5,8 +5,21 @@ Data: 01/12/2026. **Nenhuma ficha foi alterada.**
 ## O que foi e não foi verificado
 
 - **Verificado:** 93 links de 24 fichas, por tipo de site (estabilidade e direitos).
-- **Não verificado:** se cada link abre hoje e se a foto é da espécie. O ambiente de trabalho bloqueia o acesso a esses sites e não havia navegador conectado. Esse teste precisa de um navegador.
+- **Teste real (navegador, a partir do site publicado):** os 93 links carregam, nenhum falhou. Menor foto: 375×390 px.
+- **Não confirmado:** se a foto é da espécie. Só olhei as miniaturas dos 31 links de risco alto; vale como alerta, não como identificação botânica.
 - As fotos guardadas no GitHub (539) não entraram: arquivos presentes e sem faltas.
+
+## Resultado do teste
+
+- **Abrem:** 93 de 93.
+- **Repetidas:** *Epidendrum* Hokulea Super Red usa a mesma foto duas vezes (links 1 e 3, só muda o tamanho).
+- **Dúvida de identificação (miniaturas):**
+  - *Pinalia elata*: três fotos de flor branca grande, que não parecem a espécie; a ficha antiga já avisava desse risco.
+  - *Isabelia pulchella*: foto da loja La Canopée mostra flor grande roxa com manchas, grande demais para a espécie.
+  - *Pholidota chinensis*: foto do Fangblatt com flores brancas maiores do que o esperado.
+  - *Maxillaria johannis*: miniatura do Google mostra planta de folhas finas, sem flor visível.
+  - *Cattleya amethystoglossa* var. *aurea*: as quatro fotos de loja mostram flores laranja com labelo magenta, que podem ser cruzamentos ou outra forma.
+- **Sem alerta nas miniaturas:** *Acianthera teres*, *Dinema polybulbon*, *Masdevallia infracta*, *Maxillaria imbricata*, *Oncidium sphacelatum*, *Stelis* cf. *aprica* e *Stelis ciliaris*. Isso não é confirmação.
 
 ## Resumo
 
