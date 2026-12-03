@@ -54,6 +54,13 @@ body.pagina-ficha .layout-formas-foco-v41>.alternativas-forma-v41[hidden]{displa
 .teste-coluna .teste-adubo{width:100%;box-sizing:border-box}
 body.pagina-ficha .layout-formas-foco-v41{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 @media(max-width:760px){body.pagina-ficha .layout-formas-foco-v41{grid-template-columns:minmax(0,1fr)}}
+.teste-adubo-aberto{margin:8px 0;border:1px solid #cbdac7;border-radius:10px;overflow:hidden;background:white}
+.teste-adubo-aberto h6{margin:0;padding:12px;font-size:1rem;color:#254a31;background:#eaf3e5}
+.teste-adubo-aberto:nth-of-type(2) h6{background:#eee8f6}
+.teste-adubo-aberto:nth-of-type(3) h6{background:#e4f1fa}
+.teste-adubo-aberto:nth-of-type(4) h6{background:#e4f3e7}
+.teste-adubo-aberto:nth-of-type(5) h6{background:#fce9e5}
+.teste-adubo-aberto p{padding:12px;margin:0;line-height:1.55;overflow-wrap:anywhere}
 </style></head>
 
 <body class="pagina-ficha">
@@ -124,19 +131,17 @@ if(layout && original){
  const painel=document.createElement('aside');painel.className='teste-adubo';
  const titulo=document.createElement('h5');titulo.textContent='🌱 Adubação recomendada';painel.append(titulo);
  for(const linha of linhas){
- const d=document.createElement('details');d.name='adubacao-teste';
- const sum=document.createElement('summary');const p=document.createElement('p');
+ const d=document.createElement('details');d.open=true;
+ const sum=document.createElement('h6');const p=document.createElement('p');
  const rotulo=linha.querySelector('strong');
  if(rotulo && linha.firstElementChild===rotulo && rotulo.textContent.includes(':')){
  sum.textContent=rotulo.textContent.replace(/:\s*$/,'');const copia=linha.cloneNode(true);copia.querySelector('strong').remove();p.innerHTML=copia.innerHTML;
  }else if(linha.classList.contains('linha-estruturada-v2') && rotulo){sum.textContent=rotulo.textContent;p.innerHTML=linha.querySelector('span')?.innerHTML||'';}
  else{sum.textContent='Orientações de adubação';p.innerHTML=linha.innerHTML;}
- const acao=document.createElement('span');acao.className='teste-acao';acao.setAttribute('aria-hidden','true');acao.innerHTML='<span class="teste-expandir">Clique para expandir ⌄</span><span class="teste-recolher">Recolher ⌃</span>';sum.append(acao);
- d.append(sum,p);painel.append(d);
+ const acao=document.createElement('span');acao.className='teste-acao';acao.setAttribute('aria-hidden','true');acao.innerHTML='<span class="teste-expandir">Clique para expandir ⌄</span><span class="teste-recolher">Recolher ⌃</span>';
+ const bloco=document.createElement('section');bloco.className='teste-adubo-aberto';bloco.append(sum,p);painel.append(bloco);
  }
  const alerta=original.querySelector('.alerta-adubacao-mana');if(alerta)painel.append(alerta.cloneNode(true));
- painel.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open)for(const d of painel.querySelectorAll('details'))if(d!==e.target)d.open=false;},true);
- const organica=Array.from(painel.querySelectorAll('details')).find(d=>/orgânica|organica/i.test(d.querySelector('summary')?.textContent||''));if(organica)organica.open=true;
  const cab=layout.parentElement.querySelector('.cabecalho-formas-v4');
  const principal=layout.querySelector('.forma-principal-v4');
  const h=cab?.querySelector('h4');const desc=cab?.querySelector('p');const selo=cab?.querySelector('.melhor-forma-v4');
@@ -146,7 +151,7 @@ if(layout && original){
  h.classList.add('teste-cabecalho');titulo.classList.add('teste-cabecalho');
  principal.before(esquerda);esquerda.append(h);
  if(desc){desc.classList.add('teste-descricao');esquerda.append(desc);}
- if(selo)principal.prepend(selo);
+ if(selo)selo.hidden=true;
  esquerda.append(principal);direita.append(titulo,painel);layout.append(direita);
  cab.hidden=true;cab.style.display='none';
  }else{layout.append(painel);}
