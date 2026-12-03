@@ -136,14 +136,14 @@ export const maxillariaImbricata = {
   ],
   "formasCultivo": {
     "destaque": "Placa / tronco",
-    "resumo": "O crescimento alongado requer uma superfície que permita a expansão dos novos segmentos sem enterrar o rizoma. A montagem em madeira facilita acompanhar raízes e brotos. Um cesto ou vaso raso pode ser mais conveniente quando a umidade ambiental não sustenta a hidratação entre regas.",
+    "resumo": "O crescimento alongado requer uma superfície que permita a expansão dos novos segmentos sem enterrar o rizoma. A montagem em madeira facilita acompanhar raízes e brotos. Um cesto ou vaso raso pode ser mais conveniente quando a umidade ambiental não sustenta a hidratação entre regas. A superfície deve acompanhar a direção de avanço da planta, sem limitar os segmentos mais recentes. A escolha é especialmente útil quando se consegue observar a hidratação diariamente e ajustar as regas à ventilação do local.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Fixe os segmentos antigos superficialmente em madeira firme, deixando a frente de crescimento livre. Em ambiente seco, uma pequena reserva de esfagno solto junto às raízes pode retardar a desidratação. Evite cobrir os pseudobulbos ou apertar os novos brotos com amarrações."
+        "texto": "Fixe os segmentos antigos superficialmente em madeira firme, deixando a frente de crescimento livre. Em ambiente seco, uma pequena reserva de esfagno solto junto às raízes pode retardar a desidratação. Evite cobrir os pseudobulbos ou apertar os novos brotos com amarrações. Escolha madeira resistente e sem tratamento químico, com comprimento suficiente para acomodar vários crescimentos sucessivos. Prenda a planta sem comprimir as raízes e confira periodicamente se as amarrações continuam folgadas. Observe a secagem após cada rega e ajuste a frequência conforme o calor. Quando a planta alcançar a extremidade, amplie o suporte se possível, evitando destacar raízes aderidas."
       },
       {
         "nome": "Cachepô de Madeira",
