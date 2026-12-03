@@ -136,9 +136,9 @@ export const cattleyaViolaceaFFlamea = {
     formasCultivo: {
         perfilVisual: "cattleya",
         destaque: "Cachepô de Madeira",
-        resumo: "Raízes ventiladas com irrigação regular e secagem superficial, sem repouso seco rigoroso.",
+        resumo: "Raízes ventiladas com irrigação regular e secagem superficial, sem repouso seco rigoroso. O cachepô de madeira aberto favorece a circulação de ar junto às raízes e permite acompanhar a expansão dos pseudobulbos. A largura do cesto deve considerar a direção de avanço do rizoma e o volume da touceira. A escolha depende da resistência da madeira e da possibilidade de ajustar a hidratação conforme a evaporação, evitando desidratação prolongada. Considere também a estabilidade do conjunto durante o crescimento.",
         metodos: [
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Ideal", texto: "Permite umidade regular com alta aeração; ajustar regas conforme calor e ventilação." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Ideal", texto: "Permite umidade regular com alta aeração; ajustar regas conforme calor e ventilação. Escolha um cesto resistente, com espaço para os próximos crescimentos e aberturas laterais livres. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua a mistura indicada na ficha sem compactar os componentes junto às raízes. Fixe a touceira caso esteja instável durante o enraizamento. Regue uniformemente e observe a secagem interna antes da próxima hidratação. Confira a resistência das ripas e dos pontos de suspensão, preservando as raízes aderidas durante eventuais ampliações do recipiente." },
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Muito recomendado", texto: "Boa estabilidade e drenagem, sem deixar a planta desidratar por períodos longos." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Adequado", texto: "Retém um pouco mais de água, mas exige furação ampla e mistura grossa." },
             { nome: "Árvore viva", asset: "arvore-viva", estrelas: null, status: "Condicionado", texto: "Pode favorecer raízes livres, desde que o ambiente mantenha umidade e permita irrigação." }
