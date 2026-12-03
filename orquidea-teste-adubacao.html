@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Ficha detalhada de cultivo de orquídeas."
+    >
+
+    <title>Ficha experimental — Orquidário Digital</title><meta name="robots" content="noindex">
+
+    <link
+        rel="stylesheet"
+        href="estilos.css?v=v49-mana-alerta-20261129"
+    >
+
+<style>
+body.pagina-ficha .layout-formas-foco-v41{align-items:start}
+body.pagina-ficha .layout-formas-foco-v41>.alternativas-forma-v41[hidden]{display:none!important}
+.teste-adubo{min-width:0;background:#f8fbf6;border:1px solid #d2dfce;border-radius:16px;padding:14px;align-self:start}
+.teste-adubo h5{margin:0 0 12px;background:#285b37;color:white;padding:12px;border-radius:10px;font-size:1.15rem}
+.teste-adubo details{margin:8px 0;border:1px solid #cbdac7;border-radius:10px;overflow:hidden;background:white}
+.teste-adubo summary{cursor:pointer;padding:12px;font-weight:700;color:#254a31;background:#eaf3e5}
+.teste-adubo details:nth-of-type(2) summary{background:#eee8f6}.teste-adubo details:nth-of-type(3) summary{background:#e4f1fa}.teste-adubo details:nth-of-type(4) summary{background:#e4f3e7}.teste-adubo details:nth-of-type(5) summary{background:#fce9e5}
+.teste-adubo details p{padding:12px;margin:0;line-height:1.55;overflow-wrap:anywhere}
+.teste-adubo .alerta-adubacao-mana{display:block;margin-top:12px;white-space:normal}
+.teste-aviso{padding:12px;background:#fff4d5;border-radius:8px;margin:12px 0;color:#604a19}
+@media(max-width:760px){body.pagina-ficha .layout-formas-foco-v41{display:grid;grid-template-columns:minmax(0,1fr)}}
+</style></head>
+
+<body class="pagina-ficha">
+
+    <header class="cabecalho">
+
+        <h1>
+            Ficha da Orquídea
+        </h1>
+
+        <p>
+            Catálogo particular cultivado em Serra/ES
+        </p>
+
+    </header>
+
+    <main class="container">
+
+        <a
+            href="index.html"
+            class="voltar voltar-ficha-v3"
+        >
+            <span aria-hidden="true">←</span>
+            Voltar ao catálogo
+        </a>
+
+        <p class="teste-aviso">Ficha experimental — layout de cultivo e adubação. O catálogo oficial permanece inalterado.</p><article
+            id="ficha"
+            class="ficha-detalhada"
+        >
+        </article>
+
+        <div
+            id="ficha-nao-encontrada"
+            class="sem-resultados"
+            style="display:none;"
+        >
+
+            <h2>
+                Orquídea não encontrada
+            </h2>
+
+            <p>
+                Não foi possível localizar esta espécie.
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+
+        Catálogo particular de orquídeas
+
+    </footer>
+
+    <script>
+if(!new URLSearchParams(location.search).has('id')){const u=new URL(location.href);u.searchParams.set('id','miltonia-flavescens');history.replaceState(null,'',u);}
+</script>
+<script type="module">
+import './ficha.js?v=v49-selos-20261130';
+const layout=document.querySelector('.layout-formas-foco-v41');
+const original=document.querySelector('.card-adubacao-v2');
+const alternativas=layout?.querySelector('.alternativas-forma-v41');
+if(layout && original){
+ const linhas=Array.from(original.querySelectorAll('.lista-estruturada-v2 > p, .lista-estruturada-v2 > .linha-estruturada-v2'));
+ if(linhas.length){
+ const painel=document.createElement('aside');painel.className='teste-adubo';
+ const titulo=document.createElement('h5');titulo.textContent='🌱 Adubação recomendada';painel.append(titulo);
+ for(const linha of linhas){
+ const d=document.createElement('details');d.name='adubacao-teste';
+ const sum=document.createElement('summary');const p=document.createElement('p');
+ const rotulo=linha.querySelector('strong');
+ if(rotulo && linha.firstElementChild===rotulo && rotulo.textContent.includes(':')){
+ sum.textContent=rotulo.textContent.replace(/:\s*$/,'');const copia=linha.cloneNode(true);copia.querySelector('strong').remove();p.innerHTML=copia.innerHTML;
+ }else if(linha.classList.contains('linha-estruturada-v2') && rotulo){sum.textContent=rotulo.textContent;p.innerHTML=linha.querySelector('span')?.innerHTML||'';}
+ else{sum.textContent='Orientações de adubação';p.innerHTML=linha.innerHTML;}
+ d.append(sum,p);painel.append(d);
+ }
+ const alerta=original.querySelector('.alerta-adubacao-mana');if(alerta)painel.append(alerta.cloneNode(true));
+ painel.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open)for(const d of painel.querySelectorAll('details'))if(d!==e.target)d.open=false;},true);
+ layout.append(painel);if(alternativas)alternativas.hidden=true;original.hidden=true;original.style.display='none';
+ }
+}
+</script>
+
+
+
+
+  <button id="botao-topo" class="botao-topo" type="button" aria-label="Voltar ao topo" title="Voltar ao topo" aria-hidden="true" tabindex="-1">
+    <span aria-hidden="true">↑</span>
+  </button>
+  <script type="module" src="js/botao-topo.js"></script>
+</body>
+
+</html>
