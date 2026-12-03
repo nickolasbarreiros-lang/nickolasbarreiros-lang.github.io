@@ -46,6 +46,14 @@ body.pagina-ficha .layout-formas-foco-v41>.alternativas-forma-v41[hidden]{displa
 .teste-adubo summary:focus-visible{outline:2px solid #285b37;outline-offset:-3px}
 @keyframes teste-pulso{0%,100%{box-shadow:0 0 0 0 rgba(217,119,6,.15)}50%{box-shadow:0 0 0 4px rgba(217,119,6,.32)}}
 @media(prefers-reduced-motion:reduce){.teste-adubo .teste-acao{animation:none}}
+.teste-coluna{min-width:0;display:flex;flex-direction:column;gap:12px}
+.teste-cabecalho{margin:0!important;background:#285b37;color:white;padding:12px;border-radius:10px;font-size:1.15rem!important;line-height:1.4}
+.teste-coluna .teste-descricao{margin:0 0 4px;line-height:1.5}
+.teste-coluna .melhor-forma-v4{position:static!important;align-self:flex-start;margin:0 0 12px}
+.teste-coluna .forma-principal-v4{width:100%;box-sizing:border-box}
+.teste-coluna .teste-adubo{width:100%;box-sizing:border-box}
+body.pagina-ficha .layout-formas-foco-v41{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:760px){body.pagina-ficha .layout-formas-foco-v41{grid-template-columns:minmax(0,1fr)}}
 </style></head>
 
 <body class="pagina-ficha">
@@ -129,7 +137,20 @@ if(layout && original){
  const alerta=original.querySelector('.alerta-adubacao-mana');if(alerta)painel.append(alerta.cloneNode(true));
  painel.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open)for(const d of painel.querySelectorAll('details'))if(d!==e.target)d.open=false;},true);
  const organica=Array.from(painel.querySelectorAll('details')).find(d=>/orgânica|organica/i.test(d.querySelector('summary')?.textContent||''));if(organica)organica.open=true;
- layout.append(painel);if(alternativas)alternativas.hidden=true;original.hidden=true;original.style.display='none';
+ const cab=layout.parentElement.querySelector('.cabecalho-formas-v4');
+ const principal=layout.querySelector('.forma-principal-v4');
+ const h=cab?.querySelector('h4');const desc=cab?.querySelector('p');const selo=cab?.querySelector('.melhor-forma-v4');
+ if(principal&&h){
+ const esquerda=document.createElement('div');esquerda.className='teste-coluna';
+ const direita=document.createElement('div');direita.className='teste-coluna';
+ h.classList.add('teste-cabecalho');titulo.classList.add('teste-cabecalho');
+ principal.before(esquerda);esquerda.append(h);
+ if(desc){desc.classList.add('teste-descricao');esquerda.append(desc);}
+ if(selo)principal.prepend(selo);
+ esquerda.append(principal);direita.append(titulo,painel);layout.append(direita);
+ cab.hidden=true;cab.style.display='none';
+ }else{layout.append(painel);}
+ if(alternativas)alternativas.hidden=true;original.hidden=true;original.style.display='none';
  }
 }
 </script>
