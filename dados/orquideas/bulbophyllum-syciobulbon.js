@@ -42,14 +42,14 @@ export const bulbophyllumSyciobulbon = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Vaso plástico vasado",
-        "resumo": "Cultivo em vaso vasado, com rizoma sobre a superfície e umidade moderada.",
+        "resumo": "Cultivo em vaso vasado, com rizoma sobre a superfície e umidade moderada. As aberturas laterais favorecem a circulação de ar, enquanto o plástico permite conservar uma reserva de umidade junto às raízes. O recipiente deve acompanhar a expansão dos pseudobulbos e a direção de avanço do rizoma, evitando excesso de mistura desocupada. A escolha depende da estrutura dos componentes utilizados, da ventilação disponível e da velocidade de secagem observada durante o cultivo.",
         "metodos": [
             {
                 "nome": "Vaso plástico vasado",
                 "asset": "vaso-plastico-vasado",
                 "estrelas": null,
                 "status": "Ideal",
-                "texto": "Adequado com bordas livres para o rizoma avançar; evite restringir a frente de crescimento."
+                "texto": "Adequado com bordas livres para o rizoma avançar; evite restringir a frente de crescimento. Escolha um recipiente proporcional à extensão do rizoma, com aberturas inferiores e laterais desobstruídas. Posicione os pseudobulbos antigos próximos à borda, deixando espaço para os novos crescimentos. Distribua os componentes indicados na ficha delicadamente, sem comprimir as raízes. Mantenha o rizoma superficial e fixe a planta caso esteja instável durante o enraizamento. Regue uniformemente e permita que o excesso escorra. Observe a umidade interna antes de repetir a hidratação e preserve as raízes saudáveis durante o reenvasamento."
             },
             {
                 "nome": "Cachepô de Madeira",
