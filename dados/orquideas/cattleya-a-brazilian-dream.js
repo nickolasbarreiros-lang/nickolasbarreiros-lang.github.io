@@ -41,14 +41,14 @@ export const cattleyaABrazilianDream = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "O cachepô de madeira aberto é a opção principal; vaso plástico vasado e barro são alternativas. O cesto aberto ventila as raízes e escorre rapidamente, exigindo regas mais atentas no calor. Firme bem a planta e evite mexer nas raízes sem necessidade.",
+    "resumo": "O cachepô de madeira aberto é a opção principal; vaso plástico vasado e barro são alternativas. O cesto aberto ventila as raízes e escorre rapidamente, exigindo regas mais atentas no calor. Firme bem a planta e evite mexer nas raízes sem necessidade. A resistência da madeira deve acompanhar o peso da touceira adulta. A largura do cesto precisa considerar a direção de avanço do rizoma e a expansão dos pseudobulbos.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
             "asset": "cesto-madeira",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "As frestas permitem ventilação lateral e rápida drenagem, úteis para raízes epífitas. A secagem mais rápida exige acompanhamento das regas."
+            "texto": "As frestas permitem ventilação lateral e rápida drenagem, úteis para raízes epífitas. A secagem mais rápida exige acompanhamento das regas. Escolha um cesto resistente e proporcional à touceira, deixando espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem bloquear as aberturas laterais. Fixe a planta caso esteja instável durante o enraizamento. Observe a secagem interna antes de repetir a rega. Confira regularmente a integridade das ripas e preserve as raízes aderidas durante eventuais ampliações do recipiente."
         },
         {
             "nome": "Vaso de Barro",
