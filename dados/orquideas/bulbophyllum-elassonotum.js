@@ -41,14 +41,14 @@ export const bulbophyllumElassonotum = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Cachepô de Madeira",
-        "resumo": "O cesto raso oferece espaço para o rizoma se espalhar e deixa livres as inflorescências arqueadas ou pendentes. Uma mistura solta evita que o centro fique saturado em períodos úmidos.",
+        "resumo": "O cesto raso oferece espaço para o rizoma se espalhar e deixa livres as inflorescências arqueadas ou pendentes. Uma mistura solta evita que o centro fique saturado em períodos úmidos. A estrutura aberta facilita acompanhar a expansão da planta e controlar a umidade junto às raízes. A largura do recipiente deve considerar a direção de avanço do rizoma. A escolha depende da resistência da madeira e da possibilidade de manter hidratação regular.",
         "metodos": [
             {
                 "nome": "Cachepô de Madeira",
                 "asset": "cesto-madeira",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Oferece espaço lateral para novos pseudobulbos e saída livre às hastes pendentes."
+                "texto": "Oferece espaço lateral para novos pseudobulbos e saída livre às hastes pendentes. Escolha um cesto resistente, raso e proporcional à extensão do rizoma, deixando espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha a base superficial. Distribua a mistura indicada na ficha sem bloquear as aberturas laterais. Fixe a planta delicadamente caso esteja instável durante o enraizamento. Instale o conjunto onde as hastes possam desenvolver sua posição natural. Observe a umidade interna antes de repetir a rega e confira regularmente a integridade das ripas e da suspensão."
             },
             {
                 "nome": "Vaso plástico vasado",
