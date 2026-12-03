@@ -40,14 +40,14 @@ export const catasetumMattosianum = {
     formasCultivo: {
         "perfilVisual": "catasetum",
         "destaque": "Vaso plástico vasado",
-        "resumo": "Vaso plástico vasado favorece raízes vigorosas e regas intensas no crescimento, mas permite manter o meio quase seco na dormência; iniciar regas fortes apenas com raízes novas desenvolvidas.",
+        "resumo": "Vaso plástico vasado favorece raízes vigorosas e regas intensas no crescimento, mas permite manter o meio quase seco na dormência; iniciar regas fortes apenas com raízes novas desenvolvidas. As aberturas facilitam a circulação de ar e permitem acompanhar a secagem da mistura nas diferentes fases do ciclo vegetativo. O recipiente deve acomodar os novos pseudobulbos sem excesso de substrato desocupado. A escolha depende da possibilidade de controlar a hidratação conforme o desenvolvimento das raízes.",
         "metodos": [
             {
                 "nome": "Vaso plástico vasado",
                 "asset": "vaso-plastico-vasado",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Permite hidratação intensa no crescimento e secagem controlada durante dormência."
+                "texto": "Permite hidratação intensa no crescimento e secagem controlada durante dormência. Escolha um vaso proporcional à massa radicular, com aberturas inferiores e laterais livres. Posicione os pseudobulbos antigos próximos à borda e deixe espaço para os novos crescimentos. Distribua a mistura indicada na ficha sem compactar os componentes junto às raízes. Mantenha a base dos brotos superficial e fixe a planta caso esteja instável. Durante o crescimento ativo, observe a umidade interna e permita que o excesso de água escorra. Na dormência e na retomada do crescimento, siga as orientações sazonais da ficha."
             },
             {
                 "nome": "Cachepô de Madeira",
