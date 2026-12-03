@@ -42,14 +42,14 @@ export const bulbophyllumAmbrosia = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Placa / tronco",
-        "resumo": "Montagem em placa com fixação suave do rizoma rastejante. A exposição das raízes favorece aeração, mas uma película de umidade junto ao suporte reduz a desidratação dos brotos novos. Confira essa umidade diariamente e evite locais abafados.",
+        "resumo": "Montagem em placa com fixação suave do rizoma rastejante. A exposição das raízes favorece aeração, mas uma película de umidade junto ao suporte reduz a desidratação dos brotos novos. Confira essa umidade diariamente e evite locais abafados. A superfície aberta facilita acompanhar a expansão dos pseudobulbos e observar a condição das raízes. A escolha deve considerar a durabilidade do material e a possibilidade de manter hidratação regular conforme a ventilação e a temperatura.",
         "metodos": [
             {
                 "nome": "Placa / tronco",
                 "asset": "placa-tronco",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Acompanha o crescimento horizontal e evita acúmulo de água na base dos pseudobulbos. Prefira uma peça com espaço à frente dos brotos. Fixe o rizoma com linha, sem apertar, e coloque pouco esfagno sob as raízes. Em tempo quente e seco, acompanhe a hidratação todos os dias."
+                "texto": "Acompanha o crescimento horizontal e evita acúmulo de água na base dos pseudobulbos. Prefira uma peça com espaço à frente dos brotos. Fixe o rizoma com linha, sem apertar, e coloque pouco esfagno sob as raízes. Em tempo quente e seco, acompanhe a hidratação todos os dias. Escolha uma superfície resistente e rugosa, proporcional à extensão do rizoma. Mantenha livres as pontas radiculares e observe a umidade do esfagno durante o dia. Ajuste a frequência das regas conforme a evaporação. Revise a firmeza das amarrações e preserve as raízes aderidas quando ampliar o suporte."
             },
             {
                 "nome": "Cachepô de Madeira",
