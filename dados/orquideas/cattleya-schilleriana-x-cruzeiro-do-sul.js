@@ -51,9 +51,9 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
     formasCultivo: {
         perfilVisual: "cattleya",
         destaque: "Vaso de Barro",
-        resumo: "Vaso pequeno, substrato arejado e secagem entre regas; replante somente com raízes novas.",
+        resumo: "Vaso pequeno, substrato arejado e secagem entre regas; replante somente com raízes novas. O recipiente deve acompanhar o volume das raízes e a direção dos novos crescimentos, sem deixar uma grande quantidade de mistura desocupada. A porosidade do barro favorece a evaporação e o peso ajuda a manter a touceira estável. A escolha depende da estrutura do substrato, da ventilação disponível e da frequência de rega necessária durante o crescimento ativo.",
         metodos: [
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 5, status: "Ideal", texto: "Poroso e estável, permite secagem previsível em ambiente quente com substrato grosso." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 5, status: "Ideal", texto: "Poroso e estável, permite secagem previsível em ambiente quente com substrato grosso. Escolha um vaso firme, com drenagem livre e espaço para o avanço do rizoma. Posicione os pseudobulbos antigos próximos à borda e mantenha a base dos novos brotos acima da mistura. Distribua os componentes grossos indicados na ficha sem compactá-los. Utilize fixação temporária se a planta apresentar movimento durante o enraizamento. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Planeje o reenvasamento durante a emissão de raízes novas, preservando as raízes saudáveis aderidas ao recipiente." },
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Muito recomendado", texto: "Boa aeração; exige atenção à secagem rápida durante o crescimento." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 4, status: "Adequado", texto: "Boa opção com furação abundante e mistura grossa, evitando água retida." },
             { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 3, status: "Condicionado", texto: "Raízes ventiladas, mas maior exigência de rega no calor." }
