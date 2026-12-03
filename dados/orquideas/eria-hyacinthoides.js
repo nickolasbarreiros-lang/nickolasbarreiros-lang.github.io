@@ -33,14 +33,14 @@ export const eriaHyacinthoides = {
     formasCultivo: {
         "perfilVisual": "epifita",
         "destaque": "Cachepô de Madeira",
-        "resumo": "Cesto raso que acomoda o avanço lateral dos brotos e mantém a base da planta fora de uma massa compacta. Em calor prolongado, a pequena reserva hídrica deve ser compensada por regas bem observadas, conferindo a secagem no centro do cesto.",
+        "resumo": "Cesto raso que acomoda o avanço lateral dos brotos e mantém a base da planta fora de uma massa compacta. Em calor prolongado, a pequena reserva hídrica deve ser compensada por regas bem observadas, conferindo a secagem no centro do cesto. A estrutura aberta também facilita a observação das raízes e permite ajustar a hidratação conforme o crescimento da touceira. A escolha deve considerar a resistência do cesto e a ventilação disponível no ambiente.",
         "metodos": [
             {
                 "nome": "Cachepô de Madeira",
                 "asset": "cesto-madeira",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Acomoda a expansão dos brotos e conserva ar em torno das raízes, sem encharcar a base. Prefira um cesto baixo, proporcional à touceira, que permita o avanço dos novos brotos sem enterrar sua base. Nos dias quentes, confira a umidade pela manhã."
+                "texto": "Acomoda a expansão dos brotos e conserva ar em torno das raízes, sem encharcar a base. Prefira um cesto baixo, proporcional à touceira, que permita o avanço dos novos brotos sem enterrar sua base. Nos dias quentes, confira a umidade pela manhã. Distribua a mistura indicada sem bloquear as aberturas laterais e fixe os crescimentos antigos para impedir movimentos durante o enraizamento. Observe a umidade interna antes de repetir a rega, evitando avaliar apenas a superfície. Confira regularmente a resistência das ripas e dos pontos de suspensão. Amplie o recipiente quando a expansão lateral exigir mais espaço."
             },
             {
                 "nome": "Vaso de Barro",
