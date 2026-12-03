@@ -36,14 +36,14 @@ export const bulbophyllumSikkimense = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Vaso plástico vasado",
-        "resumo": "Miniatura epífita de ambiente de monções: raízes pedem umidade durante crescimento e redução gradual no período menos ativo; vaso raso vasado permite controlar essa alternância.",
+        "resumo": "Miniatura epífita de ambiente de monções: raízes pedem umidade durante crescimento e redução gradual no período menos ativo; vaso raso vasado permite controlar essa alternância. As perfurações facilitam a circulação de ar, enquanto o recipiente permite acompanhar a reserva hídrica junto às raízes delicadas. O tamanho deve considerar o avanço lateral do rizoma sem acumular mistura desocupada. A escolha depende da possibilidade de ajustar a hidratação às fases de desenvolvimento.",
         "metodos": [
             {
                 "nome": "Vaso plástico vasado",
                 "asset": "vaso-plastico-vasado",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Favorece umidade regular e drenagem, com rizoma mantido sobre o substrato."
+                "texto": "Favorece umidade regular e drenagem, com rizoma mantido sobre o substrato. Escolha um recipiente raso, com aberturas inferiores e laterais desobstruídas. Posicione os pseudobulbos antigos próximos à borda, deixando espaço para os novos crescimentos. Distribua os componentes indicados na ficha delicadamente, sem comprimir as raízes. Fixe a planta caso esteja instável e mantenha os brotos livres. Durante o crescimento ativo, observe a umidade interna antes de repetir a rega. Ajuste a hidratação na fase menos ativa conforme a orientação sazonal da ficha. Preserve as raízes saudáveis durante eventuais trocas do recipiente."
             },
             {
                 "nome": "Cachepô de Madeira",
