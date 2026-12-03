@@ -128,6 +128,7 @@ if(layout && original){
  }
  const alerta=original.querySelector('.alerta-adubacao-mana');if(alerta)painel.append(alerta.cloneNode(true));
  painel.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open)for(const d of painel.querySelectorAll('details'))if(d!==e.target)d.open=false;},true);
+ const organica=Array.from(painel.querySelectorAll('details')).find(d=>/orgânica|organica/i.test(d.querySelector('summary')?.textContent||''));if(organica)organica.open=true;
  layout.append(painel);if(alternativas)alternativas.hidden=true;original.hidden=true;original.style.display='none';
  }
 }
