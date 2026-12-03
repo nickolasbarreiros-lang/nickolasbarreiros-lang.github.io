@@ -75,14 +75,14 @@ export const epidendrumFulgens = {
   "formasCultivo": {
     "perfilVisual": "terrestre-rupicola",
     "destaque": "Vaso de Barro",
-    "resumo": "O hábito terrestre e rupícola pede recipiente estável e mistura granulada; o vaso permite controlar a umidade sem compactar as raízes.",
+    "resumo": "O hábito terrestre e rupícola pede recipiente estável e mistura granulada; o vaso permite controlar a umidade sem compactar as raízes. O recipiente precisa sustentar a parte aérea e permitir que as raízes se desenvolvam em uma mistura com espaços de ar. A porosidade do barro ajuda a controlar a retenção hídrica, mas não dispensa a observação da secagem interna. O tamanho deve ser proporcional à touceira, evitando excesso de material úmido ao redor da base e permitindo acomodar os próximos crescimentos.",
     "metodos": [
       {
         "nome": "Vaso de Barro",
         "asset": "vaso-barro",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Boa estabilidade para a touceira e secagem mais rápida, especialmente em locais quentes e ventilados."
+        "texto": "Boa estabilidade para a touceira e secagem mais rápida, especialmente em locais quentes e ventilados. Selecione um vaso firme, com furos desobstruídos, e utilize a mistura granulada indicada na ficha. Distribua os componentes sem compactá-los e mantenha livres os pontos de emissão dos brotos. Se os caules estiverem instáveis, instale um tutor sem apertar os tecidos. Regue de modo uniforme e permita que o excesso escorra completamente. Verifique a umidade abaixo da superfície antes da próxima rega. Reavalie o recipiente quando a touceira ocupar o espaço disponível ou quando a mistura perder sua estrutura."
       },
       {
         "nome": "Vaso plástico vasado",
