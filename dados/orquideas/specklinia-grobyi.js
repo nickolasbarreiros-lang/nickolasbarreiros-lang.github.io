@@ -45,9 +45,9 @@ export const speckliniaGrobyi = {
     formasCultivo: {
         perfilVisual: "specklinia-grobyi-miniatura-epifita-raizes-finas",
         destaque: "Placa / tronco",
-        resumo: "Micro-orquídea epífita de raízes delicadas. A montagem pequena em cortiça ou madeira permite umidade frequente sem abafamento.",
+        resumo: "Micro-orquídea epífita de raízes delicadas. A montagem pequena em cortiça ou madeira permite umidade frequente sem abafamento. O suporte deve acompanhar o porte reduzido da planta e permitir a expansão da touceira sem excesso de material retentor. A exposição das raízes facilita observar a hidratação, mas exige atenção à velocidade de evaporação. A escolha depende da umidade ambiental e da possibilidade de regar regularmente, sobretudo durante períodos quentes e ventilados.",
         metodos: [
-            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 5, status: "Mais recomendado na ficha", texto: "Pequena placa de cortiça ou madeira rugosa, com lâmina mínima de esfagno sob as raízes e regas frequentes." },
+            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 5, status: "Mais recomendado na ficha", texto: "Pequena placa de cortiça ou madeira rugosa, com lâmina mínima de esfagno sob as raízes e regas frequentes. Escolha uma placa pequena e resistente, com textura adequada à aderência das raízes. Posicione a touceira deixando espaço para os novos crescimentos e fixe a base delicadamente. Distribua o esfagno sem compactação, evitando cobrir as folhas e os brotos. Observe a umidade durante o dia e ajuste a frequência de hidratação conforme a secagem. Proteja a montagem de correntes de ar quentes e secas. Confira a firmeza das amarrações e preserve as raízes aderidas quando ampliar a superfície." },
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: 4, status: "Alternativa", texto: "Cachepô diminuto e muito aberto, com pouca mistura e atenção à desidratação." },
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 3, status: "Uso condicional", texto: "Vaso muito pequeno e perfurado, adequado onde montagens secam rápido demais." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 3, status: "Uso condicional", texto: "Recipiente mínimo e muito furado, com esfagno solto e sem compactação." }
