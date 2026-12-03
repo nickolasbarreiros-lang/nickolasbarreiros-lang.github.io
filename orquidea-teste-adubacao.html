@@ -34,6 +34,18 @@ body.pagina-ficha .layout-formas-foco-v41>.alternativas-forma-v41[hidden]{displa
 .teste-adubo .alerta-adubacao-mana{display:block;margin-top:12px;white-space:normal}
 .teste-aviso{padding:12px;background:#fff4d5;border-radius:8px;margin:12px 0;color:#604a19}
 @media(max-width:760px){body.pagina-ficha .layout-formas-foco-v41{display:grid;grid-template-columns:minmax(0,1fr)}}
+.teste-adubo summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;list-style:none}
+.teste-adubo summary::-webkit-details-marker{display:none}
+.teste-adubo summary::before{content:"▸";flex:none}
+.teste-adubo details[open] summary::before{content:"▾"}
+.teste-adubo .teste-acao{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;padding:5px 10px;border-radius:999px;background:#a94b08;color:#fff;font-size:.75rem;font-weight:700;white-space:nowrap;box-shadow:0 0 0 0 rgba(217,119,6,.35);animation:teste-pulso 2s ease-in-out infinite}
+.teste-adubo .teste-recolher{display:none}
+.teste-adubo details[open] .teste-acao{animation:none;background:#e0e8df;color:#254a31;box-shadow:none}
+.teste-adubo details[open] .teste-expandir{display:none}
+.teste-adubo details[open] .teste-recolher{display:inline}
+.teste-adubo summary:focus-visible{outline:2px solid #285b37;outline-offset:-3px}
+@keyframes teste-pulso{0%,100%{box-shadow:0 0 0 0 rgba(217,119,6,.15)}50%{box-shadow:0 0 0 4px rgba(217,119,6,.32)}}
+@media(prefers-reduced-motion:reduce){.teste-adubo .teste-acao{animation:none}}
 </style></head>
 
 <body class="pagina-ficha">
@@ -111,6 +123,7 @@ if(layout && original){
  sum.textContent=rotulo.textContent.replace(/:\s*$/,'');const copia=linha.cloneNode(true);copia.querySelector('strong').remove();p.innerHTML=copia.innerHTML;
  }else if(linha.classList.contains('linha-estruturada-v2') && rotulo){sum.textContent=rotulo.textContent;p.innerHTML=linha.querySelector('span')?.innerHTML||'';}
  else{sum.textContent='Orientações de adubação';p.innerHTML=linha.innerHTML;}
+ const acao=document.createElement('span');acao.className='teste-acao';acao.setAttribute('aria-hidden','true');acao.innerHTML='<span class="teste-expandir">Clique para expandir ⌄</span><span class="teste-recolher">Recolher ⌃</span>';sum.append(acao);
  d.append(sum,p);painel.append(d);
  }
  const alerta=original.querySelector('.alerta-adubacao-mana');if(alerta)painel.append(alerta.cloneNode(true));
