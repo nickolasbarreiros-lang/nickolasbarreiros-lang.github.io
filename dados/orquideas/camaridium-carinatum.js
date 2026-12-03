@@ -42,14 +42,14 @@ export const camaridiumCarinatum = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "Um cachepô largo e ventilado acomoda o crescimento lateral. A planta avança com o rizoma e precisa de espaço para novos brotos. Escolha um suporte arejado, que escorra bem a água, e ajuste as regas conforme a secagem, sem enterrar a base nem deixar as raízes ressecarem por muitos dias.",
+    "resumo": "Um cachepô largo e ventilado acomoda o crescimento lateral. A planta avança com o rizoma e precisa de espaço para novos brotos. Escolha um suporte arejado, que escorra bem a água, e ajuste as regas conforme a secagem, sem enterrar a base nem deixar as raízes ressecarem por muitos dias. A largura do recipiente deve acompanhar a direção de avanço da planta, enquanto as aberturas permitem observar as raízes e ajustar a reserva hídrica.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
             "asset": "cesto-madeira",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "A estrutura aberta acomoda o avanço do rizoma, sem concentrar umidade excessiva junto à base da planta."
+            "texto": "A estrutura aberta acomoda o avanço do rizoma, sem concentrar umidade excessiva junto à base da planta. Escolha um cesto resistente e largo, deixando espaço para os próximos crescimentos do rizoma. Posicione os segmentos antigos próximos à borda e mantenha a base superficial. Distribua a mistura indicada na ficha sem bloquear as aberturas laterais. Fixe a planta se houver movimento durante o enraizamento. Observe a umidade interna antes de repetir a rega e ajuste a frequência conforme a evaporação. Confira a integridade das ripas e preserve as raízes aderidas quando precisar ampliar o recipiente."
         },
         {
             "nome": "Vaso de Barro",
