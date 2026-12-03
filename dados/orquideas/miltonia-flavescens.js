@@ -129,14 +129,14 @@ export const miltoniaFlavescens = {
   ],
   "formasCultivo": {
     "destaque": "Placa / tronco",
-    "resumo": "O rizoma alongado e os pseudobulbos achatados pedem espaço lateral para novos brotos. A montagem em madeira favorece essa expansão e mantém as raízes oxigenadas. Onde o ar seca rapidamente, um recipiente raso e aberto facilita conservar umidade sem encharcar a base.",
+    "resumo": "O rizoma alongado e os pseudobulbos achatados pedem espaço lateral para novos brotos. A montagem em madeira favorece essa expansão e mantém as raízes oxigenadas. Onde o ar seca rapidamente, um recipiente raso e aberto facilita conservar umidade sem encharcar a base. A superfície disponível deve acompanhar o sentido de expansão da touceira, em vez de restringir os brotos a um espaço circular pequeno. A montagem é especialmente conveniente quando a umidade do ambiente permite manter as raízes hidratadas regularmente.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Fixe os pseudobulbos antigos junto à madeira, deixando a frente de crescimento livre. Uma fina camada de esfagno solto pode ajudar na adaptação em ambiente seco. A placa facilita o avanço do rizoma, mas requer atenção diária à hidratação durante o crescimento."
+        "texto": "Fixe os pseudobulbos antigos junto à madeira, deixando a frente de crescimento livre. Uma fina camada de esfagno solto pode ajudar na adaptação em ambiente seco. A placa facilita o avanço do rizoma, mas requer atenção diária à hidratação durante o crescimento. Escolha uma placa larga, resistente e sem tratamento químico, com espaço para vários crescimentos. Utilize amarrações flexíveis e mantenha os brotos novos afastados dos pontos de pressão. Observe as raízes após as regas, especialmente nos dias quentes e ventilados. Se a secagem for excessiva, ajuste a frequência de hidratação antes de aumentar a quantidade de esfagno. Amplie o suporte quando necessário."
       },
       {
         "nome": "Cachepô de Madeira",
