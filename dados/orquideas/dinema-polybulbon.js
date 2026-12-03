@@ -218,14 +218,14 @@ export const dinemaPolybulbon = {
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",
     "destaque": "Placa / tronco",
-    "resumo": "O rizoma rastejante produz pseudobulbos sucessivos e se beneficia de superfície horizontal para se expandir. Placa ou cesto aberto permite crescimento lateral; a planta deve ser fixada sem cobrir rizoma e brotos. A pequena massa de raízes exige observação diária da secagem em tempo quente.",
+    "resumo": "O rizoma rastejante produz pseudobulbos sucessivos e se beneficia de superfície horizontal para se expandir. Placa ou cesto aberto permite crescimento lateral; a planta deve ser fixada sem cobrir rizoma e brotos. A pequena massa de raízes exige observação diária da secagem em tempo quente. A montagem permite acompanhar o avanço dos pequenos segmentos sem esconder as regiões de emissão radicular. Como a planta ocupa pouco volume, o suporte deve oferecer espaço lateral sem exigir uma reserva excessiva de material úmido.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "dinema-polybulbon-cultivo-ideal",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Placa de madeira mais larga que profunda, permitindo ao rizoma avançar horizontalmente. Fixar apenas segmentos antigos e deixar a frente de crescimento livre; uma pequena quantidade de esfagno solto junto às raízes ajuda na adaptação, sem cobrir os pseudobulbos."
+        "texto": "Placa de madeira mais larga que profunda, permitindo ao rizoma avançar horizontalmente. Fixar apenas segmentos antigos e deixar a frente de crescimento livre; uma pequena quantidade de esfagno solto junto às raízes ajuda na adaptação, sem cobrir os pseudobulbos. Escolha uma superfície resistente e com textura que favoreça a aderência das raízes. Posicione os segmentos antigos de modo que a frente do rizoma encontre espaço livre. Use amarrações delicadas, evitando pressionar os pequenos pseudobulbos. Observe a hidratação da montagem em dias quentes e ajuste a frequência das regas conforme a secagem. Caso a planta alcance a borda, acrescente outra superfície de apoio, preservando as raízes já fixadas sempre que possível."
       },
       {
         "nome": "Cachepô de Madeira",
