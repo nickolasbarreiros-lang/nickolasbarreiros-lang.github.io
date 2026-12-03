@@ -43,14 +43,14 @@ export const cattleyaIntermedia = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "Cachepô de madeira ventilado é a opção principal, seguido por recipientes proporcionais com drenagem e aeração. Escolha o recipiente de acordo com o tamanho da touceira e a umidade do ambiente, mantendo o rizoma sobre a mistura e permitindo que as raízes sequem entre as regas.",
+    "resumo": "Cachepô de madeira ventilado é a opção principal, seguido por recipientes proporcionais com drenagem e aeração. Escolha o recipiente de acordo com o tamanho da touceira e a umidade do ambiente, mantendo o rizoma sobre a mistura e permitindo que as raízes sequem entre as regas. O cesto oferece espaço para a expansão lateral da touceira e permite acompanhar as raízes que avançam pelas frestas. A escolha deve considerar a resistência da madeira e a estabilidade da planta.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
             "asset": "cesto-madeira",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "As aberturas laterais mantêm as raízes ventiladas e favorecem a drenagem, mas a mistura seca mais depressa."
+            "texto": "As aberturas laterais mantêm as raízes ventiladas e favorecem a drenagem, mas a mistura seca mais depressa. Escolha um cesto resistente, proporcional à massa radicular, com espaço para os próximos pseudobulbos. Posicione os crescimentos antigos próximos à borda e mantenha o rizoma superficial. Distribua a mistura indicada sem bloquear as aberturas laterais. Fixe a touceira se houver movimento durante o enraizamento. Observe a secagem interna antes de repetir a rega e ajuste a frequência conforme a evaporação. Confira a integridade das ripas e preserve as raízes aderidas durante eventuais ampliações do recipiente."
         },
         {
             "nome": "Vaso de Barro",
