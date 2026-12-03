@@ -1,5 +1,5 @@
 # ORQUIDÁRIO DIGITAL — FICHA MODELO OFICIAL PARA CRIAÇÃO DE NOVAS FICHAS
-**Padrão editorial:** V4.9 | **Protocolo de criação:** FMO 1.0 (2026-11-04) | **Métodos:** IDC 3.2, IAR 2.0, MACS 1.1/1.2, MANA 1.0. Faixas de palavras: prevalece o Protocolo V4.9 de 29/11/2026 (PDF do responsável), que é mais recente que as tabelas abaixo.
+**Padrão editorial:** V5.0 | **Protocolo de criação:** FMO 1.0 (2026-11-04) | **Métodos:** IDC 3.2, IAR 2.0, MACS 1.1/1.2, MANA 1.0. Faixas de palavras: Protocolo V4.9 de 29/11/2026, exceto os dois campos de equidade atualizados pela V5.0.
 **Finalidade:** documento-mestre reutilizável em novos chats. É um roteiro de criação, NÃO uma espécie real nem uma ficha cientificamente homologada.
 **Comando:** "Com base em documentacao/FICHA-MODELO-OFICIAL-V5-CRIACAO.md, crie e homologue integralmente a ficha de [ESPÉCIE OU HÍBRIDO], sem pular etapas; confira as metodologias originais no GitHub, registre fontes, publique somente após auditoria funcional."
 
@@ -28,8 +28,8 @@
 | `rega` | **mínimo 80; alvo 80–130** | Regra de secagem por suporte, crescimento/repouso, risco de saturação, sintomas e manejo em clima quente/frio |
 | `adubacao` | **mínimo 90; alvo 90–140** | Orgânica, mineral/foliar, liberação lenta se adequada, concentração conservadora, sazonalidade, lavagem e cautelas; não prescrever dose específica sem base |
 | `suporte` | **35–80** ou lista | Formas principais e condicionais, motivos físicos e restrições |
-| `formasCultivo.resumo` | **mínimo 35; alvo 35–55** | Perfil radicular e hídrico + justificativa da forma principal |
-| `formasCultivo.metodos[].texto` | **suporte principal 40–65; cada alternativa 25–45** | Vantagem, limitação e condições de uso; método ideal + alternativas relevantes; estrelas apenas quando justificadas independentemente |
+| `formasCultivo.resumo` | **mínimo 70; alvo 70–90** | Arquitetura, raízes, rizoma quando aplicável, perfil hídrico, aeração e justificativa da forma principal |
+| `formasCultivo.metodos[].texto` | **suporte principal 90–120; cada alternativa 25–45** | Orientações práticas de montagem, posicionamento, fixação, espaço para crescimento, drenagem, umidade e manutenção; vantagem, limitação e condições de uso; método ideal + alternativas relevantes; estrelas apenas quando justificadas independentemente |
 | `substratoVisual.contexto` e `resumo` | **12–25 / 25–50** | Tipo de suporte, aeração/retenção, situação de uso |
 | `substratoVisual.justificativa` | **mínimo 60; alvo 60–90** | Papel de cada material, granulometria, raízes, umidade, drenagem, riscos e recipiente; sem discurso interno sobre homologação |
 | `substratoVisual.receitaTexto` | fórmula concisa | Receita principal por volume totalizando 100%, salvo montagem/raízes livres, quando a mistura para vaso deve ser explicitamente opcional |
@@ -44,7 +44,7 @@
 | `substratoVisual.notaEvidencia` | **120–250**, ou documento externo mais extenso | Estado MACS, origem de percentuais, níveis A–D separados, limitações, fontes, número real de produtores, decisão e rastreabilidade |
 | `fotos` | **4 imagens verificadas** | Identificação segura, origem, licença/permissão, crédito, URL original, arquivo local e conferência visual |
 
-Os mínimos acima seguem o Protocolo V4.9 de 29/11/2026 (critério de aprovação); as faixas superiores são orientativas, exceto descrição e Dica de Ouro. Os limites são **metas de padronização novas**, não regras que já estavam implantadas em todas as fichas anteriores.
+Os mínimos acima seguem o Protocolo V4.9 de 29/11/2026, com as exceções de equidade V5.0 para formasCultivo (critério de aprovação); as faixas superiores são orientativas, exceto descrição e Dica de Ouro. Os limites são **metas de padronização novas**, não regras que já estavam implantadas em todas as fichas anteriores.
 
 ## 2. Índices matemáticos — definições oficiais
 ### IDC 3.2 — dificuldade (0–100)
@@ -145,3 +145,8 @@ Suportes existentes: Placa / tronco, Vaso de Barro, Vaso plástico, Vaso plásti
 
 ## 9. Saída obrigatória ao usuário
 Informar nome da espécie, arquivo criado, classificação taxonômica, fontes e produtores efetivamente consultados, foto/crédito/licença, IDC, IAR litoral/montanha, MACS composição/percentuais, receita principal, duas alternativas, resultados dos testes, commits e pendências. Quando um recurso estiver indisponível, explicitar bloqueio e não substituir por afirmação de sucesso.
+
+## 10. Equidade visual V5.0
+Resumo 70–90 palavras e texto do método principal 90–120; mínimo combinado 160. Preservar alternativas e evitar repetição ou preenchimento artificial. A evidência prevalece sobre a extensão. O destaque deve corresponder ao nome do método principal. Em desktop, colunas de cultivo e adubação com largura igual, alinhadas no topo; meta de diferença de altura até 10%, tolerância máxima de 15%, a verificar visualmente. Em mobile, empilhar. A contagem textual não comprova equivalência visual.
+
+Verificação editorial concluída em 157 fichas, 314 textos, em 16 blocos, sem divergências quantitativas ou de correspondência do destaque. Testes visuais desktop/mobile permanecem pendentes. Esta conferência não constitui homologação científica.
