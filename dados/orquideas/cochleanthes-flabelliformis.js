@@ -52,14 +52,14 @@ export const cochleanthesFlabelliformis = {
   "formasCultivo": {
     "perfilVisual": "epifita-sem-pseudobulbos-folhas-leque",
     "destaque": "Vaso plástico vasado",
-    "resumo": "A planta forma um leque de folhas sem pseudobulbos e tem raízes finas, que não devem secar por muito tempo nem ficar encharcadas. Um vaso plástico raso e bem perfurado segura a umidade sem saturar o substrato. Barro e cachepô de madeira funcionam em ambiente úmido e ventilado; a placa exige umidade muito alta.",
+    "resumo": "A planta forma um leque de folhas sem pseudobulbos e tem raízes finas, que não devem secar por muito tempo nem ficar encharcadas. Um vaso plástico raso e bem perfurado segura a umidade sem saturar o substrato. Barro e cachepô de madeira funcionam em ambiente úmido e ventilado; a placa exige umidade muito alta. A ausência de órgãos volumosos de reserva torna especialmente importante evitar oscilações prolongadas na disponibilidade de água. O recipiente deve acompanhar a expansão lateral da planta.",
     "metodos": [
       {
         "nome": "Vaso plástico vasado",
         "asset": "vaso-plastico-vasado-v2",
         "estrelas": 5,
         "status": "Mais recomendado na ficha",
-        "texto": "Escolha um vaso raso com furos laterais e espaço à frente para os novos leques. O plástico perde pouca água pelas paredes e os furos deixam a água escorrer e o ar circular. Fixe a planta sem enterrar a base das folhas."
+        "texto": "Escolha um vaso raso com furos laterais e espaço à frente para os novos leques. O plástico perde pouca água pelas paredes e os furos deixam a água escorrer e o ar circular. Fixe a planta sem enterrar a base das folhas. Distribua a mistura indicada de maneira solta, preservando os espaços de ar junto às raízes. Confira a umidade interna antes de repetir a rega e não deixe água acumulada sob o vaso. Proteja os novos leques contra danos durante o manuseio. Quando a touceira ocupar o recipiente, planeje a troca preservando as raízes saudáveis."
       },
       {
         "nome": "Vaso de Barro",
