@@ -136,14 +136,14 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
     formasCultivo: {
         "perfilVisual": "cattleya",
         "destaque": "Cachepô de Madeira",
-        "resumo": "Raízes bem arejadas, água de baixa salinidade e umidade regular sem repouso seco severo.",
+        "resumo": "Raízes bem arejadas, água de baixa salinidade e umidade regular sem repouso seco severo. O cachepô de madeira aberto acompanha a expansão lateral do rizoma e permite observar as raízes que avançam pelas frestas. A estrutura deve sustentar os pseudobulbos sem limitar os novos crescimentos. A escolha depende da resistência da madeira, da ventilação disponível e da possibilidade de manter hidratação frequente, especialmente durante os períodos de crescimento ativo. Considere também a estabilidade do conjunto durante o crescimento.",
         "metodos": [
             {
                 "nome": "Cachepô de Madeira",
                 "asset": "cesto-madeira",
                 "estrelas": null,
                 "status": "Ideal",
-                "texto": "Secagem rápida e ventilação; exige regas regulares e lavagem de sais."
+                "texto": "Secagem rápida e ventilação; exige regas regulares e lavagem de sais. Escolha um cesto resistente e proporcional à touceira, deixando espaço na direção de avanço do rizoma. Posicione os pseudobulbos antigos próximos à borda e mantenha a base superficial. Distribua os componentes indicados na ficha sem bloquear as aberturas laterais. Fixe a planta caso esteja instável durante o enraizamento. Observe a secagem interna antes de repetir a rega e permita o escoamento da água excedente. Confira regularmente a integridade das ripas e preserve as raízes aderidas durante ampliações do recipiente."
             },
             {
                 "nome": "Vaso de Barro",
