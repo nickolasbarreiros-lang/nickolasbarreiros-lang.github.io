@@ -22,6 +22,31 @@
         href="estilos.css?v=v49-mana-alerta-20261129"
     >
 
+<style>
+body.pagina-ficha .layout-formas-foco-v41.v50-ativo{align-items:start}
+body.pagina-ficha .layout-formas-foco-v41.v50-ativo>.alternativas-forma-v41[hidden]{display:none!important}
+.v50-adubo{min-width:0;background:#f8fbf6;border:1px solid #d2dfce;border-radius:16px;padding:14px;align-self:start}
+.v50-adubo h5{margin:0 0 12px;background:#285b37;color:white;padding:12px;border-radius:10px;font-size:1.15rem}
+.v50-adubo .alerta-adubacao-mana{display:block;margin-top:12px;white-space:normal}
+@media(max-width:760px){body.pagina-ficha .layout-formas-foco-v41.v50-ativo{display:grid;grid-template-columns:minmax(0,1fr)}}
+.v50-coluna{min-width:0;display:flex;flex-direction:column;gap:12px}
+.v50-cabecalho{margin:0!important;background:#285b37;color:white;padding:12px;border-radius:10px;font-size:1.15rem!important;line-height:1.4}
+.v50-coluna .v50-descricao{margin:0 0 4px;line-height:1.5}
+.v50-coluna .forma-principal-v4{width:100%;box-sizing:border-box}
+.v50-coluna .v50-adubo{width:100%;box-sizing:border-box}
+body.pagina-ficha .layout-formas-foco-v41.v50-ativo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:760px){body.pagina-ficha .layout-formas-foco-v41.v50-ativo{grid-template-columns:minmax(0,1fr)}}
+.v50-adubo-aberto{margin:8px 0;border:1px solid #cbdac7;border-radius:10px;overflow:hidden;background:white}
+.v50-adubo-aberto h5{margin:0;padding:12px;font-size:1rem;color:#254a31;background:#eaf3e5}
+.v50-adubo-aberto:nth-of-type(2) h5{background:#eee8f6}
+.v50-adubo-aberto:nth-of-type(3) h5{background:#e4f1fa}
+.v50-adubo-aberto:nth-of-type(4) h5{background:#e4f3e7}
+.v50-adubo-aberto:nth-of-type(5) h5{background:#fce9e5}
+.v50-adubo-aberto p{padding:12px;margin:0;line-height:1.55;overflow-wrap:anywhere}
+
+.v50-ativo .imagem-forma-v4 .selo-melhor-escolha,.v50-ativo .melhor-forma-v4{display:none!important}
+.v50-ativo [hidden]{display:none!important}
+</style>
 </head>
 
 <body class="pagina-ficha">
@@ -78,10 +103,44 @@
 
     </footer>
 
-    <script
-        type="module"
-        src="ficha.js?v=v49-selos-20261130"
-    ></script>
+    <script type="module">
+import './ficha.js?v=v49-selos-20261130';
+const layout=document.querySelector('.layout-formas-foco-v41');
+const original=document.querySelector('.card-adubacao-v2');
+const cab=layout?.parentElement.querySelector('.cabecalho-formas-v4');
+const principal=layout?.querySelector('.forma-principal-v4');
+const h=cab?.querySelector('h4');
+const desc=cab?.querySelector('p');
+const lista=original?.querySelector('.lista-estruturada-v2');
+if(layout && original && principal && h && lista && lista.children.length){
+ const painel=document.createElement('aside');painel.className='v50-adubo';
+ const titulo=document.createElement('h4');titulo.className='v50-cabecalho';titulo.textContent='🌱 Adubação recomendada';
+ for(const linha of lista.children){
+  const bloco=document.createElement('section');bloco.className='v50-adubo-aberto';
+  const rotulo=linha.querySelector('strong');
+  const sum=document.createElement('h5');const p=document.createElement('p');
+  const copia=linha.cloneNode(true);
+  if(rotulo && linha.firstElementChild===rotulo && /:\s*$/.test(rotulo.textContent)){
+   sum.textContent=rotulo.textContent.replace(/:\s*$/,'');copia.querySelector('strong').remove();p.innerHTML=copia.innerHTML;
+  }else if(linha.classList.contains('linha-estruturada-v2') && rotulo && linha.querySelector('span')){
+   sum.textContent=rotulo.textContent;p.innerHTML=linha.querySelector('span').innerHTML;
+  }else{sum.textContent='Orientações de adubação';p.innerHTML=copia.innerHTML;}
+  const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const node of nodes){if(node.parentElement.closest('strong,b'))continue;const re=/(FORTH Orquídeas Manutenção 20-20-20|FORTH Cote 15-09-12 5M|Bokashi|Himitsu|SeaCrop|Rootex|Osmocote|Basacote|torta de mamona|farinha de osso)/gi;const parts=node.textContent.split(re);if(parts.length>1){const frag=document.createDocumentFragment();parts.forEach((part,i)=>{if(i%2){const b=document.createElement('strong');b.textContent=part;frag.append(b);}else frag.append(part);});node.replaceWith(frag);}}
+  bloco.append(sum,p);painel.append(bloco);
+ }
+ const alerta=original.querySelector('.alerta-adubacao-mana');if(alerta)painel.append(alerta.cloneNode(true));
+ const esquerda=document.createElement('div');esquerda.className='v50-coluna';
+ const direita=document.createElement('div');direita.className='v50-coluna';
+ h.classList.add('v50-cabecalho');principal.before(esquerda);esquerda.append(h);
+ if(desc){desc.classList.add('v50-descricao');esquerda.append(desc);}
+ esquerda.append(principal);direita.append(titulo,painel);layout.append(direita);
+ for(const el of principal.querySelectorAll('span,div')){if(el.children.length===0 && /^(?:[★🏆]\s*)?melhor escolha$/i.test(el.textContent.trim()))el.hidden=true;}
+ cab.hidden=true;cab.style.display='none';
+ const alternativas=layout.querySelector('.alternativas-forma-v41');if(alternativas)alternativas.hidden=true;
+ original.hidden=true;original.style.display='none';layout.classList.add('v50-ativo');
+}
+</script>
 
 
 
