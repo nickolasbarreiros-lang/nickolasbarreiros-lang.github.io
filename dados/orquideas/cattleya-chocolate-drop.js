@@ -48,7 +48,7 @@ export const cattleyaChocolateDrop = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso plástico vasado",
-    "resumo": "O vaso plástico vasado é a opção principal; compare a secagem antes de trocar de recipiente. Os furos laterais favorecem a aeração e o plástico conserva alguma umidade. Use recipiente proporcional às raízes, firme bem a planta e replante quando surgirem raízes novas.",
+    "resumo": "O vaso plástico vasado é a opção principal; compare a secagem antes de trocar de recipiente. Os furos laterais favorecem a aeração e o plástico conserva alguma umidade. Use recipiente proporcional às raízes, firme bem a planta e replante quando surgirem raízes novas. A largura do recipiente deve acompanhar a direção de avanço do rizoma e o volume radicular. A velocidade de secagem depende da estrutura da mistura e da ventilação disponível.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
@@ -69,7 +69,7 @@ export const cattleyaChocolateDrop = {
             "asset": "vaso-plastico-vasado",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "Os furos aumentam a ventilação e ajudam a evitar saturação."
+            "texto": "Os furos aumentam a ventilação e ajudam a evitar saturação. Escolha um vaso proporcional à touceira, com aberturas inferiores e laterais desobstruídas. Posicione os pseudobulbos antigos próximos à borda, deixando espaço para os novos crescimentos. Distribua os componentes indicados na ficha sem compactar as raízes. Mantenha o rizoma superficial e fixe a planta caso esteja instável durante o enraizamento. Regue uniformemente e permita que o excesso escorra. Observe a secagem interna antes de repetir a hidratação e preserve as raízes saudáveis durante eventuais trocas do recipiente, evitando danos desnecessários aos brotos novos."
         },
         {
             "nome": "Vaso plástico",
