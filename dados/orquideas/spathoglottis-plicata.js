@@ -44,9 +44,9 @@ export const spathoglottisPlicata = {
     formasCultivo: {
         perfilVisual: "spathoglottis-terrestre-touceirante-raizes-vaso",
         destaque: "Vaso plástico",
-        resumo: "Orquídea terrestre de touceira expansiva. Recipiente largo e profundo, com muitos furos, permite o crescimento das raízes e novas frentes sem encharcamento.",
+        resumo: "Orquídea terrestre de touceira expansiva. Recipiente largo e profundo, com muitos furos, permite o crescimento das raízes e novas frentes sem encharcamento. O recipiente deve oferecer volume suficiente para o sistema radicular terrestre e espaço lateral para a expansão da touceira. O plástico ajuda a conservar umidade, mas exige atenção à drenagem e à estrutura da mistura. A escolha deve considerar o porte da planta e evitar que o excesso de água permaneça junto aos pseudobulbos.",
         metodos: [
-            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: 5, status: "Mais recomendado na ficha", texto: "Vaso amplo e profundo, com muitos furos e mistura terrestre leve; manter pseudobulbos próximos da superfície." },
+            { nome: "Vaso plástico", asset: "vaso-plastico", estrelas: 5, status: "Mais recomendado na ficha", texto: "Vaso amplo e profundo, com muitos furos e mistura terrestre leve; manter pseudobulbos próximos da superfície. Escolha um vaso estável com aberturas inferiores desobstruídas e dimensões proporcionais à touceira. Utilize a mistura terrestre indicada na ficha, distribuindo os componentes sem compactação excessiva. Posicione a planta de modo que os novos crescimentos encontrem espaço livre. Regue uniformemente e permita que a água excedente escorra completamente. Observe a umidade abaixo da superfície antes de repetir a rega, principalmente em períodos chuvosos. Evite manter o recipiente sobre água acumulada. Reavalie seu tamanho quando a touceira ocupar o espaço disponível." },
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 4, status: "Alternativa", texto: "Vaso largo e bem drenado, com acompanhamento da secagem mais rápida." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: 4, status: "Alternativa", texto: "Recipiente amplo e muito perfurado, com rega ajustada à evaporação." }
         ]
