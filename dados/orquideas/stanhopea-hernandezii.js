@@ -45,9 +45,9 @@ export const stanhopeaHernandezii = {
     formasCultivo: {
         perfilVisual: "stanhopea-hernandezii-hastes-descendentes-cesto-aberto",
         destaque: "Cachepô de Madeira",
-        resumo: "Espécie de porte médio a grande com hastes florais descendentes. Cesta suspensa, muito vazada e com fundo totalmente livre permite a saída das flores.",
+        resumo: "Espécie de porte médio a grande com hastes florais descendentes. Cesta suspensa, muito vazada e com fundo totalmente livre permite a saída das flores. A estrutura aberta permite acompanhar a expansão dos pseudobulbos e observar a condição das raízes. A escolha deve considerar a resistência da madeira, o peso da touceira adulta e a segurança dos pontos de suspensão. Reserve espaço abaixo do recipiente para o desenvolvimento das inflorescências pendentes.",
         metodos: [
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Mais recomendado na ficha", texto: "Cesta suspensa com ripas bem espaçadas e fundo desobstruído, mantendo a touceira centralizada." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Mais recomendado na ficha", texto: "Cesta suspensa com ripas bem espaçadas e fundo desobstruído, mantendo a touceira centralizada. Escolha um cesto resistente e proporcional à touceira, deixando espaço para novos crescimentos. Distribua a mistura indicada na ficha sem bloquear as aberturas inferiores ou laterais. Mantenha o rizoma superficial e fixe a planta caso esteja instável durante o enraizamento. Suspenda o conjunto longe de obstáculos que possam impedir o desenvolvimento das hastes pendentes. Observe a umidade interna antes de repetir a rega e permita o escoamento da água excedente. Confira regularmente a resistência das ripas e da suspensão." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa condicionada", texto: "Somente cesto plástico com aberturas amplas no fundo e laterais, sem bloquear hastes descendentes." },
             { nome: "Raízes Soltas", asset: "raizes-soltas", estrelas: null, status: "Uso condicional", texto: "Cesto aramado aberto com fibra solta em camada fina, sem telas densas ou compactação." }
         ]
