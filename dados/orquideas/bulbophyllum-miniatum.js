@@ -36,14 +36,14 @@ export const bulbophyllumMiniatum = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Placa / tronco",
-        "resumo": "A montagem em placa ou tronco acompanha o crescimento rastejante do rizoma, mantém as raízes ventiladas e deixa as hastes livres. Escolha um suporte amplo e reserve espaço para os brotos futuros, observando a secagem diariamente nos períodos quentes.",
+        "resumo": "A montagem em placa ou tronco acompanha o crescimento rastejante do rizoma, mantém as raízes ventiladas e deixa as hastes livres. Escolha um suporte amplo e reserve espaço para os brotos futuros, observando a secagem diariamente nos períodos quentes. A superfície aberta facilita acompanhar a expansão dos pseudobulbos e ajustar a reserva hídrica junto às raízes. A escolha depende da possibilidade de hidratar regularmente a planta, considerando a ventilação e a temperatura do ambiente.",
         "metodos": [
             {
                 "nome": "Placa / tronco",
                 "asset": "placa-tronco",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Fixe o rizoma sobre madeira rugosa ou cortiça, sem enterrar os pseudobulbos. Coloque uma pequena faixa de esfagno solto sob as raízes, deixando livres as pontas em expansão. A montagem facilita a drenagem e a observação das raízes, mas exige hidratação mais frequente em ambiente quente."
+                "texto": "Fixe o rizoma sobre madeira rugosa ou cortiça, sem enterrar os pseudobulbos. Coloque uma pequena faixa de esfagno solto sob as raízes, deixando livres as pontas em expansão. A montagem facilita a drenagem e a observação das raízes, mas exige hidratação mais frequente em ambiente quente. Escolha uma superfície resistente e proporcional à extensão do rizoma. Utilize amarrações flexíveis e mantenha livres os novos brotos. Observe a umidade durante o dia, ajustando a hidratação conforme a evaporação. Revise a firmeza da fixação e preserve as raízes aderidas quando precisar ampliar o suporte."
             },
             {
                 "nome": "Cachepô de Madeira",
