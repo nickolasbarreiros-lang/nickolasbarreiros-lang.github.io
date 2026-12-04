@@ -33,7 +33,7 @@ export const bulbophyllumRothschildianum = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Cachepô de Madeira",
-        "resumo": "Rizoma rastejante e inflorescências amplas favorecem cachepô aberto; proteger raízes finas da secagem total, com circulação de ar. O recipiente deve oferecer uma superfície ampla em relação à profundidade, permitindo que os novos pseudobulbos se desenvolvam sem obstáculos. A estrutura aberta facilita a drenagem e a observação das raízes, mas exige acompanhamento da umidade. A escolha depende de uma reserva hídrica suficiente para evitar secagem prolongada, sem comprometer a ventilação junto ao rizoma.",
+        "resumo": "Rizoma rastejante e inflorescências amplas favorecem cachepô aberto; proteger raízes finas da secagem total, com circulação de ar. O recipiente deve oferecer uma superfície ampla em relação à profundidade, permitindo que os novos pseudobulbos se desenvolvam sem obstáculos. A estrutura aberta facilita drenagem e inspeção. Preserve umidade suficiente sem comprometer a ventilação do rizoma.",
         "metodos": [
             {
                 "nome": "Cachepô de Madeira",
