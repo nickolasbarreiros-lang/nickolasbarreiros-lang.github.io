@@ -225,7 +225,7 @@ export const bulbophyllumFalcatum = {
         "metodo": "notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha",
         "litoralQuente": {
             "indice": 95,
-            "estrelas": null,
+            "estrelas": 5,
             "fatores": {
                 "habitatNatural": {
                     "nota": 5,
@@ -259,7 +259,7 @@ export const bulbophyllumFalcatum = {
         },
         "montanhaFrio": {
             "indice": 63,
-            "estrelas": null,
+            "estrelas": 4,
             "fatores": {
                 "habitatNatural": {
                     "nota": 3,
