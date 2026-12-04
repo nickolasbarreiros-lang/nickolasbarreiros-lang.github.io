@@ -13,7 +13,7 @@ export const stelisCiliaris = {
   ],
   "descricao": "Pequena nos detalhes, surpreendente quando floresce! A Stelis ciliaris forma touceiras compactas de folhas firmes e produz flores minúsculas, que convidam a uma observação bem de perto. O nome ciliaris faz referência a delicadas estruturas das flores, mais fáceis de perceber em fotografias ampliadas. Essa miniatura ocorre em ambientes florestais úmidos de diferentes regiões da América tropical. Seu encanto está justamente no contraste entre a aparência discreta da planta e a riqueza de formas que aparece nas inflorescências. É uma ótima representante do universo das micro-orquídeas, onde os detalhes fazem toda a diferença.",
   "origem": "América Tropical",
-  "regiao": "Florestas tropicais desde o sul do México até partes da América do Sul.",
+  "regiao": "Sul do México à América tropical meridional; Brasil: Norte, Centro-Oeste, Sudeste e Sul",
   "habitat": "Ocorre sobre árvores em florestas úmidas, onde recebe luz filtrada e o ar circula entre as folhas. Suas raízes finas precisam de umidade frequente, mas não de um suporte encharcado.",
   "clima": "Quente a intermediário conforme procedência e altitude; umidade atmosférica elevada e circulação contínua.",
   "climaFloracao": "Prefere clima quente a intermediário, umidade frequente e boa circulação de ar. Pode florescer no litoral e na montanha, conforme a procedência, desde que protegida de temperaturas extremas. Mantenha sombra luminosa e raízes finas hidratadas, sem encharcar o suporte. Não precisa de repouso seco nem de choque térmico. Em noites quentes, a ventilação ajuda a preservar o vigor e a floração.",
@@ -45,16 +45,16 @@ export const stelisCiliaris = {
   "dica": "🏆 Nesta Stelis de raízes finas, mantenha hidratação frequente sem deixar o suporte permanentemente saturado. Prefira placa rugosa ou recipiente pequeno e ventilado, com camada mínima de material retentor. Regue no verão no fim da tarde e no inverno de manhã, e proteja a planta de vento quente que desidrata rapidamente as folhas. Se brotos perderem firmeza, verifique primeiro as raízes e a secagem antes de aumentar a adubação. Preserve a touceira e evite manipular hastes em formação: suas flores delicadas merecem estabilidade durante o desenvolvimento.",
   "revisaoCientificaIAR": {
     "nome": "Stelis ciliaris",
-    "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
+    "statusTaxonomico": "Nome aceito no POWO; sinônimo Apatostelis ciliaris. Identidade do exemplar comercial não verificada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": [
+    "fontes": ["https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:243808-2", 
       "https://www.scielo.br/j/rod/a/fc47DHWbDSGprdF6S3GCfyS/",
       "https://orchidspecies.com/stelciliaris.htm"
     ],
     "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: Ecuagenera — Stelis ciliaris. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
     "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
-    "distribuicaoGeografica": "América tropical, do sul do México à América do Sul; confirmar limites por base taxonômica.",
+    "distribuicaoGeografica": "Sul do México à América tropical meridional; Brasil: Norte, Centro-Oeste, Sudeste e Sul. Epífita de ambientes tropicais úmidos.",
     "habitatAltitudeClima": "Epífita de florestas úmidas; registros do gênero e da espécie incluem ambientes quentes e intermediários, exigindo avaliação da procedência. Quente a intermediário conforme procedência e altitude; umidade atmosférica elevada e circulação contínua."
   },
   "indiceDificuldadeCultivo": {
