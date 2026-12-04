@@ -6,7 +6,7 @@ export const ornithophoraRadicans = {
     genero: "Gomesa",
     sinonimo: "Ornithophora radicans",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Miniatura brasileira",
         "Touceira pendente",
@@ -98,9 +98,9 @@ export const ornithophoraRadicans = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 23,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
