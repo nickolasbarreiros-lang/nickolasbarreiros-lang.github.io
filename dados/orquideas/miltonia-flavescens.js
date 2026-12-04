@@ -129,14 +129,14 @@ export const miltoniaFlavescens = {
   ],
   "formasCultivo": {
     "destaque": "Placa / tronco",
-    "resumo": "O rizoma alongado e os pseudobulbos achatados precisam de espaço lateral. A placa favorece a expansão e a aeração das raízes; em ambiente muito seco, um recipiente aberto pode conservar um pouco mais de umidade. Proteja os brotos do vento quente.",
+    "resumo": "O rizoma alongado e os pseudobulbos achatados precisam de espaço lateral para novos brotos. A montagem em madeira favorece essa expansão e mantém as raízes oxigenadas. Onde o ar seca rapidamente, um recipiente raso e aberto ajuda a conservar umidade sem encharcar a base. Escolha o suporte conforme o sentido de expansão da touceira e a disponibilidade de hidratação regular.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Fixe os pseudobulbos antigos em placa larga e resistente, deixando a frente de crescimento livre. Use amarrações flexíveis e, se necessário, fina camada de esfagno solto. Acompanhe a hidratação nos dias quentes e amplie o suporte antes que falte espaço."
+        "texto": "Fixe os pseudobulbos antigos em placa larga, resistente e sem tratamento químico, deixando a frente de crescimento livre. Utilize amarrações flexíveis, afastadas dos brotos novos. Uma fina camada de esfagno solto pode ajudar na adaptação em ambiente seco. Observe as raízes após as regas, especialmente nos dias quentes e ventilados. Se a secagem for excessiva, ajuste a frequência de hidratação antes de aumentar a quantidade de esfagno. Amplie o suporte antes que falte espaço."
       },
       {
         "nome": "Cachepô de Madeira",
