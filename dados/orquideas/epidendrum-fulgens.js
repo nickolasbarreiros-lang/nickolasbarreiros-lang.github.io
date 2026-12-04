@@ -278,7 +278,7 @@ export const epidendrumFulgens = {
     },
     "montanhaFrio": {
       "indice": 63,
-      "estrelas": 3,
+      "estrelas": 4,
       "fatores": {
         "habitatNatural": {
           "nota": 3,
