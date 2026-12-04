@@ -7,7 +7,7 @@ export const laeliaPraestans = {
     genero: "Cattleya",
     sinonimo: "Laelia praestans",
     tipo: "Espécie botânica",
-    dificuldade: "Difícil",
+    dificuldade: "Moderada",
     caracteristicas: [
         "Espécie brasileira compacta",
         "Flores grandes de ~7,5 a 10 cm",
@@ -100,9 +100,9 @@ export const laeliaPraestans = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 56,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 45,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
