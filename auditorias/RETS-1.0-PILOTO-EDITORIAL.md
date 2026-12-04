@@ -56,3 +56,15 @@ A próxima calibração deverá ser orientada pela altura real do painel e por o
 Mobile: validar leitura e ordem dos painéis, sem exigir igualdade de altura entre blocos empilhados.
 
 **Conclusão:** a automação executou e produziu evidência; a simetria ainda NÃO foi alcançada. Nenhuma ficha de produção foi modificada e a branch experimental não foi publicada.
+
+
+## Piloto C — distribuição vertical (Chromium)
+
+Execução GitHub Actions: **success**, run 47406267438; artefato `rets-medicoes`, ID 15879322990. Foram verificadas 30 renderizações (10 fichas × 1280, 1440 e 390 px), aguardando fontes e imagens.
+
+- Desktop 1280 px: diferença entre alturas dos painéis = **0 px em 10/10 fichas**.
+- Desktop 1440 px: diferença = **0 px em 10/10 fichas**.
+- Mobile 390 px: painéis empilhados; igualdade de altura não é requisito. Diferença medida entre elementos empilhados não representa falha de simetria.
+- Os quatro blocos de adubação mantêm altura natural (`flex: 0 0 auto`); o espaço vertical excedente é distribuído entre eles com `justify-content: space-between`, sem alongar o conteúdo dos cartões.
+
+**Resultado:** piloto C atende ao critério geométrico desktop de até 15 px em 20/20 medições. A proporção textual de 75% permanece rejeitada. Não houve edição de conteúdo científico das fichas. A validação visual ainda requer revisão humana de todas as capturas, especialmente espaçamentos em telas desktop e leitura mobile, antes de homologar/publicar.
