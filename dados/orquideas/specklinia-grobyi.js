@@ -7,7 +7,7 @@ export const speckliniaGrobyi = {
     "genero": "Specklinia",
     "sinonimo": "Pleurothallis grobyi",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Miniatura epífita neotropical",
         "Crescimento cespitoso",
@@ -103,9 +103,9 @@ export const speckliniaGrobyi = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
