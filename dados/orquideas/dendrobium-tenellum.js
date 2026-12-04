@@ -7,7 +7,7 @@ export const dendrobiumTenellum = {
     "sinonimo": "Onychium tenellum",
     "genero": "Dendrobium",
     "tipo": "Espécie botânica",
-    "dificuldade": "Difícil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Espécie de Java",
         "Altitude de 1.500 a 2.200 m",
@@ -104,9 +104,9 @@ export const dendrobiumTenellum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 52,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 40,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
