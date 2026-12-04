@@ -49,7 +49,7 @@ export const blcChiaLin = {
             "asset": "vaso-barro",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "A terracota oferece estabilidade e favorece a evaporação lateral. Utilize recipiente proporcional, mistura aberta e furos de drenagem livres. Escolha um vaso firme, com espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Confira a estabilidade do recipiente e preserve as raízes saudáveis aderidas às paredes durante eventuais trocas do vaso."
+            "texto": "A terracota oferece estabilidade e favorece a evaporação lateral. Utilize recipiente proporcional, mistura aberta e furos de drenagem livres. Escolha um vaso firme, com espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Confira a estabilidade do vaso. Preserve as raízes aderidas às paredes ao replantar."
         },
         {
             "nome": "Cachepô de Madeira",
