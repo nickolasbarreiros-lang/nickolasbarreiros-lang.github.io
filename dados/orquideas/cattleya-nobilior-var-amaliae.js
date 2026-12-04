@@ -84,6 +84,94 @@ export const cattleyaNobiliorVarAmaliae = {
     "Enterrar o rizoma no substrato.",
     "Forçar floração com adubo concentrado."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 46,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Clima quente; proteger do frio intenso. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Alternar hidratação ativa e redução sazonal. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Ambiente sazonalmente seco, sem desidratação severa. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Raízes precisam de circulação de ar. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Luminosidade alta com aclimatação. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Suporte aberto e secagem rápida. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 4,
+        "justificativa": "Redução hídrica após maturação, sem seca extrema. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Floração associada ao ciclo sazonal; exigência ainda não quantificada. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cattleya-nobilior-var-amaliae.js"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
