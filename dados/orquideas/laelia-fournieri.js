@@ -7,7 +7,7 @@ export const laeliaFournieri = {
     genero: "Cattleya",
     sinonimo: "Laelia fournieri",
     tipo: "Espécie botânica rara — miniatura rupícola",
-    dificuldade: "Difícil",
+    dificuldade: "Moderada",
     caracteristicas: [
         "Endêmica de Minas Gerais",
         "Miniatura rupícola",
@@ -103,9 +103,9 @@ export const laeliaFournieri = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 54,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 43,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
