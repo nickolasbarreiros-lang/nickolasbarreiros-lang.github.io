@@ -234,7 +234,7 @@ export const aciantheraTeres = {
         "asset": "acianthera-teres-cultivo-ideal",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Montagem sobre madeira firme, com raízes presas superficialmente e sem envolver o rizoma em massa orgânica. É uma alternativa prática ao hábito rupícola porque permite secagem rápida, desde que a rega seja ajustada ao calor e ao vento. Evite placa pequena sob sol forte, que aquece mais que o ambiente. Escolha uma superfície resistente, sem tratamento químico, e fixe a planta com amarrações que não pressionem os tecidos. Deixe espaço para os novos crescimentos e verifique a estabilidade da montagem. Observe a secagem após as regas e ajuste a frequência conforme as condições locais, sem manter as raízes continuamente saturadas."
+        "texto": "Montagem sobre madeira firme, com raízes presas superficialmente e sem envolver o rizoma em massa orgânica. É uma alternativa prática ao hábito rupícola porque permite secagem rápida, desde que a rega seja ajustada ao calor e ao vento. Evite placa pequena sob sol forte, que aquece mais que o ambiente. Use madeira sem tratamento químico, amarrações frouxas e espaço para novos brotos. Observe a secagem após as regas e ajuste a frequência conforme as condições locais, sem manter as raízes continuamente saturadas."
       },
       {
         "nome": "Vaso de Barro",
