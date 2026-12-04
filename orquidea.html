@@ -139,6 +139,26 @@ if(layout && original && principal && h && lista && lista.children.length){
  cab.hidden=true;cab.style.display='none';
  const alternativas=layout.querySelector('.alternativas-forma-v41');if(alternativas)alternativas.hidden=true;
  original.hidden=true;original.style.display='none';layout.classList.add('v50-ativo');
+ // RETS 1.0: diagnóstico de conteúdo real, sem alterar recomendações.
+ const contarRETS = el => (el.innerText.trim().split(/\s+/u).filter(t=>/[\p{L}\p{N}]/u.test(t))).length;
+ const medirRETS = () => {
+   const A=contarRETS(direita), C=contarRETS(esquerda), meta=Math.round(A*0.75);
+   const alturaCultivo=esquerda.getBoundingClientRect().height;
+   const alturaAdubacao=direita.getBoundingClientRect().height;
+   const diferenca=Math.abs(alturaCultivo-alturaAdubacao);
+   const desktop=Math.abs(esquerda.getBoundingClientRect().left-direita.getBoundingClientRect().left)>1;
+   const resultado={A,C,meta,min:Math.ceil(meta*0.95),max:Math.floor(meta*1.05),alturaCultivo,alturaAdubacao,diferenca,desktop,largura:innerWidth};
+   resultado.textoOk=C>=resultado.min&&C<=resultado.max;
+   resultado.visualOk=desktop?diferenca<=15:null;
+   layout.dataset.rets=JSON.stringify(resultado);
+ };
+ const agendarRETS=()=>requestAnimationFrame(medirRETS);
+ const observerRETS=new ResizeObserver(agendarRETS);
+ observerRETS.observe(esquerda);observerRETS.observe(direita);
+ document.fonts.ready.then(agendarRETS);
+ window.addEventListener('resize',agendarRETS);
+ agendarRETS();
+
 }
 </script>
 
