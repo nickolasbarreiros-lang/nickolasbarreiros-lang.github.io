@@ -76,3 +76,9 @@ LOTE 02 — 04/12/2026
 Acianthera teres: POWO, CNCFlora e tratamento Serra do Ouro Branco 2017 consultados. Predominância rupícola, folhas xeromórficas e medidas florais confirmadas; distribuição Bahia e Sudeste sustentada pelo artigo, embora POWO indique apenas Sudeste. Ficha atualizada. IAR 80/80 mantido provisoriamente.
 Isabelia pulchella: POWO e Flora do Brasil 2020 consultados. Nome aceito, sinonímia e distribuição RJ, SP, PR, SC, RS confirmados; registro DF errôneo. Ficha atualizada. IAR 52/97 mantido provisoriamente.
 Ambas: confiança parcial mantida; fotos, tolerância térmica e validação por produtores não verificadas. CSV ainda requer sincronização das novas referências e status. Progresso do exame focalizado: 6/18; 12 restantes.
+
+LOTE 03 — registro retrospectivo: quatro commits de taxonomia/distribuição (7340460, 71a539a, ecd84f5, fc3c42a); CSV ainda pendente de sincronização.
+LOTE 04 — 04/12/2026
+Gomesa cornigera: conferência independente POWO https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77101221-1 confirma nome, distribuição Sul/Sudeste do Brasil e Paraguai, sinonímia e bioma tropical sazonalmente seco. Microhabitat úmido descrito na ficha não contradiz necessariamente bioma sazonal; não inferir repouso seco obrigatório. IAR 56/86 preservado como estimativa.
+Pinalia: arquivo pinalia-elata.js já contém identificação provisória Pinalia cf. acervata. POWO https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:651507-1 confirma que P. elata é espécie distinta, nativa da península da Malásia. Não renomear arquivo nem confirmar exemplar sem diagnóstico do labelo. IAR 72/76 permanece provisório. A identificação de P. acervata ainda requer verificação independente da flora citada e do exemplar.
+Exame prioritário: 12/18; seis restantes. Nenhuma nota modificada neste lote.
