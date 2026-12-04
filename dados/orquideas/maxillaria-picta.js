@@ -6,7 +6,7 @@ export const maxillariaPicta = {
     "genero": "Maxillaria",
     "sinonimo": "Brasiliorchis picta",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Epífita ou litófita",
         "Touceiras densas",
@@ -99,9 +99,9 @@ export const maxillariaPicta = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
