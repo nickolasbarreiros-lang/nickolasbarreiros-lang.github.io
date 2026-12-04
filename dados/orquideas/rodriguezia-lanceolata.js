@@ -7,7 +7,7 @@ export const rodrigueziaLanceolata = {
     "genero": "Rodriguezia",
     "sinonimo": "Rodriguezia secunda",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Epífita sul-americana",
         "Porte pequeno a médio",
@@ -104,9 +104,9 @@ export const rodrigueziaLanceolata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 31,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
