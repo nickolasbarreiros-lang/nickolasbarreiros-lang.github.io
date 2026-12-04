@@ -140,14 +140,14 @@ export const papilionantheTeres = {
   ],
   "formasCultivo": {
     "destaque": "Placa / tronco",
-    "resumo": "O caule ascendente e as raízes aéreas pedem apoio vertical resistente, com espaço para expansão. A montagem permite aproveitar luminosidade elevada sem aprisionar água junto à base. Em locais secos, um recipiente aberto pode oferecer reserva hídrica complementar sem substituir a ventilação. O apoio deve acompanhar o desenvolvimento monopodial e evitar que o peso dos crescimentos superiores desestabilize a planta. Diferentemente de um vaso fechado, a montagem deixa as raízes expostas e permite observar diretamente sua condição após cada hidratação.",
+    "resumo": "O caule ascendente e as raízes aéreas precisam de apoio vertical firme, espaço para crescer e boa ventilação. A montagem permite hidratar e observar as raízes diretamente, mas seca rápido em ar quente e seco. Mantenha o ápice livre.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Prenda o caule a um tronco firme com amarrações que não estrangulem o crescimento. Deixe as raízes aderirem naturalmente e mantenha o ápice livre. A montagem facilita a hidratação direta e a secagem rápida, mas exige regas mais frequentes quando o ar está quente e seco. Escolha madeira durável e dimensione o apoio para o porte futuro da planta. Distribua os pontos de fixação ao longo do caule, sem prender folhas ou pontas radiculares. Inspecione as amarrações à medida que o caule cresce e substitua aquelas que estiverem apertadas. Regue as raízes expostas de maneira uniforme e observe sua secagem, evitando manter material compacto ao redor da base."
+        "texto": "Prenda o caule a madeira resistente, sem estrangular o crescimento. Distribua fixações flexíveis, deixe o ápice e as raízes livres e revise as amarrações conforme a planta cresce. Regue as raízes expostas uniformemente e acompanhe a secagem."
       },
       {
         "nome": "Cachepô de Madeira",
