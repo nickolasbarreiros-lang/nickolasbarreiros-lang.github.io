@@ -31,7 +31,14 @@ jobs:
                 const layout=page.locator('[data-rets]');
                 await layout.waitFor({timeout:15000});
                 await layout.evaluate(async el=>{await document.fonts.ready;await Promise.all([...el.querySelectorAll('img')].map(i=>i.decode().catch(()=>{})));await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));});
-                const result=JSON.parse(await layout.getAttribute('data-rets'));
+                const result=await layout.evaluate(el=>{
+                  const cultivo=el.querySelector('.forma-principal-v4');
+                  const adubo=el.querySelector('.v50-adubo');
+                  if(!cultivo||!adubo)throw Error('Painéis naturais ausentes');
+                  const a=adubo.getBoundingClientRect(),c=cultivo.getBoundingClientRect();
+                  const words=s=>s.split(/\s+/).filter(t=>/[\p{L}\p{N}]/u.test(t)).length;
+                  return {adubacao:words(adubo.innerText),cultivo:words(el.querySelector('.v50-coluna').innerText),alturaCultivo:c.height,alturaAdubacao:a.height,diferenca:Math.abs(c.bottom-a.bottom),aprovado:innerWidth<768||Math.abs(c.bottom-a.bottom)<=15};
+                });
                 rows.push({id,width,...result});
                 await layout.screenshot({path:'rets-resultados/'+id+'-'+width+'.png',timeout:15000});
               }catch(e){rows.push({id,width,error:String(e)});}
@@ -41,7 +48,7 @@ jobs:
           await browser.close();
           fs.writeFileSync('rets-resultados/medicoes.json',JSON.stringify(rows,null,2));
           console.log(JSON.stringify(rows));
-          if(rows.some(r=>r.error)||rows.length!==ids.length*3)process.exitCode=1;
+          if(rows.some(r=>r.error||!r.aprovado)||rows.length!==ids.length*3)process.exitCode=1;
           JS
       - uses: actions/upload-artifact@v4
         if: always()
