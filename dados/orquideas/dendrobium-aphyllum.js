@@ -138,7 +138,7 @@ export const dendrobiumAphyllum = {
         "asset": "cesto-madeira",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "O cachepô suspenso acomoda as canas sem dobrá-las e permite a circulação de ar pelas laterais. Use mistura de granulometria média, sem preencher todos os espaços. Durante o crescimento, acompanhe a secagem do centro; no repouso, a drenagem rápida ajuda a evitar raízes continuamente molhadas. Instale o suporte em um ponto que permita regar toda a mistura e observar a drenagem. Fixe a base da planta sem apertar as canas novas e preserve os crescimentos antigos saudáveis. Evite cestos grandes demais para a massa radicular existente. Inspecione as ripas e a suspensão regularmente, substituindo componentes deteriorados preferencialmente quando novas raízes estiverem surgindo."
+        "texto": "O cachepô suspenso acomoda as canas sem dobrá-las e permite a circulação de ar pelas laterais. Use mistura de granulometria média, sem preencher todos os espaços. Durante o crescimento, acompanhe a secagem do centro; no repouso, a drenagem rápida ajuda a evitar raízes continuamente molhadas. Instale o suporte em um ponto que permita regar toda a mistura e observar a drenagem. Fixe a base da planta sem apertar as canas novas e preserve os crescimentos antigos saudáveis. Evite cestos grandes demais para a massa radicular existente. Inspecione as ripas e a suspensão regularmente, substituindo componentes deteriorados preferencialmente quando novas raízes estiverem surgindo. Deixe espaço abaixo do cesto para que as canas maduras não encostem em bancadas ou outras plantas. Verifique se a suspensão suporta o peso do recipiente após a rega."
       },
       {
         "nome": "Placa / tronco",
