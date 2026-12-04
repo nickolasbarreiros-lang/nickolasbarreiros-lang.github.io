@@ -7,7 +7,7 @@ export const camaridiumCarinatum = {
     genero: "Maxillaria",
     sinonimo: "Camaridium carinatum",
     tipo: "Espécie botânica — nome aceito atual",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "América do Sul tropical",
         "Rizoma alongado, por vezes pendente",
@@ -150,9 +150,9 @@ export const camaridiumCarinatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
