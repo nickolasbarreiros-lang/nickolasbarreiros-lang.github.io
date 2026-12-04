@@ -4,7 +4,7 @@ export const prosthecheaFragrans = {
   "nome": "Prosthechea fragrans",
   "genero": "Prosthechea",
   "tipo": "Espécie botânica",
-  "dificuldade": "Moderada",
+  "dificuldade": "Difícil",
   "fotos": [
     "https://bs.plantnet.org/image/o/1640afbb70e63d75ead8e88c817540e7eee60c36",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Prosthechea%20fragrans.jpg",
@@ -60,9 +60,9 @@ export const prosthecheaFragrans = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 37,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
+    "indice": 68,
+    "classificacao": "Difícil",
+    "cultivoEstrelas": 2,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 4,
