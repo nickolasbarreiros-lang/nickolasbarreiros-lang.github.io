@@ -6,7 +6,7 @@ export const renantheraCoccinea = {
     "genero": "Renanthera",
     "sinonimo": "Epidendrum renanthera",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Monopodial de grande porte",
         "Crescimento alto e trepador",
@@ -102,9 +102,9 @@ export const renantheraCoccinea = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
