@@ -192,6 +192,7 @@ export const aciantheraSonderiana = {
       "extrema": "90–100"
     }
   },
+  revisaoCientificaIAR: {nome:"Acianthera sonderiana (Rchb.f.) Pridgeon & M.W.Chase",statusTaxonomico:"Nome aceito no POWO.",sinonimosPrincipais:"Pleurothallis sonderiana; Humboltia sonderiana; Specklinia sonderiana.",distribuicaoGeografica:"Sul e Sudeste do Brasil, Paraguai, Uruguai e nordeste da Argentina.",habitatAltitudeClima:"Epífita de bioma tropical sazonalmente seco segundo POWO; isso não demonstra necessidade de seca prolongada em cultivo.",confianca:"preliminar",fontes:["https://powo.science.kew.org/taxon/1215862-2"]},
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
