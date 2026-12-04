@@ -55,7 +55,7 @@ A próxima calibração deverá ser orientada pela altura real do painel e por o
 
 Mobile: validar leitura e ordem dos painéis, sem exigir igualdade de altura entre blocos empilhados.
 
-**Conclusão:** a automação executou e produziu evidência; a simetria ainda NÃO foi alcançada. Nenhuma ficha de produção foi modificada e a branch experimental não foi publicada.
+**Conclusão atualizada pelo piloto C:** a simetria desktop foi alcançada em 20/20 medições. A conclusão anterior referia-se apenas ao piloto A e está superada. Nenhuma ficha de produção foi modificada e a branch experimental não foi publicada.
 
 
 ## Piloto C — distribuição vertical (Chromium)
@@ -68,3 +68,8 @@ Execução GitHub Actions: **success**, run 47406267438; artefato `rets-medicoes
 - Os quatro blocos de adubação mantêm altura natural (`flex: 0 0 auto`); o espaço vertical excedente é distribuído entre eles com `justify-content: space-between`, sem alongar o conteúdo dos cartões.
 
 **Resultado:** piloto C atende ao critério geométrico desktop de até 15 px em 20/20 medições. A proporção textual de 75% permanece rejeitada. Não houve edição de conteúdo científico das fichas. A validação visual ainda requer revisão humana de todas as capturas, especialmente espaçamentos em telas desktop e leitura mobile, antes de homologar/publicar.
+
+
+## Ajuste editorial posterior — selo redundante
+
+Revisão das capturas revelou que o selo decorativo `MELHOR ESCOLHA` continuava visível por ser gerado por pseudo-elemento CSS, apesar da remoção anterior do texto no DOM. Foi acrescentada regra de escopo `.v50-ativo` para ocultar apenas esse pseudo-elemento, mantendo `RECOMENDAÇÃO PRINCIPAL`. Commit: `533f0006cc79bbe2543ac242a55cbb9038aab566`. A correção requer nova captura de regressão desktop/mobile antes de merge.
