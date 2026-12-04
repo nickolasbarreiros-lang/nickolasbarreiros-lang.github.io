@@ -1055,7 +1055,8 @@ function rotuloDificuldadeCultivo(valor) {
     if (normalizado.includes("muito fácil")) return "muito fácil";
     if (normalizado.includes("fácil") || normalizado.includes("facil")) return "fácil";
     if (normalizado.includes("moder")) return "moderado";
-    if (normalizado.includes("difícil") || normalizado.includes("dificil") || normalizado.includes("avanç")) return "avançado";
+    if (normalizado.includes("muito difícil")) return "muito difícil";
+    if (normalizado.includes("difícil") || normalizado.includes("dificil") || normalizado.includes("avanç")) return "difícil";
 
     return original || "não informado";
 }
