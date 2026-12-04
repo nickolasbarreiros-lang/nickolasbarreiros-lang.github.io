@@ -20,7 +20,7 @@ jobs:
           node --input-type=module <<'JS'
           import { chromium } from 'playwright';
           import fs from 'node:fs';
-          const ids=['acianthera-auriculata','acianthera-aveniformis','acianthera-glumacea','arpophyllum-giganteum','bifrenaria-aureofulva','miltonia-flavescens','papilionanthe-teres','dendrobium-aphyllum','maxillaria-johannis','stelis-cf-aprica'];
+          const ids=['acianthera-auriculata','acianthera-aveniformis','acianthera-glumacea','arpophyllum-giganteum','bifrenaria-aureofulva','miltonia-flavescens','papilionanthe-teres','dendrobium-aphyllum','maxillaria-johannis','stelis-cf-aprica','acianthera-bragae','acianthera-pubescens','aerides-odorata','aspasia-lunata','brassavola-perrini'];
           const browser=await chromium.launch({headless:true});
           const rows=[];
           for(const width of [1280,1440,390]){
