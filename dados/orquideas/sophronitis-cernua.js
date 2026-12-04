@@ -6,7 +6,7 @@ export const sophronitisCernua = {
     genero: "Cattleya",
     sinonimo: "Sophronitis cernua",
     tipo: "Espécie botânica miniatura",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Miniatura sul-americana",
         "Flores laranja-avermelhadas",
@@ -97,9 +97,9 @@ export const sophronitisCernua = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 47,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 34,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
