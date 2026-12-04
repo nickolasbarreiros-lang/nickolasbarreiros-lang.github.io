@@ -5,6 +5,9 @@ on:
       - 'dados/orquideas/**'
       - 'catalogo-manifesto.json'
       - 'scripts/verificar_catalogo.py'
+      - 'scripts/verificar-iar-acg.mjs'
+      - 'documentacao/auditorias/IAR-AUDITORIA-CIENTIFICA-2.0.csv'
+      - '.github/workflows/conferir-catalogo.yml'
   pull_request:
   workflow_dispatch:
 jobs:
@@ -24,3 +27,6 @@ jobs:
             node --input-type=module --check < "$arquivo"
           done
           echo 'Sintaxe JavaScript de todas as fichas aprovada.'
+
+      - name: Comparar IAR das fichas com CSV científico
+        run: node --experimental-default-type=module scripts/verificar-iar-acg.mjs
