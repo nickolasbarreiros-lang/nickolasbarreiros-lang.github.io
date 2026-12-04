@@ -102,3 +102,16 @@ Workflow `RETS piloto visual`, run **47407975546**, concluído com sucesso. Arte
 - Cultivo: textos resumidos nas dez fichas-piloto, sem alterar recomendações de adubação, doses, substratos ou alternativas.
 
 **Decisão:** piloto visual aprovado para revisão de código. Não fazer merge automático para `main` nesta etapa; a expansão do padrão editorial para o catálogo será conduzida em lotes, com validação por espécie e preservação do conteúdo técnico.
+
+
+## Expansão — lote editorial 02
+
+Aplicada síntese do resumo e do método principal em cinco fichas adicionais, mantendo os demais campos inalterados:
+
+- Acianthera bragae
+- Acianthera pubescens
+- Aerides odorata
+- Aspasia lunata
+- Brassavola perrini
+
+Foram preservados os aspectos específicos de cada espécie (hábito reptante ou vandáceo, tipo de raiz, suporte, hidratação, secagem, ventilação, posição dos brotos/folhas e fixação). Não foram alterados adubação, doses, substratos ou alternativas. As cinco fichas entram na próxima rodada de captura Chromium antes de serem consideradas validadas.
