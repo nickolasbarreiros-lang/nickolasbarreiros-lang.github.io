@@ -326,7 +326,10 @@ export const miltoniaFlavescens = {
     "Impor à planta um repouso seco rigoroso"
   ],
   "revisaoCientificaIAR": {
-    "fontes": ["https://orquideasjph.wordpress.com/2017/01/30/miltonia-flavescens/", "https://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=276&especie=Miltonia+flavescens",
+    "statusTaxonomico": "Miltonia flavescens (Lindl.) Lindl. — nome aceito no POWO.",
+    "distribuicaoGeografica": "Brasil (Nordeste, Centro-Oeste, Sudeste e Sul), Paraguai e nordeste da Argentina.",
+    "habitatAltitudeClima": "Epífita ou litófita; bioma tropical sazonalmente seco segundo POWO.",
+    "fontes": ["https://powo.science.kew.org/taxon/644749-1", "https://orquideasjph.wordpress.com/2017/01/30/miltonia-flavescens/", "https://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=276&especie=Miltonia+flavescens",
       "https://monografiasfloradobrasil.jbrj.gov.br/miltonia.pdf",
       "https://www.aos.org/orchid-care/care-sheets/miltonia-culture-sheet",
       "https://monografiasfloradobrasil.jbrj.gov.br/miltonia.pdf",
@@ -340,7 +343,7 @@ export const miltoniaFlavescens = {
     ],
     "confianca": "preliminar"
   },
-  "regiao": "Brasil, de Pernambuco ao Rio Grande do Sul · Paraguai · nordeste da Argentina",
+  "regiao": "Brasil (Nordeste, Centro-Oeste, Sudeste e Sul) · Paraguai · nordeste da Argentina",
   "clima": "Tropical a intermediário",
   "adaptacaoRegional": {
     "litoralQuente": {
