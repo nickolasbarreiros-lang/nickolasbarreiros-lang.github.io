@@ -42,7 +42,7 @@ export const bulbophyllumSyciobulbon = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Vaso plástico vasado",
-        "resumo": "Cultivo em vaso vasado, com rizoma sobre a superfície e umidade moderada. As aberturas laterais favorecem a circulação de ar, enquanto o plástico permite conservar uma reserva de umidade junto às raízes. O recipiente deve acompanhar a expansão dos pseudobulbos e a direção de avanço do rizoma, evitando excesso de mistura desocupada. A escolha depende da estrutura dos componentes utilizados, da ventilação disponível e da velocidade de secagem observada durante o cultivo.",
+        "resumo": "Cultivo em vaso vasado, com rizoma sobre a superfície e umidade moderada. As aberturas laterais favorecem a circulação de ar, enquanto o plástico permite conservar uma reserva de umidade junto às raízes. O recipiente deve acompanhar a expansão dos pseudobulbos e a direção de avanço do rizoma, evitando excesso de mistura desocupada.",
         "metodos": [
             {
                 "nome": "Vaso plástico vasado",
