@@ -120,3 +120,8 @@ Foram preservados os aspectos específicos de cada espécie (hábito reptante ou
 ## Homologação editorial natural — resultado vigente
 
 Run 47428270177, commit fcee1b369e5b1a6fc10b5c6b7d1887dbf5b39f50: sucesso. As 15 fichas passaram nas 30 medições desktop (1280 e 1440 px), diferença absoluta máxima 14,77 px. Esta validação substitui os resultados anteriores baseados em distribuição artificial de espaço. Mobile 390 px foi renderizado, mas a aprovação automática dispensa igualdade de altura e não substitui inspeção de legibilidade. Nenhum merge para main nesta etapa. Próximo lote: medir antes de editar, usar delta assinado e preservar as 15 fichas como regressão.
+
+
+## Lote 02 — acompanhamento de homologação
+
+Run 47431322316: 25/30 fichas aprovadas nas duas larguras desktop; primeiro lote sem regressões. Novas aprovações: Zygopetalum maculatum, Cattleya intermedia, C. walkeriana, Coelogyne cristata, Maxillaria tenuifolia, Bulbophyllum ambrosia, Huntleya meleagris, Gomesa recurva, G. cornigera e Maxillaria imbricata. Pendentes de confirmação após recalibração: Bulbophyllum elassonotum, Dendrobium loddigesii, Cattleya loddigesii, Bifrenaria harrisoniae e Maxillaria picta. Runs 47431550241 e 47431630404 em execução na última consulta. Não publicar antes de verificar resultados. Mobile ainda exige inspeção de legibilidade.
