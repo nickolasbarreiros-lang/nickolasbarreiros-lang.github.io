@@ -38,7 +38,7 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
     formasCultivo: {
         "perfilVisual": "cattleya",
         "destaque": "Vaso de Barro",
-        "resumo": "Vaso de barro ajustado ao volume das raízes, com drenagem livre. O híbrido forma pseudobulbos robustos e precisa de alternância entre hidratação abundante e secagem perceptível para manter raízes ativas. Fixe a planta com firmeza no recipiente. A porosidade do recipiente contribui para a evaporação, enquanto seu peso ajuda a sustentar a parte aérea. A escolha deve considerar a direção de avanço do rizoma e a velocidade de secagem da mistura no ambiente.",
+        "resumo": "Vaso de barro ajustado ao volume das raízes, com drenagem livre. O híbrido forma pseudobulbos robustos e precisa de alternância entre hidratação abundante e secagem perceptível para manter raízes ativas. Fixe a planta com firmeza no recipiente. A porosidade do recipiente contribui para a evaporação, enquanto seu peso ajuda a sustentar a parte aérea. Considere o avanço do rizoma e a secagem da mistura.",
         "metodos": [
             {
                 "nome": "Vaso de Barro",
