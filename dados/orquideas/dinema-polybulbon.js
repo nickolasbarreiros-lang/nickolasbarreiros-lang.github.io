@@ -115,7 +115,7 @@ export const dinemaPolybulbon = {
     "metodo": "estimativa ponderada com ênfase em temperatura, habitat e floração; sem interpretar pontuação como probabilidade",
     "litoralQuente": {
       "indice": 86,
-      "estrelas": 4,
+      "estrelas": 5,
       "fatores": {
         "habitatNatural": {
           "nota": 5,
