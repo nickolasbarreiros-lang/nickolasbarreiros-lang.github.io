@@ -102,7 +102,7 @@ export const coelogyneCristata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 65,
+        "indice": 56,
         "classificacao": "Difícil",
         "cultivoEstrelas": 2,
         "criterios": {
