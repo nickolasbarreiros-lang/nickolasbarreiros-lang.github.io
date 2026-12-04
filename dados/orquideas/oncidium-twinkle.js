@@ -102,7 +102,7 @@ export const oncidiumTwinkle = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 18,
+        "indice": 3,
         "classificacao": "Muito fácil",
         "cultivoEstrelas": 5,
         "criterios": {
@@ -131,8 +131,10 @@ export const oncidiumTwinkle = {
                 "peso": 10
             },
             "sazonalidade": {
-                "notaDificuldade": 0,
-                "peso": 10
+                "notaDificuldade": 2,
+                "peso": 10,
+                "justificativa": "Redução ligeira após maturação, sem seca prolongada. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
             },
             "floracao": {
                 "notaDificuldade": 1,
