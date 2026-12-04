@@ -6,7 +6,7 @@ export const bulbophyllumRothschildianum = {
     genero: "Bulbophyllum",
     sinonimo: "Cirrhopetalum rothschildianum",
     tipo: "Espécie botânica epífita asiática",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: ["Seção Cirrhopetalum", "Umbela em leque", "Sépalas muito alongadas", "Flores perfumadas", "Primavera e outono", "Alto valor ornamental"],
     fotos: [
         "imagens/Bulbophyllum rothschildianum/Bulbophyllum rothschildianum1.jpg",
@@ -154,9 +154,9 @@ export const bulbophyllumRothschildianum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 31,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
