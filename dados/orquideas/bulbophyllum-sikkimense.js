@@ -8,7 +8,7 @@ export const bulbophyllumSikkimense = {
     sinonimo: "Bulbophyllum sikkimense",
     genero: "Bulbophyllum",
     tipo: "Espécie botânica — ficha histórica",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: ["Nome histórico B. sikkimense", "Umbela 10–12 flores", "Flores ~2 cm", "300–500 m", "Clima quente", "Primavera"],
     fotos: [
         "imagens/Bulbophyllum sikkimense/Bulbophyllum sikkimense1.webp",
@@ -161,9 +161,9 @@ export const bulbophyllumSikkimense = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 47,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 34,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
