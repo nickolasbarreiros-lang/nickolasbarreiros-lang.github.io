@@ -48,14 +48,14 @@ export const aciantheraTeres = {
     "statusTaxonomico": "Nome aceito por Plants of the World Online (Kew); a identidade de exemplares comerciais ainda depende de confirmação.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": ["https://labesta.org/assets/pdf/Melo_et_al_2011.pdf", "https://orchidspecies.com/pleurteres.htm",
+    "fontes": ["https://www.scielo.br/scielo.php?lng=en&pid=S2175-78602017000200691&script=sci_arttext&tlng=en", "https://labesta.org/assets/pdf/Melo_et_al_2011.pdf", "https://orchidspecies.com/pleurteres.htm",
       "https://new.scielo.br/j/rod/a/F7w6Stqr8Q7ktJD6g7mJqdK/",
       "https://proflora.jbrj.gov.br/html/Acianthera%20teres_2012.html",
       "https://powo.science.kew.org/taxon/77068365-1",
       "https://orquidarioaparecida.com.br/produtos/acianthera-teres/"
     ],
     "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: IOSPE — Pleurothallis teres. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
-    "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
+    "morfologiaDimensoes": "Tratamento florístico da Serra do Ouro Branco (2017): inflorescência com 7–10 flores; sépala dorsal cerca de 6 × 2 mm; pétalas cerca de 2,5 × 1–1,5 mm. Folhas carnosas subcilíndricas.",
     "distribuicaoGeografica": "Bahia e Sudeste do Brasil; afloramentos rochosos e campos rupestres, com ocorrências documentadas em formações abertas.",
     "habitatAltitudeClima": "Predominantemente rupícola em afloramentos rochosos com raízes aderidas a fendas e superfícies muito drenantes; vegetação xeromórfica não equivale a tolerância ilimitada ao sol quente. Quente a intermediário, com alta circulação de ar e forte variação microclimática sobre rochas."
   },
