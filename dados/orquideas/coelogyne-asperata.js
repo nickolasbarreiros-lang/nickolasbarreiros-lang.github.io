@@ -7,7 +7,7 @@ export const coelogyneAsperata = {
     "sinonimo": "Pleione asperata",
     "genero": "Coelogyne",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Espécie tropical de grande porte",
         "Pseudobulbos volumosos",
@@ -105,9 +105,9 @@ export const coelogyneAsperata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 31,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
