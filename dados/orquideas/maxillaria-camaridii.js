@@ -10,7 +10,7 @@ export const maxillariaCamaridii = {
     "genero": "Maxillaria",
     "sinonimo": "Maxillaria lutescens",
     "tipo": "Espécie botânica",
-    "dificuldade": "Fácil",
+    "dificuldade": "Muito fácil",
     "caracteristicas": [
         "Epífita",
         "Crescimento rizomatoso",
@@ -109,22 +109,49 @@ export const maxillariaCamaridii = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 24,
-        "classificacao": "Fácil",
+        "indice": 5,
+        "classificacao": "Muito fácil",
         "cultivoEstrelas": 5,
         "criterios": {
-            "temperatura": { "notaDificuldade": 1, "peso": 15 },
-            "rega": { "notaDificuldade": 1, "peso": 15 },
-            "umidade": { "notaDificuldade": 2, "peso": 10 },
-            "ventilacao": { "notaDificuldade": 1, "peso": 10 },
-            "luminosidade": { "notaDificuldade": 1, "peso": 10 },
-            "raizesSubstrato": { "notaDificuldade": 2, "peso": 10 },
-            "sazonalidade": { "notaDificuldade": 0, "peso": 10 },
-            "floracao": { "notaDificuldade": 1, "peso": 20 }
+            "temperatura": {
+                "notaDificuldade": 1,
+                "peso": 15
+            },
+            "rega": {
+                "notaDificuldade": 1,
+                "peso": 15
+            },
+            "umidade": {
+                "notaDificuldade": 2,
+                "peso": 10
+            },
+            "ventilacao": {
+                "notaDificuldade": 1,
+                "peso": 10
+            },
+            "luminosidade": {
+                "notaDificuldade": 1,
+                "peso": 10
+            },
+            "raizesSubstrato": {
+                "notaDificuldade": 2,
+                "peso": 10
+            },
+            "sazonalidade": {
+                "notaDificuldade": 1,
+                "peso": 10,
+                "justificativa": "Rega regular sem repouso seco. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
+            },
+            "floracao": {
+                "notaDificuldade": 1,
+                "peso": 20
+            }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }
