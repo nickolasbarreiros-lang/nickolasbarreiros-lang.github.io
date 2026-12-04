@@ -6,7 +6,7 @@ export const neobenthamiaGracilis = {
     "genero": "Polystachya",
     "sinonimo": "Neobenthamia gracilis",
     "tipo": "Espécie botânica terrestre ou rupícola",
-    "dificuldade": "Difícil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Orquídea terrestre africana de grande porte",
         "Caules altos semelhantes a bambu",
@@ -101,9 +101,9 @@ export const neobenthamiaGracilis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 54,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 43,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
