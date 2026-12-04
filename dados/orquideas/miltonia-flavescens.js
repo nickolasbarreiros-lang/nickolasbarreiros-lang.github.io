@@ -129,14 +129,14 @@ export const miltoniaFlavescens = {
   ],
   "formasCultivo": {
     "destaque": "Placa / tronco",
-    "resumo": "O rizoma alongado e os pseudobulbos achatados pedem espaço lateral para novos brotos. A montagem em madeira favorece essa expansão e mantém as raízes oxigenadas. Onde o ar seca rapidamente, um recipiente raso e aberto facilita conservar umidade sem encharcar a base. A superfície disponível deve acompanhar o sentido de expansão da touceira, em vez de restringir os brotos a um espaço circular pequeno. A montagem é especialmente conveniente quando a umidade do ambiente permite manter as raízes hidratadas regularmente.",
+    "resumo": "O rizoma alongado e os pseudobulbos achatados precisam de espaço lateral. A placa favorece a expansão e a aeração das raízes; em ambiente muito seco, um recipiente aberto pode conservar um pouco mais de umidade. Proteja os brotos do vento quente.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Fixe os pseudobulbos antigos junto à madeira, deixando a frente de crescimento livre. Uma fina camada de esfagno solto pode ajudar na adaptação em ambiente seco. A placa facilita o avanço do rizoma, mas requer atenção diária à hidratação durante o crescimento. Escolha uma placa larga, resistente e sem tratamento químico, com espaço para vários crescimentos. Utilize amarrações flexíveis e mantenha os brotos novos afastados dos pontos de pressão. Observe as raízes após as regas, especialmente nos dias quentes e ventilados. Se a secagem for excessiva, ajuste a frequência de hidratação antes de aumentar a quantidade de esfagno. Amplie o suporte quando necessário."
+        "texto": "Fixe os pseudobulbos antigos em placa larga e resistente, deixando a frente de crescimento livre. Use amarrações flexíveis e, se necessário, fina camada de esfagno solto. Acompanhe a hidratação nos dias quentes e amplie o suporte antes que falte espaço."
       },
       {
         "nome": "Cachepô de Madeira",
