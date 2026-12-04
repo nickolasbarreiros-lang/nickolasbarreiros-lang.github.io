@@ -104,6 +104,94 @@ export const aciantheraSonderiana = {
     "Usar vaso profundo para uma planta pequena.",
     "Acumular sais sem lavar o suporte."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 40,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 3,
+        "justificativa": "Preferência por clima ameno; calor noturno desfavorável. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Rega regular, podendo ser diária em montagem. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Microambiente úmido. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 2,
+        "justificativa": "Boa oxigenação. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Luz filtrada. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Raízes finas exigem equilíbrio entre água e ar. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "justificativa": "Sem repouso seco. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Exigência floral não quantificada; nota neutra. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/acianthera-sonderiana.js"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
