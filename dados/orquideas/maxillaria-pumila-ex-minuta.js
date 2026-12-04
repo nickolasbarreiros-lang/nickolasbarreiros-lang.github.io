@@ -6,7 +6,7 @@ export const maxillariaPumilaExMinuta = {
     "genero": "Maxillaria",
     "sinonimo": "Maxillaria minuta; Christensonella pumila; Christensonella minuta",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Miniatura epífita",
         "Inclui formas antes chamadas Maxillaria minuta",
@@ -101,9 +101,9 @@ export const maxillariaPumilaExMinuta = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
