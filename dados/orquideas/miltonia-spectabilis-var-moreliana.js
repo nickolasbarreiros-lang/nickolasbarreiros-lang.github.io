@@ -6,7 +6,7 @@ export const miltoniaSpectabilisVarMoreliana = {
     "genero": "Miltonia",
     "sinonimo": "Miltonia spectabilis var. moreliana",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Espécie aceita; nome histórico como variedade",
         "Flor geralmente solitária, roxo-vinho",
@@ -101,9 +101,9 @@ export const miltoniaSpectabilisVarMoreliana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 32,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 15,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
