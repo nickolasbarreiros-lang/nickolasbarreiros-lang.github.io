@@ -42,7 +42,7 @@ export const blcChiaLin = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "O vaso de barro é a opção principal; as alternativas dependem da ventilação e do manejo. O barro dá estabilidade à touceira e ajuda a mistura a secar. Use recipiente proporcional às raízes, com furos livres, e replante quando surgirem raízes novas. A largura do recipiente deve acompanhar a direção de avanço dos pseudobulbos, evitando excesso de mistura desocupada. A velocidade de evaporação depende da ventilação e da estrutura dos componentes.",
+    "resumo": "O vaso de barro é a opção principal; as alternativas dependem da ventilação e do manejo. O barro dá estabilidade à touceira e ajuda a mistura a secar. Use recipiente proporcional às raízes, com furos livres, e replante quando surgirem raízes novas. Reserve espaço para novos pseudobulbos, sem excesso de mistura. Ajuste as regas à evaporação local.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
