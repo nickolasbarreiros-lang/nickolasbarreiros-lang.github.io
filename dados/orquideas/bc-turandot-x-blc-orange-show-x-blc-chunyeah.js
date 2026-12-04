@@ -45,7 +45,7 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
                 "asset": "vaso-barro",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Favorece a troca de ar pelas paredes e a secagem progressiva; ideal para raízes espessas e ambiente quente. Escolha um tamanho justo, com furos no fundo, e firme bem o rizoma para que as raízes novas se fixem sem a planta balançar. Posicione os pseudobulbos antigos junto à borda e deixe espaço para os novos brotos. Distribua os componentes indicados sem compactar as raízes. Mantenha a base do rizoma superficial e os furos livres. Observe a secagem interna antes de repetir a rega e preserve as raízes saudáveis durante a troca do recipiente."
+                "texto": "Favorece a troca de ar pelas paredes e a secagem progressiva; ideal para raízes espessas e ambiente quente. Escolha um tamanho justo, com furos no fundo, e firme bem o rizoma para que as raízes novas se fixem sem a planta balançar. Deixe espaço para novos brotos junto ao rizoma. Distribua os componentes indicados sem compactar as raízes. Mantenha a base do rizoma superficial e os furos livres. Observe a secagem interna antes de repetir a rega e preserve as raízes saudáveis durante a troca do recipiente."
             },
             {
                 "nome": "Vaso plástico vasado",
