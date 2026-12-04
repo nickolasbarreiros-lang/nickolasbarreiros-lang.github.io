@@ -84,3 +84,8 @@ A distribuição artificial de espaço entre os cartões de adubação foi rejei
 Foram revisados resumo e texto do método principal nas dez fichas-piloto: Acianthera auriculata, A. aveniformis, A. glumacea, Arpophyllum giganteum, Bifrenaria aureofulva, Miltonia flavescens, Papilionanthe teres, Dendrobium aphyllum, Maxillaria johannis e Stelis cf. aprica. Não foram alterados doses, recomendações de adubação, substratos, alternativas de cultivo ou demais campos.
 
 A validação visual desta rodada está em execução no GitHub Actions; não homologar nem publicar até confirmar altura dos painéis, ausência de espaçamento artificial na adubação e legibilidade mobile.
+
+
+## Verificação editorial após compactação — rodada 2
+
+Preferência aprovada: manter adubação compacta e resumir o menu de cultivo. Na rodada de screenshots de 04/12, os dez resumos e métodos principais ficaram entre 96 e 113 palavras no DOM. Em desktop, os dois painéis mediram alturas idênticas (diferença 0 px) nas 10 fichas a 1280 e 1440 px; no mobile os painéis empilham naturalmente. A inspeção das capturas mostrou que o selo "Melhor escolha" ainda aparecia por erro no seletor CSS. Corrigido para `body.pagina-ficha .forma-principal-v4::before`; nova execução automatizada solicitada para confirmar a remoção. Não publicar até confirmar a captura sem o selo duplicado e validar leitura mobile.
