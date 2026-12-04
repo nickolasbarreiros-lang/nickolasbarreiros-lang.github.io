@@ -116,7 +116,7 @@ export const aciantheraAuriculata = {
         escala: "compatibilidade regional",
         metodo: "notas atribuídas após confronto das fontes botânicas, ecológicas e horticulturais; não derivadas automaticamente do texto da ficha",
         litoralQuente: {
-            indice: 65,
+            indice: 64,
             estrelas: 4,
             fatores: {
                 habitatNatural: { nota: 3, peso: 30 },
@@ -129,7 +129,7 @@ export const aciantheraAuriculata = {
             }
         },
         montanhaFrio: {
-            indice: 94,
+            indice: 92,
             estrelas: 5,
             fatores: {
                 habitatNatural: { nota: 5, peso: 30 },
