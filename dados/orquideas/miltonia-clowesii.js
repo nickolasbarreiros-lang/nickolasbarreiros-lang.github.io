@@ -6,7 +6,7 @@ export const miltoniaClowesii = {
     "genero": "Miltonia",
     "sinonimo": "Odontoglossum clowesii",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Hastes longas e arqueadas",
         "Flores amarelas com manchas castanhas",
@@ -100,9 +100,9 @@ export const miltoniaClowesii = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 47,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 34,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
