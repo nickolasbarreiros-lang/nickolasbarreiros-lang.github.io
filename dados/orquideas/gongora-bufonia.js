@@ -77,6 +77,102 @@ export const gongoraBufonia = {
     "Movimentar a planta durante a formação das hastes.",
     "Dividir touceiras com poucas reservas."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 39,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Cultivo quente; outra fonte cita de 9 a 26 °C.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchidspecies.com/gonbufonia.htm",
+          "https://orchid.guru/content/orchids/g/gongora/bufonia"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Rega regular, quase secando entre regas, sem deixar secar por completo.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/g/gongora/bufonia",
+          "https://aos.org/orchid-care/care-sheets/gongora-culture-sheet"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 4,
+        "justificativa": "Umidade alta e constante; cerca de 76% a 82% para a espécie.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/g/gongora/bufonia",
+          "https://aos.org/explore-orchids/the-genus-gongora"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 4,
+        "justificativa": "O gênero pede circulação de ar intensa e contínua.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://aos.org/orchid-care/care-sheets/gongora-culture-sheet",
+          "https://aos.org/explore-orchids/the-genus-gongora"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Meia-sombra, com faixa ampla de luz.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchidspecies.com/gonbufonia.htm",
+          "https://orchid.guru/content/orchids/g/gongora/bufonia",
+          "https://aos.org/orchid-care/care-sheets/gongora-culture-sheet"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Cesto suspenso ou placa, por causa das hastes pendentes.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/g/gongora/bufonia",
+          "https://aos.org/orchid-care/care-sheets/gongora-culture-sheet",
+          "https://aos.org/explore-orchids/the-genus-gongora"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "justificativa": "A maioria das espécies do gênero não tem dormência real.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://aos.org/explore-orchids/the-genus-gongora"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 2,
+        "justificativa": "Floresce sem exigir condição especial.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/g/gongora/bufonia"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–14",
+      "facil": "15–28",
+      "moderada": "29–55",
+      "dificil": "56–89",
+      "muitoDificil": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
