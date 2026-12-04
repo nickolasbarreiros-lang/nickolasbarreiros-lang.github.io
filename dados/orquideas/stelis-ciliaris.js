@@ -58,52 +58,59 @@ export const stelisCiliaris = {
     "habitatAltitudeClima": "Epífita de florestas úmidas; registros do gênero e da espécie incluem ambientes quentes e intermediários, exigindo avaliação da procedência. Quente a intermediário conforme procedência e altitude; umidade atmosférica elevada e circulação contínua."
   },
   "indiceDificuldadeCultivo": {
-    "versao": "IDC 3.2 — selo por facilidade",
-    "escala": "dificuldade",
-    "indice": 50.5,
-    "classificacao": "Difícil",
-    "cultivoEstrelas": 2,
-    "criterios": {
-      "temperatura": {
-        "notaDificuldade": 6,
-        "peso": 15
+      "versao": "IDC 3.2 — selo por facilidade",
+      "escala": "dificuldade",
+      "indice": 70,
+      "classificacao": "Difícil",
+      "cultivoEstrelas": 2,
+      "criterios": {
+        "temperatura": {
+          "notaDificuldade": 3,
+          "peso": 15,
+          "justificativa": "Amplitude quente a intermediária, proteção de extremos. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        },
+        "rega": {
+          "notaDificuldade": 5,
+          "peso": 15
+        },
+        "umidade": {
+          "notaDificuldade": 4,
+          "peso": 10,
+          "justificativa": "Umidade elevada e frequente. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        },
+        "ventilacao": {
+          "notaDificuldade": 5,
+          "peso": 10
+        },
+        "luminosidade": {
+          "notaDificuldade": 3,
+          "peso": 10
+        },
+        "raizesSubstrato": {
+          "notaDificuldade": 5,
+          "peso": 10
+        },
+        "sazonalidade": {
+          "notaDificuldade": 3,
+          "peso": 10
+        },
+        "floracao": {
+          "notaDificuldade": 3,
+          "peso": 20,
+          "justificativa": "Sem exigência especial demonstrada; nota neutra. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        }
       },
-      "rega": {
-        "notaDificuldade": 5,
-        "peso": 15
-      },
-      "umidade": {
-        "notaDificuldade": 6,
-        "peso": 10
-      },
-      "ventilacao": {
-        "notaDificuldade": 5,
-        "peso": 10
-      },
-      "luminosidade": {
-        "notaDificuldade": 3,
-        "peso": 10
-      },
-      "raizesSubstrato": {
-        "notaDificuldade": 5,
-        "peso": 10
-      },
-      "sazonalidade": {
-        "notaDificuldade": 3,
-        "peso": 10
-      },
-      "floracao": {
-        "notaDificuldade": 6,
-        "peso": 20
+      "faixas": {
+        "muitoFacil": "0–25",
+        "facil": "26–35",
+        "moderada": "36–50",
+        "dificil": "51–89",
+        "extrema": "90–100"
       }
     },
-    "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
-      "dificil": "51–89",
-      "extrema": "90–100"
-    }
-  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
