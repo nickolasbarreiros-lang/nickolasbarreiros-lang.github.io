@@ -147,7 +147,7 @@ export function obterClasseDificuldade(dificuldade) {
         return "dificuldade-moderada";
     }
 
-    if (valor === "difícil" || valor === "dificil") {
+    if (valor === "difícil" || valor === "dificil" || valor === "muito difícil") {
         return "dificuldade-dificil";
     }
 
