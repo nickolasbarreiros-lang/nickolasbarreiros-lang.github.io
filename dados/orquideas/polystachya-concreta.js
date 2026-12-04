@@ -167,7 +167,7 @@ export const polystachyaConcreta = {
         },
         montanhaFrio: {
             indice: 90,
-            estrelas: 4,
+            estrelas: 5,
             fatores: {
                 habitatNatural: { nota: 5, peso: 30 },
                 temperatura: { nota: 4, peso: 30 },
