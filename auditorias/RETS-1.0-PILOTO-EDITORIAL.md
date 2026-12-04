@@ -115,3 +115,8 @@ Aplicada síntese do resumo e do método principal em cinco fichas adicionais, m
 - Brassavola perrini
 
 Foram preservados os aspectos específicos de cada espécie (hábito reptante ou vandáceo, tipo de raiz, suporte, hidratação, secagem, ventilação, posição dos brotos/folhas e fixação). Não foram alterados adubação, doses, substratos ou alternativas. As cinco fichas entram na próxima rodada de captura Chromium antes de serem consideradas validadas.
+
+
+## Homologação editorial natural — resultado vigente
+
+Run 47428270177, commit fcee1b369e5b1a6fc10b5c6b7d1887dbf5b39f50: sucesso. As 15 fichas passaram nas 30 medições desktop (1280 e 1440 px), diferença absoluta máxima 14,77 px. Esta validação substitui os resultados anteriores baseados em distribuição artificial de espaço. Mobile 390 px foi renderizado, mas a aprovação automática dispensa igualdade de altura e não substitui inspeção de legibilidade. Nenhum merge para main nesta etapa. Próximo lote: medir antes de editar, usar delta assinado e preservar as 15 fichas como regressão.
