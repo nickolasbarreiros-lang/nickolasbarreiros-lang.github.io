@@ -180,6 +180,7 @@ export const maxillariaImbricata = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
     "indice": 24,
+    "classificacao": "Muito fácil",
     "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {
