@@ -6,7 +6,7 @@ export const epidendrumCentropetalum = {
     nome: "Epidendrum centropetalum",
     genero: "Epidendrum",
     tipo: "Espécie botânica epífita centro-americana",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Sin. Oerstedella centradenia",
         "Flores rosa intenso",
