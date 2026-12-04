@@ -42,7 +42,7 @@ export const bulbophyllumFalcatum = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Cachepô de Madeira",
-        "resumo": "Cesto amplo e suspenso para que a raque floral possa projetar-se livremente. A planta deve ficar firme, mas com rizoma visível e espaço lateral para os novos pseudobulbos. A estrutura aberta facilita acompanhar a expansão dos pseudobulbos e observar a condição das raízes. A escolha deve considerar a resistência da madeira, a segurança da suspensão e a possibilidade de manter hidratação regular conforme a velocidade de evaporação no ambiente de cultivo.",
+        "resumo": "Cesto amplo e suspenso para que a raque floral possa projetar-se livremente. A planta deve ficar firme, mas com rizoma visível e espaço lateral para os novos pseudobulbos. A estrutura aberta facilita observar raízes e pseudobulbos. A escolha deve considerar a resistência da madeira, a segurança da suspensão e a possibilidade de manter hidratação regular conforme a velocidade de evaporação no ambiente de cultivo.",
         "metodos": [
             {
                 "nome": "Cachepô de Madeira",
