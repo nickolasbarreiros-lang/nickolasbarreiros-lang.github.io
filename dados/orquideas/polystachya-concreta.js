@@ -153,7 +153,7 @@ export const polystachyaConcreta = {
         escala: "compatibilidade regional",
         metodo: "confronto entre distribuição/habitat e registros brasileiros, priorizando evidências de populações cultiváveis em condições equivalentes",
         litoralQuente: {
-            indice: 94,
+            indice: 98,
             estrelas: 5,
             fatores: {
                 habitatNatural: { nota: 5, peso: 30 },
@@ -166,7 +166,7 @@ export const polystachyaConcreta = {
             }
         },
         montanhaFrio: {
-            indice: 88,
+            indice: 90,
             estrelas: 4,
             fatores: {
                 habitatNatural: { nota: 5, peso: 30 },
