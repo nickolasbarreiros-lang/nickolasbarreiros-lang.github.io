@@ -21,3 +21,38 @@ Próximo passo: medir DOM e alturas em navegador antes de calibrar a proporção
 | dendrobium-aphyllum | 225 | 169 | 182 |
 | maxillaria-johannis | 177 | 133 | 175 |
 | stelis-cf-aprica | 130 | 98 | 170 |
+
+
+## Resultado do teste visual Chromium — execução 47405589469
+
+Status GitHub Actions: **success**. Foram geradas 30 capturas (10 fichas × 1280, 1440 e 390 px), com fontes e imagens aguardadas antes da medição. Artefato: `rets-medicoes`, ID 15879932091.
+
+### Resultado consolidado por ficha
+
+| Ficha | A | C DOM | Meta 75% (experimental) | Diferença desktop 1440 px | Diferença mobile 390 px |
+|---|---:|---:|---:|---:|---:|
+| acianthera-auriculata | 137 | 197 | 103 | 122.6 px | 244.1 px |
+| acianthera-aveniformis | 133 | 187 | 100 | 122.6 px | 202.9 px |
+| acianthera-glumacea | 133 | 195 | 100 | 122.6 px | 255.2 px |
+| arpophyllum-giganteum | 174 | 205 | 131 | 72.4 px | 126.5 px |
+| bifrenaria-aureofulva | 185 | 198 | 139 | 50.0 px | 104.6 px |
+| miltonia-flavescens | 177 | 202 | 133 | 98.4 px | 112.6 px |
+| papilionanthe-teres | 160 | 208 | 120 | 120.9 px | 198.7 px |
+| dendrobium-aphyllum | 225 | 203 | 169 | 31.0 px | 72.9 px |
+| maxillaria-johannis | 177 | 199 | 133 | 76.7 px | 174.0 px |
+| stelis-cf-aprica | 130 | 197 | 98 | 95.6 px | 266.2 px |
+
+### Estatísticas
+- Desktop 1280 px: diferença média **101,8 px**, mínimo 52,5 px, máximo 143,4 px; **0/10** dentro de 15 px.
+- Desktop 1440 px: diferença média **91,2 px**, mínimo 31,0 px, máximo 122,6 px; **0/10** dentro de 15 px.
+- Mobile 390 px: diferença média 175,8 px (não é critério de igualdade; os painéis empilham).
+- Nenhuma das 10 fichas ficou na faixa textual inicial de ±5% calculada para 75% de A.
+
+### Decisão técnica
+A hipótese de 75% **não foi validada e fica suspensa**. Os dados mostram que contagem de palavras isolada não prediz altura: a coluna de cultivo contém imagem, cartão de suporte, resumo, descrição do método e perfil radicular. Não reduzir conteúdo botânico nem alterar recomendações para forçar uma meta aritmética.
+
+A próxima calibração deverá ser orientada pela altura real do painel e por orçamento de espaço textual após descontar elementos fixos. Antes de alterar fichas, testar uma segunda hipótese em cópia/branch: manter o conteúdo técnico, avaliar redução editorial apenas de redundâncias e estudar a composição do cartão (imagem, margens, chips e espaçamentos) sem distorcer proporções nem esconder informação. O critério de aceite continua diferença de até 15 px no desktop, mas nenhuma alteração deve ser publicada até nova rodada aprovada.
+
+Mobile: validar leitura e ordem dos painéis, sem exigir igualdade de altura entre blocos empilhados.
+
+**Conclusão:** a automação executou e produziu evidência; a simetria ainda NÃO foi alcançada. Nenhuma ficha de produção foi modificada e a branch experimental não foi publicada.
