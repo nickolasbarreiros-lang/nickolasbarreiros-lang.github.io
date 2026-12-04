@@ -4,7 +4,7 @@ export const isabeliaPulchella = {
   "nome": "Isabelia pulchella",
   "genero": "Isabelia",
   "tipo": "Espécie botânica",
-  "dificuldade": "Moderada",
+  "dificuldade": "Difícil",
   "fotos": [
     "https://www.lacanopee.com/781-large_default/isabelia-pulchella-sur-plaque.jpg",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Isabelia%20pulchella%20%286408060743%29.jpg",
@@ -62,52 +62,57 @@ export const isabeliaPulchella = {
     "habitatAltitudeClima": "Epífita miniaturizada, com raízes delicadas que se beneficiam de suportes ventilados e umidade regular. Intermediário a fresco; noites excessivamente quentes podem limitar a indução floral em determinadas procedências."
   },
   "indiceDificuldadeCultivo": {
-    "versao": "IDC 3.2 — selo por facilidade",
-    "escala": "dificuldade",
-    "indice": 49.5,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
-    "criterios": {
-      "temperatura": {
-        "notaDificuldade": 7,
-        "peso": 15
+      "versao": "IDC 3.2 — selo por facilidade",
+      "escala": "dificuldade",
+      "indice": 73,
+      "classificacao": "Difícil",
+      "cultivoEstrelas": 2,
+      "criterios": {
+        "temperatura": {
+          "notaDificuldade": 4,
+          "peso": 15,
+          "justificativa": "Noites amenas favorecem cultivo e floração. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        },
+        "rega": {
+          "notaDificuldade": 4,
+          "peso": 15
+        },
+        "umidade": {
+          "notaDificuldade": 5,
+          "peso": 10
+        },
+        "ventilacao": {
+          "notaDificuldade": 4,
+          "peso": 10
+        },
+        "luminosidade": {
+          "notaDificuldade": 3,
+          "peso": 10
+        },
+        "raizesSubstrato": {
+          "notaDificuldade": 5,
+          "peso": 10
+        },
+        "sazonalidade": {
+          "notaDificuldade": 4,
+          "peso": 10
+        },
+        "floracao": {
+          "notaDificuldade": 3,
+          "peso": 20,
+          "justificativa": "Exigência específica não quantificada; nota neutra. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        }
       },
-      "rega": {
-        "notaDificuldade": 4,
-        "peso": 15
-      },
-      "umidade": {
-        "notaDificuldade": 5,
-        "peso": 10
-      },
-      "ventilacao": {
-        "notaDificuldade": 4,
-        "peso": 10
-      },
-      "luminosidade": {
-        "notaDificuldade": 3,
-        "peso": 10
-      },
-      "raizesSubstrato": {
-        "notaDificuldade": 5,
-        "peso": 10
-      },
-      "sazonalidade": {
-        "notaDificuldade": 4,
-        "peso": 10
-      },
-      "floracao": {
-        "notaDificuldade": 6,
-        "peso": 20
+      "faixas": {
+        "muitoFacil": "0–25",
+        "facil": "26–35",
+        "moderada": "36–50",
+        "dificil": "51–89",
+        "extrema": "90–100"
       }
     },
-    "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
-      "dificil": "51–89",
-      "extrema": "90–100"
-    }
-  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
