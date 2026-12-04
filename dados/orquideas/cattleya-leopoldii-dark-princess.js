@@ -7,7 +7,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
     "genero": "Cattleya",
     "sinonimo": "Cattleya leopoldii",
     "tipo": "Espécie botânica — cultivar selecionado",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Cattleya bifoliada brasileira de porte alto",
         "Cultivar selecionado de coloração escura",
@@ -125,9 +125,9 @@ export const cattleyaLeopoldiiDarkPrincess = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 34,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 18,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
