@@ -6,7 +6,7 @@ export const cattleyaSchilleriana = {
     "genero": "Cattleya",
     "sinonimo": "Epidendrum schillerianum",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Espécie botânica brasileira rara",
         "Bifoliada compacta e de crescimento lento",
@@ -104,9 +104,9 @@ export const cattleyaSchilleriana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 23,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
