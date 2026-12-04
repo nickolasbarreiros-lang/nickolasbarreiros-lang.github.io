@@ -6,7 +6,7 @@ export const leptotesUnicolor = {
     genero: "Leptotes",
     sinonimo: "Leptotes paranaensis",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Miniatura epífita pendente",
         "Folhas cilíndricas e carnosas",
@@ -100,9 +100,9 @@ export const leptotesUnicolor = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 23,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
