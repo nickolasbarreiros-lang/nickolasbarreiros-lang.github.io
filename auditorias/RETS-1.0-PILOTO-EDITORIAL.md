@@ -89,3 +89,16 @@ A validação visual desta rodada está em execução no GitHub Actions; não ho
 ## Verificação editorial após compactação — rodada 2
 
 Preferência aprovada: manter adubação compacta e resumir o menu de cultivo. Na rodada de screenshots de 04/12, os dez resumos e métodos principais ficaram entre 96 e 113 palavras no DOM. Em desktop, os dois painéis mediram alturas idênticas (diferença 0 px) nas 10 fichas a 1280 e 1440 px; no mobile os painéis empilham naturalmente. A inspeção das capturas mostrou que o selo "Melhor escolha" ainda aparecia por erro no seletor CSS. Corrigido para `body.pagina-ficha .forma-principal-v4::before`; nova execução automatizada solicitada para confirmar a remoção. Não publicar até confirmar a captura sem o selo duplicado e validar leitura mobile.
+
+
+## Homologação do piloto — 04/12/2026
+
+Workflow `RETS piloto visual`, run **47407975546**, concluído com sucesso. Artefato `rets-medicoes` (ID 15880204717): 30 capturas, correspondentes a 10 fichas × 1280, 1440 e 390 px; nenhuma ficha apresentou erro de renderização.
+
+- Desktop 1280 e 1440 px: diferença de altura entre os painéis = **0 px em todas as 20 medições**.
+- Mobile 390 px: 10/10 fichas renderizadas em coluna única, sem sobreposição observada na revisão das capturas.
+- Selo redundante `Melhor escolha`: removido; permanece somente `Recomendação principal`.
+- Adubação: quatro blocos compactos, com espaçamento natural, sem distribuição artificial do espaço excedente.
+- Cultivo: textos resumidos nas dez fichas-piloto, sem alterar recomendações de adubação, doses, substratos ou alternativas.
+
+**Decisão:** piloto visual aprovado para revisão de código. Não fazer merge automático para `main` nesta etapa; a expansão do padrão editorial para o catálogo será conduzida em lotes, com validação por espécie e preservação do conteúdo técnico.
