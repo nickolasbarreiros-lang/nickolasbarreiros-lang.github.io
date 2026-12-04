@@ -131,14 +131,14 @@ export const dendrobiumAphyllum = {
   ],
   "formasCultivo": {
     "destaque": "Cachepô de Madeira",
-    "resumo": "O hábito pendente favorece suportes suspensos, com espaço livre abaixo da planta. Durante o crescimento, as raízes precisam receber água regularmente, mas a montagem deve drenar depressa. Na maturação das canas, a mesma estrutura facilita a redução sazonal da umidade sem aprisionar água junto à base. O cesto também facilita a sustentação da planta adulta sem restringir o comprimento das canas. A escolha depende de uma instalação firme e de espaço suficiente para que os crescimentos pendentes não encontrem obstáculos.",
+    "resumo": "O hábito pendente favorece suportes suspensos, com espaço livre abaixo da planta. Durante o crescimento, as raízes precisam receber água regularmente, mas a montagem deve drenar depressa. Na maturação das canas, a estrutura facilita a redução sazonal da umidade sem aprisionar água junto à base.",
     "metodos": [
       {
         "nome": "Cachepô de Madeira",
         "asset": "cesto-madeira",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "O cachepô suspenso acomoda as canas sem dobrá-las e permite a circulação de ar pelas laterais. Use mistura de granulometria média, sem preencher todos os espaços. Durante o crescimento, acompanhe a secagem do centro; no repouso, a drenagem rápida ajuda a evitar raízes continuamente molhadas. Instale o suporte em um ponto que permita regar toda a mistura e observar a drenagem. Fixe a base da planta sem apertar as canas novas e preserve os crescimentos antigos saudáveis. Evite cestos grandes demais para a massa radicular existente. Inspecione as ripas e a suspensão regularmente, substituindo componentes deteriorados preferencialmente quando novas raízes estiverem surgindo. Deixe espaço abaixo do cesto para que as canas maduras não encostem em bancadas ou outras plantas. Verifique se a suspensão suporta o peso do recipiente após a rega."
+        "texto": "O cachepô suspenso acomoda as canas sem dobrá-las e permite circulação de ar pelas laterais. Use mistura de granulometria média, sem preencher todos os espaços. Durante o crescimento, acompanhe a secagem do centro; no repouso, evite raízes continuamente molhadas. Instale o suporte em local acessível para regar toda a mistura. Fixe a base sem apertar as canas novas e preserve os crescimentos antigos saudáveis. Evite cestos grandes demais para a massa radicular. Inspecione ripas e suspensão, substituindo componentes deteriorados preferencialmente quando surgirem novas raízes."
       },
       {
         "nome": "Placa / tronco",
