@@ -40,7 +40,7 @@ export const aciantheraGlumacea = {
     formasCultivo: {
         perfilVisual: "micro-pleurothalidina",
         destaque: "Placa / tronco",
-        resumo: "Epífita de pequeno porte, beneficia-se de raízes ventiladas, umidade regular e secagem sem saturação prolongada. A montagem facilita inspecionar as raízes; em locais muito secos, um recipiente pequeno e perfurado pode oferecer reserva hídrica. Proteja a touceira de vento quente.",
+        resumo: "Epífita de pequeno porte, beneficia-se de raízes ventiladas, umidade regular e secagem sem saturação prolongada. A montagem facilita inspecionar as raízes; em locais muito secos, um recipiente pequeno e perfurado pode oferecer reserva hídrica. Proteja a touceira de vento quente e deixe espaço para novos crescimentos.",
         metodos: [
             { nome: "Placa / tronco", asset: "acianthera-glumacea-placa", estrelas: 5, status: "Ideal", texto: "Use placa, cortiça ou tronco rugoso, com pequena reserva de umidade junto às raízes. Fixe sem apertar o rizoma, deixando os brotos livres. Mantenha o esfagno solto e discreto, observe a secagem e ajuste as regas. Preserve as raízes aderidas ao ampliar a montagem." },
             { nome: "Árvore viva", asset: "arvore-viva", estrelas: 4, status: "Muito recomendado", texto: "Excelente alternativa em jardim sombreado, úmido e ventilado, especialmente em casca rugosa que permita boa fixação das raízes. Observe a umidade nos meses secos e proteja do sol forte." },
