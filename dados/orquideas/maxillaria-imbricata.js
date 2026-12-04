@@ -143,7 +143,7 @@ export const maxillariaImbricata = {
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Fixe segmentos antigos superficialmente em madeira firme, resistente e sem tratamento químico, deixando a frente de crescimento livre. Use pouco esfagno solto junto às raízes se necessário. Não cubra pseudobulbos nem comprima raízes ou brotos. Ajuste regas à secagem e ao calor; amplie o suporte preservando raízes aderidas."
+        "texto": "Fixe segmentos antigos superficialmente em madeira firme, resistente e sem tratamento químico, deixando a frente de crescimento livre. Use pouco esfagno solto junto às raízes se necessário. Não cubra pseudobulbos nem comprima raízes ou brotos. Ajuste regas à secagem e ao calor; amplie o suporte preservando raízes aderidas. Escolha uma peça com comprimento suficiente para acomodar vários crescimentos sucessivos. A superfície deve acompanhar a direção de avanço da planta. Confira periodicamente se as amarrações continuam folgadas e observe a hidratação diariamente, sobretudo quando a ventilação acelera a secagem."
       },
       {
         "nome": "Cachepô de Madeira",
