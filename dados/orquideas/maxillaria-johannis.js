@@ -73,14 +73,14 @@ export const maxillariaJohannis = {
   "formasCultivo": {
     "perfilVisual": "epifita-rizomatosa",
     "destaque": "Placa / tronco",
-    "resumo": "Montagem vertical com espaço para os novos crescimentos e hidratação regular. O suporte deve acompanhar o crescimento ascendente e oferecer superfície suficiente para a fixação dos segmentos mais antigos, mantendo livres as regiões onde surgem novos brotos. A exposição das raízes facilita observar a hidratação e ajustar a frequência das regas. Em ambientes com secagem muito rápida, uma pequena reserva de umidade pode ser necessária, sem comprometer a circulação de ar junto ao rizoma.",
+    "resumo": "A montagem vertical oferece espaço para o crescimento ascendente e permite observar a hidratação das raízes. Escolha placa resistente, com área livre acima da base para novos brotos. Em locais de secagem rápida, uma pequena reserva de umidade pode ajudar.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Mais recomendado na ficha",
-        "texto": "Permite acomodar o crescimento ascendente observado em cultivo. Fixe a base sem apertar os brotos e use esfagno solto se necessário. Escolha uma placa resistente, sem tratamento químico, com espaço acima da base para acomodar os próximos crescimentos. Posicione a planta de modo que os segmentos antigos ofereçam pontos seguros de fixação e os brotos permaneçam livres. Utilize amarrações flexíveis e revise sua pressão durante o desenvolvimento. Distribua a água sobre as raízes expostas e observe a velocidade de secagem. Caso seja necessário usar esfagno, mantenha uma camada fina e arejada. Amplie o suporte antes que a planta fique sem espaço."
+        "texto": "Fixe a base sem apertar os brotos e use esfagno solto apenas se necessário. Mantenha os crescimentos novos livres, distribua água sobre as raízes expostas e acompanhe a secagem. Amplie a placa antes que falte espaço, preservando raízes aderidas."
       },
       {
         "nome": "Cachepô de Madeira",
