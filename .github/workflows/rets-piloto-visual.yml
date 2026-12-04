@@ -37,7 +37,7 @@ jobs:
                   if(!cultivo||!adubo)throw Error('Painéis naturais ausentes');
                   const a=adubo.getBoundingClientRect(),c=cultivo.getBoundingClientRect();
                   const words=s=>s.split(/\s+/).filter(t=>/[\p{L}\p{N}]/u.test(t)).length;
-                  return {adubacao:words(adubo.innerText),cultivo:words(el.querySelector('.v50-coluna').innerText),alturaCultivo:c.height,alturaAdubacao:a.height,diferenca:Math.abs(c.bottom-a.bottom),aprovado:innerWidth<768||Math.abs(c.bottom-a.bottom)<=15};
+                  return {adubacao:words(adubo.innerText),cultivo:words(el.querySelector('.v50-coluna').innerText),alturaCultivo:c.height,alturaAdubacao:a.height,deltaAssinado:c.bottom-a.bottom,diferenca:Math.abs(c.bottom-a.bottom),aprovado:innerWidth<768||Math.abs(c.bottom-a.bottom)<=15};
                 });
                 rows.push({id,width,...result});
                 await layout.screenshot({path:'rets-resultados/'+id+'-'+width+'.png',timeout:15000});
