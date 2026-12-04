@@ -5,7 +5,7 @@ export const cattleyaABrazilianDream = {
     nome: "Cattleya A Brazilian Dream",
     genero: "Cattleya",
     tipo: "Híbrido primário horticultural",
-    dificuldade: "Fácil",
+    dificuldade: "Difícil",
     caracteristicas: [
         "C. nobilior × C. loddigesii",
         "Híbrido primário",
