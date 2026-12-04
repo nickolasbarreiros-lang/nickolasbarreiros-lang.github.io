@@ -147,7 +147,7 @@ export const papilionantheTeres = {
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Prenda o caule a madeira durável com amarrações que não estrangulem o crescimento. Dimensione o apoio para o porte futuro da planta e distribua os pontos de fixação ao longo do caule, sem prender folhas ou pontas radiculares. Deixe as raízes aderirem naturalmente e mantenha o ápice livre. Revise as amarrações conforme a planta cresce. Regue as raízes expostas uniformemente, aumentando a frequência quando o ar estiver quente e seco. Evite material compacto ao redor da base."
+        "texto": "Prenda o caule a madeira durável com amarrações que não estrangulem o crescimento. Dimensione o apoio para o porte futuro da planta e distribua os pontos de fixação ao longo do caule, sem prender folhas ou pontas radiculares. Deixe as raízes aderirem naturalmente e mantenha o ápice livre. Revise as amarrações conforme a planta cresce. Regue as raízes expostas uniformemente, aumentando a frequência quando o ar estiver quente e seco. Evite material compacto ao redor da base. A exposição das raízes permite observar diretamente sua condição após cada hidratação. Substitua as amarrações que estiverem apertadas."
       },
       {
         "nome": "Cachepô de Madeira",
