@@ -117,7 +117,7 @@ export const stelisCiliaris = {
     "metodo": "estimativa ponderada com ênfase em temperatura, habitat e floração; sem interpretar pontuação como probabilidade",
     "litoralQuente": {
       "indice": 68,
-      "estrelas": 3,
+      "estrelas": 4,
       "fatores": {
         "habitatNatural": {
           "nota": 4,
