@@ -8,11 +8,16 @@ Contagem estática preliminar: adubação inclui título e alerta padrão; culti
 | acianthera-aveniformis | 133 | 100 | 163 |
 | acianthera-glumacea | 133 | 100 | 171 |
 | arpophyllum-giganteum | 174 | 131 | 177 |
-| miltonia-flavescens | — | — | Error: estrutura |
-| vanda-teres | — | — | NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/contents#get-repository-content","status":"404"} |
-| dendrobium-pierardii | — | — | NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/contents#get-repository-content","status":"404"} |
-| maxillaria-johannis | — | — | Error: estrutura |
 | bifrenaria-aureofulva | 185 | 139 | 166 |
-| stelis-aprica | — | — | NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/contents#get-repository-content","status":"404"} |
 
 Próximo passo: medir DOM e alturas em navegador antes de calibrar a proporção.
+
+## Recuperação dos cinco arquivos
+
+| Ficha | A estimado | Meta total C | Narrativa atual |
+|---|---:|---:|---:|
+| miltonia-flavescens | 177 | 133 | 183 |
+| papilionanthe-teres | 160 | 120 | 188 |
+| dendrobium-aphyllum | 225 | 169 | 182 |
+| maxillaria-johannis | 177 | 133 | 175 |
+| stelis-cf-aprica | 130 | 98 | 170 |
