@@ -48,7 +48,7 @@ export const bulbophyllumElassonotum = {
                 "asset": "cesto-madeira",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Escolha um cesto resistente, raso e proporcional à extensão do rizoma, deixando espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha a base superficial. Distribua a mistura indicada na ficha sem bloquear as aberturas laterais. Fixe a planta delicadamente caso esteja instável durante o enraizamento. Instale o conjunto onde as hastes possam desenvolver sua posição natural. Observe a umidade interna antes de repetir a rega e confira regularmente a integridade das ripas e da suspensão."
+                "texto": "Escolha um cesto resistente, raso e proporcional à extensão do rizoma, deixando espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha a base superficial. Distribua a mistura indicada na ficha sem bloquear as aberturas laterais. Fixe a planta delicadamente caso esteja instável durante o enraizamento. Instale o conjunto onde as hastes possam desenvolver sua posição natural. Observe a umidade interna antes de repetir a rega e confira regularmente a integridade das ripas e da suspensão. A estrutura aberta facilita acompanhar a expansão da planta e controlar a umidade junto às raízes."
             },
             {
                 "nome": "Vaso plástico vasado",
