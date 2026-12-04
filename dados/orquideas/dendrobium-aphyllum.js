@@ -175,6 +175,7 @@ export const dendrobiumAphyllum = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
     "indice": 34,
+    "classificacao": "Fácil",
     "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
