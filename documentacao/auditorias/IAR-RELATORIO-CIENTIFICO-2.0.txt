@@ -82,3 +82,12 @@ LOTE 04 — 04/12/2026
 Gomesa cornigera: conferência independente POWO https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77101221-1 confirma nome, distribuição Sul/Sudeste do Brasil e Paraguai, sinonímia e bioma tropical sazonalmente seco. Microhabitat úmido descrito na ficha não contradiz necessariamente bioma sazonal; não inferir repouso seco obrigatório. IAR 56/86 preservado como estimativa.
 Pinalia: arquivo pinalia-elata.js já contém identificação provisória Pinalia cf. acervata. POWO https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:651507-1 confirma que P. elata é espécie distinta, nativa da península da Malásia. Não renomear arquivo nem confirmar exemplar sem diagnóstico do labelo. IAR 72/76 permanece provisório. A identificação de P. acervata ainda requer verificação independente da flora citada e do exemplar.
 Exame prioritário: 12/18; seis restantes. Nenhuma nota modificada neste lote.
+
+LOTE 05 — conferência taxonômica POWO, 04/12/2026
+Pholidota chinensis: sinônimo de Coelogyne chinensis, distribuição e hábito corroborados (623804-1).
+Papilionanthe teres: nome e sinônimos Vanda teres e Dendrobium teres corroborados (649872-1).
+Dendrobium aphyllum: nome e sinônimo D. pierardii corroborados (626817-1).
+Maxillaria imbricata: nome, distribuição e homônimo ilegítimo corroborados (155104-2).
+Miltonia flavescens: nome aceito e distribuição incluindo Centro-Oeste; bloco científico atualizado (644749-1).
+Acianthera sonderiana: nome, sinônimos e distribuição corroborados; bloco científico criado (1215862-2).
+Referências: https://powo.science.kew.org/taxon/ seguido dos identificadores acima. Exame prioritário 18/18 conforme lista anterior; nenhuma alteração de IAR. Não equivale a validação experimental de cultivo. Pendentes sincronização CSV, conferência de cobertura da lista prioritária e regressão.
