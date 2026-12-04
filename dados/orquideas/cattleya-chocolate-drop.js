@@ -225,10 +225,10 @@ export const cattleyaChocolateDrop = {
       }
     },
     "faixas": {
-      "muitoFacil": "0–14",
-      "facil": "15–28",
-      "moderada": "29–55",
-      "dificil": "56–89",
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
       "muitoDificil": "90–100"
     }
   },
