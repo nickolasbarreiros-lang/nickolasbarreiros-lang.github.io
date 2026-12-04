@@ -6,7 +6,7 @@ export const aspasiaLunata = {
     genero: "Aspasia",
     sinonimo: "Odontoglossum lunatum",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Epífita",
         "Pseudobulbos comprimidos",
@@ -103,9 +103,9 @@ export const aspasiaLunata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 36,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 20,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
