@@ -49,7 +49,7 @@ export const bulbophyllumAmbrosia = {
                 "asset": "placa-tronco",
                 "estrelas": 5,
                 "status": "Ideal",
-                "texto": "Escolha madeira resistente e rugosa, com espaço à frente dos brotos. Fixe o rizoma sem apertar e coloque pouco esfagno sob as raízes, mantendo livres suas pontas. Ajuste as regas à evaporação e evite água acumulada na base dos pseudobulbos. Revise as amarrações e preserve raízes aderidas ao ampliar o suporte."
+                "texto": "Escolha madeira resistente e rugosa, com espaço à frente dos brotos. Fixe o rizoma sem apertar e coloque pouco esfagno sob as raízes, mantendo livres suas pontas. Ajuste as regas à evaporação e evite água acumulada na base dos pseudobulbos. Revise as amarrações e preserve raízes aderidas ao ampliar o suporte. A superfície aberta facilita observar a expansão dos pseudobulbos e a condição das raízes. Em tempo quente e seco, confira a umidade do esfagno durante o dia."
             },
             {
                 "nome": "Cachepô de Madeira",
