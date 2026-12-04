@@ -6,7 +6,7 @@ export const cattleyaWalkerianaFAlbaGnomusXFAlbaSuprema = {
     nome: "Cattleya walkeriana (f. alba 'Gnomus' × f. alba 'Suprema')",
     genero: "Cattleya",
     tipo: "Espécie botânica — progênie entre clones albos",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Forma alba",
         "Progênie selecionada",
@@ -83,6 +83,94 @@ export const cattleyaWalkerianaFAlbaGnomusXFAlbaSuprema = {
     "Enterrar o rizoma no substrato.",
     "Tratar todas as mudas do cruzamento como idênticas."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 28,
+    "classificacao": "Fácil",
+    "cultivoEstrelas": 4,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "peso": 15,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "rega": {
+        "notaDificuldade": 2,
+        "peso": 15,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "umidade": {
+        "notaDificuldade": 2,
+        "peso": 10,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "ventilacao": {
+        "notaDificuldade": 2,
+        "peso": 10,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "peso": 10,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 2,
+        "peso": 10,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "peso": 10,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "peso": 20,
+        "apoio": "indireta",
+        "justificativa": "Matriz provisoriamente herdada da espécie-base; não há evidência específica de diferença nesta progênie. Revisão científica conjunta pendente.",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/acg-1.0-homologacao/dados/orquideas/cattleya-walkeriana.js"
+        ]
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
