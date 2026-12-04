@@ -5,7 +5,7 @@ export const masdevalliaInfracta = {
     genero: "Masdevallia",
     tipo: "Espécie botânica",
     sinonimo: "Alaticaulia infracta; Masdevallia aristata; Masdevallia aurantiaca; Masdevallia longicaudata",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     origem: "Brasil e Bolívia",
     regiao: "Nordeste, Sudeste e Sul do Brasil · Bolívia",
     habitat: "Epífita de florestas tropicais úmidas, na Mata Atlântica e em regiões serranas. Vive presa a troncos e ramos, com água frequente, umidade alta e ventilação constante, geralmente em clima de montanha.",
@@ -153,7 +153,7 @@ export const masdevalliaInfracta = {
         "Orquidário Aparecida"
     ]
 },
-    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:45, classificacao:"Moderada", cultivoEstrelas:3, criterios:{
+    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:20, classificacao:"Muito Fácil", cultivoEstrelas:5, criterios:{
     "temperatura": {
         "notaDificuldade": 2,
         "peso": 15
