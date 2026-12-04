@@ -1,3 +1,42 @@
+IAR 2.0 — RELATÓRIO CONSOLIDADO ACG 1.0 — 04/12/2026
+
+Inventário ativo: 157/157 (100%). CSV: 157 registros únicos, correspondência integral com index.js.
+Verificação matemática do CSV: 314 índices, 2198 notas, 314 estrelas; nenhuma divergência. 23 colunas por registro. 12 campos de confiança com delimitador interno corrigidos.
+Pesos: Habitat/altitude 30%; Temperatura 30%; Água/umidade 5%; Ventilação 5%; Luminosidade 5%; Sazonalidade 5%; Floração regional 20%.
+
+CONFIANÇA DECLARADA NAS FICHAS (não constitui validação independente)
+Alta: 92
+Média/moderada: 47
+Baixa: 4
+Ressalvas específicas ou preliminares: 14
+
+BAIXA CONFIANÇA
+- Brassocattleya Turandot × (Rhyncholaeliocattleya Orange Show × Rlc. Chunyeah) (bc-turandot-x-blc-orange-show-x-blc-chunyeah.js)
+- Cattleya schilleriana × Cruzeiro do Sul (cattleya-schilleriana-x-cruzeiro-do-sul.js)
+- Dryadella aviceps (dryadella-aviceps.js)
+- Rodricidium (Rdcm.) (rodricidium.js)
+
+RESSALVAS ESPECÍFICAS
+- Acianthera teres (acianthera-teres.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Isabelia pulchella (isabelia-pulchella.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Prosthechea vespa (prosthechea-vespa.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Stelis ciliaris (stelis-ciliaris.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Prosthechea fragrans (prosthechea-fragrans.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Dinema polybulbon (dinema-polybulbon.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Gomesa cornigera (gomesa-cornigera.js): Taxonomia confirmada em POWO; recomendações de cultivo e índices regionais são estimativas provisórias.
+- Pholidota chinensis Lindl. (pholidota-chinensis.js): alta para taxonomia/ecologia; média para cultivo no litoral brasileiro
+- Pinalia cf. acervata (pinalia-elata.js): Morfologia vegetativa e inflorescências compatíveis; falta verificar o labelo trilobado e as três quilhas diagnósticas para confirmação específica.
+- Papilionanthe teres (Roxb.) Schltr., 1915 (papilionanthe-teres.js): Moderada para manejo geral; baixa para limites térmicos e calendário brasileiro.
+- Dendrobium aphyllum (Roxb.) C.E.C.Fisch. (dendrobium-aphyllum.js): Moderada; limites térmicos regionais estimados
+- Maxillaria imbricata Barb.Rodr. (maxillaria-imbricata.js): Preliminar para cultivo; taxonomia documentada
+- Miltonia flavescens (miltonia-flavescens.js): preliminar
+- Acianthera sonderiana (acianthera-sonderiana.js): preliminar
+
+Rodricidium: grex/parentais indefinidos; manter baixa confiança até identificação completa.
+A consolidação incorpora 26 registros anteriormente ausentes; preserva notas e referências declaradas. Não comprova consulta independente às fontes nem equivalência integral entre CSV e todas as fichas atuais. Pendentes: validação científica focalizada, regressão, homologação e publicação.
+
+HISTÓRICO — relatório anterior preservado abaixo
+
 IAR 2.0 — REVISÃO CIENTÍFICA DO CATÁLOGO
 
 Fichas ativas auditadas: 131 / 131
@@ -18,3 +57,50 @@ FICHAS DE BAIXA CONFIANÇA (identificação/parentais ou literatura insuficiente
 - Rodricidium (Rdcm.) (rodricidium.js)
 
 CASO ESPECIAL: Rodricidium sem grex/parentais definidos não permite uma avaliação científica fina; foi mantida pontuação neutra e baixa confiança até identificação completa.
+
+VALIDAÇÃO FOCALIZADA — LOTE 01 — 04/12/2026
+Quatro fichas de baixa confiança examinadas; nenhuma alteração de notas ou promoção automática de confiança.
+1. Cattleya Memoria Rita Franke: RHS confirma grex, parentais e registro em 24/07/2023. Identidade nominal confirmada; adaptação regional ainda estimada, sem ensaios específicos. CSV usa nome anterior do cruzamento. Fonte: https://apps.rhs.org.uk/horticulturaldatabase/orchidregister/orchiddetails.asp?ID=1058304
+2. Dryadella aviceps: POWO confirma nome aceito, epifitismo e bioma tropical sazonalmente seco. Revisão brasileira de 2024 documenta populações esparsas, florestas abertas/secas e restinga arbórea; limite meridional documentado no Paraná, não no Rio Grande do Sul. IOSPE informa 310–1500 m e flores de 5 mm. Evidência ecológica fortalecida, cultivo regional não validado experimentalmente. Fontes: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84203-2 ; https://www.scielo.br/scielo.php?lng=en&pid=S2175-78602024000100213&script=sci_arttext&tlng=en ; https://www.orchidspecies.com/dryaviceps.htm
+3. Brassocattleya Turandot × (Rlc. Orange Show × Rlc. Chunyeah): registro do cruzamento completo não confirmado nesta consulta; manter baixa confiança e estimativas.
+4. Rodricidium: grex/parentais não informados na ficha; identificação específica impossível com dados atuais; manter 60/60 como estimativa neutra, não como adaptação comprovada.
+Pendências: corrigir nome do grex no CSV e revisar distribuição de Dryadella; 14 fichas com ressalvas ainda aguardam exame focalizado. Não declarar homologação científica integral.
+
+CORREÇÕES DO LOTE 01: nome Cattleya Memoria Rita Franke sincronizado no CSV; distribuição de Dryadella aviceps delimitada conforme revisão de 2024 e sinonímia atualizada com publicações de 2024 e 2025 (DOI 10.1590/2175-7860202475035 e 10.5380/abp.v54i1.98025). Índices e confiança mantidos. 14 fichas com ressalvas ainda pendentes.
+
+DIRETRIZ DE HÍBRIDOS — 04/12/2026
+Por orientação do responsável, priorizar OrchidRoots para grex, parentais e genealogia; RHS para registro oficial. Não confundir proporções genealógicas com tolerância climática medida. Cruzamentos não localizados permanecem não confirmados.
+Turandot × (Orange Show × Chunyeah): registros de descendentes Jhong Sin Chunyeah, Tzeng-Wen Sunset e Mirian Suzuki corroboram os parentais de Rlc. Chunyeah (Rlc. Tassie Barbero × Rlc. Kuan-Miao Chen). Referências: https://orchidroots.com/display/summary/orchidaceae/101007705/ ; https://orchidroots.com/display/summary/orchidaceae/100118131/ ; https://orchidroots.com/display/summary/orchidaceae/100157019/ . Acesso direto restrito; consulta a páginas indexadas. Cruzamento completo e demais parentais ainda não confirmados. Manter IAR 79/63 e confiança baixa. Nenhuma das 14 fichas restantes foi examinada nesta rodada.
+
+LOTE 02 — 04/12/2026
+Acianthera teres: POWO, CNCFlora e tratamento Serra do Ouro Branco 2017 consultados. Predominância rupícola, folhas xeromórficas e medidas florais confirmadas; distribuição Bahia e Sudeste sustentada pelo artigo, embora POWO indique apenas Sudeste. Ficha atualizada. IAR 80/80 mantido provisoriamente.
+Isabelia pulchella: POWO e Flora do Brasil 2020 consultados. Nome aceito, sinonímia e distribuição RJ, SP, PR, SC, RS confirmados; registro DF errôneo. Ficha atualizada. IAR 52/97 mantido provisoriamente.
+Ambas: confiança parcial mantida; fotos, tolerância térmica e validação por produtores não verificadas. CSV ainda requer sincronização das novas referências e status. Progresso do exame focalizado: 6/18; 12 restantes.
+
+LOTE 03 — registro retrospectivo: quatro commits de taxonomia/distribuição (7340460, 71a539a, ecd84f5, fc3c42a); CSV ainda pendente de sincronização.
+LOTE 04 — 04/12/2026
+Gomesa cornigera: conferência independente POWO https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77101221-1 confirma nome, distribuição Sul/Sudeste do Brasil e Paraguai, sinonímia e bioma tropical sazonalmente seco. Microhabitat úmido descrito na ficha não contradiz necessariamente bioma sazonal; não inferir repouso seco obrigatório. IAR 56/86 preservado como estimativa.
+Pinalia: arquivo pinalia-elata.js já contém identificação provisória Pinalia cf. acervata. POWO https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:651507-1 confirma que P. elata é espécie distinta, nativa da península da Malásia. Não renomear arquivo nem confirmar exemplar sem diagnóstico do labelo. IAR 72/76 permanece provisório. A identificação de P. acervata ainda requer verificação independente da flora citada e do exemplar.
+Exame prioritário: 12/18; seis restantes. Nenhuma nota modificada neste lote.
+
+LOTE 05 — conferência taxonômica POWO, 04/12/2026
+Pholidota chinensis: sinônimo de Coelogyne chinensis, distribuição e hábito corroborados (623804-1).
+Papilionanthe teres: nome e sinônimos Vanda teres e Dendrobium teres corroborados (649872-1).
+Dendrobium aphyllum: nome e sinônimo D. pierardii corroborados (626817-1).
+Maxillaria imbricata: nome, distribuição e homônimo ilegítimo corroborados (155104-2).
+Miltonia flavescens: nome aceito e distribuição incluindo Centro-Oeste; bloco científico atualizado (644749-1).
+Acianthera sonderiana: nome, sinônimos e distribuição corroborados; bloco científico criado (1215862-2).
+Referências: https://powo.science.kew.org/taxon/ seguido dos identificadores acima. Exame prioritário 18/18 conforme lista anterior; nenhuma alteração de IAR. Não equivale a validação experimental de cultivo. Pendentes sincronização CSV, conferência de cobertura da lista prioritária e regressão.
+
+REGRESSÃO — 04/12/2026
+CSV sincronizado: commit 518afa4; 157 linhas, 23 colunas, 314 índices e estrelas, 2198 notas, zero divergências matemáticas internas. Lista de 18 ressalvas corresponde aos lotes examinados.
+Validador do catálogo corrigido em e1ae5e5 para delimitar array antes de .map. GitHub Actions run 47394709408: sucesso; 157 importações, 159 arquivos no disco (incluindo reservas), 157 itens no array; índice, arquivos, exportações, manifesto e sintaxe JS aprovados. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47394709408
+Pendente: comparação integral dos valores IAR nas fichas com CSV e verificação de campos obrigatórios; homologação e publicação não realizadas.
+
+RETORNO FINAL DA REGRESSÃO IAR — 04/12/2026
+Execução 47395025183: 28 divergências em 16 fichas, zero campos essenciais ausentes. Valores vigentes das fichas matematicamente válidos, adotados como referência documental no commit 3f93a53, sem alteração das fichas. Não equivale a nova validação científica.
+Execução 47395130851: SUCCESS. 157 fichas, 314 índices, zero divergências, zero campos essenciais ausentes no conjunto testado. Catálogo, manifesto, exportações e sintaxe aprovados. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47395130851
+Regressão IAR aprovada; ressalvas científicas preservadas. Homologação geral e publicação na main ainda pendentes.
+
+HOMOLOGAÇÃO TÉCNICA ACG 1.0 — 04/12/2026
+Execução 47395483685, commit ffe7a08: SUCCESS. IDC 157 fichas, zero erros; IAR 314 índices, zero divergências; zero campos essenciais ausentes no conjunto testado; catálogo e sintaxe aprovados. Classificações ausentes de Dendrobium aphyllum e Maxillaria imbricata preenchidas; comparação textual IDC ignora maiúsculas/minúsculas. Nenhuma nota ou estrela alterada nesta correção. Ressalvas científicas permanecem; homologação técnica não certifica experimentalmente as estimativas. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47395483685

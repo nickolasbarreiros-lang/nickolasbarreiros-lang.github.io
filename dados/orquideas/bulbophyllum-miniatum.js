@@ -8,7 +8,7 @@ export const bulbophyllumMiniatum = {
     sinonimo: "Bulbophyllum miniatum",
     genero: "Bulbophyllum",
     tipo: "Variedade botânica epífita africana",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: ["Epífita de rizoma alongado", "Rizoma rastejante", "Flores esverdeadas a arroxeadas", "Labelo com pelos e movimento articulado", "Clima quente"],
     fotos: [
         "imagens/Bulbophyllum miniatum/Bulbophyllum miniatum1.jpeg",
@@ -161,8 +161,8 @@ export const bulbophyllumMiniatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 31.25,
-        "classificacao": "Moderada",
+        "indice": 31,
+        "classificacao": "Fácil",
         "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
@@ -199,10 +199,11 @@ export const bulbophyllumMiniatum = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
-            "extrema": "90–100"
+            "muitoDificil": "90–100"
         }
     },
     indiceAdaptacaoRegional: {

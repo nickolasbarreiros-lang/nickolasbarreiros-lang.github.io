@@ -5,7 +5,7 @@ export const stelisCfAprica = {
     genero: "Stelis",
     tipo: "Espécie botânica — identificação conferida como Stelis aprica, mantida como cf. por prudência taxonômica",
     sinonimo: "Stelis catharinensis; Stelis crassifolia; Stelis microglossa",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     origem: "América do Sul tropical; espécie registrada no Brasil",
     regiao: "Brasil (incluindo ES, MG, RJ, SP, PR, SC e BA); florestas tropicais úmidas",
     habitat: "Epífita de florestas úmidas, sobre cascas e ramos com luz filtrada e ar em movimento.",
@@ -154,7 +154,7 @@ export const stelisCfAprica = {
         "Orquidário 4 Estações"
     ]
 },
-    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:11, classificacao:"Fácil", cultivoEstrelas:5, criterios:{
+    indiceDificuldadeCultivo: { versao:'IDC 3.2 — selo por facilidade', escala:'dificuldade', indice:11, classificacao:"Muito fácil", cultivoEstrelas:5, criterios:{
     "temperatura": {
         "notaDificuldade": 1,
         "peso": 15

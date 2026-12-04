@@ -11,6 +11,94 @@ export const octomeriaMicrantha = {
     "Aplicar adubo concentrado sobre as raízes.",
     "Expor a miniatura ao sol direto forte."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 36,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Cultivo de quente a fresco; outra fonte cita 16–22 °C.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchidspecies.com/octmicrantha.htm",
+          "https://orchid.guru/content/orchids/o/octomeria/micrantha"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Rega regular, sem saturar a mistura; orientação de grupo e de outra espécie do gênero.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care",
+          "https://orchid.guru/content/orchids/o/octomeria/grandiflora"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Cerca de 70% como referência de grupo; habitat de floresta com musgos e líquens.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care",
+          "https://orchidspecies.com/octmicrantha.htm"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Ambiente ventilado.",
+        "apoio": "sem fonte",
+        "fontes": [],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Sombra; cerca de 8.000 lux.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchidspecies.com/octmicrantha.htm",
+          "https://orchid.guru/content/orchids/o/octomeria/micrantha"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Mistura drenante ou montagem (outra espécie do gênero).",
+        "apoio": "indireta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/o/octomeria/grandiflora"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Sem dormência descrita; reduzir a rega no inverno frio e úmido.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 2,
+        "justificativa": "Indução floral pouco documentada.",
+        "apoio": "sem fonte",
+        "fontes": [],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "muitoDificil": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

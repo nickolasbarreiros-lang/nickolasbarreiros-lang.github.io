@@ -6,7 +6,7 @@ export const maxillariaBrasiliensis = {
     genero: "Maxillaria",
     sinonimo: "Heterotaxis brasiliensis",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Espécie brasileira compacta",
         "Flores solitárias de cerca de 2,5 cm",
@@ -100,9 +100,9 @@ export const maxillariaBrasiliensis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 40,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 25,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -138,8 +138,9 @@ export const maxillariaBrasiliensis = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

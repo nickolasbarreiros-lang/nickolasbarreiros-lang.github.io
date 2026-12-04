@@ -7,7 +7,7 @@ export const bulbophyllumFalcatum = {
     genero: "Bulbophyllum",
     sinonimo: "Megaclinium falcatum",
     tipo: "Espécie botânica epífita ou ocasionalmente litófita africana",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Espécie africana",
         "Seção Megaclinium",
@@ -174,9 +174,9 @@ export const bulbophyllumFalcatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 44,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 30,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -212,8 +212,9 @@ export const bulbophyllumFalcatum = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }
@@ -224,7 +225,7 @@ export const bulbophyllumFalcatum = {
         "metodo": "notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha",
         "litoralQuente": {
             "indice": 95,
-            "estrelas": null,
+            "estrelas": 5,
             "fatores": {
                 "habitatNatural": {
                     "nota": 5,
@@ -258,7 +259,7 @@ export const bulbophyllumFalcatum = {
         },
         "montanhaFrio": {
             "indice": 63,
-            "estrelas": null,
+            "estrelas": 4,
             "fatores": {
                 "habitatNatural": {
                     "nota": 3,

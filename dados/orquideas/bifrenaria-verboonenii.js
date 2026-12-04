@@ -9,7 +9,7 @@ export const bifrenariaVerboonenii = {
     nomeAceito: "Bifrenaria tyrianthina",
     sinonimo: "Bifrenaria verboonenii (sinônimo de Bifrenaria tyrianthina segundo Kew)",
     tipo: "Espécie botânica — nome atualmente tratado por Kew como Bifrenaria tyrianthina",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Nome histórico preservado",
         "Aceita como B. tyrianthina",
@@ -106,9 +106,9 @@ export const bifrenariaVerboonenii = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 23,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,

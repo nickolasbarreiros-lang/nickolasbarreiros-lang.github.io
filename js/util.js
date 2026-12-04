@@ -219,7 +219,8 @@ export function obterNivelDificuldade(dificuldade) {
         "Muito fácil": 1,
         "Fácil": 2,
         "Moderada": 3,
-        "Difícil": 4
+        "Difícil": 4,
+        "Muito difícil": 5
     };
 
     return niveis[dificuldade] || 99;

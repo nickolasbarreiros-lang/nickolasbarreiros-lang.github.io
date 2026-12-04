@@ -1,6 +1,6 @@
 // Pholidota chinensis — revisão aprofundada V4.79
 export const pholidotaChinensis = {
-    id:"pholidota-chinensis",nome:"Pholidota chinensis",genero:"Pholidota",tipo:"Espécie botânica — nome tradicional no cultivo",sinonimo:"Coelogyne chinensis (Lindl.) Rchb.f. — nome aceito pelo POWO/Kew 2026",dificuldade:"Moderada a difícil no litoral quente",
+    id:"pholidota-chinensis",nome:"Pholidota chinensis",genero:"Pholidota",tipo:"Espécie botânica — nome tradicional no cultivo",sinonimo:"Coelogyne chinensis (Lindl.) Rchb.f. — nome aceito pelo POWO/Kew 2026",dificuldade:"Fácil",
     origem:"Ásia tropical e subtropical",regiao:"Sikkim ao sul da China e Indochina",habitat:"Epífita ou sobre rochas cobertas de musgo, em florestas úmidas e sombreadas do sul da China, Mianmar, Laos e Vietnã, geralmente perto de rios e córregos, entre cerca de 400 e 2.200 metros de altitude.",
     descricao:"Pholidota chinensis forma touceiras de pseudobulbos sulcados que sustentam folhas largas. Junto aos novos crescimentos surgem inflorescências arqueadas e pendentes de 15 a 30 cm, capazes de carregar dezenas de pequenas flores claras e perfumadas. Na natureza, ocupa árvores de florestas úmidas e rochas próximas a cursos d’água, distribuindo-se do Himalaia oriental e sul da China até a Indochina. Muitas populações vivem em altitude, característica importante para compreender suas necessidades de cultivo. Em ambientes quentes, mantenha as raízes frescas, com umidade regular e boa circulação de ar. Evite que a mistura permaneça saturada ou que o recipiente acumule calor.",
     caracteristicas:["Epífita e litófita", "Pseudobulbos sulcados", "Inflorescências pendentes de 15–30 cm", "Até cerca de 35 flores", "Flores perfumadas", "De 400 a 2.200 m de altitude", "Prefere raízes frescas", "Sensível a calor excessivo"],
@@ -87,7 +87,7 @@ export const pholidotaChinensis = {
         observacao: "Resultado conservador: a ampla distribuição e o número de ocorrências impedem classificar automaticamente a espécie como rara 4/5; ameaças e fragmentação elevam a nota acima de uma espécie amplamente comum.",
         revisadoEm: "2026-09-27"
     },
-    indiceDificuldadeCultivo:{versao:"IDC 3.2 — selo por facilidade",escala:"dificuldade",indice:47,classificacao:"Moderada",cultivoEstrelas:3,criterios:{temperatura:{notaDificuldade:3,peso:15},rega:{notaDificuldade:2,peso:15},umidade:{notaDificuldade:2,peso:10},ventilacao:{notaDificuldade:2,peso:10},luminosidade:{notaDificuldade:2,peso:10},raizesSubstrato:{notaDificuldade:2,peso:10},sazonalidade:{notaDificuldade:2,peso:10},floracao:{notaDificuldade:3,peso:20}},faixas:{
+    indiceDificuldadeCultivo:{versao:"IDC 3.2 — selo por facilidade",escala:"dificuldade",indice:34,classificacao:"Fácil",cultivoEstrelas:4,criterios:{temperatura:{notaDificuldade:3,peso:15},rega:{notaDificuldade:2,peso:15},umidade:{notaDificuldade:2,peso:10},ventilacao:{notaDificuldade:2,peso:10},luminosidade:{notaDificuldade:2,peso:10},raizesSubstrato:{notaDificuldade:2,peso:10},sazonalidade:{notaDificuldade:2,peso:10},floracao:{notaDificuldade:3,peso:20}},faixas:{
             muitoFacil: "0–25",
             facil: "26–35",
             moderada: "36–50",

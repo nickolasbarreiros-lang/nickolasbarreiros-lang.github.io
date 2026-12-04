@@ -7,7 +7,7 @@ export const laeliaCinnabarina = {
     genero: "Cattleya",
     sinonimo: "Laelia cinnabarina",
     tipo: "Espécie botânica — grupo histórico das Laelias rupícolas",
-    dificuldade: "Difícil",
+    dificuldade: "Moderada",
     caracteristicas: [
         "Espécie brasileira",
         "Flores laranja-cinábrio",
@@ -103,9 +103,9 @@ export const laeliaCinnabarina = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 54,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 43,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -141,8 +141,9 @@ export const laeliaCinnabarina = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

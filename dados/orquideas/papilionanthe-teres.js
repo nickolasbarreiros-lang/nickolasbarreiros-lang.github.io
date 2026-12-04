@@ -183,7 +183,7 @@ export const papilionantheTeres = {
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
-    "indice": 22.5,
+    "indice": 23,
     "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {

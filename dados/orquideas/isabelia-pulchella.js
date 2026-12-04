@@ -4,7 +4,7 @@ export const isabeliaPulchella = {
   "nome": "Isabelia pulchella",
   "genero": "Isabelia",
   "tipo": "Espécie botânica",
-  "dificuldade": "Moderada",
+  "dificuldade": "Difícil",
   "fotos": [
     "https://www.lacanopee.com/781-large_default/isabelia-pulchella-sur-plaque.jpg",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Isabelia%20pulchella%20%286408060743%29.jpg",
@@ -13,7 +13,7 @@ export const isabeliaPulchella = {
   ],
   "descricao": "Uma miniatura brasileira cheia de delicadeza! A Isabelia pulchella cresce de maneira rastejante, com pequenos pseudobulbos que se espalham pelo suporte e formam uma touceira graciosa. Na floração, surgem flores rosadas de pétalas estreitas, muito vistosas em relação ao tamanho da planta. Seu porte reduzido permite apreciar de perto cada detalhe, desde os brotinhos até as flores. Encontrada naturalmente sobre árvores em ambientes úmidos do Sul e Sudeste do Brasil, é especialmente encantadora quando a touceira se desenvolve livremente sobre uma pequena placa. No cultivo, mantenha as raízes finas ventiladas e regularmente hidratadas.",
   "origem": "Brasil",
-  "regiao": "Florestas do Sul e Sudeste do Brasil.",
+  "regiao": "Mata Atlântica de RJ, SP, PR, SC e RS, conforme Flora do Brasil 2020.",
   "habitat": "Epífita, ocasionalmente sobre rochas, em matas com araucária e matas estacionais úmidas do Sul e Sudeste do Brasil. Espalha seus pequenos pseudobulbos pela casca, formando touceiras densas; as raízes delicadas se beneficiam de umidade regular, sem ficar abafadas.",
   "clima": "Intermediário a ameno; pode crescer em ambientes mais quentes, mas noites frescas favorecem as condições de floração.",
   "climaFloracao": "Prefere clima intermediário a ameno, com noites frescas, luz filtrada e boa ventilação. A montanha costuma favorecer a floração; no litoral quente, pode crescer sem florescer regularmente se as noites forem abafadas. Mantenha umidade equilibrada nas raízes e permita que a touceira forme vários pseudobulbos maduros. Não precisa de seca intensa nem de uma queda brusca de temperatura para produzir flores.",
@@ -48,73 +48,78 @@ export const isabeliaPulchella = {
     "notaRevisao09": "Distribuição brasileira (Sul e Sudeste) corroborada pela galeria taxonômica Wikimedia Commons; conferir delimitação e altitude no POWO e na Flora e Funga do Brasil.",
     "fonteDistribuicao09": "https://commons.wikimedia.org/wiki/Isabelia_pulchella",
     "nome": "Isabelia pulchella",
-    "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
+    "statusTaxonomico": "Nome aceito no POWO e na Flora do Brasil 2020; sinônimo Neolauchea pulchella. Identidade do exemplar comercial ainda não confirmada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": ["https://www.scielo.br/j/rod/a/Ftpz4RB6xQwsQ4xJB3ZyBDj/?lang=pt", "https://orquideasjph.wordpress.com/2018/07/01/isabelia-pulchella/",
+    "fontes": ["https://monografiasfloradobrasil.jbrj.gov.br/isabelia.pdf", "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1021220-1", "https://www.scielo.br/j/rod/a/Ftpz4RB6xQwsQ4xJB3ZyBDj/?lang=pt", "https://orquideasjph.wordpress.com/2018/07/01/isabelia-pulchella/",
       "https://www.orquidario4e.com.br/orquidea-isabelia-pulchella",
       "https://orquidarioaparecida.com.br/produtos/isabelia-pulchella-m/",
       "https://www.orquideasnoape.com.br/2019/05/orquidea-isabelia-pulchella.html"
     ],
     "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: La Canopée — Isabelia pulchella. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
     "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
-    "distribuicaoGeografica": "Distribuição nativa registrada no Sul e Sudeste do Brasil.",
+    "distribuicaoGeografica": "Endêmica do Brasil: RJ, SP, PR, SC e RS; registro atribuído ao Distrito Federal é erro de georreferenciamento segundo Flora do Brasil 2020.",
     "habitatAltitudeClima": "Epífita miniaturizada, com raízes delicadas que se beneficiam de suportes ventilados e umidade regular. Intermediário a fresco; noites excessivamente quentes podem limitar a indução floral em determinadas procedências."
   },
   "indiceDificuldadeCultivo": {
-    "versao": "IDC 3.2 — selo por facilidade",
-    "escala": "dificuldade",
-    "indice": 49.5,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
-    "criterios": {
-      "temperatura": {
-        "notaDificuldade": 7,
-        "peso": 15
+      "versao": "IDC 3.2 — selo por facilidade",
+      "escala": "dificuldade",
+      "indice": 73,
+      "classificacao": "Difícil",
+      "cultivoEstrelas": 2,
+      "criterios": {
+        "temperatura": {
+          "notaDificuldade": 4,
+          "peso": 15,
+          "justificativa": "Noites amenas favorecem cultivo e floração. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        },
+        "rega": {
+          "notaDificuldade": 4,
+          "peso": 15
+        },
+        "umidade": {
+          "notaDificuldade": 5,
+          "peso": 10
+        },
+        "ventilacao": {
+          "notaDificuldade": 4,
+          "peso": 10
+        },
+        "luminosidade": {
+          "notaDificuldade": 3,
+          "peso": 10
+        },
+        "raizesSubstrato": {
+          "notaDificuldade": 5,
+          "peso": 10
+        },
+        "sazonalidade": {
+          "notaDificuldade": 4,
+          "peso": 10
+        },
+        "floracao": {
+          "notaDificuldade": 3,
+          "peso": 20,
+          "justificativa": "Exigência específica não quantificada; nota neutra. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        }
       },
-      "rega": {
-        "notaDificuldade": 4,
-        "peso": 15
-      },
-      "umidade": {
-        "notaDificuldade": 5,
-        "peso": 10
-      },
-      "ventilacao": {
-        "notaDificuldade": 4,
-        "peso": 10
-      },
-      "luminosidade": {
-        "notaDificuldade": 3,
-        "peso": 10
-      },
-      "raizesSubstrato": {
-        "notaDificuldade": 5,
-        "peso": 10
-      },
-      "sazonalidade": {
-        "notaDificuldade": 4,
-        "peso": 10
-      },
-      "floracao": {
-        "notaDificuldade": 6,
-        "peso": 20
+      "faixas": {
+        "muitoFacil": "0–25",
+        "facil": "26–35",
+        "moderada": "36–50",
+        "dificil": "51–89",
+        "extrema": "90–100"
       }
     },
-    "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
-      "dificil": "51–89",
-      "extrema": "90–100"
-    }
-  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
     "metodo": "estimativa ponderada com ênfase em temperatura, habitat e floração; sem interpretar pontuação como probabilidade",
     "litoralQuente": {
       "indice": 52,
-      "estrelas": 2,
+      "estrelas": 3,
       "fatores": {
         "habitatNatural": {
           "nota": 3,

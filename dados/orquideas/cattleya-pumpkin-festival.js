@@ -94,7 +94,7 @@ export const cattleyaPumpkinFestival = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 20,
+        "indice": 5,
         "classificacao": "Muito fácil",
         "cultivoEstrelas": 5,
         "criterios": {
@@ -123,8 +123,10 @@ export const cattleyaPumpkinFestival = {
                 "peso": 10
             },
             "sazonalidade": {
-                "notaDificuldade": 0,
-                "peso": 10
+                "notaDificuldade": 2,
+                "peso": 10,
+                "justificativa": "Redução discreta após maturação. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
             },
             "floracao": {
                 "notaDificuldade": 1,

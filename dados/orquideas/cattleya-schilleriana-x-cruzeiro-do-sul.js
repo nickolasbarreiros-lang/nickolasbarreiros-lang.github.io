@@ -5,7 +5,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
     "genero": "Cattleya",
     "sinonimo": "Cattleya schilleriana × Cattleya Cruzeiro do Sul",
     "tipo": "Híbrido horticultural registrado em 2023 (RHS)",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Híbrido hortícola brasileiro",
         "Porte compacto a médio",
@@ -92,9 +92,9 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 38,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 23,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -130,8 +130,9 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

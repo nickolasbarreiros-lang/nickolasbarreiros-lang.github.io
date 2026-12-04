@@ -6,7 +6,7 @@ export const colmanaraWildcat = {
     "genero": "Oncostele",
     "sinonimo": "Colmanara Wildcat",
     "tipo": "Híbrido intergenérico registrado em 1992",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Híbrido vigoroso e muito florífero",
         "Flores pintalgadas de longa duração",
@@ -103,9 +103,9 @@ export const colmanaraWildcat = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -141,8 +141,9 @@ export const colmanaraWildcat = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

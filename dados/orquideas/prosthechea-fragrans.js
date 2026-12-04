@@ -4,7 +4,7 @@ export const prosthecheaFragrans = {
   "nome": "Prosthechea fragrans",
   "genero": "Prosthechea",
   "tipo": "Espécie botânica",
-  "dificuldade": "Moderada",
+  "dificuldade": "Difícil",
   "fotos": [
     "https://bs.plantnet.org/image/o/1640afbb70e63d75ead8e88c817540e7eee60c36",
     "https://commons.wikimedia.org/wiki/Special:FilePath/Prosthechea%20fragrans.jpg",
@@ -13,7 +13,7 @@ export const prosthecheaFragrans = {
   ],
   "descricao": "O perfume é um dos encantos da Prosthechea fragrans! Essa orquídea apresenta pseudobulbos com folhas firmes e flores claras, de aparência delicada, que podem liberar uma fragrância agradável. O nome fragrans faz referência justamente a essa característica, muito apreciada por quem gosta de orquídeas perfumadas. Na natureza, vive em ambientes florestais, geralmente apoiada sobre árvores. Suas flores não precisam ser enormes para chamar a atenção: a combinação de formas elegantes, cores suaves e aroma faz da espécie uma presença especial na coleção. Como existem espécies parecidas, vale observar bem os detalhes da flor.",
   "origem": "América Tropical",
-  "regiao": "México, América Central e América do Sul, chegando ao Sul do Brasil",
+  "regiao": "México meridional à América tropical, incluindo o Norte do Brasil",
   "habitat": "Epífita de florestas tropicais do México à América do Sul, incluindo o Brasil, do nível do mar até cerca de 1.200 metros de altitude. Cresce sobre árvores, com as raízes bem arejadas e boa umidade no ar.",
   "clima": "Quente a intermediário conforme procedência; evitar superaquecimento de vasos.",
   "climaFloracao": "Prefere clima quente a intermediário, luz filtrada abundante e boa ventilação. Pode florescer no litoral e na montanha, desde que protegida de temperaturas extremas. Regue durante a formação dos novos pseudobulbos e permita boa secagem entre regas. Crescimentos maduros e raízes saudáveis favorecem as flores perfumadas. Não precisa de choque térmico nem de repouso seco rigoroso.",
@@ -45,24 +45,24 @@ export const prosthecheaFragrans = {
   "dica": "🏆 Nesta Prosthechea perfumada, observe a formação dos pseudobulbos para ajustar a água: brotos e raízes ativos pedem regas regulares, mas sempre com drenagem rápida. Quando os pseudobulbos amadurecerem, permita secagem parcial sem impor repouso seco obrigatório. Ofereça luz filtrada abundante e ventilação constante, protegendo o vaso do calor excessivo. Não remova pseudobulbos antigos firmes, pois armazenam reservas importantes. Se as raízes escurecerem, revise primeiro a aeração e o estado do substrato antes de aumentar a adubação.",
   "revisaoCientificaIAR": {
     "nome": "Prosthechea fragrans",
-    "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
+    "statusTaxonomico": "Nome aceito no POWO; sinônimos Anacheilium fragrans e Encyclia fragrans. Identidade do exemplar comercial não verificada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": ["https://orquideasjph.wordpress.com/2016/10/07/anacheilium-fragrans/",
+    "fontes": ["https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1001253-1", "https://orquideasjph.wordpress.com/2016/10/07/anacheilium-fragrans/",
       "https://cotram.org/taxa/index.php?clid=0&taxauthid=1&tid=28538",
       "https://www.acguanacaste.ac.cr/paginas-de-especies/plantas/734-orchidaceae/6245-i-prosthechea-fragrans-i-orchidiaceae"
     ],
     "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: Pl@ntNet — Prosthechea fragrans. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
     "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
-    "distribuicaoGeografica": "América tropical; identificação de exemplares brasileiros requer comparação com Prosthechea aemula.",
+    "distribuicaoGeografica": "México meridional à América tropical, incluindo o Norte do Brasil. Epífita de ambientes tropicais úmidos; registros do Sul do Brasil exigem revisão de identificação.",
     "habitatAltitudeClima": "Epífita de florestas tropicais; raízes em superfícies drenantes, com umidade ambiental e boa renovação de ar. Quente a intermediário conforme procedência; evitar superaquecimento de vasos."
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 37,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
+    "indice": 68,
+    "classificacao": "Difícil",
+    "cultivoEstrelas": 2,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 4,
@@ -98,8 +98,9 @@ export const prosthecheaFragrans = {
       }
     },
     "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
       "dificil": "51–89",
       "extrema": "90–100"
     }

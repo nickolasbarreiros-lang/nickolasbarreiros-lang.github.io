@@ -6,7 +6,7 @@ export const laeliaSplendida = {
     nome: "Laelia splendida",
     genero: "Laelia",
     tipo: "Espécie botânica epífita ou rupícola sul-americana",
-    dificuldade: "Moderada",
+    dificuldade: "Muito fácil",
     caracteristicas: [
         "Sin. Schomburgkia splendida",
         "Flores grandes e vistosas",

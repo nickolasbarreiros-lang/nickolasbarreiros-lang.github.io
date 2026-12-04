@@ -4,9 +4,9 @@ export const dryadellaAviceps = {
     id: "dryadella-aviceps",
     nome: "Dryadella aviceps",
     genero: "Dryadella",
-    sinonimo: "Pleurothallis aviceps",
+    sinonimo: "Pleurothallis aviceps; Dryadella espirito-santensis; D. gomes-ferreirae; D. litoralis; D. storchiana",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Miniatura brasileira",
         "Também ocorre no Paraguai",
@@ -25,7 +25,7 @@ export const dryadellaAviceps = {
     ],
     descricao: "Pequena no tamanho, mas cheia de detalhes, Dryadella aviceps forma tufos compactos de folhas firmes e produz flores discretas muito próximas à base da planta. Suas estruturas florais delicadas merecem observação de perto, pois o tamanho e a aparência podem passar despercebidos entre as folhas. Ocorre no Brasil e no Paraguai, inclusive em ambientes florestais sazonais e restingas arbóreas, mostrando uma distribuição ecológica mais ampla do que a de uma espécie exclusivamente montana. Em cultivo, a touceira aprecia sombra luminosa, umidade regular e raízes ventiladas. Uma placa pequena pode favorecer seu hábito epífito, desde que a secagem não seja excessiva.",
     origem: "América do Sul",
-    regiao: "Brasil, do Nordeste ao Sul e Mato Grosso do Sul · Paraguai",
+    regiao: "Brasil (PE, BA, ES, RJ, SP, PR e MS) · Paraguai",
     habitat: "Epífita · florestas sazonais · ~310–1.500 m.",
     clima: "Quente a fresco · úmido e ventilado.",
     climaFloracao: "Prefere ambiente úmido, sombreado e bem ventilado, com temperaturas intermediárias a amenas. A montanha costuma facilitar a floração; no litoral, escolha um local fresco e protegido do abafamento. Mantenha umidade regular nas raízes e permita que a touceira amadureça. Não precisa de frio intenso nem de seca prolongada. Plantas de origem mais quente podem se adaptar melhor ao litoral.",
@@ -86,13 +86,13 @@ export const dryadellaAviceps = {
     revisaoCientificaIAR: {
         "nome": "Dryadella aviceps",
         "statusTaxonomico": "Espécie/nome infraespecífico tratado como aceito na revisão taxonômica de referência.",
-        "sinonimosPrincipais": "Verificados prioritariamente em POWO/GBIF/Tropicos; manter apenas os relevantes ao catálogo.",
+        "sinonimosPrincipais": "Revisão de 2024 sinonimiza D. espirito-santensis, D. gomes-ferreirae e D. litoralis; nota taxonômica de 2025 propõe D. storchiana como sinônimo de D. aviceps.",
         "morfologiaDimensoes": "Pequena no tamanho, mas cheia de detalhes! Dryadella aviceps forma tufos compactos de folhas firmes e produz minúsculas flores de cerca de 5 mm muito próximas à base da planta. O nome comum em inglês faz alusão ao formato da flor, lembrando uma pequena cabeça de ave. Ocorre no leste e sul do Brasil e chega ao Paraguai, em altitudes bastante variadas — aproximadamente 310 a 1.50",
         "habitatAltitudeClima": "Epífita · florestas sazonais · ~310–1.500 m. | Quente a fresco · úmido e ventilado.",
-        "distribuicaoGeografica": "Leste/Sul do Brasil · Paraguai.",
+        "distribuicaoGeografica": "Brasil (PE, BA, ES, RJ, SP, PR e MS) e Paraguai, conforme revisão de 2024; limite sul brasileiro documentado no Paraná.",
         "cultivoPremiacao": "Cultivo confrontado com habitat/IOSPE; premiação AOS somente considerada quando dado público verificável foi localizado.",
         "confianca": "baixa",
-        "fontes": ["https://scielo.br/j/rod/a/xzwL7bpkwWTscFCc8RyVYCP/?lang=en", "https://orchidspecies.com/dryaviceps.htm",
+        "fontes": ["https://scielo.br/j/rod/a/xzwL7bpkwWTscFCc8RyVYCP/?lang=en", "https://orchidspecies.com/dryaviceps.htm", "https://doi.org/10.1590/2175-7860202475035", "https://doi.org/10.5380/abp.v54i1.98025",
             "POWO/Kew",
             "WFO/IPNI",
             "GBIF/Tropicos",
@@ -102,9 +102,9 @@ export const dryadellaAviceps = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 36,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 20,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -140,8 +140,9 @@ export const dryadellaAviceps = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

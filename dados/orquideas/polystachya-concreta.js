@@ -9,7 +9,7 @@ export const polystachyaConcreta = {
     genero: "Polystachya",
     sinonimo: "Epidendrum concretum",
     tipo: "Espécie botânica",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
 
     caracteristicas: [
         "Epífita",
@@ -125,27 +125,54 @@ export const polystachyaConcreta = {
     },
 
     indiceDificuldadeCultivo: {
-        versao: "IDC 3.2 — selo por facilidade",
-        escala: "dificuldade",
-        indice: 23,
-        classificacao: "Fácil",
-        cultivoEstrelas: 5,
-        criterios: {
-            temperatura: { notaDificuldade: 1, peso: 15 },
-            rega: { notaDificuldade: 1, peso: 15 },
-            umidade: { notaDificuldade: 1, peso: 10 },
-            ventilacao: { notaDificuldade: 1, peso: 10 },
-            luminosidade: { notaDificuldade: 1, peso: 10 },
-            raizesSubstrato: { notaDificuldade: 1, peso: 10 },
-            sazonalidade: { notaDificuldade: 0, peso: 10 },
-            floracao: { notaDificuldade: 2, peso: 20 }
+      "versao": "IDC 3.2 — selo por facilidade",
+      "escala": "dificuldade",
+      "indice": 5,
+      "classificacao": "Muito fácil",
+      "cultivoEstrelas": 5,
+      "criterios": {
+        "temperatura": {
+          "notaDificuldade": 1,
+          "peso": 15
         },
-        faixas: {
-            facil: "0–25",
-            moderada: "26–50",
-            dificil: "51–89",
-            extrema: "90–100"
+        "rega": {
+          "notaDificuldade": 1,
+          "peso": 15
+        },
+        "umidade": {
+          "notaDificuldade": 1,
+          "peso": 10
+        },
+        "ventilacao": {
+          "notaDificuldade": 1,
+          "peso": 10
+        },
+        "luminosidade": {
+          "notaDificuldade": 1,
+          "peso": 10
+        },
+        "raizesSubstrato": {
+          "notaDificuldade": 1,
+          "peso": 10
+        },
+        "sazonalidade": {
+          "notaDificuldade": 1,
+          "peso": 10,
+          "justificativa": "Ajuste pela evaporação sem repouso seco. Estimativa editorial conforme ficha atual; validação externa pendente.",
+          "apoio": "indireta"
+        },
+        "floracao": {
+          "notaDificuldade": 2,
+          "peso": 20
         }
+      },
+      "faixas": {
+        "muitoFacil": "0–25",
+        "facil": "26–35",
+        "moderada": "36–50",
+        "dificil": "51–89",
+        "extrema": "90–100"
+      }
     },
 
     indiceAdaptacaoRegional: {
@@ -153,7 +180,7 @@ export const polystachyaConcreta = {
         escala: "compatibilidade regional",
         metodo: "confronto entre distribuição/habitat e registros brasileiros, priorizando evidências de populações cultiváveis em condições equivalentes",
         litoralQuente: {
-            indice: 94,
+            indice: 98,
             estrelas: 5,
             fatores: {
                 habitatNatural: { nota: 5, peso: 30 },
@@ -166,8 +193,8 @@ export const polystachyaConcreta = {
             }
         },
         montanhaFrio: {
-            indice: 88,
-            estrelas: 4,
+            indice: 90,
+            estrelas: 5,
             fatores: {
                 habitatNatural: { nota: 5, peso: 30 },
                 temperatura: { nota: 4, peso: 30 },

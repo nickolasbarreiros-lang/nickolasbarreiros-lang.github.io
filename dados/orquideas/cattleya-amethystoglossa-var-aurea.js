@@ -5,7 +5,7 @@ export const cattleyaAmethystoglossaVarAurea = {
   "genero": "Cattleya",
   "tipo": "Forma de cor cultivada",
   "sinonimo": "Cattleya amethystoglossa (espécie aceita; 'aurea' é designação horticultural)",
-  "dificuldade": "Moderada",
+  "dificuldade": "Fácil",
   "origem": "Brasil",
   "regiao": "Brasil, de Pernambuco ao Espírito Santo, com registros na Bahia e em Minas Gerais.",
   "habitat": "Vive como epífita em troncos de palmeiras e galhos altos, ou sobre rochas, em locais próximos ao mar e até cerca de 600 metros de altitude, com muita claridade, umidade no ar e boa ventilação.",
@@ -198,9 +198,9 @@ export const cattleyaAmethystoglossaVarAurea = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 42,
-    "classificacao": "Moderada",
-    "cultivoEstrelas": 3,
+    "indice": 28,
+    "classificacao": "Fácil",
+    "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,

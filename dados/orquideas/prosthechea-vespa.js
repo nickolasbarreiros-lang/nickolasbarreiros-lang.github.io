@@ -12,8 +12,8 @@ export const prosthecheaVespa = {
     "https://commons.wikimedia.org/wiki/Special:FilePath/Prosthechea%20vespa%20%28Orchidaceae%29%20%2829064666517%29.jpg"
   ],
   "descricao": "A Prosthechea vespa chama a atenção pelas flores de desenho curioso, com formas estreladas e padrões contrastantes que lembram pequenos insetos. A planta desenvolve pseudobulbos alongados, com folhas na parte superior, e pode produzir hastes que exibem várias flores acima da folhagem. É uma orquídea da América tropical, presente no Brasil e encontrada naturalmente sobre árvores e também em rochas, o que ajuda a explicar sua capacidade de ocupar suportes diferentes. Mesmo fora da floração, seus pseudobulbos dão à touceira uma aparência marcante; quando as flores se abrem, o destaque passa para os desenhos e cores de cada uma.",
-  "origem": "América tropical",
-  "regiao": "Grande parte do Brasil e outros países da América tropical",
+  "origem": "Brasil — Sudeste",
+  "regiao": "Brasil — sul do RJ ao norte de SP",
   "habitat": "Cresce sobre árvores ou rochas, tanto no interior de matas quanto em locais ensolarados, do nível do mar até cerca de 1.000 metros de altitude. Pode formar grandes touceiras sobre galhos e pedras.",
   "clima": "Quente a intermediário; boa possibilidade de crescimento em clima quente com luminosidade e ventilação adequadas.",
   "climaFloracao": "Gosta de clima quente a intermediário, bastante luz filtrada e raízes bem ventiladas. Pode florescer no litoral e na montanha, com proteção contra frio intenso. Os novos pseudobulbos precisam amadurecer com regas e nutrição adequadas. Depois, reduza apenas os excessos de água conforme a atividade diminuir. Não precisa de noites frias nem de seca prolongada para produzir flores.",
@@ -45,25 +45,25 @@ export const prosthecheaVespa = {
   "dica": "🏆 Nesta Prosthechea, programe o replante para quando novas raízes começarem a surgir, pois elas fixam a planta rapidamente no substrato renovado. Escolha vaso proporcional e material grosso, mantendo as bases dos pseudobulbos descobertas. Ofereça luminosidade filtrada abundante e ventilação durante o crescimento, com regas generosas seguidas de drenagem rápida. Não divida touceiras pequenas apenas após a floração: pseudobulbos antigos ainda sustentam os brotos novos. Se o vaso secar lentamente, corrija a aeração antes de reduzir drasticamente as regas.",
   "revisaoCientificaIAR": {
     "nome": "Prosthechea vespa",
-    "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
+    "statusTaxonomico": "Nome aceito no POWO; sinônimos Anacheilium vespa e Encyclia vespa. Identidade do exemplar comercial não verificada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": ["http://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=35", "https://orquideasjph.wordpress.com/2016/12/30/anacheilium-vespa/",
+    "fontes": ["https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1001313-1", "http://www.orquideasgauchas.net/P_desc_especie.php?cod_especie=35", "https://orquideasjph.wordpress.com/2016/12/30/anacheilium-vespa/",
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1001313-1",
       "https://orquideasgauchas.net/P_desc_especie.php?cod_especie=35",
       "https://monografiasfloradobrasil.jbrj.gov.br/prosthechea.pdf"
     ],
     "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: Garden.org — Prosthechea vespa. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
     "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
-    "distribuicaoGeografica": "POWO/Kew: Brasil, sul do Rio de Janeiro ao norte de São Paulo; registros fora desse recorte requerem revisão taxonômica.",
+    "distribuicaoGeografica": "Brasil — sul do RJ ao norte de SP. Epífita ou rupícola de ambientes tropicais úmidos.",
     "habitatAltitudeClima": "Epífita ou litófita de ambiente tropical úmido (POWO/Kew); altitude específica não confirmada nesta auditoria. Raízes requerem aeração e drenagem. Quente a intermediário; boa possibilidade de crescimento em clima quente com luminosidade e ventilação adequadas."
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 27.5,
+    "indice": 44,
     "classificacao": "Moderada",
-    "cultivoEstrelas": 4,
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
@@ -99,8 +99,9 @@ export const prosthecheaVespa = {
       }
     },
     "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
       "dificil": "51–89",
       "extrema": "90–100"
     }

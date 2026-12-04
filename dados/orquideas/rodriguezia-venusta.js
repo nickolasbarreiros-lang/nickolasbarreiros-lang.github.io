@@ -7,7 +7,7 @@ export const rodrigueziaVenusta = {
     "genero": "Rodriguezia",
     "sinonimo": "Rodriguezia venusta",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Espécie epífita sul-americana",
         "Sinônimo tradicional Rodriguezia venusta",
@@ -104,9 +104,9 @@ export const rodrigueziaVenusta = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 31,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -142,8 +142,9 @@ export const rodrigueziaVenusta = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

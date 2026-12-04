@@ -7,7 +7,7 @@ export const zygolumLouisendorf = {
     "genero": "Zygolum",
     "tipo": "Híbrido intergenérico registrado",
     "sinonimo": "Galeopetalum Giant (sinônimo horticultural do grex; Rhein Moonlight é cultivar)",
-    "dificuldade": "Fácil",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Zygolum híbrido registrado",
         "Zygosepalum labiosum × Zygopetalum Artur Elle",
@@ -99,9 +99,9 @@ export const zygolumLouisendorf = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 27,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 9,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,

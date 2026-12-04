@@ -6,7 +6,7 @@ export const miltoniaRusselliana = {
     nome: "Miltonia russelliana",
     genero: "Miltonia",
     tipo: "Espécie botânica epífita brasileira",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     caracteristicas: [
         "Espécie brasileira",
         "Mata Atlântica",

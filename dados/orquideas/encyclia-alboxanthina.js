@@ -5,7 +5,7 @@ export const encycliaAlboxanthina = {
     nome: "Encyclia alboxanthina",
     genero: "Encyclia",
     tipo: "Espécie botânica brasileira",
-    dificuldade: "Moderada",
+    dificuldade: "Muito fácil",
     caracteristicas: [
         "Espécie brasileira",
         "Bahia e Sergipe",

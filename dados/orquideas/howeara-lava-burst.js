@@ -6,7 +6,7 @@ export const howearaLavaBurst = {
     genero: "Leomesezia",
     sinonimo: "Howeara Lava Burst",
     tipo: "Híbrido intergenérico",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: ["Mini-orquídea", "Flores vermelho-alaranjadas", "Touceira compacta", "Floração recorrente", "Raízes finas"],
     fotos: [
         "imagens/Howeara Lava Burst/Howeara Lava Burst1.jpg",
@@ -97,9 +97,9 @@ export const howearaLavaBurst = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -135,8 +135,9 @@ export const howearaLavaBurst = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

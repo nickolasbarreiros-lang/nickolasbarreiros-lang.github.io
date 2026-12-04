@@ -14,8 +14,11 @@ def main():
  imports=[file for _,file in pairs]
  section=s.split('export const orquideas = [',1)
  if len(section)!=2:sys.exit('ERRO: array orquideas não encontrado')
- array=section[1].split('];',1)[0]
- members=re.findall(r'\b[A-Za-z_$][\w$]*\b',re.sub(r'//[^\n]*','',array))
+ array_match=re.match(r'([\s\S]*?)\]\s*(?:\.map\s*\(|;)',section[1])
+ if not array_match:sys.exit('ERRO: fechamento do array orquideas não encontrado')
+ array=re.sub(r'//[^\n]*','',array_match.group(1))
+ members=[v.strip() for v in array.split(',') if v.strip()]
+ if any(not re.fullmatch(r'[A-Za-z_$][\w$]*',v) for v in members):sys.exit('ERRO: item inválido no array orquideas')
  vars=[v for v,_ in pairs]
  disk=sorted(p.name for p in DIR.glob('*.js') if p.name!='index.js')
  issues=[]

@@ -5,7 +5,7 @@ export const epidendrumFulgens = {
   "genero": "Epidendrum",
   "tipo": "Espécie botânica",
   "sinonimo": "Epidendrum mosenii; Epidendrum bradeanum",
-  "dificuldade": "Fácil",
+  "dificuldade": "Muito fácil",
   "origem": "Brasil",
   "regiao": "Litoral e outras áreas do Sul e Sudeste do Brasil",
   "habitat": "Principalmente terrestre em restingas, dunas, campos arenosos ensolarados e afloramentos rochosos do litoral, em geral até cerca de 100 metros de altitude, com registros mais altos e ocorrência ocasional como epífita. As touceiras podem alcançar cerca de 1 metro.",
@@ -202,7 +202,7 @@ export const epidendrumFulgens = {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
     "indice": 18,
-    "classificacao": "Fácil",
+    "classificacao": "Muito fácil",
     "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {
@@ -278,7 +278,7 @@ export const epidendrumFulgens = {
     },
     "montanhaFrio": {
       "indice": 63,
-      "estrelas": 3,
+      "estrelas": 4,
       "fatores": {
         "habitatNatural": {
           "nota": 3,

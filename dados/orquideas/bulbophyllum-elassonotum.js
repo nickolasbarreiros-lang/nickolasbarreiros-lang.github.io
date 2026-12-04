@@ -6,7 +6,7 @@ export const bulbophyllumElassonotum = {
     nome: "Bulbophyllum elassonotum",
     genero: "Bulbophyllum",
     tipo: "Espécie botânica epífita asiática",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Miniatura epífita",
         "Flores de ~1 cm",
@@ -173,9 +173,9 @@ export const bulbophyllumElassonotum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -211,8 +211,9 @@ export const bulbophyllumElassonotum = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

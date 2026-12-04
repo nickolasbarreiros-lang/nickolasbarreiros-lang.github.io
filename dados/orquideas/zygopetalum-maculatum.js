@@ -12,6 +12,94 @@ export const zygopetalumMaculatum = {
     "Replantar fora da emissão de raízes novas.",
     "Deixar água acumulada nos brotos novos."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 46,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 4,
+        "justificativa": "Altitude e noites amenas; calor litorâneo desfavorável. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Substrato levemente úmido. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Habitat úmido e musgoso. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Ventilação importante. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Luz filtrada abundante. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Raízes frescas sem encharcamento. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "justificativa": "Sem seca severa. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Exigência floral não quantificada; nota neutra. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/zygopetalum-maculatum.js"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
@@ -100,7 +188,7 @@ export const zygopetalumMaculatum = {
     "genero": "Zygopetalum",
     "tipo": "Espécie botânica",
     "sinonimo": "Maxillaria maculata",
-    "dificuldade": "Difícil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Espécie terrestre ou rupícola",
         "Pseudobulbos carnosos",

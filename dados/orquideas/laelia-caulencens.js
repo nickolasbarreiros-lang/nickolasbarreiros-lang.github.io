@@ -7,7 +7,7 @@ export const laeliaCaulencens = {
     genero: "Cattleya",
     sinonimo: "Laelia caulescens",
     tipo: "Espécie botânica litófita/rupícola",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Endêmica de Minas Gerais",
         "Campos rupestres",
@@ -103,9 +103,9 @@ export const laeliaCaulencens = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 32,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 15,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -141,8 +141,9 @@ export const laeliaCaulencens = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

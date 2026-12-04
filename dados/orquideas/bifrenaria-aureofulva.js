@@ -6,7 +6,7 @@ export const bifrenariaAureofulva = {
     genero: "Bifrenaria",
     sinonimo: "Maxillaria aureofulva",
     tipo: "Espécie botânica",
-    dificuldade: "Fácil",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Brasileira",
         "Flores amarelo-alaranjadas",
@@ -102,9 +102,9 @@ export const bifrenariaAureofulva = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 27,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 9,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,

@@ -5,7 +5,7 @@ export const mediocalcarDecoratum = {
     "nome": "Mediocalcar decoratum",
     "genero": "Mediocalcar",
     "tipo": "Espécie botânica",
-    "dificuldade": "Difícil",
+    "dificuldade": "Moderada",
     "caracteristicas": [
         "Miniatura epífita rasteira",
         "Flores em forma de pequenas lanternas",
@@ -95,9 +95,9 @@ export const mediocalcarDecoratum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 52,
-        "classificacao": "Difícil",
-        "cultivoEstrelas": 2,
+        "indice": 40,
+        "classificacao": "Moderada",
+        "cultivoEstrelas": 3,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,

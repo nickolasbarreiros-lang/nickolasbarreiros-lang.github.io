@@ -13,7 +13,7 @@ export const dinemaPolybulbon = {
   ],
   "descricao": "Uma miniatura que forma verdadeiros tapetes verdes! A Dinema polybulbon espalha seus pequenos pseudobulbos ao longo do suporte, criando uma touceira rastejante e cheia de movimento. Suas flores, relativamente grandes para o porte da planta, apresentam tons claros e detalhes amarelados ou castanhos que tornam o conjunto ainda mais interessante. Nativa do México, da América Central e do Caribe, costuma crescer em ambientes florestais, apoiada em troncos e galhos. O próprio nome polybulbon combina com sua aparência: muitos pseudobulbos pequenos, lado a lado, que podem cobrir uma boa parte da placa com o passar do tempo.",
   "origem": "México, América Central e Caribe",
-  "regiao": "México, América Central e Caribe.",
+  "regiao": "México, América Central e Caribe",
   "habitat": "Cresce sobre troncos e galhos em ambientes florestais, espalhando seus pequenos pseudobulbos pela casca. O rizoma permanece à superfície e as raízes aproveitam a umidade sem ficar soterradas.",
   "clima": "Quente a intermediário, úmido e ventilado; ajustar exposição à procedência.",
   "climaFloracao": "Gosta de clima quente a intermediário, com luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Touceiras bem estabelecidas, com vários pseudobulbos maduros, costumam florescer melhor. Se cultivada montada, mantenha as raízes hidratadas sem impedir a secagem entre regas. Não precisa de choque térmico nem de repouso seco prolongado.",
@@ -48,25 +48,25 @@ export const dinemaPolybulbon = {
     "notaRevisao09": "Distribuição geográfica regional corroborada pela galeria taxonômica Wikimedia Commons; validar limites atuais e registros de ocorrência no POWO.",
     "fonteDistribuicao09": "https://commons.wikimedia.org/wiki/Dinema_polybulbon",
     "nome": "Dinema polybulbon",
-    "statusTaxonomico": "Conferência individual pendente antes de tratar a identificação da compra como confirmada.",
+    "statusTaxonomico": "Nome aceito no POWO; sinônimos Encyclia polybulbon e Epidendrum polybulbon. Identidade do exemplar comercial não verificada.",
     "cultivoPremiacao": "Proposta de manejo derivada de ecologia e recomendações horticulturais brasileiras já levantadas. Nenhuma premiação AOS/OrchidPro foi confirmada; não presumir ausência de premiações.",
     "confianca": "parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores",
-    "fontes": ["https://en.wikipedia.org/wiki/Dinema_(plant)",
+    "fontes": ["https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:629796-1", "https://en.wikipedia.org/wiki/Dinema_(plant)",
       "https://orquidarioaparecida.com.br/produtos/dinema-polybulbon/",
       "https://orquideasjph.wordpress.com/2017/07/30/dinema-polybulbon/",
       "https://www.mertenorquideas.com.br/orquideas/outras-variedades/dinema-polybulbon-com-haste-floral"
     ],
     "observacao": "Calendário baseado em observações de fontes indicadas; não é garantia anual. Foto externa de referência: Ecuagenera — Dinema polybulbon. Receita de substrato é proposta horticultural (não consenso de 25 produtores). Revisão técnica de métodos de cultivo e adubação elaborada por inferência horticultural; não representa consenso de 25 produtores. GALERIA: somente uma imagem externa de referência; faltam três imagens por espécie com identificação e disponibilidade verificadas. O texto ampliado diferencia dados morfológicos, recomendações e hipóteses horticulturais.",
     "morfologiaDimensoes": "Características gerais registradas na ficha; medidas milimétricas de peças florais ainda exigem consulta à descrição original ou monografia, não devem ser estimadas.",
-    "distribuicaoGeografica": "Distribuição nativa registrada no México, América Central e Caribe; não considerar o Brasil parte da distribuição nativa sem evidência.",
+    "distribuicaoGeografica": "México, América Central e Caribe. Epífita de ambientes tropicais úmidos.",
     "habitatAltitudeClima": "Epífita de pequeno porte, com pseudobulbos agrupados ou espaçados sobre suportes, beneficiada por boa aeração. Quente a intermediário, úmido e ventilado; ajustar exposição à procedência."
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 30,
+    "indice": 50,
     "classificacao": "Moderada",
-    "cultivoEstrelas": 4,
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 3,
@@ -102,8 +102,9 @@ export const dinemaPolybulbon = {
       }
     },
     "faixas": {
-      "facil": "0–25",
-      "moderada": "26–50",
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
       "dificil": "51–89",
       "extrema": "90–100"
     }
@@ -114,7 +115,7 @@ export const dinemaPolybulbon = {
     "metodo": "estimativa ponderada com ênfase em temperatura, habitat e floração; sem interpretar pontuação como probabilidade",
     "litoralQuente": {
       "indice": 86,
-      "estrelas": 4,
+      "estrelas": 5,
       "fatores": {
         "habitatNatural": {
           "nota": 5,

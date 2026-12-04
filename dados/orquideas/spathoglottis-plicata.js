@@ -7,7 +7,7 @@ export const spathoglottisPlicata = {
     "genero": "Spathoglottis",
     "sinonimo": "Spathoglottis rosea",
     "tipo": "Espécie botânica terrestre",
-    "dificuldade": "Fácil",
+    "dificuldade": "Muito fácil",
     "caracteristicas": [
         "Orquídea terrestre tropical",
         "Crescimento muito vigoroso",
@@ -103,8 +103,8 @@ export const spathoglottisPlicata = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 20,
-        "classificacao": "Fácil",
+        "indice": 8,
+        "classificacao": "Muito fácil",
         "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
@@ -128,12 +128,16 @@ export const spathoglottisPlicata = {
                 "peso": 10
             },
             "raizesSubstrato": {
-                "notaDificuldade": 0,
-                "peso": 10
+                "notaDificuldade": 2,
+                "peso": 10,
+                "justificativa": "Substrato terrestre úmido e drenado. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
             },
             "sazonalidade": {
-                "notaDificuldade": 0,
-                "peso": 10
+                "notaDificuldade": 1,
+                "peso": 10,
+                "justificativa": "Sem repouso seco. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
             },
             "floracao": {
                 "notaDificuldade": 2,
@@ -141,8 +145,9 @@ export const spathoglottisPlicata = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

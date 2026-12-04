@@ -7,7 +7,7 @@ export const bulbophyllumAmbrosia = {
     genero: "Bulbophyllum",
     sinonimo: "Eria ambrosia",
     tipo: "Espécie botânica epífita ou litófita asiática",
-    dificuldade: "Moderada",
+    dificuldade: "Fácil",
     caracteristicas: [
         "Miniatura perfumada",
         "Flor solitária de ~2,8 cm",
@@ -175,9 +175,9 @@ export const bulbophyllumAmbrosia = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 42,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 28,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
@@ -213,8 +213,9 @@ export const bulbophyllumAmbrosia = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

@@ -129,6 +129,103 @@ export const blcChiaLin = {
     "Replantar sem observar a emissão de raízes novas.",
     "Forçar repouso seco sem considerar o ritmo do clone."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 41,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Noites de 13–16 °C e dias de 21–29 °C na aliança Cattleya; o relato sobre o clone cita ampla tolerância.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://secure.aos.org/media/Content-Images/PDFs/Cattleyas-Revised-2020.pdf",
+          "https://orchidmanuk.blogspot.com/2020/03/brassolaeliocattleya-chia-lin-new-city.html"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Secar entre regas; excesso de água é o erro mais grave.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/cattleya-culture-part-2",
+          "https://secure.aos.org/media/Content-Images/PDFs/Cattleyas-Revised-2020.pdf",
+          "https://orchidmanuk.blogspot.com/2020/03/brassolaeliocattleya-chia-lin-new-city.html"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Faixa ampla, de cerca de 40% a 80%.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/cattleya-culture-part-2",
+          "https://orchidmanuk.blogspot.com/2020/03/brassolaeliocattleya-chia-lin-new-city.html"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Circulação de ar suave e constante.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://secure.aos.org/media/Content-Images/PDFs/Cattleyas-Revised-2020.pdf",
+          "https://www.aos.org/cattleya-culture-part-1"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Luz forte filtrada; a falta de luz é a principal causa de não florir.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://secure.aos.org/media/Content-Images/PDFs/Cattleyas-Revised-2020.pdf",
+          "https://www.aos.org/cattleya-culture-part-1"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Mistura grossa e drenante; o relato sobre o clone aceita vários meios.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/cattleya-culture-part-2",
+          "https://orchidmanuk.blogspot.com/2020/03/brassolaeliocattleya-chia-lin-new-city.html"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Menos água no período de pouco crescimento, sem repouso rígido.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/cattleya-culture-part-2",
+          "https://secure.aos.org/media/Content-Images/PDFs/Cattleyas-Revised-2020.pdf"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Depende de luz e de noites mais frescas; o relato sobre o clone diz não ser dos mais fáceis.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/cattleya-culture-part-1",
+          "https://orchidmanuk.blogspot.com/2020/03/brassolaeliocattleya-chia-lin-new-city.html"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "muitoDificil": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

@@ -7,7 +7,7 @@ export const cattliantheCttJewelBox = {
     "sinonimo": "Sophrolaeliocattleya Jewel Box",
     "genero": "Cattlianthe",
     "tipo": "Híbrido hortícola intergenérico — Cattleya × Guarianthe",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Híbrido clássico e muito vigoroso",
         "Touceira compacta a média",
@@ -107,9 +107,9 @@ export const cattliantheCttJewelBox = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 31,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
@@ -145,8 +145,9 @@ export const cattliantheCttJewelBox = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }

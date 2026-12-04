@@ -12,6 +12,100 @@ export const laeliaLundiiAlba = {
     "Dividir touceiras ainda pequenas demais.",
     "Tratar a forma alba como mais tolerante à sombra."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 36,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Intermediário a quente; há registro de 9 a 22 °C.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchidspecies.com/laelialundii.htm",
+          "https://orchid.guru/content/orchids/l/laelia/lundii",
+          "https://cattleyaorchidsource.blogspot.com/2010/02/laelia-lundii.html"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Prefere ficar mais para o seco, mas pode pedir rega diária no calor.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/l/laelia/lundii"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Habitat em interior seco e ventilado.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/laelia-sec-microlaelia"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Boa circulação de ar é indispensável.",
+        "apoio": "direta",
+        "fontes": [
+          "https://cattleyaorchidsource.blogspot.com/2010/02/laelia-lundii.html",
+          "https://www.aos.org/laelia-sec-microlaelia"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Luz forte; média a alta.",
+        "apoio": "direta",
+        "fontes": [
+          "https://cattleyaorchidsource.blogspot.com/2010/02/laelia-lundii.html",
+          "https://orchid.guru/content/orchids/l/laelia/lundii",
+          "https://www.orchidweb.com/orchids/cattleya-alliance/species/laelia-lundii"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Mistura grossa e drenante, cesto ou placa.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/l/laelia/lundii",
+          "https://cattleyaorchidsource.blogspot.com/2010/02/laelia-lundii.html"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Habitat com estação seca; sem repouso obrigatório descrito.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/laelia-sec-microlaelia"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 2,
+        "justificativa": "Floresce sem exigir condição especial.",
+        "apoio": "direta",
+        "fontes": [
+          "https://orchid.guru/content/orchids/l/laelia/lundii"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "muitoDificil": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

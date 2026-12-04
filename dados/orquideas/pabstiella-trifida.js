@@ -11,6 +11,93 @@ export const pabstiellaTrifida = {
     "Dividir touceiras em poucos ramicaules.",
     "Cobrir com substrato as flores próximas à base."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 43,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 3,
+        "justificativa": "De quente a fresco, mas com registros em 1.000–1.200 m e 9–22 °C.",
+        "apoio": "direta",
+        "fontes": [
+          "https://www.orchidspecies.com/pleurtrifida.htm",
+          "https://orchid.guru/content/orchids/p/pleurothallis/trifida"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Regar quando o substrato ainda estiver levemente úmido.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Umidade em torno de 70%; vive em árvores com musgo em mata úmida.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care",
+          "https://www.orchidspecies.com/pleurtrifida.htm"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Ambiente ventilado.",
+        "apoio": "sem fonte",
+        "fontes": [],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Sombra; cerca de 8.000 lux.",
+        "apoio": "direta",
+        "fontes": [
+          "https://www.orchidspecies.com/pleurtrifida.htm",
+          "https://orchid.guru/content/orchids/p/pleurothallis/trifida"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Mistura úmida e arejada, com troca periódica.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "justificativa": "Sem dormência definida.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.orchidweb.com/orchid-care/pleurothallidinae-orchid-care"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Noites amenas favorecem a floração.",
+        "apoio": "sem fonte",
+        "fontes": [],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "muitoDificil": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",

@@ -5,7 +5,7 @@ export const arpophyllumGiganteum = {
     genero: "Arpophyllum",
     tipo: "Espécie botânica — com táxons infraespecíficos reconhecidos em bases modernas",
     sinonimo: "Arpophyllum cardinale, A. jamaicense, A. squarrosum e A. stenostachyum (sinônimos da subsp. giganteum); A. medium e A. alpinum são basiônimos de outras subespécies aceitas",
-    dificuldade: "Fácil",
+    dificuldade: "Muito Fácil",
     origem: "América Tropical",
     regiao: "México · Guatemala · Belize · El Salvador · Honduras · Nicarágua · Costa Rica · Jamaica · Colômbia · Venezuela",
     habitat: "Epífita rizomatosa de florestas úmidas de encosta e sopé de montanha, em faixas montanas variáveis conforme a região, com registros entre cerca de 800 e 1.930 m. Forma touceiras sobre árvores, em ambiente úmido e ventilado.",
@@ -104,9 +104,9 @@ export const arpophyllumGiganteum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 34,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 18,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
