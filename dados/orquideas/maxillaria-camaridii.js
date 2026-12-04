@@ -134,7 +134,7 @@ export const maxillariaCamaridii = {
         "escala": "compatibilidade regional",
         "metodo": "notas atribuídas após confronto entre habitat, distribuição e cultivo documentado, com ênfase adicional em experiências brasileiras",
         "litoralQuente": {
-            "indice": 94,
+            "indice": 98,
             "estrelas": 5,
             "fatores": {
                 "habitatNatural": { "nota": 5, "peso": 30 },
@@ -147,7 +147,7 @@ export const maxillariaCamaridii = {
             }
         },
         "montanhaFrio": {
-            "indice": 76,
+            "indice": 74,
             "estrelas": 4,
             "fatores": {
                 "habitatNatural": { "nota": 4, "peso": 30 },
