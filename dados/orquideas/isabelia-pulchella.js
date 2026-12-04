@@ -119,7 +119,7 @@ export const isabeliaPulchella = {
     "metodo": "estimativa ponderada com ênfase em temperatura, habitat e floração; sem interpretar pontuação como probabilidade",
     "litoralQuente": {
       "indice": 52,
-      "estrelas": 2,
+      "estrelas": 3,
       "fatores": {
         "habitatNatural": {
           "nota": 3,
