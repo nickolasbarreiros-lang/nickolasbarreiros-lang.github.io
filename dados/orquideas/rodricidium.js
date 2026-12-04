@@ -6,7 +6,7 @@ export const rodricidium = {
     "nome": "Rodricidium (Rdcm.)",
     "genero": "Rodricidium",
     "tipo": "Nothogênero híbrido (Oncidium × Rodriguezia)",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Híbrido intergenérico",
         "Porte compacto a médio",
@@ -105,9 +105,9 @@ export const rodricidium = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 44,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 30,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
