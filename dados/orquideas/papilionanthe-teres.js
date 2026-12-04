@@ -140,14 +140,14 @@ export const papilionantheTeres = {
   ],
   "formasCultivo": {
     "destaque": "Placa / tronco",
-    "resumo": "O caule ascendente e as raízes aéreas precisam de apoio vertical firme, espaço para crescer e boa ventilação. A montagem permite hidratar e observar as raízes diretamente, mas seca rápido em ar quente e seco. Mantenha o ápice livre.",
+    "resumo": "O caule ascendente e as raízes aéreas precisam de apoio vertical resistente, com espaço para expansão. A montagem permite aproveitar luminosidade elevada sem aprisionar água junto à base. Em locais secos, um recipiente aberto pode oferecer reserva hídrica complementar sem substituir a ventilação. O apoio deve acompanhar o crescimento monopodial e sustentar o peso da planta adulta.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Prenda o caule a madeira resistente, sem estrangular o crescimento. Distribua fixações flexíveis, deixe o ápice e as raízes livres e revise as amarrações conforme a planta cresce. Regue as raízes expostas uniformemente e acompanhe a secagem."
+        "texto": "Prenda o caule a madeira durável com amarrações que não estrangulem o crescimento. Dimensione o apoio para o porte futuro da planta e distribua os pontos de fixação ao longo do caule, sem prender folhas ou pontas radiculares. Deixe as raízes aderirem naturalmente e mantenha o ápice livre. Revise as amarrações conforme a planta cresce. Regue as raízes expostas uniformemente, aumentando a frequência quando o ar estiver quente e seco. Evite material compacto ao redor da base."
       },
       {
         "nome": "Cachepô de Madeira",
