@@ -5,7 +5,7 @@ export const oncidiumSphacelatum = {
   "genero": "Oncidium",
   "tipo": "Espécie botânica",
   "sinonimo": "Oncidium schrautianum; Oncidium stenostalix (sinônimos taxonômicos)",
-  "dificuldade": "Moderada",
+  "dificuldade": "Fácil",
   "origem": "México, América Central e sudeste da Venezuela",
   "regiao": "México, América Central e sudeste da Venezuela.",
   "habitat": "Vive principalmente sobre árvores em florestas tropicais, e às vezes sobre rochas, desde terras baixas até cerca de 1.000 metros de altitude. Forma grandes touceiras e aprecia umidade no ar, boa claridade e raízes bem ventiladas.",
@@ -201,7 +201,7 @@ export const oncidiumSphacelatum = {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
     "indice": 31,
-    "classificacao": "Moderada",
+    "classificacao": "Fácil",
     "cultivoEstrelas": 4,
     "criterios": {
       "temperatura": {
