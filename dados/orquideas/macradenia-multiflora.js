@@ -8,7 +8,7 @@ export const macradeniaMultiflora = {
     genero: "Macradenia",
     sinonimo: "Trichopilia multiflora",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito fácil",
 
     caracteristicas: [
         "Epífita",
@@ -124,26 +124,53 @@ export const macradeniaMultiflora = {
     },
 
     indiceDificuldadeCultivo: {
-        versao: "IDC 3.2 — selo por facilidade",
-        escala: "dificuldade",
-        indice: 31,
-        classificacao: "Moderada",
-        cultivoEstrelas: 4,
-        criterios: {
-            temperatura: { notaDificuldade: 1, peso: 15 },
-            rega: { notaDificuldade: 2, peso: 15 },
-            umidade: { notaDificuldade: 2, peso: 10 },
-            ventilacao: { notaDificuldade: 1, peso: 10 },
-            luminosidade: { notaDificuldade: 2, peso: 10 },
-            raizesSubstrato: { notaDificuldade: 2, peso: 10 },
-            sazonalidade: { notaDificuldade: 0, peso: 10 },
-            floracao: { notaDificuldade: 2, peso: 20 }
+        "versao": "IDC 3.2 — selo por facilidade",
+        "escala": "dificuldade",
+        "indice": 16,
+        "classificacao": "Muito fácil",
+        "cultivoEstrelas": 5,
+        "criterios": {
+            "temperatura": {
+                "notaDificuldade": 1,
+                "peso": 15
+            },
+            "rega": {
+                "notaDificuldade": 2,
+                "peso": 15
+            },
+            "umidade": {
+                "notaDificuldade": 2,
+                "peso": 10
+            },
+            "ventilacao": {
+                "notaDificuldade": 1,
+                "peso": 10
+            },
+            "luminosidade": {
+                "notaDificuldade": 2,
+                "peso": 10
+            },
+            "raizesSubstrato": {
+                "notaDificuldade": 2,
+                "peso": 10
+            },
+            "sazonalidade": {
+                "notaDificuldade": 1,
+                "peso": 10,
+                "justificativa": "Umidade regular ao longo do ano sem repouso seco. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
+            },
+            "floracao": {
+                "notaDificuldade": 2,
+                "peso": 20
+            }
         },
-        faixas: {
-            facil: "0–25",
-            moderada: "26–50",
-            dificil: "51–89",
-            extrema: "90–100"
+        "faixas": {
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
+            "dificil": "51–89",
+            "extrema": "90–100"
         }
     },
 
