@@ -7,7 +7,7 @@ export const sophronitisWittigiana = {
     "genero": "Cattleya",
     "sinonimo": "Sophronitis wittigiana",
     "tipo": "Espécie botânica — sinônimo: Sophronitis wittigiana",
-    "dificuldade": "Fácil",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Miniatura brasileira da Mata Atlântica serrana",
         "Sinônimo histórico Sophronitis wittigiana",
@@ -101,9 +101,9 @@ export const sophronitisWittigiana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
