@@ -6,7 +6,7 @@ export const brassiaLawrenceana = {
     nome: "Brassia lawrenceana",
     genero: "Brassia",
     tipo: "Espécie botânica epífita sul-americana",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Orquídea-aranha",
         "Flores pintalgadas",
@@ -109,9 +109,9 @@ export const brassiaLawrenceana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Fácil",
-        "cultivoEstrelas": 4,
+        "indice": 25,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
