@@ -11,6 +11,94 @@ export const phalaenopsisMannii = {
     "Deixar a montagem secar por muitos dias.",
     "Aplicar adubo concentrado nas raízes."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 39,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Clima quente a ameno. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 3,
+        "justificativa": "Regar conforme secagem do suporte. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Florestas úmidas. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 2,
+        "justificativa": "Boa ventilação. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Luz filtrada. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 3,
+        "justificativa": "Evitar água estagnada e perda radicular. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Redução moderada no inverno, sem seca extrema. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Exigência floral não quantificada; nota neutra. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/phalaenopsis-mannii.js"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
