@@ -65,3 +65,5 @@ Quatro fichas de baixa confiança examinadas; nenhuma alteração de notas ou pr
 3. Brassocattleya Turandot × (Rlc. Orange Show × Rlc. Chunyeah): registro do cruzamento completo não confirmado nesta consulta; manter baixa confiança e estimativas.
 4. Rodricidium: grex/parentais não informados na ficha; identificação específica impossível com dados atuais; manter 60/60 como estimativa neutra, não como adaptação comprovada.
 Pendências: corrigir nome do grex no CSV e revisar distribuição de Dryadella; 14 fichas com ressalvas ainda aguardam exame focalizado. Não declarar homologação científica integral.
+
+CORREÇÕES DO LOTE 01: nome Cattleya Memoria Rita Franke sincronizado no CSV; distribuição de Dryadella aviceps delimitada conforme revisão de 2024 e sinonímia atualizada com publicações de 2024 e 2025 (DOI 10.1590/2175-7860202475035 e 10.5380/abp.v54i1.98025). Índices e confiança mantidos. 14 fichas com ressalvas ainda pendentes.
