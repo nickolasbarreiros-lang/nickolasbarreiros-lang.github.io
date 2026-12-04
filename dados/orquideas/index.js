@@ -318,4 +318,10 @@ bulbophyllumSyciobulbon,
     dendrobiumAphyllum,
     miltoniaFlavescens,
     maxillariaImbricata,
-];
+].map(orquidea => {
+    // IDC 3.2: fonte única da classificação exibida no catálogo.
+    const indice = orquidea.indiceDificuldadeCultivo?.indice;
+    if (typeof indice !== "number" || !Number.isInteger(indice) || indice < 0 || indice > 100) return orquidea;
+    const dificuldade = indice <= 25 ? "Muito fácil" : indice <= 35 ? "Fácil" : indice <= 50 ? "Moderada" : indice <= 89 ? "Difícil" : "Muito difícil";
+    return { ...orquidea, dificuldade };
+});
