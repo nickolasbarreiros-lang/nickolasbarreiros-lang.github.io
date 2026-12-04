@@ -71,3 +71,8 @@ CORREÇÕES DO LOTE 01: nome Cattleya Memoria Rita Franke sincronizado no CSV; d
 DIRETRIZ DE HÍBRIDOS — 04/12/2026
 Por orientação do responsável, priorizar OrchidRoots para grex, parentais e genealogia; RHS para registro oficial. Não confundir proporções genealógicas com tolerância climática medida. Cruzamentos não localizados permanecem não confirmados.
 Turandot × (Orange Show × Chunyeah): registros de descendentes Jhong Sin Chunyeah, Tzeng-Wen Sunset e Mirian Suzuki corroboram os parentais de Rlc. Chunyeah (Rlc. Tassie Barbero × Rlc. Kuan-Miao Chen). Referências: https://orchidroots.com/display/summary/orchidaceae/101007705/ ; https://orchidroots.com/display/summary/orchidaceae/100118131/ ; https://orchidroots.com/display/summary/orchidaceae/100157019/ . Acesso direto restrito; consulta a páginas indexadas. Cruzamento completo e demais parentais ainda não confirmados. Manter IAR 79/63 e confiança baixa. Nenhuma das 14 fichas restantes foi examinada nesta rodada.
+
+LOTE 02 — 04/12/2026
+Acianthera teres: POWO, CNCFlora e tratamento Serra do Ouro Branco 2017 consultados. Predominância rupícola, folhas xeromórficas e medidas florais confirmadas; distribuição Bahia e Sudeste sustentada pelo artigo, embora POWO indique apenas Sudeste. Ficha atualizada. IAR 80/80 mantido provisoriamente.
+Isabelia pulchella: POWO e Flora do Brasil 2020 consultados. Nome aceito, sinonímia e distribuição RJ, SP, PR, SC, RS confirmados; registro DF errôneo. Ficha atualizada. IAR 52/97 mantido provisoriamente.
+Ambas: confiança parcial mantida; fotos, tolerância térmica e validação por produtores não verificadas. CSV ainda requer sincronização das novas referências e status. Progresso do exame focalizado: 6/18; 12 restantes.
