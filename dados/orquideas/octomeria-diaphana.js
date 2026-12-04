@@ -5,7 +5,7 @@ export const octomeriaDiaphana = {
     "nome": "Octomeria diaphana",
     "genero": "Octomeria",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Miniatura epífita",
         "Crescimento cespitoso",
@@ -99,9 +99,9 @@ export const octomeriaDiaphana = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 34,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 18,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
