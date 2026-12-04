@@ -131,14 +131,14 @@ export const dendrobiumAphyllum = {
   ],
   "formasCultivo": {
     "destaque": "Cachepô de Madeira",
-    "resumo": "O hábito pendente pede suporte suspenso, com espaço livre para as canas. Durante o crescimento, mantenha hidratação regular; na maturação, a montagem deve permitir reduzir a umidade e secar rapidamente. Instale o cesto em local firme e acessível.",
+    "resumo": "O hábito pendente favorece suportes suspensos, com espaço livre abaixo da planta. Durante o crescimento, as raízes precisam receber água regularmente, mas a montagem deve drenar depressa. Na maturação das canas, a mesma estrutura facilita a redução sazonal da umidade sem aprisionar água junto à base. O cesto também facilita a sustentação da planta adulta sem restringir o comprimento das canas. A escolha depende de uma instalação firme e de espaço suficiente para que os crescimentos pendentes não encontrem obstáculos.",
     "metodos": [
       {
         "nome": "Cachepô de Madeira",
         "asset": "cesto-madeira",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Use cachepô suspenso que acomode as canas sem dobrá-las e permita circulação de ar. Mantenha a mistura aberta, sem preencher todos os espaços. Regue mais durante o crescimento e reduza na maturação das canas. Fixe a base sem apertar brotos novos."
+        "texto": "O cachepô suspenso acomoda as canas sem dobrá-las e permite a circulação de ar pelas laterais. Use mistura de granulometria média, sem preencher todos os espaços. Durante o crescimento, acompanhe a secagem do centro; no repouso, a drenagem rápida ajuda a evitar raízes continuamente molhadas. Instale o suporte em um ponto que permita regar toda a mistura e observar a drenagem. Fixe a base da planta sem apertar as canas novas e preserve os crescimentos antigos saudáveis. Evite cestos grandes demais para a massa radicular existente. Inspecione as ripas e a suspensão regularmente, substituindo componentes deteriorados preferencialmente quando novas raízes estiverem surgindo."
       },
       {
         "nome": "Placa / tronco",
