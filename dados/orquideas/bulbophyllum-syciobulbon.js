@@ -7,7 +7,7 @@ export const bulbophyllumSyciobulbon = {
     genero: "Bulbophyllum",
     sinonimo: "Phyllorkis sicyobulbon",
     tipo: "Espécie botânica epífita montana",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Indochina",
         "Rizoma muito espaçado",
@@ -168,9 +168,9 @@ export const bulbophyllumSyciobulbon = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 30,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 13,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
