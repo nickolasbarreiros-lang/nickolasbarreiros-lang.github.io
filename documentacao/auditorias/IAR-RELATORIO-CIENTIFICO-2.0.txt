@@ -96,3 +96,8 @@ REGRESSÃO — 04/12/2026
 CSV sincronizado: commit 518afa4; 157 linhas, 23 colunas, 314 índices e estrelas, 2198 notas, zero divergências matemáticas internas. Lista de 18 ressalvas corresponde aos lotes examinados.
 Validador do catálogo corrigido em e1ae5e5 para delimitar array antes de .map. GitHub Actions run 47394709408: sucesso; 157 importações, 159 arquivos no disco (incluindo reservas), 157 itens no array; índice, arquivos, exportações, manifesto e sintaxe JS aprovados. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47394709408
 Pendente: comparação integral dos valores IAR nas fichas com CSV e verificação de campos obrigatórios; homologação e publicação não realizadas.
+
+RETORNO FINAL DA REGRESSÃO IAR — 04/12/2026
+Execução 47395025183: 28 divergências em 16 fichas, zero campos essenciais ausentes. Valores vigentes das fichas matematicamente válidos, adotados como referência documental no commit 3f93a53, sem alteração das fichas. Não equivale a nova validação científica.
+Execução 47395130851: SUCCESS. 157 fichas, 314 índices, zero divergências, zero campos essenciais ausentes no conjunto testado. Catálogo, manifesto, exportações e sintaxe aprovados. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47395130851
+Regressão IAR aprovada; ressalvas científicas preservadas. Homologação geral e publicação na main ainda pendentes.
