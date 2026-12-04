@@ -219,7 +219,7 @@ export const bulbophyllumSyciobulbon = {
         "metodo": "notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha",
         "litoralQuente": {
             "indice": 47,
-            "estrelas": null,
+            "estrelas": 3,
             "fatores": {
                 "habitatNatural": {
                     "nota": 2,
@@ -253,7 +253,7 @@ export const bulbophyllumSyciobulbon = {
         },
         "montanhaFrio": {
             "indice": 95,
-            "estrelas": null,
+            "estrelas": 5,
             "fatores": {
                 "habitatNatural": {
                     "nota": 5,
