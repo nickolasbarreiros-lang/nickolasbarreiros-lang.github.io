@@ -1,3 +1,42 @@
+IAR 2.0 — RELATÓRIO CONSOLIDADO ACG 1.0 — 04/12/2026
+
+Inventário ativo: 157/157 (100%). CSV: 157 registros únicos, correspondência integral com index.js.
+Verificação matemática do CSV: 314 índices, 2198 notas, 314 estrelas; nenhuma divergência. 23 colunas por registro. 12 campos de confiança com delimitador interno corrigidos.
+Pesos: Habitat/altitude 30%; Temperatura 30%; Água/umidade 5%; Ventilação 5%; Luminosidade 5%; Sazonalidade 5%; Floração regional 20%.
+
+CONFIANÇA DECLARADA NAS FICHAS (não constitui validação independente)
+Alta: 92
+Média/moderada: 47
+Baixa: 4
+Ressalvas específicas ou preliminares: 14
+
+BAIXA CONFIANÇA
+- Brassocattleya Turandot × (Rhyncholaeliocattleya Orange Show × Rlc. Chunyeah) (bc-turandot-x-blc-orange-show-x-blc-chunyeah.js)
+- Cattleya schilleriana × Cruzeiro do Sul (cattleya-schilleriana-x-cruzeiro-do-sul.js)
+- Dryadella aviceps (dryadella-aviceps.js)
+- Rodricidium (Rdcm.) (rodricidium.js)
+
+RESSALVAS ESPECÍFICAS
+- Acianthera teres (acianthera-teres.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Isabelia pulchella (isabelia-pulchella.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Prosthechea vespa (prosthechea-vespa.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Stelis ciliaris (stelis-ciliaris.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Prosthechea fragrans (prosthechea-fragrans.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Dinema polybulbon (dinema-polybulbon.js): parcial — foto externa sujeita a disponibilidade; cultivo ainda não validado por 25 produtores
+- Gomesa cornigera (gomesa-cornigera.js): Taxonomia confirmada em POWO; recomendações de cultivo e índices regionais são estimativas provisórias.
+- Pholidota chinensis Lindl. (pholidota-chinensis.js): alta para taxonomia/ecologia; média para cultivo no litoral brasileiro
+- Pinalia cf. acervata (pinalia-elata.js): Morfologia vegetativa e inflorescências compatíveis; falta verificar o labelo trilobado e as três quilhas diagnósticas para confirmação específica.
+- Papilionanthe teres (Roxb.) Schltr., 1915 (papilionanthe-teres.js): Moderada para manejo geral; baixa para limites térmicos e calendário brasileiro.
+- Dendrobium aphyllum (Roxb.) C.E.C.Fisch. (dendrobium-aphyllum.js): Moderada; limites térmicos regionais estimados
+- Maxillaria imbricata Barb.Rodr. (maxillaria-imbricata.js): Preliminar para cultivo; taxonomia documentada
+- Miltonia flavescens (miltonia-flavescens.js): preliminar
+- Acianthera sonderiana (acianthera-sonderiana.js): preliminar
+
+Rodricidium: grex/parentais indefinidos; manter baixa confiança até identificação completa.
+A consolidação incorpora 26 registros anteriormente ausentes; preserva notas e referências declaradas. Não comprova consulta independente às fontes nem equivalência integral entre CSV e todas as fichas atuais. Pendentes: validação científica focalizada, regressão, homologação e publicação.
+
+HISTÓRICO — relatório anterior preservado abaixo
+
 IAR 2.0 — REVISÃO CIENTÍFICA DO CATÁLOGO
 
 Fichas ativas auditadas: 131 / 131
