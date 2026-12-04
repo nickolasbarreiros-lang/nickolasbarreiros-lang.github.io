@@ -36,8 +36,8 @@ jobs:
             if(await cultivation.count()!==1)throw Error('Componente visual de cultivo ausente ou duplicado');
             const cultivationMethods=page.locator('.formas-cultivo-v4 .forma-principal-v4, .formas-cultivo-v4 .alternativa-forma-v41');
             if(await cultivationMethods.count()!==4)throw Error('Esperados 1 principal + 3 alternativas; encontrados '+await cultivationMethods.count());
-            const cultivationText=await cultivation.innerText();
-            if(!cultivationText.includes('Vaso plástico vasado')||!cultivationText.includes('Placa / tronco')||!cultivationText.includes('Cachepô de Madeira')||!cultivationText.includes('Árvore viva'))throw Error('Métodos de cultivo divergentes');
+            const cultivationNames=(await cultivation.locator('.forma-principal-v4 h5, .nome-alternativa-forma-v48').allTextContents()).map(s=>s.trim().toLocaleLowerCase('pt-BR'));
+            if(JSON.stringify([...cultivationNames].sort())!==JSON.stringify(["cachepô de madeira","placa / tronco","vaso plástico vasado","árvore viva"]))throw Error('Métodos de cultivo divergentes: '+JSON.stringify(cultivationNames));
             const section=page.locator('.substrato-visual-v4');
             await section.waitFor({timeout:30000});
             const entries=page.locator('.substratos-recomendados-v4 li');
