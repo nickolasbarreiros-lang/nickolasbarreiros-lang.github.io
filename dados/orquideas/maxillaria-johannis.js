@@ -73,14 +73,14 @@ export const maxillariaJohannis = {
   "formasCultivo": {
     "perfilVisual": "epifita-rizomatosa",
     "destaque": "Placa / tronco",
-    "resumo": "A montagem vertical oferece espaço para o crescimento ascendente e permite observar a hidratação das raízes. Escolha placa resistente, com área livre acima da base para novos brotos. Em locais de secagem rápida, uma pequena reserva de umidade pode ajudar.",
+    "resumo": "A montagem vertical acompanha o crescimento ascendente e facilita observar a hidratação das raízes. Escolha suporte resistente, com espaço acima da base para novos brotos e superfície suficiente para fixar os segmentos antigos. Em ambientes de secagem rápida, uma pequena reserva de umidade pode ajudar, sem comprometer a circulação de ar junto ao rizoma.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "placa-tronco",
         "estrelas": 5,
         "status": "Mais recomendado na ficha",
-        "texto": "Fixe a base sem apertar os brotos e use esfagno solto apenas se necessário. Mantenha os crescimentos novos livres, distribua água sobre as raízes expostas e acompanhe a secagem. Amplie a placa antes que falte espaço, preservando raízes aderidas."
+        "texto": "Use placa sem tratamento químico e fixe os segmentos antigos sem apertar os brotos. Utilize amarrações flexíveis e revise sua pressão durante o desenvolvimento. Distribua a água sobre as raízes expostas e observe a velocidade de secagem. Se necessário, mantenha uma camada fina e arejada de esfagno solto, sem cobrir os novos crescimentos. Amplie o suporte antes que falte espaço, preservando as raízes aderidas."
       },
       {
         "nome": "Cachepô de Madeira",
