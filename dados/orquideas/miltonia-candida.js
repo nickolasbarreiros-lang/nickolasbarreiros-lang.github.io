@@ -6,7 +6,7 @@ export const miltoniaCandida = {
     "genero": "Miltonia",
     "sinonimo": "Anneliesia candida",
     "tipo": "Espécie botânica",
-    "dificuldade": "Moderada",
+    "dificuldade": "Fácil",
     "caracteristicas": [
         "Flores castanho-amareladas com labelo branco",
         "Inflorescências eretas multiflorais",
@@ -101,9 +101,9 @@ export const miltoniaCandida = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 45,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 31,
+        "classificacao": "Fácil",
+        "cultivoEstrelas": 4,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 3,
