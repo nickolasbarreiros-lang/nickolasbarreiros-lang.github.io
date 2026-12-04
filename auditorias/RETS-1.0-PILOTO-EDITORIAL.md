@@ -125,3 +125,13 @@ Run 47428270177, commit fcee1b369e5b1a6fc10b5c6b7d1887dbf5b39f50: sucesso. As 15
 ## Lote 02 — acompanhamento de homologação
 
 Run 47431322316: 25/30 fichas aprovadas nas duas larguras desktop; primeiro lote sem regressões. Novas aprovações: Zygopetalum maculatum, Cattleya intermedia, C. walkeriana, Coelogyne cristata, Maxillaria tenuifolia, Bulbophyllum ambrosia, Huntleya meleagris, Gomesa recurva, G. cornigera e Maxillaria imbricata. Pendentes de confirmação após recalibração: Bulbophyllum elassonotum, Dendrobium loddigesii, Cattleya loddigesii, Bifrenaria harrisoniae e Maxillaria picta. Runs 47431550241 e 47431630404 em execução na última consulta. Não publicar antes de verificar resultados. Mobile ainda exige inspeção de legibilidade.
+
+
+## Checkpoint — lote 03
+
+- 45 fichas incluídas no workflow (135 renderizações previstas).
+- Diagnóstico inicial: run 47432327159, 31 fichas aprovadas nas duas larguras desktop; 13 do lote 03 e uma do lote 02 exigiram ajuste.
+- As 13 fichas do lote 03 receberam revisão textual inicial até o commit 8606180917ff8587f4f14da3923a0a72f7615af9.
+- Cattleya loddigesii: redistribuição entre resumo e método principal, commit 3301056d7dddbaf77d014826ecfd2865a20ce44f.
+- Runs 47432753911 e 47432884662 ainda em execução na conferência deste checkpoint. Não contabilizar aprovação adicional antes dos resultados.
+- 31/156 homologadas em desktop; 14 aguardam confirmação; 111 aguardam inclusão. A inspeção móvel não é comprovada pela isenção de tolerância. Sem merge em main.
