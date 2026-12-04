@@ -49,7 +49,7 @@ export const bulbophyllumSyciobulbon = {
                 "asset": "vaso-plastico-vasado",
                 "estrelas": null,
                 "status": "Ideal",
-                "texto": "Adequado com bordas livres para o rizoma avançar; evite restringir a frente de crescimento. Escolha um recipiente proporcional à extensão do rizoma, com aberturas inferiores e laterais desobstruídas. Posicione os pseudobulbos antigos próximos à borda, deixando espaço para os novos crescimentos. Distribua os componentes indicados na ficha delicadamente, sem comprimir as raízes. Mantenha o rizoma superficial e fixe a planta caso esteja instável durante o enraizamento. Regue uniformemente e permita que o excesso escorra. Observe a umidade interna antes de repetir a hidratação e preserve as raízes saudáveis durante o reenvasamento."
+                "texto": "Adequado com bordas livres para o rizoma avançar; evite restringir a frente de crescimento. Escolha um recipiente proporcional à extensão do rizoma, com aberturas inferiores e laterais desobstruídas. Posicione os pseudobulbos antigos próximos à borda, deixando espaço para os novos crescimentos. Distribua os componentes indicados na ficha delicadamente, sem comprimir as raízes. Mantenha o rizoma superficial e fixe a planta caso esteja instável durante o enraizamento. Regue com drenagem livre, confira a umidade antes de repetir e preserve raízes saudáveis."
             },
             {
                 "nome": "Cachepô de Madeira",
