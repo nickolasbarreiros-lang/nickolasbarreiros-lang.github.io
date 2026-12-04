@@ -1,0 +1,50 @@
+name: RETS piloto visual
+on:
+  push:
+    branches: [layout-v5-1-rets]
+  workflow_dispatch:
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Medir fichas reais
+        run: |
+          python3 -m http.server 8765 > /tmp/rets-http.log 2>&1 &
+          mkdir -p rets-resultados
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import fs from 'node:fs';
+          const ids=['acianthera-auriculata','acianthera-aveniformis','acianthera-glumacea','arpophyllum-giganteum','bifrenaria-aureofulva','miltonia-flavescens','papilionanthe-teres','dendrobium-aphyllum','maxillaria-johannis','stelis-cf-aprica'];
+          const browser=await chromium.launch({headless:true});
+          const rows=[];
+          for(const width of [1280,1440,390]){
+            const page=await browser.newPage({viewport:{width,height:1000}});
+            for(const id of ids){
+              try{
+                await page.goto('http://127.0.0.1:8765/orquidea.html?id='+id,{waitUntil:'domcontentloaded'});
+                const layout=page.locator('[data-rets]');
+                await layout.waitFor({timeout:15000});
+                await layout.evaluate(async el=>{await document.fonts.ready;await Promise.all([...el.querySelectorAll('img')].map(i=>i.decode().catch(()=>{})));await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));});
+                const result=JSON.parse(await layout.getAttribute('data-rets'));
+                rows.push({id,width,...result});
+                await layout.screenshot({path:'rets-resultados/'+id+'-'+width+'.png',timeout:15000});
+              }catch(e){rows.push({id,width,error:String(e)});}
+            }
+            await page.close();
+          }
+          await browser.close();
+          fs.writeFileSync('rets-resultados/medicoes.json',JSON.stringify(rows,null,2));
+          console.log(JSON.stringify(rows));
+          if(rows.some(r=>r.error)||rows.length!==30)process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rets-medicoes
+          path: rets-resultados/
