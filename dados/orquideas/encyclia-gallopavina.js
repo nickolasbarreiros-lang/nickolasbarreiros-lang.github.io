@@ -6,7 +6,7 @@ export const encycliaGallopavina = {
     genero: "Encyclia",
     sinonimo: "Encyclia purpurachyla",
     tipo: "Espécie botânica",
-    dificuldade: "Moderada",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Espécie brasileira",
         "Sudeste do Brasil",
@@ -104,9 +104,9 @@ export const encycliaGallopavina = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 40,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 25,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
