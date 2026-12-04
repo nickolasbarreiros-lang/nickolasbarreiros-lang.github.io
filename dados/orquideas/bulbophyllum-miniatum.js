@@ -161,7 +161,7 @@ export const bulbophyllumMiniatum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 31.25,
+        "indice": 31,
         "classificacao": "Moderada",
         "cultivoEstrelas": 4,
         "criterios": {
