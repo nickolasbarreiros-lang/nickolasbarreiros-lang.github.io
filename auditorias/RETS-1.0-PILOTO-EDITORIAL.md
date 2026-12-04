@@ -73,3 +73,14 @@ Execução GitHub Actions: **success**, run 47406267438; artefato `rets-medicoes
 ## Ajuste editorial posterior — selo redundante
 
 Revisão das capturas revelou que o selo decorativo `MELHOR ESCOLHA` continuava visível por ser gerado por pseudo-elemento CSS, apesar da remoção anterior do texto no DOM. Foi acrescentada regra de escopo `.v50-ativo` para ocultar apenas esse pseudo-elemento, mantendo `RECOMENDAÇÃO PRINCIPAL`. Commit: `533f0006cc79bbe2543ac242a55cbb9038aab566`. A correção requer nova captura de regressão desktop/mobile antes de merge.
+
+
+## Diretriz editorial revisada — preferência do usuário
+
+A distribuição artificial de espaço entre os cartões de adubação foi rejeitada por preferência editorial. A regra agora mantém os quatro cartões compactos, com margens naturais, e reduz apenas o texto do menu Forma de cultivo mais recomendada (resumo + método principal). A síntese deve retirar redundâncias, sem eliminar requisitos de recipiente/suporte, fixação, raízes, umidade, drenagem, ventilação e manejo específicos da espécie. Alternativas de cultivo e dados de adubação permanecem intactos.
+
+### Fichas-piloto editadas
+
+Foram revisados resumo e texto do método principal nas dez fichas-piloto: Acianthera auriculata, A. aveniformis, A. glumacea, Arpophyllum giganteum, Bifrenaria aureofulva, Miltonia flavescens, Papilionanthe teres, Dendrobium aphyllum, Maxillaria johannis e Stelis cf. aprica. Não foram alterados doses, recomendações de adubação, substratos, alternativas de cultivo ou demais campos.
+
+A validação visual desta rodada está em execução no GitHub Actions; não homologar nem publicar até confirmar altura dos painéis, ausência de espaçamento artificial na adubação e legibilidade mobile.
