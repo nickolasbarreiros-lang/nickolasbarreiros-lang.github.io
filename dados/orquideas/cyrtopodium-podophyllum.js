@@ -6,7 +6,7 @@ export const cyrtopodiumPodophyllum = {
     "genero": "Cyrtopodium",
     "sinonimo": "Cyrtopodium polyphyllum",
     "tipo": "Espécie botânica — arquivo histórico mantido para compatibilidade",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Grande orquídea terrestre ou rupícola",
         "Pseudobulbos de até cerca de 60 cm",
@@ -102,9 +102,9 @@ export const cyrtopodiumPodophyllum = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 32,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 4,
+        "indice": 15,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
