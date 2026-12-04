@@ -61,9 +61,9 @@ export const prosthecheaVespa = {
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2 — selo por facilidade",
     "escala": "dificuldade",
-    "indice": 27.5,
+    "indice": 44,
     "classificacao": "Moderada",
-    "cultivoEstrelas": 4,
+    "cultivoEstrelas": 3,
     "criterios": {
       "temperatura": {
         "notaDificuldade": 2,
