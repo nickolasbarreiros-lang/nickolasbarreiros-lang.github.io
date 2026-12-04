@@ -182,6 +182,94 @@ export const cochleanthesFlabelliformis = {
     ],
     "lacunas": "Sem meses de floração publicados, sem receita de substrato específica, sem dose de adubação para a espécie e sem fonte de cultivo de produtor brasileiro com detalhes. Altitude e tamanho variam entre as fontes."
   },
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 48,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 2,
+        "justificativa": "Temperatura amena; evitar calor abafado. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 4,
+        "justificativa": "Sem pseudobulbos; manter umidade regular. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 4,
+        "justificativa": "Floresta úmida e sombreada. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Aeração sem correntes frias. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Sombra e luz filtrada. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 4,
+        "justificativa": "Raízes úmidas sem encharcamento. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "justificativa": "Sem repouso seco. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Gatilho floral desconhecido; nota neutra. Estimativa editorial baseada na ficha atual; validação bibliográfica pendente.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/blob/main/dados/orquideas/cochleanthes-flabelliformis.js"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "extrema": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
