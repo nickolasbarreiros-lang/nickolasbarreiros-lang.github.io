@@ -172,7 +172,7 @@ export const miltoniaFlavescens = {
   },
   "indiceDificuldadeCultivo": {
     "versao": "IDC 3.2",
-    "indice": 16.25,
+    "indice": 16,
     "cultivoEstrelas": 5,
     "criterios": {
       "temperatura": {
