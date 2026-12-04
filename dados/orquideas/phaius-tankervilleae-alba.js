@@ -7,7 +7,7 @@ export const phaiusTankervilleaeAlba = {
     "genero": "Calanthe",
     "sinonimo": "Phaius tankervilleae",
     "tipo": "Espécie botânica — forma alba horticultural",
-    "dificuldade": "Moderada",
+    "dificuldade": "Muito Fácil",
     "caracteristicas": [
         "Terrestre de grande porte",
         "Folhas largas e plissadas",
@@ -105,9 +105,9 @@ export const phaiusTankervilleaeAlba = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 40,
-        "classificacao": "Moderada",
-        "cultivoEstrelas": 3,
+        "indice": 25,
+        "classificacao": "Muito Fácil",
+        "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
                 "notaDificuldade": 2,
