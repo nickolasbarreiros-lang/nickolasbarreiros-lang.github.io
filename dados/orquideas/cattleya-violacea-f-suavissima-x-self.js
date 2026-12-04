@@ -51,6 +51,94 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
     "Manter a planta com pouca luminosidade.",
     "Esperar que todas as mudas self sejam idênticas."
 ],
+  "indiceDificuldadeCultivo": {
+    "versao": "IDC 3.2 — selo por facilidade",
+    "escala": "dificuldade",
+    "indice": 49,
+    "classificacao": "Moderada",
+    "cultivoEstrelas": 3,
+    "criterios": {
+      "temperatura": {
+        "notaDificuldade": 3,
+        "justificativa": "Preferência por calor; frio associado à chuva aumenta risco. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 15
+      },
+      "rega": {
+        "notaDificuldade": 4,
+        "justificativa": "Rega regular com ajuste ao clima e secagem. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 15
+      },
+      "umidade": {
+        "notaDificuldade": 3,
+        "justificativa": "Ambiente naturalmente úmido. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 10
+      },
+      "ventilacao": {
+        "notaDificuldade": 3,
+        "justificativa": "Circulação de ar importante junto às raízes. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 10
+      },
+      "luminosidade": {
+        "notaDificuldade": 2,
+        "justificativa": "Luz intensa filtrada. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 10
+      },
+      "raizesSubstrato": {
+        "notaDificuldade": 4,
+        "justificativa": "Suporte com drenagem rápida; nota conservadora. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 10
+      },
+      "sazonalidade": {
+        "notaDificuldade": 1,
+        "justificativa": "Não há repouso seco obrigatório demonstrado. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 10
+      },
+      "floracao": {
+        "notaDificuldade": 3,
+        "justificativa": "Floração depende de crescimento e condições locais; nota provisória. Nota editorial preliminar, não medida experimental.",
+        "apoio": "indireta",
+        "fontes": [
+          "https://www.aos.org/orchids/articles/cattleya-violacea"
+        ],
+        "peso": 20
+      }
+    },
+    "faixas": {
+      "muitoFacil": "0–25",
+      "facil": "26–35",
+      "moderada": "36–50",
+      "dificil": "51–89",
+      "muitoDificil": "90–100"
+    }
+  },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0 — revisão científica",
     "escala": "compatibilidade regional",
