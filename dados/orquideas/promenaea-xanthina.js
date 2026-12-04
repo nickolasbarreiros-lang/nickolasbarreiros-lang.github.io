@@ -6,7 +6,7 @@ export const promenaeaXanthina = {
     nome: "Promenaea xanthina",
     genero: "Promenaea",
     tipo: "Espécie botânica epífita brasileira",
-    dificuldade: "Difícil",
+    dificuldade: "Moderada",
     caracteristicas: [
         "Miniatura brasileira",
         "Flores amarelas",
