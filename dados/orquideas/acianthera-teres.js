@@ -227,7 +227,7 @@ export const aciantheraTeres = {
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",
     "destaque": "Placa / tronco",
-    "resumo": "Por ser predominantemente rupícola, a prioridade é manter raízes firmemente aderidas, ventiladas e com secagem rápida após a rega. A placa é uma solução de cultivo, não uma afirmação de que a espécie seja naturalmente epífita. Para quem não consegue regar suportes diariamente, um vaso baixo e muito drenante pode ser mais seguro. A escolha deve considerar a exposição do suporte ao calor e a possibilidade de hidratação frequente. A madeira permite observar as raízes diretamente e evita o acúmulo de água em torno da base.",
+    "resumo": "Por ser predominantemente rupícola, a prioridade é manter raízes firmemente aderidas, ventiladas e com secagem rápida após a rega. A placa é uma solução de cultivo, não uma afirmação de que a espécie seja naturalmente epífita. Para quem não consegue regar suportes diariamente, um vaso baixo e muito drenante pode ser mais seguro.",
     "metodos": [
       {
         "nome": "Placa / tronco",
