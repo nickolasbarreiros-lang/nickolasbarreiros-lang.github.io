@@ -101,3 +101,6 @@ RETORNO FINAL DA REGRESSÃO IAR — 04/12/2026
 Execução 47395025183: 28 divergências em 16 fichas, zero campos essenciais ausentes. Valores vigentes das fichas matematicamente válidos, adotados como referência documental no commit 3f93a53, sem alteração das fichas. Não equivale a nova validação científica.
 Execução 47395130851: SUCCESS. 157 fichas, 314 índices, zero divergências, zero campos essenciais ausentes no conjunto testado. Catálogo, manifesto, exportações e sintaxe aprovados. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47395130851
 Regressão IAR aprovada; ressalvas científicas preservadas. Homologação geral e publicação na main ainda pendentes.
+
+HOMOLOGAÇÃO TÉCNICA ACG 1.0 — 04/12/2026
+Execução 47395483685, commit ffe7a08: SUCCESS. IDC 157 fichas, zero erros; IAR 314 índices, zero divergências; zero campos essenciais ausentes no conjunto testado; catálogo e sintaxe aprovados. Classificações ausentes de Dendrobium aphyllum e Maxillaria imbricata preenchidas; comparação textual IDC ignora maiúsculas/minúsculas. Nenhuma nota ou estrela alterada nesta correção. Ressalvas científicas permanecem; homologação técnica não certifica experimentalmente as estimativas. https://github.com/nickolasbarreiros-lang/nickolasbarreiros-lang.github.io/actions/runs/47395483685
