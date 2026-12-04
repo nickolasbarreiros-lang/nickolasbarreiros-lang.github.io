@@ -52,13 +52,13 @@ export const stelisCfAprica = {
     "Placa ou tronco funciona bem, mas seca mais rápido e exige maior frequência de rega.",
     "Cesto de madeira é uma alternativa muito aerada para ambientes de umidade elevada."
 ],
-    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Vaso plástico vasado", resumo: "Para esta Stelis, o vaso plástico pequeno e perfurado equilibra reserva de umidade e aeração das raízes finas. A montagem em madeira também é possível, mas seca mais rápido. Como a identificação é aproximada, observe a resposta da planta e ajuste o manejo.", metodos: [
+    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Vaso plástico vasado", resumo: "Para esta Stelis, o vaso plástico pequeno e muito perfurado equilibra reserva de umidade e aeração das raízes finas. A montagem em madeira também é possível, mas seca mais rapidamente. A reserva hídrica é útil desde que a mistura mantenha espaços de ar. Como a identificação é aproximada, observe a resposta da planta e ajuste o manejo.", metodos: [
     {
         "nome": "Vaso plástico vasado",
         "asset": "stelis-aprica-vaso-plastico",
         "estrelas": null,
         "status": "Preferência provisória",
-        "texto": "Use vaso pequeno, muito perfurado e mistura leve, sem compactar as raízes. Mantenha a base das folhas livre e confira a umidade no centro do recipiente antes de regar. Proteja o vaso do aquecimento excessivo e renove a mistura quando perder a estrutura."
+        "texto": "Use vaso proporcional à pequena touceira, com aberturas inferiores e laterais desobstruídas. Distribua a mistura leve sem compactar as raízes e mantenha a base das folhas livre. Confira a umidade no centro do recipiente, não apenas na superfície, antes de regar. Proteja o vaso do aquecimento excessivo e de correntes de ar secas. Renove a mistura quando perder a estrutura."
     },
     {
         "nome": "Placa / tronco",
