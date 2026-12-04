@@ -5,7 +5,7 @@ export const lcTrickOrTreat = {
     genero: "Cattlianthe",
     sinonimo: "Laeliocattleya Trick or Treat",
     tipo: "Híbrido registrado",
-    dificuldade: "Fácil",
+    dificuldade: "Muito fácil",
     caracteristicas: [
         "Híbrido clássico de 1973",
         "Flores laranja intenso",
@@ -97,8 +97,8 @@ export const lcTrickOrTreat = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 20,
-        "classificacao": "Fácil",
+        "indice": 10,
+        "classificacao": "Muito fácil",
         "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
@@ -122,12 +122,16 @@ export const lcTrickOrTreat = {
                 "peso": 10
             },
             "raizesSubstrato": {
-                "notaDificuldade": 0,
-                "peso": 10
+                "notaDificuldade": 2,
+                "peso": 10,
+                "justificativa": "Secagem clara entre irrigações. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
             },
             "sazonalidade": {
-                "notaDificuldade": 0,
-                "peso": 10
+                "notaDificuldade": 2,
+                "peso": 10,
+                "justificativa": "Intervalo moderadamente maior após maturação. Estimativa editorial conforme ficha atual; validação externa pendente.",
+                "apoio": "indireta"
             },
             "floracao": {
                 "notaDificuldade": 2,
@@ -135,8 +139,9 @@ export const lcTrickOrTreat = {
             }
         },
         "faixas": {
-            "facil": "0–25",
-            "moderada": "26–50",
+            "muitoFacil": "0–25",
+            "facil": "26–35",
+            "moderada": "36–50",
             "dificil": "51–89",
             "extrema": "90–100"
         }
