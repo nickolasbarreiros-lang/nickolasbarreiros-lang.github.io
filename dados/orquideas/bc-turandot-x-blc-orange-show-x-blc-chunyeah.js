@@ -5,7 +5,7 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
     nome: "Brassocattleya Turandot × (Rhyncholaeliocattleya Orange Show × Rlc. Chunyeah)",
     genero: "Brassocattleya / Rhyncholaeliocattleya",
     tipo: "Híbrido horticultural complexo",
-    dificuldade: "Fácil",
+    dificuldade: "Muito Fácil",
     caracteristicas: [
         "Híbrido da aliança Cattleya",
         "Flores grandes e coloridas",
@@ -145,8 +145,8 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 20,
-        "classificacao": "Fácil",
+        "indice": 0,
+        "classificacao": "Muito Fácil",
         "cultivoEstrelas": 5,
         "criterios": {
             "temperatura": {
