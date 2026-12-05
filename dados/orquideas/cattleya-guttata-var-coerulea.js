@@ -44,7 +44,7 @@ export const cattleyaGuttataVarCoerulea = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro, cachepô de madeira e vaso plástico vasado são alternativas de boa aeração; a escolha depende da estabilidade da touceira e da secagem. Prefira um recipiente pesado ou bem fixado, pois as plantas altas podem tombar, e mantenha o rizoma sobre a mistura. A porosidade do barro contribui para a evaporação e seu peso ajuda a sustentar os pseudobulbos. O tamanho deve acompanhar a expansão do rizoma e o volume radicular.",
+    "resumo": "Vaso de barro, cachepô de madeira e vaso plástico vasado favorecem a aeração. Prefira recipiente pesado ou bem fixado para evitar tombamentos. Dimensione conforme o rizoma e as raízes.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
