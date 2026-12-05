@@ -44,7 +44,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro estável é o suporte principal para plantas adultas altas; cachepô de madeira aberto é alternativa ventilada. As notas dos suportes são uma orientação prática. O peso do recipiente ajuda a sustentar os pseudobulbos altos e reduz o risco de tombamento. A porosidade do barro favorece a evaporação, desde que a mistura mantenha sua estrutura. A escolha deve acompanhar o avanço do rizoma e o volume das raízes, evitando excesso de substrato desocupado.",
+    "resumo": "O vaso de barro oferece estabilidade aos pseudobulbos altos e favorece a evaporação. O cachepô aberto é alternativa ventilada. Dimensione o recipiente conforme o avanço do rizoma e as raízes.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
