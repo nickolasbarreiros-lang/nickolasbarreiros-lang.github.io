@@ -40,7 +40,7 @@ export const cattleyaLueddemannianaTipo = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "Cachepô de madeira permanece a forma de cultivo principal, com regas ajustadas à velocidade real de secagem. A estrutura aberta permite acomodar as raízes sem concentrar água junto ao rizoma e facilita acompanhar o desenvolvimento da touceira. O recipiente deve oferecer estabilidade aos pseudobulbos e espaço para os próximos crescimentos. A escolha depende da resistência da madeira, da estrutura da mistura e da possibilidade de ajustar a hidratação conforme a evaporação ambiental.",
+    "resumo": "O cachepô de madeira é prioritário. A estrutura aberta ventila as raízes e evita água acumulada junto ao rizoma. Use madeira resistente, com espaço para novos crescimentos, e ajuste as regas à secagem.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
