@@ -41,7 +41,7 @@ export const cattleyaLoddigesii = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro e vaso plástico vasado são opções; o barro é o principal por secar também pelas laterais. Cestos e placas também funcionam quando há umidade suficiente. Em qualquer opção, mantenha drenagem livre, firme bem a planta e replante apenas quando surgirem raízes novas. O peso do recipiente ajuda a sustentar os pseudobulbos e sua porosidade contribui para a evaporação. A escolha deve acompanhar a expansão do rizoma e a estrutura da mistura.",
+    "resumo": "Vaso de barro e vaso plástico vasado são opções; o barro é o principal por secar também pelas laterais. Cestos e placas também funcionam quando há umidade suficiente. Em qualquer opção, mantenha drenagem livre, firme bem a planta e replante apenas quando surgirem raízes novas. O peso sustenta os pseudobulbos e a porosidade favorece a evaporação. Reserve espaço para o avanço do rizoma. Ajuste as regas à ventilação e à secagem da mistura.",
     "metodos": [
         {
             "nome": "Vaso de Barro",

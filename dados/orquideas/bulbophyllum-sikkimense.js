@@ -36,7 +36,7 @@ export const bulbophyllumSikkimense = {
     formasCultivo: {
         "perfilVisual": "bulbophyllum",
         "destaque": "Vaso plástico vasado",
-        "resumo": "Miniatura epífita de ambiente de monções: raízes pedem umidade durante crescimento e redução gradual no período menos ativo; vaso raso vasado permite controlar essa alternância. As perfurações facilitam a circulação de ar, enquanto o recipiente permite acompanhar a reserva hídrica junto às raízes delicadas. O tamanho deve considerar o avanço lateral do rizoma sem acumular mistura desocupada. A escolha depende da possibilidade de ajustar a hidratação às fases de desenvolvimento.",
+        "resumo": "Miniatura epífita de ambiente de monções: raízes pedem umidade durante crescimento e redução gradual no período menos ativo; vaso raso vasado permite controlar essa alternância. As perfurações facilitam a circulação de ar, enquanto o recipiente permite acompanhar a reserva hídrica junto às raízes delicadas. O tamanho deve considerar o avanço lateral do rizoma sem acumular mistura desocupada. ",
         "metodos": [
             {
                 "nome": "Vaso plástico vasado",

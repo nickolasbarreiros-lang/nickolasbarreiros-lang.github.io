@@ -42,14 +42,14 @@ export const blcChiaLin = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "O vaso de barro é a opção principal; as alternativas dependem da ventilação e do manejo. O barro dá estabilidade à touceira e ajuda a mistura a secar. Use recipiente proporcional às raízes, com furos livres, e replante quando surgirem raízes novas. A largura do recipiente deve acompanhar a direção de avanço dos pseudobulbos, evitando excesso de mistura desocupada. A velocidade de evaporação depende da ventilação e da estrutura dos componentes.",
+    "resumo": "O vaso de barro é a opção principal; as alternativas dependem da ventilação e do manejo. O barro dá estabilidade à touceira e ajuda a mistura a secar. Use recipiente proporcional às raízes, com furos livres, e replante quando surgirem raízes novas. Reserve espaço para novos pseudobulbos, sem excesso de mistura. Ajuste as regas à evaporação local.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
             "asset": "vaso-barro",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "A terracota oferece estabilidade e favorece a evaporação lateral. Utilize recipiente proporcional, mistura aberta e furos de drenagem livres. Escolha um vaso firme, com espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Confira a estabilidade do recipiente e preserve as raízes saudáveis aderidas às paredes durante eventuais trocas do vaso."
+            "texto": "A terracota oferece estabilidade e favorece a evaporação lateral. Utilize recipiente proporcional, mistura aberta e furos de drenagem livres. Escolha um vaso firme, com espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Confira a estabilidade do vaso. Preserve as raízes aderidas às paredes ao replantar."
         },
         {
             "nome": "Cachepô de Madeira",

@@ -52,13 +52,13 @@ export const stelisCfAprica = {
     "Placa ou tronco funciona bem, mas seca mais rápido e exige maior frequência de rega.",
     "Cesto de madeira é uma alternativa muito aerada para ambientes de umidade elevada."
 ],
-    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Vaso plástico vasado", resumo: "Para esta Stelis, o vaso plástico pequeno e muito perfurado oferece o melhor equilíbrio entre umidade constante e aeração das raízes finas. A montagem em madeira continua adequada, mas no cultivo diário tende a secar mais rapidamente. A reserva hídrica do recipiente é particularmente útil para raízes finas, desde que a mistura mantenha espaços de ar. Como a identificação permanece aproximada, a preferência pelo suporte deve ser entendida como orientação de manejo, sujeita à observação da resposta da planta.", metodos: [
+    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Vaso plástico vasado", resumo: "Para esta Stelis, o vaso plástico pequeno e muito perfurado equilibra reserva de umidade e aeração das raízes finas. A montagem em madeira também é possível, mas seca mais rapidamente. A reserva hídrica é útil desde que a mistura mantenha espaços de ar. Como a identificação é aproximada, observe a resposta da planta e ajuste o manejo.", metodos: [
     {
         "nome": "Vaso plástico vasado",
         "asset": "stelis-aprica-vaso-plastico",
         "estrelas": null,
         "status": "Preferência provisória",
-        "texto": "Melhor escolha para manter umidade radicular mais uniforme. Use vaso pequeno e muito perfurado, com mistura leve e bastante aerada; nunca compacte o substrato ao redor da base. Escolha um recipiente proporcional à pequena touceira, com aberturas inferiores e laterais desobstruídas. Distribua a mistura indicada sem comprimir as raízes e mantenha a base das folhas livre. Observe a umidade no centro do vaso, não apenas na superfície, antes de repetir a rega. Proteja o recipiente do aquecimento excessivo e de correntes de ar secas. Reavalie a mistura quando perder sua estrutura."
+        "texto": "Use vaso proporcional à pequena touceira, com aberturas inferiores e laterais desobstruídas. Distribua a mistura leve sem compactar as raízes e mantenha a base das folhas livre. Confira a umidade no centro do recipiente, não apenas na superfície, antes de regar. Proteja o vaso do aquecimento excessivo e de correntes de ar secas. Renove a mistura quando perder a estrutura."
     },
     {
         "nome": "Placa / tronco",

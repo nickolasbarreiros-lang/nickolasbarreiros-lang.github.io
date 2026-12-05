@@ -1,5 +1,5 @@
 # ORQUIDÁRIO DIGITAL — FICHA MODELO OFICIAL PARA CRIAÇÃO DE NOVAS FICHAS
-**Padrão editorial:** V5.0 | **Protocolo de criação:** FMO 1.0 (2026-11-04) | **Métodos:** IDC 3.2, IAR 2.0, MACS 1.1/1.2, MANA 1.0. Faixas de palavras: Protocolo V4.9 de 29/11/2026, exceto os dois campos de equidade atualizados pela V5.0.
+**Padrão editorial:** V5.1 | **Protocolo de criação:** FMO 1.0 (2026-11-04) | **Métodos:** IDC 3.2, IAR 2.0, MACS 1.1/1.2, MANA 1.0. Faixas de palavras: Protocolo V4.9 de 29/11/2026, exceto os campos de cultivo regidos pela RETS 1.0.
 **Finalidade:** documento-mestre reutilizável em novos chats. É um roteiro de criação, NÃO uma espécie real nem uma ficha cientificamente homologada.
 **Comando:** "Com base em documentacao/FICHA-MODELO-OFICIAL-V5-CRIACAO.md, crie e homologue integralmente a ficha de [ESPÉCIE OU HÍBRIDO], sem pular etapas; confira as metodologias originais no GitHub, registre fontes, publique somente após auditoria funcional."
 
@@ -28,8 +28,8 @@
 | `rega` | **mínimo 80; alvo 80–130** | Regra de secagem por suporte, crescimento/repouso, risco de saturação, sintomas e manejo em clima quente/frio |
 | `adubacao` | **mínimo 90; alvo 90–140** | Orgânica, mineral/foliar, liberação lenta se adequada, concentração conservadora, sazonalidade, lavagem e cautelas; não prescrever dose específica sem base |
 | `suporte` | **35–80** ou lista | Formas principais e condicionais, motivos físicos e restrições |
-| `formasCultivo.resumo` | **mínimo 70; alvo 70–90** | Arquitetura, raízes, rizoma quando aplicável, perfil hídrico, aeração e justificativa da forma principal |
-| `formasCultivo.metodos[].texto` | **suporte principal 90–120; cada alternativa 25–45** | Orientações práticas de montagem, posicionamento, fixação, espaço para crescimento, drenagem, umidade e manutenção; vantagem, limitação e condições de uso; método ideal + alternativas relevantes; estrelas apenas quando justificadas independentemente |
+| `formasCultivo.resumo` | **variável — RETS 1.0** | Arquitetura, raízes, rizoma quando aplicável, perfil hídrico, aeração e justificativa da forma principal |
+| `formasCultivo.metodos[].texto` | **principal variável — RETS 1.0; cada alternativa 25–45** | Orientações práticas de montagem, posicionamento, fixação, espaço para crescimento, drenagem, umidade e manutenção; vantagem, limitação e condições de uso; método ideal + alternativas relevantes; estrelas apenas quando justificadas independentemente |
 | `substratoVisual.contexto` e `resumo` | **12–25 / 25–50** | Tipo de suporte, aeração/retenção, situação de uso |
 | `substratoVisual.justificativa` | **mínimo 60; alvo 60–90** | Papel de cada material, granulometria, raízes, umidade, drenagem, riscos e recipiente; sem discurso interno sobre homologação |
 | `substratoVisual.receitaTexto` | fórmula concisa | Receita principal por volume totalizando 100%, salvo montagem/raízes livres, quando a mistura para vaso deve ser explicitamente opcional |
@@ -44,7 +44,7 @@
 | `substratoVisual.notaEvidencia` | **120–250**, ou documento externo mais extenso | Estado MACS, origem de percentuais, níveis A–D separados, limitações, fontes, número real de produtores, decisão e rastreabilidade |
 | `fotos` | **4 imagens verificadas** | Identificação segura, origem, licença/permissão, crédito, URL original, arquivo local e conferência visual |
 
-Os mínimos acima seguem o Protocolo V4.9 de 29/11/2026, com as exceções de equidade V5.0 para formasCultivo (critério de aprovação); as faixas superiores são orientativas, exceto descrição e Dica de Ouro. Os limites são **metas de padronização novas**, não regras que já estavam implantadas em todas as fichas anteriores.
+Os mínimos acima seguem o Protocolo V4.9 de 29/11/2026, com as exceções RETS 1.0 para formasCultivo; as faixas superiores são orientativas, exceto descrição e Dica de Ouro. Os limites são **metas de padronização novas**, não regras que já estavam implantadas em todas as fichas anteriores.
 
 ## 2. Índices matemáticos — definições oficiais
 ### IDC 3.2 — dificuldade (0–100)
@@ -119,10 +119,10 @@ Suportes existentes: Placa / tronco, Vaso de Barro, Vaso plástico, Vaso plásti
 ## 7. Fluxo de criação obrigatória
 **A. Inventário:** conferir se a espécie já existe por nome aceito/sinônimos, evitar duplicação, definir slug e arquivo JS, registro em índice/importações.
 **B. Pesquisa:** montar matriz de fontes e produtores, taxonomia, ecologia, morfologia, flores, clima, fenologia, imagens e licenças.
-**C. Redação:** preencher cada menu conforme seção 1, conferir metas, precisão, tom claro e ausência de cidades/estados nas comparações regionais.
+**C. Redação:** preencher cada menu conforme seção 1, aplicar RETS 1.0, conferir metas, precisão, tom claro e ausência de cidades/estados nas comparações regionais.
 **D. Índices:** calcular IDC 3.2 e IAR 2.0 em ambos os cenários, justificar notas e testar faixas/estrelas.
 **E. MACS:** comparar receita principal e candidatas, classificar ingredientes/percentuais separadamente, conferir soma e coerência visual, selecionar exatamente duas alternativas sem percentuais.
-**F. Implementação:** seguir a estrutura JS real do site e layout V4.9, cadastrar fotos/assets e índices; preservar padrões de export/import.
+**F. Implementação:** seguir a estrutura JS real do site e layout V5.1, cadastrar fotos/assets e índices; preservar padrões de export/import.
 **G. Auditoria estática:** validar sintaxe JS, imports, campos, contagem de palavras, somas, assets, URLs, foto/licença, taxonomia, índices, fonte de cada afirmação e ausência de contradições.
 **H. Auditoria funcional:** executar testes no Chromium/Playwright desktop/mobile; abrir card, ficha, galeria, menus, cultivo ideal, substrato, outras misturas, índices e navegação; verificar console, rede, imagens, responsividade e regressões. Capturas e execução precisam ser registradas; não declarar sucesso sem evidência.
 **I. Encerramento:** gravar ficha, matriz de evidências, controle e commits no GitHub; informar status separado: pesquisa documental, MACS, integração, licença de imagens, testes funcionais e pendências. Só declarar **FICHA COMPLETA** se todos os itens obrigatórios estiverem aprovados; nível MACS D pode ser documentalmente concluído, mas não chamado de homologação científica quantitativa.
@@ -139,6 +139,7 @@ Suportes existentes: Placa / tronco, Vaso de Barro, Vaso plástico, Vaso plásti
 - [ ] Exatamente 2 alternativas sem percentuais na interface.
 - [ ] Quatro fotografias identificadas, licenciadas e carregando.
 - [ ] Assets existentes e adequados; cultivo ideal não reduzido a miniatura indevida.
+- [ ] RETS 1.0: contagem, alturas naturais, tolerância e evidências desktop/mobile registradas.
 - [ ] Sintaxe/importações, renderização desktop/mobile e regressão aprovadas.
 - [ ] Matriz, ficha, fontes, créditos, commits e testes documentados.
 - [ ] Nenhuma pendência oculta ou homologação alegada sem evidência.
@@ -146,7 +147,8 @@ Suportes existentes: Placa / tronco, Vaso de Barro, Vaso plástico, Vaso plásti
 ## 9. Saída obrigatória ao usuário
 Informar nome da espécie, arquivo criado, classificação taxonômica, fontes e produtores efetivamente consultados, foto/crédito/licença, IDC, IAR litoral/montanha, MACS composição/percentuais, receita principal, duas alternativas, resultados dos testes, commits e pendências. Quando um recurso estiver indisponível, explicitar bloqueio e não substituir por afirmação de sucesso.
 
-## 10. Equidade visual V5.0
-Resumo 70–90 palavras e texto do método principal 90–120; mínimo combinado 160. Preservar alternativas e evitar repetição ou preenchimento artificial. A evidência prevalece sobre a extensão. O destaque deve corresponder ao nome do método principal. Em desktop, colunas de cultivo e adubação com largura igual, alinhadas no topo; meta de diferença de altura até 10%, tolerância máxima de 15%, a verificar visualmente. Em mobile, empilhar. A contagem textual não comprova equivalência visual.
-
-Verificação editorial concluída em 157 fichas, 314 textos, em 16 blocos, sem divergências quantitativas ou de correspondência do destaque. Testes visuais desktop/mobile permanecem pendentes. Esta conferência não constitui homologação científica.
+## 10. RETS 1.0 — Equilíbrio textual e simetria (layout V5.1)
+Regra aprovada pelo usuário em 04/12/2026 após teste publicado de Acianthera auriculata. Contar tokens visíveis com letras ou números em todo o painel Adubação recomendada (A), incluindo títulos, doses, períodos e alerta. Excluir ícones e elementos ocultos. Usar A como referência inicial, nunca impor proporção fixa. Contar separadamente resumo e método principal (T) e demais elementos textuais do cultivo (C). Considerar altura da imagem, títulos, selos e perfil radicular/hídrico. Ajustar T individualmente por síntese ou complementação técnica útil, sem redundância. A hipótese de 75% foi rejeitada.
+Manter os quatro cartões de adubação compactos, com espaçamentos naturais; proibir distribuição artificial de espaço e estiramento de painéis para mascarar diferenças. Medir as extremidades naturais do cartão de cultivo e painel de adubação, alinhados pelo topo dos títulos. Meta: diferença absoluta até 15 px CSS a 1280 e 1440 px; mobile 390 px empilhado, sem exigir igualdade. Preservar doses, imagens, substratos, índices, alternativas e conteúdo científico essencial. Alternativas mantêm 25–45 palavras. Registrar A, T, C, alturas naturais, diferença, resolução e evidências. Se a meta exigir perda técnica, registrar exceção.
+Referência aprovada: Acianthera auriculata, commit main 799312f, T=105 palavras, diferença aproximada de 10 px na captura enviada pelo usuário; primeiro teste T=70, diferença aproximada de 52 px. Aprovação visual restrita à resolução da captura; demais resoluções exigem medição. Não usar 105 como meta universal. Selo Melhor escolha redundante permanece na produção de referência; sua retirada é ajuste separado.
+Aplicar por lotes, revisar espécie a espécie e validar antes de publicar. Não considerar igualdade de altura de containers esticados como evidência de simetria natural.
