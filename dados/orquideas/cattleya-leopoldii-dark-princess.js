@@ -44,14 +44,14 @@ export const cattleyaLeopoldiiDarkPrincess = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro estável é o suporte principal para plantas adultas altas; cachepô de madeira aberto é alternativa ventilada. As notas dos suportes são uma orientação prática. O peso do recipiente ajuda a sustentar os pseudobulbos altos e reduz o risco de tombamento. A porosidade do barro favorece a evaporação, desde que a mistura mantenha sua estrutura. A escolha deve acompanhar o avanço do rizoma e o volume das raízes, evitando excesso de substrato desocupado.",
+    "resumo": "O vaso de barro estável é o suporte principal para plantas adultas altas; o cachepô de madeira aberto é alternativa ventilada. O peso do recipiente sustenta os pseudobulbos altos e a porosidade favorece a evaporação. Dimensione conforme o avanço do rizoma e as raízes.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
             "asset": "vaso-barro",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "A terracota oferece estabilidade e evaporação pelas paredes; o vaso deve ter tamanho proporcional e mistura bem drenante. Escolha um vaso firme, com drenagem livre e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha a base dos brotos acima da mistura. Distribua os componentes indicados sem compactar as raízes. Utilize apoio firme caso a parte aérea comprometa a estabilidade do conjunto. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Preserve as raízes saudáveis aderidas às paredes durante o reenvasamento e confira a estabilidade do recipiente."
+            "texto": "A terracota oferece estabilidade e evaporação pelas paredes; o vaso deve ter tamanho proporcional e mistura bem drenante. Escolha um vaso firme, com drenagem livre e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha a base dos brotos acima da mistura. Distribua os componentes indicados sem compactar as raízes. Utilize apoio firme caso a parte aérea comprometa a estabilidade do conjunto. Regue uniformemente e observe a secagem interna antes de repetir a hidratação. Preserve as raízes saudáveis aderidas às paredes durante o reenvasamento e confira periodicamente a estabilidade do recipiente."
         },
         {
             "nome": "Cachepô de Madeira",
