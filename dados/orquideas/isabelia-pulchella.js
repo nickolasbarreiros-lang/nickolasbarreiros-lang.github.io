@@ -227,14 +227,14 @@ export const isabeliaPulchella = {
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",
     "destaque": "Placa / tronco",
-    "resumo": "A espécie possui crescimento compacto e rizoma rastejante: o suporte deve permitir expansão horizontal sem soterrar os pseudobulbos. A montagem pequena em madeira com fina reserva de umidade favorece raízes expostas; vaso raso é alternativa para quem não consegue irrigar montagens com frequência. A superfície deve ser proporcional ao pequeno porte da planta, mas oferecer margem para vários crescimentos sucessivos. A exposição das raízes facilita acompanhar a hidratação e ajustar a reserva de umidade às condições reais do ambiente.",
+    "resumo": "Miniatura de rizoma rastejante: o suporte deve permitir expansão horizontal sem soterrar os pseudobulbos. A montagem pequena em madeira, com fina reserva de umidade, favorece raízes expostas; vaso raso é alternativa quando não há como irrigar com frequência.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "isabelia-pulchella-cultivo-ideal",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Placa pequena de madeira ou casca rugosa com rizoma inteiramente exposto. Uma lâmina muito fina de esfagno junto às raízes ajuda na transição de plantas recém-fixadas; retirar excesso que permaneça molhado por dias. Evitar deslocar a planta antes de as raízes aderirem. Posicione os segmentos antigos de maneira que o rizoma avance sobre a superfície livre. Utilize amarrações delicadas, evitando comprimir os pseudobulbos pequenos. Observe a velocidade de secagem em dias quentes e ajuste as regas antes de aumentar a camada de esfagno. Amplie a montagem quando necessário, preservando as raízes aderidas."
+        "texto": "Placa pequena de madeira ou casca rugosa com rizoma inteiramente exposto. Uma lâmina muito fina de esfagno ajuda plantas recém-fixadas; retire o excesso que permaneça molhado por dias. Use amarrações delicadas, sem comprimir os pseudobulbos, e não desloque a planta antes de as raízes aderirem."
       },
       {
         "nome": "Cachepô de Madeira",
