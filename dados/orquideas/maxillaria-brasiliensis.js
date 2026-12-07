@@ -35,7 +35,7 @@ export const maxillariaBrasiliensis = {
     formasCultivo: {
         perfilVisual: "maxillaria-compacta-epifita-raizes-finas",
         destaque: "Vaso de Barro",
-        resumo: "Partículas médias e fibras grossas sustentam as raízes finas, preservando espaços de ar e umidade moderada. A mistura destina-se ao cultivo em recipiente proporcional à touceira, com drenagem livre.",
+        resumo: "Epífita de raízes finas, sensíveis ao abafamento e à saturação prolongada. O vaso de barro perfurado favorece a circulação de ar, a evaporação e a estabilidade da touceira. Escolha um recipiente proporcional ao volume radicular, com espaço para novos pseudobulbos. Em ambientes muito secos, acompanhe a perda de umidade antes de decidir pelo suporte.",
         metodos: [
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Mais recomendado na ficha", texto: "Escolha vaso de barro pequeno e perfurado, proporcional à touceira. Posicione o rizoma superficialmente, com espaço para novos crescimentos. Distribua o substrato sem comprimir as raízes e fixe a planta se necessário. Regue abundantemente, deixando o excesso escorrer. Replante quando houver emissão de raízes novas." },
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa", texto: "O cachepô vazado favorece a circulação de ar e permite acompanhar a expansão da touceira. Utilize partículas médias e ajuste a frequência de rega à secagem mais rápida." },
@@ -46,7 +46,7 @@ export const maxillariaBrasiliensis = {
     substratoVisual: {
         titulo: "Substrato ideal",
         contexto: "Mistura arejada para vaso pequeno e perfurado, com reserva moderada de umidade entre regas.",
-        resumo: "Partículas médias e fibras grossas que apoiam raízes finas sem manter o centro do vaso encharcado.",
+        resumo: "Partículas médias e fibras grossas sustentam as raízes finas, preservando espaços de ar e umidade moderada. A mistura destina-se ao cultivo em recipiente proporcional à touceira, com drenagem livre.",
         justificativa: "Maxillaria brasiliensis (sin. Heterotaxis brasiliensis) é uma epífita compacta de raízes finas que precisa de umidade moderada, boa circulação de ar e ausência de encharcamento prolongado. Em vaso de barro pequeno e perfurado, as cascas de macadâmia e pinus dão estrutura à mistura, a perlita favorece a aeração e a fibra de coco grossa preparada ajuda a conservar umidade. Mantenha a touceira firme, com o rizoma superficial, e prefira replantar quando surgirem raízes novas.",
         receitaTexto: "30% casca de macadâmia média + 30% casca de pinus média + 25% perlita de granulometria compatível com raízes finas + 15% fibra de coco grossa preparada.",
         perfil: ["Epífita compacta", "Raízes finas", "Umidade moderada", "Vaso justo", "Drenagem rápida"],
