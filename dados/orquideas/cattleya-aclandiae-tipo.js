@@ -42,7 +42,7 @@ export const cattleyaAclandiaeTipo = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "O cultivo prioriza cachepô de madeira aberto, seguido de placa/tronco; ambos exigem regas ajustadas à secagem. Escolha um suporte pequeno, firme e duradouro, para que as raízes permaneçam ventiladas e a planta não precise ser replantada com frequência, evitando água parada junto ao rizoma. O cesto deve acompanhar o avanço do rizoma e permitir que as raízes ocupem as aberturas laterais. A escolha depende também da resistência da madeira e da frequência de hidratação disponível.",
+    "resumo": "O cachepô de madeira aberto é prioritário, seguido de placa ou tronco. Use suporte pequeno, firme e duradouro, com raízes ventiladas e espaço para avanço do rizoma. Ajuste as regas à secagem.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
