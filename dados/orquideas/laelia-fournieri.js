@@ -43,7 +43,7 @@ export const laeliaFournieri = {
     formasCultivo: {
         perfilVisual: "cattleya-miniatura-rupicola-altitude",
         destaque: "Vaso de Barro",
-        resumo: "Miniatura rupícola que precisa de raízes arejadas e hidratação equilibrada. Um vaso pequeno e raso facilita a observação da secagem e evita excesso de mistura úmida ao redor da touceira.",
+        resumo: "Miniatura rupícola que precisa de raízes arejadas e hidratação equilibrada. Um vaso pequeno e raso facilita a observação da secagem e evita excesso de mistura úmida ao redor da touceira. Prefira replantar no início da emissão de raízes novas, sem danificar os brotos.",
         metodos: [
             { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: 5, status: "Mais recomendado na ficha", texto: "Escolha um recipiente perfurado e proporcional à planta. Fixe a touceira sem apertar as raízes, deixando espaço para novos brotos. Mantenha os pseudobulbos acima da mistura e proteja o vaso do aquecimento excessivo. Regue conforme a secagem interna." },
             { nome: "Placa / tronco", asset: "placa-tronco", estrelas: 3, status: "Uso condicional", texto: "A montagem sobre quartzito ou pedra porosa reproduz o hábito rupícola. Fixe a planta cuidadosamente e acompanhe a hidratação, evitando superfícies que aqueçam demais sob sol intenso." },
