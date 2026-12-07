@@ -51,13 +51,13 @@ export const masdevalliaInfracta = {
     "Mantém excelente ventilação e permite pequena reserva de esfagno entre as regas.",
     "Use vaso pequeno e muito perfurado com mistura aberta; evite recipiente grande e profundo."
 ],
-    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Placa / tronco", resumo: "Raízes finas de Pleurothallidinae pedem alta aeração, umidade regular e pouca compactação. A montagem em madeira permite observar diretamente as raízes e ajustar a quantidade de material retentor às condições do ambiente. Entretanto, a elevada ventilação não deve resultar em desidratação prolongada. A escolha exige acompanhamento frequente da umidade, principalmente em períodos quentes, e proteção contra vento seco. Quando essas condições não puderem ser mantidas, um recipiente pequeno e aberto pode facilitar o manejo hídrico.", metodos: [
+    formasCultivo: { perfilVisual: "micro-pleurothalidina", destaque: "Placa / tronco", resumo: "Raízes finas de Pleurothallidinae pedem alta aeração, umidade regular e pouca compactação. A montagem em madeira permite observar as raízes, mas não deve resultar em desidratação prolongada; proteja-a do vento seco e acompanhe a umidade nos períodos quentes.", metodos: [
     {
         "nome": "Placa / tronco",
         "asset": "masdevallia-infracta-placa",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Oferece aeração alta, importante em clima quente. Escolha uma placa proporcional à touceira, com espaço para novos crescimentos e superfície adequada à fixação. Prenda a planta delicadamente, sem apertar as raízes finas ou a base das folhas. Se necessário, coloque uma pequena camada de esfagno solto junto às raízes, sem cobrir a planta. Observe a velocidade de secagem ao longo do dia e ajuste as regas para evitar períodos prolongados de desidratação. Mantenha a montagem protegida do aquecimento excessivo. Ao ampliar o suporte, preserve as raízes já aderidas e evite manipulações desnecessárias."
+        "texto": "Prenda a planta delicadamente, sem apertar as raízes finas ou a base das folhas. Se necessário, use uma pequena camada de esfagno solto junto às raízes. Observe a secagem ao longo do dia e ajuste as regas, mantendo a montagem protegida do aquecimento excessivo."
     },
     {
         "nome": "Cachepô de Madeira",
