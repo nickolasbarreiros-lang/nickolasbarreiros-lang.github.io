@@ -201,7 +201,7 @@ export const cattleyaGuttataVarCoerulea = {
         "escala": "compatibilidade regional",
         "metodo": "notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha",
         "litoralQuente": {
-            "indice": 88,
+            "indice": 90,
             "estrelas": 5,
             "fatores": {
                 "habitatNatural": {
@@ -235,7 +235,7 @@ export const cattleyaGuttataVarCoerulea = {
             }
         },
         "montanhaFrio": {
-            "indice": 65,
+            "indice": 64,
             "estrelas": 4,
             "fatores": {
                 "habitatNatural": {
