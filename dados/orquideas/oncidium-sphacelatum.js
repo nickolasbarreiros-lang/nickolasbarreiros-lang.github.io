@@ -66,7 +66,7 @@ export const oncidiumSphacelatum = {
   "formasCultivo": {
     "perfilVisual": "oncidium",
     "destaque": "Cachepô de Madeira",
-    "resumo": "Prefere raízes muito ventiladas; cachepô vazado ou suporte de madeira favorece esse hábito, desde que a hidratação acompanhe a secagem. O cesto oferece espaço para acomodar a touceira e permite que as raízes avancem pelas aberturas laterais. A estrutura também facilita a drenagem após regas abundantes, sem exigir que toda a massa radicular permaneça confinada. A escolha depende da possibilidade de acompanhar a secagem em períodos quentes e de manter a planta firmemente apoiada durante a emissão de novos crescimentos.",
+    "resumo": "Prefere raízes muito ventiladas; cachepô vazado ou suporte de madeira favorece esse hábito, desde que a hidratação acompanhe a secagem. O cesto acomoda a touceira e deixa as raízes avançarem pelas aberturas. Acompanhe a secagem nos períodos quentes e mantenha a planta firme durante novos crescimentos.",
     "metodos": [
       {
         "nome": "Vaso de Barro",
@@ -87,7 +87,7 @@ export const oncidiumSphacelatum = {
         "asset": "cesto-madeira",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Favorece raízes expostas ao ar, respeitando o hábito epífito; pode exigir regas mais frequentes. Escolha um cesto resistente, proporcional à touceira, com espaço livre na direção dos novos pseudobulbos. Fixe a base sem pressionar o rizoma e distribua a mistura indicada na ficha de maneira solta. Preserve as aberturas laterais e permita que as raízes avancem naturalmente para fora do recipiente. Observe a secagem no centro do cesto antes de repetir a rega. Confira periodicamente a integridade das ripas e da suspensão. Quando necessário, amplie o suporte preservando as raízes aderidas."
+        "texto": "Favorece raízes expostas ao ar, respeitando o hábito epífito; pode exigir regas mais frequentes. Escolha um cesto resistente, proporcional à touceira, com espaço livre na direção dos novos pseudobulbos. Fixe a base sem pressionar o rizoma e distribua a mistura indicada na ficha de maneira solta. Deixe as raízes avançarem para fora do cesto. Observe a secagem no centro do cesto antes de repetir a rega. Confira periodicamente a integridade das ripas e da suspensão. Quando necessário, amplie o suporte preservando as raízes aderidas."
       },
       {
         "nome": "Placa / tronco",
