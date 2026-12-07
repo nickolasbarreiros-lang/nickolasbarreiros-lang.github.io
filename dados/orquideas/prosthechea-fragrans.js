@@ -214,14 +214,14 @@ export const prosthecheaFragrans = {
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",
     "destaque": "Vaso de Barro",
-    "resumo": "Espécie de pseudobulbos e flores frequentemente aromáticas: um vaso arejado permite manter umidade moderada enquanto raízes e novos crescimentos estão ativos. O nome comercial exige cautela de identificação porque há confusão histórica com espécies próximas, especialmente P. aemula. O recipiente deve acompanhar o tamanho da touceira e permitir que os pseudobulbos permaneçam firmes enquanto novas raízes se estabelecem. A porosidade do barro ajuda a controlar a umidade, mas exige atenção à secagem em ambientes quentes e ventilados.",
+    "resumo": "Espécie de pseudobulbos e flores frequentemente aromáticas: um vaso arejado permite manter umidade moderada enquanto raízes e novos crescimentos estão ativos. O nome comercial exige cautela de identificação porque há confusão histórica com espécies próximas, especialmente P. aemula. O vaso deve manter os pseudobulbos firmes enquanto novas raízes se estabelecem. O barro ajuda a controlar a umidade, mas seca rápido em locais quentes.",
     "metodos": [
       {
         "nome": "Vaso de Barro",
         "asset": "prosthechea-fragrans-cultivo-ideal",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Vaso de barro justo, com mistura de casca média, carvão e partículas porosas, mantém os pseudobulbos estáveis sem enterrar sua base. Deixar espaço na direção dos novos brotos e reenvasar quando houver pontas radiculares ativas. Escolha um recipiente com drenagem livre e tamanho proporcional à planta. Posicione os pseudobulbos antigos próximos à borda, deixando espaço para a expansão do rizoma. Distribua os componentes da mistura sem compactá-los e mantenha a base dos brotos acima da superfície. Se a touceira estiver instável, utilize fixação temporária até que as raízes se estabeleçam. Observe a umidade interna antes de regar e substitua a mistura quando perder sua estrutura, preferencialmente durante a emissão de novas raízes."
+        "texto": "Vaso de barro justo, com mistura de casca média, carvão e partículas porosas, mantém os pseudobulbos estáveis sem enterrar sua base. Use drenagem livre. Posicione os pseudobulbos antigos junto à borda. Distribua a mistura sem compactá-la. Se a touceira estiver instável, utilize fixação temporária até que as raízes se estabeleçam. Observe a umidade interna antes de regar; troque a mistura quando perder a estrutura, de preferência com raízes novas ativas."
       },
       {
         "nome": "Placa / tronco",
