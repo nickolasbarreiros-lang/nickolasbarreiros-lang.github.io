@@ -40,7 +40,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
     "adubacao": "🌿 Orgânica: Bokashi ou Himitsu (Alternativa: torta de mamona + farinha de osso), em porta-adubo ou aplicado longe dos brotos e raízes. 1 colher de chá (vaso pequeno, até cerca de 0,5 L) ou 1 colher de sopa (vaso grande, 1 L ou mais). <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 4 g (1 colher de café) por vaso, em porta-adubo ou aplicado longe das raízes e dos brotos. <strong>Período:</strong> avalie a reposição a cada cinco meses após a aplicação.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20: 2 g (1 colher de café rasa) por litro de água. Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     "rega": "Durante o crescimento, regue abundantemente e permita secagem quase completa antes da próxima aplicação. Após a maturação, aumente o intervalo, acompanhando o clima. No inverno, evite substrato frio e constantemente molhado. A planta tolera melhor breve secagem que abafamento prolongado, mas hastes em crescimento não devem sofrer desidratação repetida.",
     "suporte": "🥇 Vaso de barro pesado, largo o suficiente para estabilidade e com tutor rígido.\n🥈 Cachepô robusto de madeira, preso de forma segura à bancada.\n🥉 Cesta grande para touceiras adultas.\nUse brita ou perlita grossa na base para contrapeso, sem bloquear os furos. Tutores devem ser instalados quando o broto ainda estiver flexível.",
-    substrato: ["Casca de pinus grossa + carvão vegetal + esfagno de fibra longa em pequena quantidade","Casca de pinus grossa + carvão vegetal + brita fina"],
+    substrato: ["Casca de pinus grossa + carvão vegetal + pedra-pomes","Casca de macadâmia grossa + chips de coco grossos + carvão vegetal"],
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
@@ -78,22 +78,41 @@ export const cattleyaLeopoldiiDarkPrincess = {
 },
     substratoVisual: {
     "titulo": "Substrato ideal",
-    "contexto": "Proposta de mistura para recipiente",
-    "resumo": "Casca de pinus grossa e carvão em vaso de barro com ampla drenagem; estabilidade da planta deve ser garantida pelo vaso e tutoramento.",
-    "justificativa": "Cattleya tigrina (sin. C. leopoldii), incluindo o cultivar Dark Princess, se beneficia de raízes bem ventiladas e drenagem rápida. Em vaso de barro perfurado, a casca de pinus grossa oferece apoio sem compactação, enquanto o carvão vegetal horticultural preserva espaços de ar. Escolha recipiente estável e ajuste as regas conforme a secagem das raízes, sobretudo durante o crescimento ativo.",
-    "receitaTexto": "83,3% casca de pinus grossa + 16,7% carvão vegetal horticultural.",
+    "contexto": "Mistura grossa para plantas adultas em vaso de barro estável, com drenagem ampla e ventilação radicular.",
+    "resumo": "A mistura de pinus grosso, carvão e chips de coco combina sustentação, espaços de ar e reserva hídrica moderada, buscando preservar a estrutura durante sucessivos ciclos vegetativos.",
+    "justificativa": "A casca de pinus grossa sustenta as raízes, mas sua decomposição pode reduzir a aeração com o tempo. O carvão vegetal grosso complementa a estrutura com partículas mais resistentes à degradação. Os chips de coco lavados oferecem reserva hídrica sem exigir partículas finas. Em vasos grandes, a drenagem central e a ventilação são especialmente importantes para evitar um núcleo saturado. A proporção proposta é uma estimativa técnica para plantas adultas, que deve ser ajustada conforme a secagem observada e a qualidade dos materiais.",
+    "receitaTexto": "50% casca de pinus grossa + 30% carvão vegetal horticultural grosso + 20% chips de coco grossos lavados.",
     "perfil": [
         "Raízes epífitas",
         "Aeração alta",
         "Secagem entre regas",
-        "Drenagem rápida"
+        "Estabilidade estrutural"
     ],
     "itens": [
-        { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "83,3%", "nota": "estrutura e drenagem", "finalidade": "Mantém espaços amplos de ar e favorece secagem entre regas." },
-        { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "16,7%", "nota": "aeração complementar", "finalidade": "Complementa a estrutura na proporção institucional genérica 5:1." }
+        {
+            "asset": "casca-pinus",
+            "nome": "Casca de pinus grossa",
+            "proporcao": "50%",
+            "nota": "estrutura e drenagem",
+            "finalidade": "Sustenta as raízes e mantém espaços de ar entre partículas grossas, devendo ser substituída quando apresentar perda de estrutura."
+        },
+        {
+            "asset": "carvao-vegetal",
+            "nome": "Carvão vegetal horticultural grosso",
+            "proporcao": "30%",
+            "nota": "estabilidade estrutural",
+            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, ajudando a preservar macroporos e a drenagem ao longo do cultivo."
+        },
+        {
+            "asset": "chips-coco",
+            "nome": "Chips de coco grossos lavados",
+            "proporcao": "20%",
+            "nota": "reserva hídrica",
+            "finalidade": "Oferecem reserva moderada de água entre regas; utilize chips grossos lavados, de baixa salinidade, sem compactar a mistura."
+        }
     ],
-    "alerta": "Prefira drenagem central ampla e um recipiente estável. Fixar pseudobulbos altos e evitar centro do vaso saturado.",
-    "notaEvidencia": "MACS 1.1: POWO/Kew aceita Cattleya tigrina e trata C. leopoldii como sinônimo. AOS recomenda especificamente vaso de barro, drenagem central ampliada e casca/coco grosso para C. tigrina: https://www.aos.org/explore-orchids/cattleya-alliance/cattleya-tigrina . Fontes comerciais Mogi Mirim, Bioma Plantas e Matsuoka são citadas anteriormente para a espécie ou formas afins, sem reconfirmação individual nesta passagem; nenhuma receita percentual específica para o cultivar foi comprovada. A referência institucional atribuída ao Missouri Botanical Garden usa genericamente para Cattleyas cinco partes de casca de abeto média para uma de carvão horticultural; a substituição por pinus grosso nesta ficha é adaptação técnica: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . Receita 83,3/16,7 é adaptação de referência genérica de grupo, NÃO HOMOLOGAÇÃO experimental para C. tigrina ou Dark Princess. Duas alternativas qualitativas sem percentuais; escores 82/79/78 heurísticos e meta 25 produtores não atingida."
+    "alerta": "Evite chips com excesso de sais, carvão com resíduos de combustíveis e partículas finas acumuladas no centro do vaso. Observe a secagem interna e replante quando houver perda de estrutura, preferencialmente no início da emissão de raízes novas.",
+    "notaEvidencia": "Reavaliação preliminar MACS 1.2. AOS, Cattleya Tigrina A.Rich., recomenda especificamente casca ou coco grossos, vaso de barro e aeração central, incluindo carvão como material estrutural: https://www.aos.org/explore-orchids/cattleya-alliance/cattleya-tigrina-a-rich . AOS recomenda replantio quando o meio se degrada: https://www.aos.org/orchid-care/care-sheets/cattleya-culture-sheet . A proporção volumétrica 50/30/20 é proposta técnica editorial, não receita publicada nem homologada experimentalmente. Substitui a adaptação genérica anterior 83,3/16,7. Triagem qualitativa dos 15 materiais realizada; notas individuais, cobertura documental e meta de 25 fornecedores pendentes. Não ativar modelo MACS-1.2 até completar requisitos. Alternativas qualitativas sem percentuais."
 },
     "errosComuns": [
     "Manter a planta em sombra excessiva.",
