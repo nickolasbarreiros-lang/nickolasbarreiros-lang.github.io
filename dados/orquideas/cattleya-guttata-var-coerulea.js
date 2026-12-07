@@ -44,14 +44,14 @@ export const cattleyaGuttataVarCoerulea = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "O vaso de barro oferece estabilidade aos pseudobulbos altos e favorece a secagem. Escolha um recipiente proporcional ao rizoma, com boa drenagem e espaço para novos brotos.",
+    "resumo": "O vaso de barro oferece estabilidade aos pseudobulbos altos e favorece a secagem. Escolha um recipiente proporcional ao rizoma, com boa drenagem e espaço para novos brotos. Prefira vaso pesado ou bem fixado, pois as plantas altas podem tombar, e mantenha o rizoma sobre a mistura. Ajuste as regas à secagem observada.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
             "asset": "vaso-barro",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua a mistura sem compactar, fixe a touceira e preserve as raízes saudáveis. Observe a secagem interna antes de regar e confira a estabilidade do recipiente durante o crescimento das hastes."
+            "texto": "Escolha um vaso firme, com furos de drenagem livres e espaço para os próximos crescimentos. Evite vasos grandes demais, que retêm umidade por mais tempo. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua a mistura sem compactar, fixe a touceira com tutor enquanto ela estiver instável e preserve as raízes saudáveis aderidas às paredes do vaso. Regue uniformemente e deixe o excesso escorrer. Observe a secagem interna antes de regar novamente e confira a estabilidade do recipiente durante o crescimento das hastes. Prefira replantar no início da emissão de raízes novas, evitando danificar os brotos."
         },
         {
             "nome": "Cachepô de Madeira",
