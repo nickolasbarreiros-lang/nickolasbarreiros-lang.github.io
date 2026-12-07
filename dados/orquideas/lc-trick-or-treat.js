@@ -34,7 +34,7 @@ export const lcTrickOrTreat = {
     floracao: "O inverno e o início da primavera, de julho a setembro, são um período provável no Brasil, com base na época descrita para o cultivar ‘Orange Magic’; outros clones podem variar. As hastes eretas ou arqueadas reúnem várias flores vistosas, chegando a 15 por haste em plantas adultas e bem cultivadas de ‘Orange Magic’, com cerca de 5 a 8 cm. Sépalas, pétalas e labelo apresentam tons intensos de amarelo, laranja ou vermelho-alaranjado, com variações entre clones. O perfume costuma ser pouco perceptível. As flores podem durar aproximadamente três a quatro semanas.",
     rega: "Durante a emissão de brotos e raízes novas, regue abundantemente e deixe o substrato secar de forma clara antes da próxima irrigação. Na fase de enchimento dos pseudobulbos, evite secas longas que produzam frentes menores. Após a maturação, aumente moderadamente o intervalo. Em períodos frios ou chuvosos, ajuste pela evaporação real e regue de manhã.",
     adubacao: "🌿 Orgânica: Bokashi ou Himitsu (Alternativa: torta de mamona + farinha de osso), em porta-adubo ou aplicado longe dos brotos e raízes. 1 colher de chá (vaso pequeno, até cerca de 0,5 L) ou 1 colher de sopa (vaso grande, 1 L ou mais). <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 4 g (1 colher de café) por vaso, em porta-adubo ou aplicado longe das raízes e dos brotos. <strong>Período:</strong> avalie a reposição a cada cinco meses após a aplicação.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20: 2 g (1 colher de café rasa) por litro de água. Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
-    substrato: ["Casca de pinus média + perlita grossa + carvão vegetal + chips de coco lavados","Casca de macadâmia média + argila expandida + carvão vegetal + casca de pinus grossa"],
+    substrato: ["Casca de pinus média + carvão vegetal + chips de coco lavados","Casca de macadâmia média + argila expandida + carvão vegetal"],
     formasCultivo: {
         perfilVisual: "hibrido-cattlianthe-vigoroso-multifloral",
         destaque: "Vaso de Barro",
@@ -47,25 +47,58 @@ export const lcTrickOrTreat = {
         ]
     },
     substratoVisual: {
-        titulo: "Substrato ideal",
-        contexto: "Mistura aberta para vaso bem perfurado",
-        resumo: "Mistura aberta de casca predominante e carvão, para raízes vigorosas e secagem entre regas.",
-        justificativa: "Cattlianthe Trick or Treat se beneficia de substrato aberto e raízes bem ventiladas. A casca de pinus média dá sustentação e o carvão vegetal horticultural ajuda a manter a mistura drenante. Em vaso de barro, a secagem tende a ser diferente daquela de um vaso plástico vasado; observe as condições reais do recipiente antes de regar novamente e evite deixar água acumulada junto às raízes.",
-        receitaTexto: "83,3% casca de pinus média + 16,7% carvão vegetal horticultural.",
-        perfil: ["Híbrido vigoroso", "Touceira expansiva", "Raízes ativas", "Alta luz filtrada", "Secagem entre regas"],
-        comportamento: [
-            { nome: "Retenção", valor: 2, icone: "💧" },
-            { nome: "Aeração", valor: 5, icone: "💨" },
-            { nome: "Secagem", valor: 4, icone: "⚡" },
-            { nome: "Compactação", valor: 1, icone: "🧱" }
-        ],
-        itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "83,3%", nota: "estrutura e drenagem", finalidade: "Base porosa com espaços para raízes vigorosas e secagem entre regas." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal horticultural", proporcao: "16,7%", nota: "aeração complementar", finalidade: "Complementa a mistura institucional de casca e carvão na proporção 5:1." }
-        ],
-        alerta: "Evitar sombra excessiva, vaso grande, rizoma enterrado, substrato compacto e regas sem secagem. Tutorar a haste enquanto cresce e não reorientá-la depois de endurecida.",
-        notaEvidencia: "MACS 1.1: Missouri Botanical Garden documenta mistura genérica de 5 partes de casca de abeto média para 1 de carvão horticultural (83,3/16,7) no replante de Cattleyas e outras simpodiais: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . AOS recomenda casca média/grossa e meio arejado para Cattleyas adultas: https://www.aos.org/orchid-care/care-sheets/cattleya-culture-sheet . Estudo brasileiro com Cattlianthe Chocolate Drop utilizou 4 partes pinus para 3 carvão em outro híbrido e investigou adubação, não compara esta receita. Nenhuma proporção experimental específica para Trick or Treat foi identificada. A receita com pinus é uma adaptação de material da referência quantitativa de grupo, NÃO homologada experimentalmente para o grex; alternativas qualitativas sem percentuais inventados. Estrelas não validadas experimentalmente."
-    },
+    "titulo": "Substrato ideal",
+    "contexto": "Mistura aberta para vaso de barro proporcional à touceira, com drenagem eficiente e ventilação das raízes.",
+    "resumo": "A casca de pinus média oferece sustentação e a perlita grossa complementa a porosidade, favorecendo a secagem entre regas e reduzindo a proporção de material orgânico degradável.",
+    "justificativa": "O crescimento vigoroso deste híbrido exige espaço para raízes novas e boa estabilidade da touceira. A casca média oferece apoio e reserva moderada de água, enquanto a perlita grossa, de origem mineral, complementa a porosidade sem se decompor como a casca. A mistura deve permanecer solta e o vaso não deve ser excessivamente grande. Observe a secagem interna, especialmente em períodos chuvosos. A composição é uma referência prática adaptada de orientação horticultural geral, sem comprovação de superioridade experimental para este híbrido.",
+    "receitaTexto": "75% casca de pinus média + 25% perlita grossa.",
+    "perfil": [
+        "Híbrido vigoroso",
+        "Touceira expansiva",
+        "Raízes ventiladas",
+        "Secagem entre regas"
+    ],
+    "comportamento": [
+        {
+            "nome": "Retenção",
+            "valor": 2,
+            "icone": "💧"
+        },
+        {
+            "nome": "Aeração",
+            "valor": 5,
+            "icone": "💨"
+        },
+        {
+            "nome": "Secagem",
+            "valor": 4,
+            "icone": "⚡"
+        },
+        {
+            "nome": "Compactação",
+            "valor": 2,
+            "icone": "🧱"
+        }
+    ],
+    "itens": [
+        {
+            "asset": "casca-pinus",
+            "nome": "Casca de pinus média",
+            "proporcao": "75%",
+            "nota": "estrutura e sustentação",
+            "finalidade": "Oferece apoio às raízes e reserva moderada de água, mantendo espaços de ar enquanto as partículas conservam sua estrutura."
+        },
+        {
+            "asset": "perlita",
+            "nome": "Perlita grossa",
+            "proporcao": "25%",
+            "nota": "porosidade e drenagem",
+            "finalidade": "Complementa a porosidade com partículas minerais leves e resistentes à decomposição, reduzindo a fração orgânica degradável da mistura."
+        }
+    ],
+    "alerta": "Evite perlita fina, compactação e vasos grandes demais. Umedeça a perlita antes do manuseio para reduzir poeira. A casca continua sujeita à decomposição; replante quando perder estrutura e acompanhe a secagem interna antes de regar novamente.",
+    "notaEvidencia": "MACS 1.2, revisão editorial provisória. Palomar Orchid Society, Gil Ho, Orchid Potting Mix Guide (2010), documenta 3 partes de casca média para 1 de perlita grossa como mistura geral: https://www.palomarorchid.org/sites/pos/files/handouts/POS_PottingMix_Guide_102710.pdf . AOS descreve perlita como componente mineral e recomenda ajustar granulometria ao manejo: https://www.aos.org/orchid-care/orchid-care-and-culture-sheets/repotting . Não foi reconfirmado o relato específico de 2020 anteriormente mencionado; não atribuir a receita ao próprio híbrido como evidência direta. A substituição por pinus é adaptação técnica. Percentuais volumétricos 75/25, não homologados experimentalmente. Triagem dos 15 materiais preliminar; notas, cobertura e meta de 25 fornecedores pendentes. Indicadores físicos estimados. Não ativar modelo MACS-1.2 antes de completar requisitos."
+},
     errosComuns: [
     "Manter a planta com pouca luminosidade.",
     "Exagerar no nitrogênio após a maturação.",
