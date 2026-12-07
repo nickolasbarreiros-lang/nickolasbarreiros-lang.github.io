@@ -77,7 +77,7 @@ export const cattleyaLueddemannianaTipo = {
     "contexto": "Proposta de mistura para recipiente",
     "resumo": "Casca de pinus predominante e carvão em cachepô ventilado, com secagem rápida entre regas.",
     "justificativa": "Cattleya lueddemanniana se beneficia de raízes bem ventiladas e de secagem rápida entre regas. Em cachepô de madeira ou vaso de barro perfurado, a casca de pinus média ou grossa oferece sustentação, enquanto o carvão vegetal horticultural ajuda a manter a mistura aberta. Ajuste a frequência das regas à ventilação e à secagem real do recipiente, evitando água acumulada junto às raízes.",
-    "receitaTexto": "83,3% casca de pinus média/grossa + 16,7% carvão vegetal horticultural.",
+    "receitaTexto": "85% casca de pinus média/grossa + 15% carvão vegetal horticultural.",
     "perfil": [
         "Raízes epífitas",
         "Aeração alta",
@@ -85,11 +85,11 @@ export const cattleyaLueddemannianaTipo = {
         "Drenagem rápida"
     ],
     "itens": [
-        { "asset": "casca-pinus", "nome": "Casca de pinus média/grossa", "proporcao": "83,3%", "nota": "estrutura e drenagem", "finalidade": "Base porosa com espaços para ar e secagem entre regas." },
-        { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "16,7%", "nota": "aeração complementar", "finalidade": "Complementa a casca na proporção institucional de 5:1." }
+        { "asset": "casca-pinus", "nome": "Casca de pinus média/grossa", "proporcao": "85%", "nota": "estrutura e drenagem", "finalidade": "Base porosa com espaços para ar e secagem entre regas." },
+        { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "15%", "nota": "aeração complementar", "finalidade": "Complementa a casca, favorecendo a aeração da mistura." }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
-    "notaEvidencia": "MACS 1.1: AOS oferece orientação genérica para Cattleyas sobre ventilação, casca e replante na emissão de raízes novas. Fontes comerciais brasileiras Oriental, Santa Clara e Mogi Mirim anteriormente citadas, mas não reconfirmadas individualmente nesta passagem, mencionam pinus, carvão, musgo e pedrisco, sem receita quantitativa para a espécie adulta tipo. A receita institucional atribuída ao Missouri Botanical Garden usa genericamente para Cattleyas 5 partes de casca de abeto média para 1 de carvão horticultural, e a ficha adapta o material para pinus médio/grosso: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . Proporção 83,3/16,7 de referência em nível de grupo, adaptada com pinus e NÃO HOMOLOGADA experimentalmente para esta espécie; alternativas qualitativas sem percentuais publicados. Três fontes comerciais herdadas, sem reconfirmação independente nesta revisão e abaixo da meta 25; estrelas não homologadas por ensaio."
+    "notaEvidencia": "MACS 1.1: AOS oferece orientação genérica para Cattleyas sobre ventilação, casca e replante na emissão de raízes novas. Fontes comerciais brasileiras Oriental, Santa Clara e Mogi Mirim anteriormente citadas, mas não reconfirmadas individualmente nesta passagem, mencionam pinus, carvão, musgo e pedrisco, sem receita quantitativa para a espécie adulta tipo. A receita institucional atribuída ao Missouri Botanical Garden usa genericamente para Cattleyas 5 partes de casca de abeto média para 1 de carvão horticultural, e a ficha adapta o material para pinus médio/grosso: https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . Proporção original 83,3/16,7 (5:1) de referência em nível de grupo, arredondada editorialmente para 85/15 e adaptada com pinus e NÃO HOMOLOGADA experimentalmente para esta espécie; alternativas qualitativas sem percentuais publicados. Três fontes comerciais herdadas, sem reconfirmação independente nesta revisão e abaixo da meta 25; estrelas não homologadas por ensaio."
 },
     errosComuns: [
     "Cortar espata seca sem verificar botões internos.",
