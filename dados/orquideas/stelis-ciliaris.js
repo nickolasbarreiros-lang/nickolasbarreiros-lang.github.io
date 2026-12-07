@@ -225,14 +225,14 @@ export const stelisCiliaris = {
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",
     "destaque": "Placa / tronco",
-    "resumo": "Raízes finas exigem equilíbrio particularmente delicado entre água disponível e oxigênio. Placa pequena com camada mínima de esfagno solto permite observar a hidratação; vaso muito pequeno e perfurado pode reduzir a frequência de rega, mas aumenta o risco de saturação se o material for compacto. A montagem permite verificar diretamente a condição das raízes e controlar a quantidade de material que permanece úmido junto à planta. Essa vantagem depende de um ambiente protegido, no qual a secagem não seja acelerada por calor ou vento excessivos.",
+    "resumo": "Raízes finas exigem equilíbrio delicado entre água e oxigênio. Placa pequena com camada mínima de esfagno solto permite observar a hidratação; vaso muito pequeno e perfurado reduz as regas, mas aumenta o risco de saturação.",
     "metodos": [
       {
         "nome": "Placa / tronco",
         "asset": "stelis-ciliaris-cultivo-ideal",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Placa de madeira pequena, protegida do vento seco, com fina faixa de esfagno apenas sob raízes ativas. É a forma mais arejada, mas precisa de monitoramento frequente da umidade: a planta não deve passar longos períodos completamente seca. Escolha uma placa proporcional à pequena touceira e mantenha espaço para a emissão de novos crescimentos. Fixe a planta delicadamente, sem comprimir raízes ou folhas. Distribua o esfagno de maneira descontínua e solta, permitindo a circulação de ar. Observe a umidade da montagem ao longo do dia e ajuste as regas conforme a secagem real. Evite aumentar indiscriminadamente a camada de material retentor. Quando necessário, amplie a superfície de apoio sem arrancar raízes aderidas."
+        "texto": "Placa de madeira pequena, protegida do vento seco, com fina faixa de esfagno apenas sob raízes ativas. Fixe a planta delicadamente e observe a umidade ao longo do dia: ela não deve passar longos períodos completamente seca. Evite aumentar indiscriminadamente o esfagno e amplie a placa sem arrancar raízes aderidas."
       },
       {
         "nome": "Vaso de Barro",
