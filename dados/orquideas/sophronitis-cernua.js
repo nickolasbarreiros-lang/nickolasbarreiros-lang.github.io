@@ -7,12 +7,7 @@ export const sophronitisCernua = {
     sinonimo: "Sophronitis cernua",
     tipo: "Espécie botânica miniatura",
     dificuldade: "Fácil",
-    caracteristicas: [
-        "Miniatura sul-americana",
-        "Flores laranja-avermelhadas",
-        "Forma touceiras densas",
-        "Excelente tolerância ao calor"
-    ],
+    caracteristicas: ["Miniatura sul-americana","Flores laranja-avermelhadas","Forma touceiras densas","Boa tolerância ao calor","Pseudobulbos pequenos","Folhas firmes e coriáceas","Hábito epífito ou litófito"],
     fotos: [
         "imagens/Cattleya cernua (sin. Sophronitis cernua)/Cattleya cernua (sin. Sophronitis cernua)1.webp",
         "imagens/Cattleya cernua (sin. Sophronitis cernua)/Cattleya cernua (sin. Sophronitis cernua)2.webp",
@@ -20,11 +15,11 @@ export const sophronitisCernua = {
         "imagens/Cattleya cernua (sin. Sophronitis cernua)/Cattleya cernua (sin. Sophronitis cernua)4.jpeg"
     ],
     descricao: "Uma pequena explosão de cor em tamanho miniatura! Cattleya cernua forma touceiras compactas e produz grupos de duas a sete flores laranja a vermelho-vivo, geralmente com cerca de 2 a 3 cm. É uma das antigas ‘Sophronitis’ mais tolerantes ao calor e pode ocorrer desde áreas litorâneas muito ventiladas até regiões interiores. Seu porte reduzido esconde uma planta resistente, que responde melhor quando recebe bastante claridade, raízes muito arejadas e regas frequentes sem permanecer encharcada. As flores aparecem próximas às folhas e podem transformar uma touceira pequena em um ponto de cor muito intenso. Seu hábito epífito e a distribuição relativamente ampla ajudam a explicar sua presença em coleções de diferentes regiões.",
-    origem: "Brasil, Paraguai, Bolívia e nordeste da Argentina",
-    regiao: "Brasil, Paraguai, Bolívia e nordeste da Argentina",
-    habitat: "Epífita/litófita · áreas claras e ventiladas · litoral ao interior.",
-    clima: "Quente a intermediário · alta ventilação.",
-    climaFloracao: "Gosta de clima quente a intermediário, muita claridade e ventilação constante. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. Pseudobulbos maduros e raízes bem arejadas favorecem as flores. Uma diferença moderada entre dia e noite pode ajudar, mas frio intenso não é necessário. Regue conforme a secagem do suporte, sem impor repouso seco prolongado.",
+    origem: "Brasil, Paraguai e nordeste da Argentina",
+    regiao: "Brasil, Paraguai e nordeste da Argentina",
+    habitat: "Cresce sobre árvores e rochas em ambientes claros e ventilados, desde áreas próximas ao litoral até regiões interiores. Suas raízes recebem umidade das chuvas e secam rapidamente com a circulação do ar.",
+    clima: "Prefere clima quente a intermediário, com boa umidade ambiental, circulação de ar e luminosidade elevada.",
+    climaFloracao: "A boa luminosidade durante o crescimento ajuda a formar pseudobulbos maduros e favorece a floração. Esta miniatura tolera temperaturas mais altas que muitas antigas Sophronitis e pode florescer no litoral sem precisar de frio intenso. Em regiões de montanha, proteja a planta de geadas e de períodos prolongados de frio úmido. Após a maturação dos brotos, ajuste as regas à velocidade de secagem das raízes, sem provocar desidratação. Não há uma diferença térmica mínima comprovada para estimular suas flores.",
     iluminacao: {
         sombrite: "30% a 50%",
         solDireto: "Permitido com restrição",
@@ -32,53 +27,53 @@ export const sophronitisCernua = {
         observacoes: "Prefere luminosidade alta e filtrada, com ventilação constante para evitar o aquecimento. Um sombrite de 30% a 50% é uma referência inicial. Depois de aclimatada, admite sol suave no início da manhã ou no final da tarde; plantas de ambientes ensolarados não devem ser expostas abruptamente a sol pleno no cultivo. Folhas firmes e crescimento compacto sugerem equilíbrio; crescimento muito escuro pode indicar pouca luz. Avermelhamento intenso e manchas secas pedem maior proteção. Aclimate gradualmente.",
         seloLuz: "vermelho"
     },
-    floracao: "Floresce principalmente no outono e no início do inverno, entre abril e julho. As inflorescências curtas surgem próximas às folhas e produzem geralmente de duas a sete flores pequenas, de cerca de 2 a 3 cm. Sépalas, pétalas e labelo apresentam tons vivos de vermelho-alaranjado, às vezes com o labelo um pouco mais claro. As flores não costumam apresentar perfume perceptível. A floração permanece vistosa por cerca de 10 a 15 dias.",
-    rega: "Regue abundantemente, no verão no fim da tarde e no inverno de manhã, sem deixar água parada na base das folhas à noite. Em plantas montadas, as regas podem ser diárias no verão. Após a maturação dos brotos, reduza ligeiramente a frequência sem deixar os pequenos pseudobulbos desidratarem.",
+    floracao: "Floresce principalmente no outono, entre abril e junho, com destaque para maio, podendo florescer também em julho. Suas hastes de 2 a 5 cm produzem geralmente de duas a sete flores, com aproximadamente 1,5 a 3 cm de diâmetro. As flores apresentam sépalas e pétalas vermelho-alaranjadas, labelo com bordas amareladas e pequenos detalhes púrpuras na coluna. Existem também exemplares de flores amarelas e douradas. Não apresenta perfume perceptível, e suas flores podem durar até 15 dias, segundo relatos de cultivo.",
+    rega: "Regue generosamente durante o crescimento, molhando toda a superfície das raízes e deixando a água excedente escorrer. Em placas ou troncos, a hidratação pode ser diária durante períodos quentes, especialmente quando há vento e baixa umidade. Observe as raízes e o suporte antes de repetir a rega, pois uma planta em vaso pode secar mais lentamente. Prefira regar pela manhã em dias frios e evite água acumulada na base das folhas durante a noite. Após a maturação dos brotos, ajuste a frequência conforme a secagem. Não imponha repouso seco prolongado: os pequenos pseudobulbos possuem reservas limitadas e podem murchar rapidamente.",
     adubacao: "🌿 Orgânica: Não recomendada: as raízes finas desta planta queimam com facilidade perto de adubo sólido.\n🧪 Mineral / Liberação lenta: Não recomendada: o adubo de liberação lenta concentra sais perto das raízes finas desta planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20: 1 g (½ colher de café rasa) por litro de água. Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias; proteja as raízes da miniatura.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     dica: "🏆 Esta Cattleya miniatura tolera condições mais quentes que muitas antigas Sophronitis, desde que as raízes recebam bastante ar. Prefira montagem em madeira ou cortiça, com luz intensa filtrada e adaptação gradual ao sol suave. Regue generosamente durante o crescimento, permitindo secagem rápida do suporte. Evite esfagno compacto ao redor dos pseudobulbos e não divida touceiras pequenas. Para favorecer as flores alaranjadas, priorize brotos maduros e boa luminosidade, sem recorrer a períodos artificiais de seca intensa.",
     formasCultivo: {
         perfilVisual: "cattleya",
         destaque: "Placa / tronco",
-        resumo: "Cattleya cernua é uma miniatura de alta luminosidade e raízes muito aeradas; suporta calor melhor que outras antigas Sophronitis, desde que seque rapidamente após a rega. A superfície aberta permite acompanhar o desenvolvimento das raízes e evita que a pequena touceira fique cercada por grande volume de material úmido. A luminosidade deve ser ajustada gradualmente, considerando a temperatura da montagem e a ventilação. A preferência pela madeira depende da possibilidade de manter hidratação suficiente durante o crescimento.",
+        resumo: "A montagem em madeira favorece a circulação de ar junto às raízes e permite acompanhar sua hidratação. É especialmente prática para esta miniatura, desde que o cultivador consiga regar com frequência suficiente nos períodos quentes.",
         metodos: [
-            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: null, status: "Preferência técnica provisória", texto: "Combina muito bem com o porte miniatura e o hábito epífito, mantendo as raízes expostas ao ar e permitindo regas frequentes com secagem rápida. Escolha madeira resistente, proporcional ao porte da planta, deixando espaço para novos pseudobulbos. Fixe os segmentos antigos sem pressionar os brotos ou as raízes. Regue toda a superfície radicular e observe a secagem, principalmente em dias quentes. Não confunda tolerância à luminosidade elevada com necessidade de exposição irrestrita ao sol. Inspecione as amarrações e amplie o suporte quando necessário, preservando as raízes aderidas à madeira. Utilize fixação flexível e segura." },
-            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa provisória", texto: "Boa opção para touceiras estabelecidas, com alta ventilação e drenagem. Exige atenção à frequência de rega em períodos quentes e secos." },
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Alternativa provisória", texto: "A porosidade da terracota favorece evaporação e resfriamento das raízes. Use recipiente pequeno e mistura grossa, sem compactação." },
-            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa provisória", texto: "Alternativa prática quando se deseja muita aeração. Como seca rapidamente, ajuste a rega para evitar desidratação prolongada das raízes finas." }
+            { nome: "Placa / tronco", asset: "placa-tronco", estrelas: null, status: "Mais recomendado na ficha", texto: "Escolha madeira resistente, com espaço para novos brotos. Fixe a touceira sem apertar raízes ou pseudobulbos. Regue toda a superfície radicular e observe a secagem. Em locais muito secos, ajuste a frequência de hidratação e proteja a montagem do sol mais forte." },
+            { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa", texto: "O cachepô pequeno e vazado acomoda touceiras estabelecidas e facilita a ventilação das raízes. Utilize mistura aberta e acompanhe a secagem nos dias mais quentes, ajustando as regas." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Alternativa", texto: "O vaso de barro pequeno favorece a evaporação e oferece estabilidade à touceira. Utilize partículas proporcionais às raízes e evite deixar o recipiente aquecer demais sob sol direto." },
+            { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa", texto: "O vaso plástico vasado é uma alternativa leve e prática. Escolha um recipiente pequeno, mantenha os furos livres e ajuste a frequência das regas à umidade interna da mistura." }
         ]
     },
     substrato: ["Casca de pinus grossa + carvão vegetal + brita fina","Casca de macadâmia grossa + carvão vegetal + perlita grossa"],
     substratoVisual: {
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). Receita 40% pinus + 30% carvão + 20% brita + 10% macadâmia = 100%, sem validação experimental dos percentuais. Quatro suportes sem estrelas por ausência de comparação quantitativa. AOS e IOSPE sustentam tolerância ao calor e exposição natural elevada, mas não sol pleno irrestrito no cultivo. Consulta individualizada a 25 produtores brasileiros não demonstrada.",
-        titulo: "Substrato recomendado (provisório)",
-        contexto: "Para cultivo em recipiente",
-        resumo: "Mistura muito aberta e de secagem rápida, coerente com uma miniatura que aprecia muita luz e ventilação.",
-        justificativa: "Cattleya cernua ocorre como epífita ou litófita e Kew a associa também a ambientes sazonalmente secos. Em vaso, o excesso de retenção é mais arriscado que uma mistura grossa bem irrigada.",
+        titulo: "Substrato ideal",
+        contexto: "Mistura aberta para cultivo em recipiente pequeno, quando a montagem em madeira não for conveniente.",
+        resumo: "Uma mistura de partículas abertas facilita a drenagem e mantém as raízes arejadas. A pequena reserva de umidade dos componentes orgânicos ajuda a evitar desidratação entre as regas.",
+        justificativa: "Na natureza, a Cattleya cernua cresce sobre árvores ou rochas, onde as raízes recebem água e ficam expostas ao ar. Em vasos pequenos, a casca de pinus e a macadâmia oferecem apoio e alguma reserva de umidade, enquanto o carvão e a brita ajudam a manter espaços livres entre as partículas. Escolha uma granulometria compatível com o tamanho das raízes e do recipiente. A mistura deve secar sem permanecer seca por tempo excessivo. Em placas de madeira, o substrato pode ser dispensado quando a hidratação é suficiente.",
         receitaTexto: "Mistura-base sugerida: 40% casca de pinus grossa + 30% carvão vegetal + 20% brita pequena + 10% casca de macadâmia.",
         perfil: ["Raízes muito aeradas", "Secagem rápida", "Alta luminosidade", "Boa tolerância ao calor", "Vaso mínimo"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "40%", nota: "estrutura", finalidade: "Mantém raízes afastadas e bem oxigenadas." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "Acelera a secagem e mantém a mistura aberta." },
-            { asset: "brita-fina", nome: "Brita pequena", proporcao: "20%", nota: "drenagem", finalidade: "Favorece escoamento rápido do excesso de água." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "10%", nota: "estrutura complementar", finalidade: "Aumenta a irregularidade da mistura sem adicionar muita retenção." }
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "40%", nota: "estrutura", finalidade: "A casca de pinus oferece apoio às raízes e conserva alguma umidade, mantendo espaços de ar quando utilizada em partículas adequadas." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "O carvão vegetal ajuda a manter a estrutura aberta e facilita a circulação de ar. Utilize material limpo e sem resíduos de combustão." },
+            { asset: "brita-fina", nome: "Brita pequena", proporcao: "20%", nota: "drenagem", finalidade: "A brita pequena dá estabilidade ao vaso e facilita a drenagem entre as partículas. Lave antes do uso e evite acúmulo de calor." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "10%", nota: "estrutura complementar", finalidade: "A casca de macadâmia complementa a estrutura da mistura e oferece apoio às raízes, com pequena reserva de umidade entre regas." }
         ],
-        alerta: "Regue bem pela manhã, mas permita que raízes e suporte sequem ao longo do dia. Em montagem, a mistura pode ser dispensada."
+        alerta: "Evite vasos grandes, substrato compactado e esfagno apertado ao redor das raízes. Em dias quentes, acompanhe a secagem para não desidratar a miniatura. Se optar por montagem em madeira, ajuste as regas à exposição e à umidade do ambiente."
     },
     errosComuns: [
     "Usar vaso plástico fechado e substrato fino.",
-    "Compactar esfagno sobre as raízes.",
+    "Compactar esfagno diretamente sobre as raízes.",
     "Manter a planta em sombra profunda.",
     "Manter a base da touceira sempre molhada.",
     "Cultivar em local de calor abafado.",
     "Regar a planta tarde da noite.",
     "Aplicar adubo concentrado sobre as raízes.",
-    "Dividir touceiras ainda pequenas demais."
+    "Dividir touceiras ainda pequenas e pouco estabelecidas."
 ],
     revisaoCientificaIAR: {
         "nome": "Cattleya cernua (Lindl.) Van den Berg",
         "statusTaxonomico": "Nome aceito pelo POWO/Kew, combinação validamente publicada em Neodiversity 5:13 (2010). Atenção: a combinação proposta em 2008 é inválida conforme IPNI; não atribuir a autoria da combinação válida a 2008.",
         "sinonimosPrincipais": "Basiônimo Sophronia cernua Lindl. (1828), confirmado no IPNI; Sophronitis cernua (Lindl.) Lindl. (1838) é sinônimo homotípico histórico. Flora do Brasil 2020 também lista Sophronitis alagoensis, Sophronitis pterocarpa e Sophronitis cernua var. albiflora entre os sinônimos heterotípicos.",
-        "morfologiaDimensoes": "Miniatura cespitosa e simpodial, com pseudobulbos ovoides curtos e folhas coriáceas. Inflorescências próximas ao ápice das brotações podem apresentar grupos de flores pequenas, laranja a vermelho-alaranjadas. O intervalo editorial de quatro a dez flores e diâmetro aproximado de dois a três centímetros é orientativo e pode variar entre populações e plantas cultivadas; não é diagnóstico taxonômico invariável. Estudo florístico brasileiro de 2023 documenta folhas ovais, nervura mediana evidente e flores vermelho-alaranjadas sem fragrância.",
+        "morfologiaDimensoes": "Miniatura cespitosa e simpodial, com pseudobulbos ovoides curtos e folhas coriáceas. Inflorescências próximas ao ápice das brotações podem apresentar grupos de flores pequenas, laranja a vermelho-alaranjadas. O intervalo editorial de duas a sete flores e diâmetro aproximado de 1,5 a 3 cm é orientativo e pode variar entre populações e plantas cultivadas; não é diagnóstico taxonômico invariável. Estudo florístico brasileiro de 2023 documenta folhas ovais, nervura mediana evidente e flores vermelho-alaranjadas sem fragrância.",
         "habitatAltitudeClima": "POWO caracteriza a espécie como epífita ou litófita pseudobulbosa, principalmente do bioma tropical sazonalmente seco. AOS documenta populações sobre rochas úmidas expostas e cultivo bem-sucedido próximo ao nível do mar com ventilação adequada, distinguindo a tolerância térmica desta espécie da de antigas Sophronitis montanas. IOSPE descreve ocorrências litorâneas sobre rochas e árvores expostas ao sol e à brisa. Exposição natural elevada não equivale a recomendar sol pleno sem aclimatação, umidade e controle térmico.",
         "distribuicaoGeografica": "POWO/Kew registra área nativa do Brasil ao nordeste da Argentina. Fontes regionais brasileiras e registros históricos mencionam Paraguai, mas a síntese POWO não explicita esse país na descrição resumida; não tratar todas as listas como idênticas.",
         "cultivoPremiacao": "Artigo da AOS sobre antigas Sophronitis brasileiras relata maior tolerância de C. cernua ao calor e necessidade de umidade elevada, boa ventilação e aclimatação para luz intensa. A revista científica Paubrasilia (2023) documenta ocorrência no sudoeste da Bahia. A CAOB registra Cattleya cernua em terceiro lugar na categoria I de exposição de 2024, sem equivalência a prêmio AOS. Nenhuma fonte demonstra superioridade quantitativa de placa/tronco nem valida 40% pinus, 30% carvão, 20% brita e 10% macadâmia.",
@@ -219,7 +214,7 @@ export const sophronitisCernua = {
         litoralQuente: { texto: "Adapta-se muito bem ao litoral. Floresce sem precisar de frio intenso, com pseudobulbos maduros e raízes bem arejadas. Ofereça sol suave da manhã, regas frequentes com secagem rápida e ventilação contínua, e proteja de temperaturas extremas. Mantenha as raízes sempre bem arejadas e evite deixar o substrato encharcado." },
         montanhaFrio: { texto: "Desenvolve-se bem, mas deve ser protegida de geadas e de temperaturas extremas. Floresce com pseudobulbos maduros, e uma diferença moderada entre dia e noite pode ajudar. No inverno, reduza as regas e borrife apenas pela manhã em dias ensolarados. Mantenha muita claridade e ventilação." }
     },
-    "mesesFloracao": [4, 5, 6, 7],
+    "mesesFloracao": [4, 5, 6],
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
         "climaFloracao": { "faixa": "quente", "floraNoCalor": true }
