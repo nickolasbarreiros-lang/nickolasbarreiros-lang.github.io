@@ -1,0 +1,2777 @@
+{
+ "laelia-cinnabarina": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -1147.8,
+    "topDiff": -1057.1,
+    "hCol": 977.4,
+    "hA": 1068,
+    "A": 203,
+    "Ccol": 154,
+    "metodoLinhas": 13,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 168,
+      "w": 47
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -53.7,
+    "topDiff": -61.8,
+    "hCol": 746.4,
+    "hA": 738.3,
+    "A": 203,
+    "Ccol": 154,
+    "metodoLinhas": 7,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 47
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -31.2,
+    "topDiff": -61.8,
+    "hCol": 746.4,
+    "hA": 715.9,
+    "A": 203,
+    "Ccol": 154,
+    "metodoLinhas": 7,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 47
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -1147.8,
+    "topDiff": -1119.6,
+    "hCol": 1039.8,
+    "hA": 1068,
+    "A": 203,
+    "Ccol": 171,
+    "metodoLinhas": 15,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 189,
+      "w": 56
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -10.5,
+    "topDiff": -61.8,
+    "hCol": 789.6,
+    "hA": 738.3,
+    "A": 203,
+    "Ccol": 171,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 108.8,
+      "w": 56
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -9.5,
+    "topDiff": -61.8,
+    "hCol": 768.2,
+    "hA": 715.9,
+    "A": 203,
+    "Ccol": 171,
+    "metodoLinhas": 7,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 108.8,
+      "w": 56
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 128,
+  "T_depois": 145,
+  "resumo": 56,
+  "metodo": 89,
+  "C": 26
+ },
+ "cattleya-guttata-var-coerulea": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -1039.3,
+    "topDiff": -840.1,
+    "hCol": 760.4,
+    "hA": 959.6,
+    "A": 175,
+    "Ccol": 95,
+    "metodoLinhas": 8,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 105,
+      "w": 27
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -122.8,
+    "topDiff": -61.8,
+    "hCol": 632.3,
+    "hA": 693.4,
+    "A": 175,
+    "Ccol": 95,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 27
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -122.8,
+    "topDiff": -61.8,
+    "hCol": 632.3,
+    "hA": 693.4,
+    "A": 175,
+    "Ccol": 95,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 27
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -1039.3,
+    "topDiff": -1110.3,
+    "hCol": 1030.6,
+    "hA": 959.6,
+    "A": 175,
+    "Ccol": 177,
+    "metodoLinhas": 18,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 168,
+      "w": 52
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 6.2,
+    "topDiff": -61.8,
+    "hCol": 761.3,
+    "hA": 693.4,
+    "A": 175,
+    "Ccol": 177,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 52
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 6.2,
+    "topDiff": -61.8,
+    "hCol": 761.3,
+    "hA": 693.4,
+    "A": 175,
+    "Ccol": 177,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 52
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 70,
+  "T_depois": 152,
+  "resumo": 52,
+  "metodo": 100,
+  "C": 25
+ },
+ "laelia-fournieri": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -901.6,
+    "hCol": 821.8,
+    "hA": 807.8,
+    "A": 125,
+    "Ccol": 98,
+    "metodoLinhas": 7,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 105,
+      "w": 30
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -16.8,
+    "topDiff": -61.8,
+    "hCol": 670.9,
+    "hA": 626,
+    "A": 125,
+    "Ccol": 98,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 30
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -27.4,
+    "topDiff": -61.8,
+    "hCol": 660.3,
+    "hA": 626,
+    "A": 125,
+    "Ccol": 98,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 30
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -943.6,
+    "hCol": 863.8,
+    "hA": 807.8,
+    "A": 125,
+    "Ccol": 111,
+    "metodoLinhas": 7,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 147,
+      "w": 43
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 4.9,
+    "topDiff": -61.8,
+    "hCol": 692.7,
+    "hA": 626,
+    "A": 125,
+    "Ccol": 111,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 125,
+    "Ccol": 111,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 68,
+  "T_depois": 81,
+  "resumo": 43,
+  "metodo": 38,
+  "C": 30
+ },
+ "sophronitis-cernua": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -865.8,
+    "topDiff": -884,
+    "hCol": 804.3,
+    "hA": 786.1,
+    "A": 119,
+    "Ccol": 105,
+    "metodoLinhas": 7,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 126,
+      "w": 35
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -55.4,
+    "topDiff": -61.8,
+    "hCol": 632.3,
+    "hA": 626,
+    "A": 119,
+    "Ccol": 105,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 35
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -33,
+    "topDiff": -61.8,
+    "hCol": 632.3,
+    "hA": 603.5,
+    "A": 119,
+    "Ccol": 105,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 35
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -865.8,
+    "topDiff": -946.5,
+    "hCol": 866.7,
+    "hA": 786.1,
+    "A": 119,
+    "Ccol": 128,
+    "metodoLinhas": 9,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 147,
+      "w": 46
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -12.2,
+    "topDiff": -61.8,
+    "hCol": 675.5,
+    "hA": 626,
+    "A": 119,
+    "Ccol": 128,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 46
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 10.2,
+    "topDiff": -61.8,
+    "hCol": 675.5,
+    "hA": 603.5,
+    "A": 119,
+    "Ccol": 128,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 46
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 77,
+  "T_depois": 100,
+  "resumo": 46,
+  "metodo": 54,
+  "C": 28
+ },
+ "notylia-pubescens": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -930.9,
+    "topDiff": -1224,
+    "hCol": 1144.3,
+    "hA": 851.1,
+    "A": 134,
+    "Ccol": 191,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 72
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 122.6,
+    "topDiff": -61.8,
+    "hCol": 832.8,
+    "hA": 648.5,
+    "A": 134,
+    "Ccol": 191,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 72
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 122.6,
+    "topDiff": -61.8,
+    "hCol": 832.8,
+    "hA": 648.5,
+    "A": 134,
+    "Ccol": 191,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 72
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -930.9,
+    "topDiff": -995,
+    "hCol": 915.2,
+    "hA": 851.1,
+    "A": 134,
+    "Ccol": 125,
+    "metodoLinhas": 10,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 168,
+      "w": 43
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 134,
+    "Ccol": 125,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 134,
+    "Ccol": 125,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 166,
+  "T_depois": 100,
+  "resumo": 43,
+  "metodo": 57,
+  "C": 25
+ },
+ "laelia-lundii": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -930.9,
+    "topDiff": -1234.6,
+    "hCol": 1154.8,
+    "hA": 851.1,
+    "A": 139,
+    "Ccol": 190,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 72
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 122.9,
+    "topDiff": -61.8,
+    "hCol": 833.1,
+    "hA": 648.5,
+    "A": 139,
+    "Ccol": 190,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 72
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 101.2,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 648.5,
+    "A": 139,
+    "Ccol": 190,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 72
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -930.9,
+    "topDiff": -1005.6,
+    "hCol": 925.8,
+    "hA": 851.1,
+    "A": 139,
+    "Ccol": 130,
+    "metodoLinhas": 10,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 168,
+      "w": 45
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 139,
+    "Ccol": 130,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 45
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 139,
+    "Ccol": 130,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 45
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 163,
+  "T_depois": 103,
+  "resumo": 45,
+  "metodo": 58,
+  "C": 27
+ },
+ "octomeria-diaphana": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -1213.9,
+    "hCol": 1134.1,
+    "hA": 807.8,
+    "A": 127,
+    "Ccol": 191,
+    "metodoLinhas": 16,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 73
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 123.6,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 191,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 73
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 123.6,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 191,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 73
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -963.9,
+    "hCol": 884.1,
+    "hA": 807.8,
+    "A": 127,
+    "Ccol": 122,
+    "metodoLinhas": 9,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 147,
+      "w": 44
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 122,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 44
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 122,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 44
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 166,
+  "T_depois": 97,
+  "resumo": 44,
+  "metodo": 53,
+  "C": 25
+ },
+ "pabstiella-trifida": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -1245.2,
+    "hCol": 1165.4,
+    "hA": 807.8,
+    "A": 126,
+    "Ccol": 188,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 71
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 123.6,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 626,
+    "A": 126,
+    "Ccol": 188,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 71
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 123.6,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 626,
+    "A": 126,
+    "Ccol": 188,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 71
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -953.5,
+    "hCol": 873.7,
+    "hA": 807.8,
+    "A": 126,
+    "Ccol": 115,
+    "metodoLinhas": 9,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 126,
+      "w": 35
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -6,
+    "topDiff": -61.8,
+    "hCol": 681.8,
+    "hA": 626,
+    "A": 126,
+    "Ccol": 115,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 35
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -6,
+    "topDiff": -61.8,
+    "hCol": 681.8,
+    "hA": 626,
+    "A": 126,
+    "Ccol": 115,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 35
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 163,
+  "T_depois": 90,
+  "resumo": 35,
+  "metodo": 55,
+  "C": 25
+ },
+ "mediocalcar-decoratum": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -1279.6,
+    "hCol": 1199.9,
+    "hA": 807.8,
+    "A": 128,
+    "Ccol": 203,
+    "metodoLinhas": 19,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 273,
+      "w": 76
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 138.8,
+    "topDiff": -61.8,
+    "hCol": 826.6,
+    "hA": 626,
+    "A": 128,
+    "Ccol": 203,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 76
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 138.8,
+    "topDiff": -61.8,
+    "hCol": 826.6,
+    "hA": 626,
+    "A": 128,
+    "Ccol": 203,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 76
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -1029.6,
+    "hCol": 949.8,
+    "hA": 807.8,
+    "A": 128,
+    "Ccol": 138,
+    "metodoLinhas": 12,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 168,
+      "w": 44
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 9.2,
+    "topDiff": -61.8,
+    "hCol": 697,
+    "hA": 626,
+    "A": 128,
+    "Ccol": 138,
+    "metodoLinhas": 6,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 44
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 9.2,
+    "topDiff": -61.8,
+    "hCol": 697,
+    "hA": 626,
+    "A": 128,
+    "Ccol": 138,
+    "metodoLinhas": 6,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 44
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 175,
+  "T_depois": 110,
+  "resumo": 44,
+  "metodo": 66,
+  "C": 28
+ },
+ "phalaenopsis-pulcherrima": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -1196,
+    "hCol": 1116.3,
+    "hA": 807.8,
+    "A": 124,
+    "Ccol": 199,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 78
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 138.8,
+    "topDiff": -61.8,
+    "hCol": 826.6,
+    "hA": 626,
+    "A": 124,
+    "Ccol": 199,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 78
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 117.4,
+    "topDiff": -61.8,
+    "hCol": 805.1,
+    "hA": 626,
+    "A": 124,
+    "Ccol": 199,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 78
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -945.7,
+    "hCol": 865.9,
+    "hA": 807.8,
+    "A": 124,
+    "Ccol": 133,
+    "metodoLinhas": 11,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 126,
+      "w": 42
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 9.2,
+    "topDiff": -61.8,
+    "hCol": 697,
+    "hA": 626,
+    "A": 124,
+    "Ccol": 133,
+    "metodoLinhas": 6,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 42
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 9.2,
+    "topDiff": -61.8,
+    "hCol": 697,
+    "hA": 626,
+    "A": 124,
+    "Ccol": 133,
+    "metodoLinhas": 6,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 42
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 171,
+  "T_depois": 105,
+  "resumo": 42,
+  "metodo": 63,
+  "C": 28
+ },
+ "coelogyne-asperata": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -1039.3,
+    "topDiff": -1290.3,
+    "hCol": 1210.5,
+    "hA": 959.6,
+    "A": 172,
+    "Ccol": 201,
+    "metodoLinhas": 18,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 73
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 143.1,
+    "topDiff": -61.8,
+    "hCol": 875.8,
+    "hA": 670.9,
+    "A": 172,
+    "Ccol": 201,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 73
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 110.7,
+    "topDiff": -61.8,
+    "hCol": 843.4,
+    "hA": 670.9,
+    "A": 172,
+    "Ccol": 201,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 73
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -1039.3,
+    "topDiff": -1061,
+    "hCol": 981.2,
+    "hA": 959.6,
+    "A": 172,
+    "Ccol": 138,
+    "metodoLinhas": 12,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 147,
+      "w": 40
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 13.5,
+    "topDiff": -61.8,
+    "hCol": 746.2,
+    "hA": 670.9,
+    "A": 172,
+    "Ccol": 138,
+    "metodoLinhas": 6,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 40
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 2.9,
+    "topDiff": -61.8,
+    "hCol": 735.6,
+    "hA": 670.9,
+    "A": 172,
+    "Ccol": 138,
+    "metodoLinhas": 6,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 40
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 169,
+  "T_depois": 106,
+  "resumo": 40,
+  "metodo": 66,
+  "C": 32
+ },
+ "howeara-lava-burst": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -909.2,
+    "topDiff": -1251.2,
+    "hCol": 1171.4,
+    "hA": 829.4,
+    "A": 129,
+    "Ccol": 190,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 72
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 144.4,
+    "topDiff": -61.8,
+    "hCol": 854.6,
+    "hA": 648.5,
+    "A": 129,
+    "Ccol": 190,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 72
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 123.6,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 626,
+    "A": 129,
+    "Ccol": 190,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 72
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -909.2,
+    "topDiff": -980.2,
+    "hCol": 900.4,
+    "hA": 829.4,
+    "A": 129,
+    "Ccol": 112,
+    "metodoLinhas": 10,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 126,
+      "w": 35
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 129,
+    "Ccol": 112,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 35
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -6,
+    "topDiff": -61.8,
+    "hCol": 681.8,
+    "hA": 626,
+    "A": 129,
+    "Ccol": 112,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 65.3,
+      "w": 35
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 164,
+  "T_depois": 86,
+  "resumo": 35,
+  "metodo": 51,
+  "C": 26
+ },
+ "maxillaria-pumila-ex-minuta": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -930.9,
+    "topDiff": -1234.6,
+    "hCol": 1154.8,
+    "hA": 851.1,
+    "A": 132,
+    "Ccol": 190,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 71
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 144.4,
+    "topDiff": -61.8,
+    "hCol": 854.6,
+    "hA": 648.5,
+    "A": 132,
+    "Ccol": 190,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 71
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 101.2,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 648.5,
+    "A": 132,
+    "Ccol": 190,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 71
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -930.9,
+    "topDiff": -1026.3,
+    "hCol": 946.5,
+    "hA": 851.1,
+    "A": 132,
+    "Ccol": 127,
+    "metodoLinhas": 11,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 168,
+      "w": 43
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 132,
+    "Ccol": 127,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -6.7,
+    "topDiff": -61.8,
+    "hCol": 703.5,
+    "hA": 648.5,
+    "A": 132,
+    "Ccol": 127,
+    "metodoLinhas": 5,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 164,
+  "T_depois": 101,
+  "resumo": 43,
+  "metodo": 58,
+  "C": 26
+ },
+ "ornithophora-radicans": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -1224,
+    "hCol": 1144.3,
+    "hA": 807.8,
+    "A": 127,
+    "Ccol": 194,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 252,
+      "w": 73
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 145.1,
+    "topDiff": -61.8,
+    "hCol": 832.8,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 194,
+    "metodoLinhas": 9,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 73
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 123.6,
+    "topDiff": -61.8,
+    "hCol": 811.4,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 194,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 130.5,
+      "w": 73
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -887.5,
+    "topDiff": -932.5,
+    "hCol": 852.8,
+    "hA": 807.8,
+    "A": 127,
+    "Ccol": 113,
+    "metodoLinhas": 8,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 147,
+      "w": 43
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 113,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 127,
+    "Ccol": 113,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 43
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 169,
+  "T_depois": 88,
+  "resumo": 43,
+  "metodo": 45,
+  "C": 25
+ },
+ "masdevallia-infracta": {
+  "antes": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -865.8,
+    "topDiff": -1248.2,
+    "hCol": 1168.4,
+    "hA": 786.1,
+    "A": 121,
+    "Ccol": 189,
+    "metodoLinhas": 17,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 273,
+      "w": 75
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": 145.4,
+    "topDiff": -61.8,
+    "hCol": 833.1,
+    "hA": 626,
+    "A": 121,
+    "Ccol": 189,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 75
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": 145.4,
+    "topDiff": -61.8,
+    "hCol": 833.1,
+    "hA": 626,
+    "A": 121,
+    "Ccol": 189,
+    "metodoLinhas": 8,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 152.3,
+      "w": 75
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "depois": {
+   "390": {
+    "wCol": 292.6,
+    "wA": 292.6,
+    "lhDesc": "21px",
+    "D": -865.8,
+    "topDiff": -915,
+    "hCol": 835.3,
+    "hA": 786.1,
+    "A": 121,
+    "Ccol": 104,
+    "metodoLinhas": 7,
+    "lh": 20.72,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 75.5,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 147,
+      "w": 38
+     }
+    ],
+    "stacked": true,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1280": {
+    "wCol": 557.4,
+    "wA": 557.4,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 121,
+    "Ccol": 104,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 38
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   },
+   "1440": {
+    "wCol": 583,
+    "wA": 583,
+    "lhDesc": "21.75px",
+    "D": -5.7,
+    "topDiff": -61.8,
+    "hCol": 682.1,
+    "hA": 626,
+    "A": 121,
+    "Ccol": 104,
+    "metodoLinhas": 4,
+    "lh": 21.46,
+    "outros": [
+     {
+      "cls": "v50-cabecalho",
+      "h": 49.8,
+      "w": 5
+     },
+     {
+      "cls": "v50-descricao",
+      "h": 87,
+      "w": 38
+     }
+    ],
+    "stacked": false,
+    "scrollX": false,
+    "imgsOk": true,
+    "stretch": "normal|start"
+   }
+  },
+  "T_antes": 167,
+  "T_depois": 82,
+  "resumo": 38,
+  "metodo": 44,
+  "C": 22
+ }
+}
