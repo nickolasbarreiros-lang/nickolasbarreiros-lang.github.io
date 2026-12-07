@@ -52,7 +52,7 @@ export const cochleanthesFlabelliformis = {
   "formasCultivo": {
     "perfilVisual": "epifita-sem-pseudobulbos-folhas-leque",
     "destaque": "Vaso plástico vasado",
-    "resumo": "A planta forma um leque de folhas sem pseudobulbos e tem raízes finas, que não devem secar por muito tempo nem ficar encharcadas. Um vaso plástico raso e bem perfurado segura a umidade sem saturar o substrato. Barro e cachepô de madeira funcionam em ambiente úmido e ventilado; a placa exige umidade muito alta. A ausência de órgãos volumosos de reserva torna especialmente importante evitar oscilações prolongadas na disponibilidade de água. O recipiente deve acompanhar a expansão lateral da planta.",
+    "resumo": "A planta forma um leque de folhas sem pseudobulbos e tem raízes finas, que não devem secar por muito tempo nem ficar encharcadas. Um vaso plástico raso e bem perfurado segura a umidade sem saturar o substrato. Barro e cachepô de madeira funcionam em ambiente úmido e ventilado; a placa exige umidade muito alta. Sem pseudobulbos de reserva, evite oscilações prolongadas de umidade. O recipiente deve acompanhar a expansão lateral da planta.",
     "metodos": [
       {
         "nome": "Vaso plástico vasado",

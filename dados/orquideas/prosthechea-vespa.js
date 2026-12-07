@@ -221,14 +221,14 @@ export const prosthecheaVespa = {
   "formasCultivo": {
     "perfilVisual": "epifita-ventilada",
     "destaque": "Vaso de Barro",
-    "resumo": "O crescimento por pseudobulbos favorece cultivo em recipiente firme e arejado, com espaço para a próxima frente de crescimento. O melhor momento de reenvasar é o surgimento de raízes novas; mudanças quando a planta está sem raízes ativas aumentam risco de desidratação e atrasam a floração. O barro oferece estabilidade à touceira e favorece a evaporação da água retida na mistura. O tamanho do recipiente deve acompanhar a massa radicular, permitindo que os novos pseudobulbos se desenvolvam sem exigir um volume excessivo de substrato.",
+    "resumo": "O crescimento por pseudobulbos favorece cultivo em recipiente firme e arejado, com espaço para a próxima frente de crescimento. O melhor momento de reenvasar é o surgimento de raízes novas; mudanças quando a planta está sem raízes ativas aumentam risco de desidratação e atrasam a floração. O barro oferece estabilidade à touceira e favorece a evaporação da água retida na mistura. O tamanho do recipiente deve acompanhar a massa radicular, sem volume excessivo de substrato.",
     "metodos": [
       {
         "nome": "Vaso de Barro",
         "asset": "prosthechea-vespa-cultivo-ideal",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Vaso de barro de tamanho justo com casca média, carvão e componentes minerais porosos. Os pseudobulbos permanecem acima da mistura e a frente de crescimento fica com espaço livre. Replantar preferencialmente quando surgirem novas raízes, evitando lesões no crescimento antigo. Confira os furos de drenagem antes da montagem e distribua os componentes sem pressioná-los contra as raízes. Se a touceira estiver instável, utilize um tutor temporário. Observe a umidade interna antes de repetir a rega, especialmente durante períodos chuvosos. Evite arrancar raízes aderidas ao barro durante a troca de recipiente."
+        "texto": "Vaso de barro de tamanho justo com casca média, carvão e componentes minerais porosos. Os pseudobulbos permanecem acima da mistura e a frente de crescimento fica com espaço livre. Confira os furos de drenagem antes da montagem e distribua os componentes sem pressioná-los contra as raízes. Se a touceira estiver instável, utilize um tutor temporário. Observe a umidade interna antes de repetir a rega, especialmente durante períodos chuvosos. Evite arrancar raízes aderidas ao barro durante a troca de recipiente."
       },
       {
         "nome": "Placa / tronco",
