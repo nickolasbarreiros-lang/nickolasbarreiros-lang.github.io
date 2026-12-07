@@ -62,7 +62,7 @@ export const cattleyaAmethystoglossaVarAurea = {
   "formasCultivo": {
     "perfilVisual": "epifita",
     "destaque": "Vaso de Barro",
-    "resumo": "Planta bifoliada de grande porte, com raízes que exigem aeração e firmeza. O barro favorece a estabilidade e a secagem do substrato. O peso do recipiente ajuda a evitar tombamentos provocados pelo desenvolvimento dos pseudobulbos e das folhas. A porosidade do material favorece a troca de umidade com o ambiente, desde que os componentes internos permaneçam soltos. A escolha deve considerar o tamanho da touceira e a direção dos novos crescimentos, evitando recipientes excessivamente grandes que dificultem o controle hídrico.",
+    "resumo": "Bifoliada de grande porte, necessita de raízes aeradas e sustentação firme. O barro oferece estabilidade e favorece a evaporação. Evite recipientes excessivamente grandes.",
     "metodos": [
       {
         "nome": "Vaso de Barro",
