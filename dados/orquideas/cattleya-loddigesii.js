@@ -41,14 +41,14 @@ export const cattleyaLoddigesii = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro e vaso plástico vasado são opções; o barro é o principal por secar também pelas laterais. Cestos e placas também funcionam quando há umidade suficiente. Em qualquer opção, mantenha drenagem livre, firme bem a planta e replante apenas quando surgirem raízes novas. O peso do recipiente ajuda a sustentar os pseudobulbos e sua porosidade contribui para a evaporação. A escolha deve acompanhar a expansão do rizoma e a estrutura da mistura.",
+    "resumo": "Vaso de barro e vaso plástico vasado são opções; o barro é o principal por secar também pelas laterais. Cestos e placas também funcionam quando há umidade suficiente. Em qualquer opção, mantenha drenagem livre, firme bem a planta e replante apenas quando surgirem raízes novas. O peso sustenta os pseudobulbos e a porosidade favorece a evaporação. Reserve espaço para o avanço do rizoma. Ajuste as regas à ventilação e à secagem da mistura.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
             "asset": "vaso-barro",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "A terracota oferece estabilidade e evaporação pelas paredes; o vaso deve ter tamanho proporcional e mistura bem drenante. Escolha um vaso firme, com aberturas de drenagem livres e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Observe a secagem interna antes de repetir a rega e ajuste a frequência conforme a evaporação. Preserve as raízes saudáveis aderidas às paredes durante a troca do recipiente."
+            "texto": "A terracota oferece estabilidade e evaporação pelas paredes; o vaso deve ter tamanho proporcional e mistura bem drenante. Escolha um vaso firme, com aberturas de drenagem livres e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Observe a secagem interna antes de repetir a rega e ajuste a frequência conforme a evaporação. Preserve as raízes saudáveis aderidas às paredes durante a troca do recipiente; se necessário, quebre o vaso antigo."
         },
         {
             "nome": "Cachepô de Madeira",
