@@ -39,7 +39,7 @@ export const bulbophyllumRothschildianum = {
                 "nome": "Cachepô de Madeira",
                 "asset": "cesto-madeira",
                 "estrelas": null, "status": "Alternativa provisória",
-                "texto": "Acomoda o rizoma horizontal e permite a saída das flores; exige reserva de umidade e regas regulares. Escolha um cesto raso e resistente, com espaço lateral para a expansão da planta. Posicione os segmentos antigos próximos à borda e mantenha o rizoma superficial. Distribua a mistura indicada de maneira solta, preservando as aberturas do recipiente. Fixe a planta delicadamente até que as raízes ofereçam sustentação. Observe a umidade interna antes de repetir a rega e ajuste a frequência conforme o calor. Instale o cesto em posição que deixe espaço livre para as inflorescências e permita inspeção regular da touceira e das raízes finas."
+                "texto": "Acomoda o rizoma horizontal e permite a saída das flores; exige reserva de umidade e regas regulares. Escolha um cesto raso e resistente, com espaço lateral para a expansão da planta. Posicione os segmentos antigos próximos à borda e mantenha o rizoma superficial. Distribua a mistura indicada de maneira solta, preservando as aberturas do recipiente. Fixe a planta delicadamente até que as raízes ofereçam sustentação. Observe a umidade interna antes de repetir a rega e ajuste a frequência conforme o calor e a ventilação. Instale o cesto em posição que deixe espaço livre para as inflorescências e permita inspeção regular da touceira e das raízes finas."
             },
             {
                 "nome": "Vaso plástico vasado",

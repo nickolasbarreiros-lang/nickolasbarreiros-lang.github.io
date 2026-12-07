@@ -48,7 +48,7 @@ export const cattleyaChocolateDrop = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso plástico vasado",
-    "resumo": "O vaso plástico vasado é a opção principal: favorece a aeração e conserva alguma umidade. Use recipiente proporcional às raízes e ao avanço do rizoma. Fixe a planta e replante durante a emissão de raízes novas.",
+    "resumo": "O vaso plástico vasado é a opção principal: favorece a aeração e conserva alguma umidade. Use recipiente proporcional às raízes e ao avanço do rizoma. Fixe a planta e replante durante a emissão de raízes novas. O plástico retém mais umidade que o barro; espace as regas em dias frios.",
     "metodos": [
         {
             "nome": "Vaso de Barro",

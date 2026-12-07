@@ -40,7 +40,7 @@ export const cattleyaLueddemannianaTipo = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
-    "resumo": "O cachepô de madeira é prioritário. A estrutura aberta ventila as raízes e evita água acumulada junto ao rizoma. Use madeira resistente, com espaço para novos crescimentos, e ajuste as regas à secagem.",
+    "resumo": "O cachepô de madeira é prioritário. A estrutura aberta ventila as raízes e evita água acumulada junto ao rizoma. Use madeira resistente, com espaço para novos crescimentos, e ajuste as regas à secagem. Em clima seco, o cesto pode exigir regas mais frequentes que o vaso.",
     "metodos": [
         {
             "nome": "Cachepô de Madeira",
