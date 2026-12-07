@@ -38,7 +38,7 @@ export const cattleyaAclandiaeTipo = {
     adubacao: "🌿 Orgânica: Bokashi ou Himitsu (Alternativa: torta de mamona + farinha de osso), em porta-adubo ou aplicado longe dos brotos e raízes. 1 colher de chá (vaso pequeno, até cerca de 0,5 L) ou 1 colher de sopa (vaso grande, 1 L ou mais). <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: Não recomendada: o adubo de liberação lenta concentra sais perto das raízes finas desta planta.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20: 1 g (½ colher de café rasa) por litro de água. Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. \n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante crescimento ativo, regue generosamente e permita secagem muito rápida, com forte circulação de ar. Plantas montadas podem exigir regas frequentes no verão quente. No período de menor atividade, aumente os intervalos e reproduza uma estação relativamente mais seca, mas não deixe pseudobulbos desidratarem severamente. A regra é água abundante quando ativa e secagem rápida sempre.",
     suporte: "🥇 Cachepô/cesto de madeira pequeno, raso e muito aberto, com raízes ventiladas e regas monitoradas.\n🥈 Placa de cortiça natural ou galho de casca rugosa, especialmente com regas frequentes.\n🥉 Árvore viva de casca rugosa, em posição luminosa e ventilada.",
-    substrato: ["Casca de pinus grossa + brita fina + carvão vegetal","Casca de pinus grossa + carvão vegetal + perlita grossa"],
+    substrato: ["Casca de pinus grossa + carvão vegetal","Casca de pinus grossa + carvão vegetal + perlita grossa"],
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Cachepô de Madeira",
@@ -76,10 +76,10 @@ export const cattleyaAclandiaeTipo = {
 },
     substratoVisual: {
     "titulo": "Substrato ideal",
-    "contexto": "Mistura alternativa para vaso",
-    "resumo": "Cachepô aberto ou placa continuam preferenciais; para vaso perfurado, referência genérica de casca grossa e carvão.",
-    "justificativa": "Cattleya aclandiae se beneficia de raízes muito ventiladas e secagem perceptível entre regas. Pode ser cultivada em placa ou em recipiente bastante perfurado. Na mistura para vaso, a casca de pinus grossa oferece sustentação e o carvão vegetal horticultural ajuda a manter espaços de ar. Evite compactação e ajuste a frequência das regas conforme a secagem das raízes.",
-    "receitaTexto": "83,3% casca de pinus grossa + 16,7% carvão vegetal horticultural.",
+    "contexto": "Mistura alternativa para cachepô raso ou vaso perfurado; montagem aberta sem preenchimento volumétrico é preferencial.",
+    "resumo": "A montagem aberta favorece a expansão das raízes. Quando necessário, pinus grosso, carvão e brita formam uma mistura de secagem rápida com menor fração orgânica degradável.",
+    "justificativa": "O hábito rastejante desta espécie favorece placas e cestos rasos, com raízes livres e ventiladas. Para recipientes que necessitem de preenchimento, o pinus grosso oferece apoio, o carvão preserva espaços de ar e a brita acrescenta estabilidade mineral. A mistura não deve cobrir o rizoma nem impedir a expansão das raízes. Em ambiente quente, ajuste a rega à secagem efetiva, especialmente durante a brotação. A proporção proposta é uma estimativa técnica, não uma receita experimentalmente validada para a espécie.",
+    "receitaTexto": "50% casca de pinus grossa + 30% carvão vegetal horticultural grosso + 20% brita.",
     "perfil": [
         "Raízes epífitas grossas",
         "Montagem ventilada",
@@ -87,11 +87,30 @@ export const cattleyaAclandiaeTipo = {
         "Rega conforme suporte"
     ],
     "itens": [
-        { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "83,3%", "nota": "estrutura e drenagem", "finalidade": "Mantém a mistura aberta, permitindo aeração e secagem radicular." },
-        { "asset": "carvao-vegetal", "nome": "Carvão vegetal horticultural", "proporcao": "16,7%", "nota": "aeração complementar", "finalidade": "Complementa a casca na proporção institucional 5:1." }
+        {
+            "asset": "casca-pinus",
+            "nome": "Casca de pinus grossa",
+            "proporcao": "50%",
+            "nota": "estrutura",
+            "finalidade": "Oferece apoio às raízes e espaços de ar, desde que as partículas permaneçam grossas e não estejam em decomposição."
+        },
+        {
+            "asset": "carvao-vegetal",
+            "nome": "Carvão vegetal horticultural grosso",
+            "proporcao": "30%",
+            "nota": "aeração",
+            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, preservando espaços de ar quando a mistura não é compactada."
+        },
+        {
+            "asset": "brita",
+            "nome": "Brita",
+            "proporcao": "20%",
+            "nota": "estabilidade",
+            "finalidade": "Acrescenta estabilidade mineral e peso ao recipiente; escolha partículas compatíveis com o tamanho das raízes e a drenagem."
+        }
     ],
-    "alerta": "Cultivo principal em cesto aberto ou placa/tronco; não cobrir as raízes com mistura compacta.",
-    "notaEvidencia": "MACS 1.1: POWO aceita Cattleya aclandiae como epífita. Quatro fontes comerciais brasileiras citadas anteriormente, sem reconfirmação integral nesta revisão: Orquidário 4 Estações (cachepô com pinus ou placa), Orquidário Thomes (suportes ventilados), Orquídeas & Cia (pinus grosso e brita) e Orquidário Matsuoka (toco ou substrato genérico em variedade Nigrescens). Missouri Botanical Garden documenta genericamente 5 partes de casca de abeto média para 1 de carvão horticultural para Cattleyas e outras simpodiais (a troca por pinus grosso é adaptação, não receita literal): https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/repotting-cattleya-and-other-sympodial-orchids . AOS recomenda casca grossa e secagem entre regas. Proporção 83,3/16,7 documentada em nível de grupo com abeto médio, adaptada para pinus grosso nesta ficha e NÃO HOMOLOGADA experimentalmente para esta espécie; alternativas qualitativas sem percentuais publicados. Escores 91/100 e 86/100 não foram validados em ensaio; meta 25 produtores não atingida."
+    "alerta": "Não preencha placas ou cachepôs abertos desnecessariamente. Evite brita pulverulenta, partículas finas e acúmulo de água. Em montagem aberta, acompanhe a hidratação durante o crescimento e aumente a frequência das regas quando necessário.",
+    "notaEvidencia": "MACS 1.2 preliminar. AOS recomenda placas, recipientes rasos ou cestos rasos especificamente para aclandiae: https://www.aos.org/explore/cattleya ; habitat costeiro ventilado: https://www.aos.org/the-bifoliate-cattleyas-beginners-handbook-xviii . Comparadas montagem sem mistura, pinus/carvão/brita 50/30/20, pinus/carvão 85/15 e pinus/carvão/coco 60/20/20. Montagem preferencial; primeira mistura é alternativa editorial para recipiente, não ensaio. Coco pode aumentar retenção; turfa e esfagno não prioritários. Aos 12/24/36 meses monitorar degradação do pinus, sem dados longitudinais específicos. Notas individuais, cobertura e meta 25 fornecedores pendentes. Não ativar modelo MACS-1.2."
 },
     errosComuns: [
     "Usar vaso grande e pouco ventilado.",
