@@ -69,7 +69,7 @@ export const cattleyaAmethystoglossaVarAurea = {
         "asset": "vaso-barro",
         "estrelas": 5,
         "status": "Ideal",
-        "texto": "Escolha vaso perfurado, proporcional às raízes e com espaço para o avanço do rizoma. Mantenha a base superficial e os brotos livres. Use a mistura indicada sem compactar e instale tutor se necessário. Observe a secagem antes de regar. Reenvase durante a emissão de raízes novas, preservando as aderidas ao barro."
+        "texto": "Dá estabilidade aos pseudobulbos altos e permite boa secagem; fixe a planta até enraizar. Selecione um vaso proporcional à massa radicular, com furos de drenagem desobstruídos e espaço à frente do rizoma. Acomode os pseudobulbos antigos próximos à borda, mantendo a base superficial e os novos brotos livres. Utilize a mistura drenante indicada na ficha, sem pressionar os componentes ao redor das raízes. Se necessário, instale um tutor firme para evitar movimentos durante o enraizamento. Observe a secagem interna antes de repetir a rega. Prefira reenvasar quando surgirem novas pontas radiculares, evitando romper raízes saudáveis aderidas ao barro."
       },
       {
         "nome": "Vaso plástico vasado",

@@ -44,14 +44,14 @@ export const cattleyaGuttataVarCoerulea = {
     formasCultivo: {
     "perfilVisual": "cattleya",
     "destaque": "Vaso de Barro",
-    "resumo": "Vaso de barro, cachepô de madeira e vaso plástico vasado favorecem a aeração. Prefira recipiente pesado ou bem fixado para evitar tombamentos. Dimensione conforme o rizoma e as raízes.",
+    "resumo": "Vaso de barro, cachepô de madeira e vaso plástico vasado oferecem boa aeração; a escolha depende da estabilidade da touceira e da secagem. Prefira recipiente pesado ou bem fixado, pois as plantas altas podem tombar, e mantenha o rizoma sobre a mistura. Dimensione conforme o rizoma e as raízes.",
     "metodos": [
         {
             "nome": "Vaso de Barro",
             "asset": "vaso-barro",
             "estrelas": null,
             "status": "Mais indicada na ficha",
-            "texto": "A terracota oferece estabilidade e evaporação pelas paredes; o vaso deve ter tamanho proporcional e mistura bem drenante. Escolha um vaso firme, com aberturas de drenagem desobstruídas e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira caso esteja instável durante o enraizamento. Observe a secagem interna antes de repetir a rega e confira a estabilidade do conjunto. Preserve as raízes saudáveis aderidas às paredes durante eventuais trocas do recipiente."
+            "texto": "A terracota oferece estabilidade e evaporação pelas paredes; o vaso deve ter tamanho proporcional e mistura bem drenante. Escolha um vaso firme, com aberturas de drenagem desobstruídas e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha sem compactar as raízes. Fixe a touceira com tutor caso esteja instável durante o enraizamento. Observe a secagem interna antes de repetir a rega e confira a estabilidade do conjunto. Preserve as raízes saudáveis aderidas às paredes durante eventuais trocas do recipiente."
         },
         {
             "nome": "Cachepô de Madeira",

@@ -45,7 +45,7 @@ export const cattliantheCttJewelBox = {
     "formasCultivo": {
         "perfilVisual": "cattleya",
         "destaque": "Vaso de Barro",
-        "resumo": "Híbrido vigoroso que forma touceiras. Prefere vaso perfurado, raízes aeradas e espaço para poucas frentes novas. O barro oferece sustentação e favorece a evaporação.",
+        "resumo": "Híbrido vigoroso que forma touceiras e prefere boa sustentação, raízes aeradas e espaço para poucas frentes novas. O vaso perfurado é a forma principal, pois sustenta a touceira e facilita as regas. Ajuste o tamanho às raízes e evite recipientes que permaneçam molhados por muitos dias. A porosidade do barro favorece a evaporação e seu peso ajuda a sustentar os pseudobulbos. A escolha deve considerar a direção de avanço do rizoma e a ventilação disponível.",
         "metodos": [
             { "nome": "Vaso de Barro", "asset": "vaso-barro", "estrelas": 5, "status": "Mais recomendado na ficha", "texto": "Escolha vaso pouco maior que a touceira. Posicione os pseudobulbos antigos junto à borda, mantendo o rizoma superficial e espaço para novos brotos. Distribua a mistura indicada sem compactar. Fixe a planta durante o enraizamento, regue com drenagem livre e confira a secagem interna. Preserve as raízes aderidas ao reenvasar." },
             { "nome": "Vaso plástico vasado", "asset": "vaso-plastico-vasado", "estrelas": 5, "status": "Muito recomendado", "texto": "Alternativa leve e ventilada, desde que haja muitos furos e mistura de granulometria média a grossa. Observe a secagem interna." },
