@@ -19,12 +19,12 @@ export const maxillariaBrasiliensis = {
         "imagens/Maxillaria brasiliensis/Maxillaria brasiliensis3.jpg",
         "imagens/Maxillaria brasiliensis/Maxillaria brasiliensis4.jpg"
     ],
-    descricao: "Uma Maxillaria brasileira discreta e elegante, que recompensa o cultivo atento com flores cerosas de aproximadamente 2,5 cm. Forma touceiras compactas e prefere permanecer estável por vários ciclos, sem divisões frequentes. Apesar do aspecto robusto da planta, suas raízes são finas e pouco tolerantes a substrato velho ou abafado. Por isso, o melhor resultado vem de vaso pequeno, mistura arejada e regas regulares acompanhadas de rápida drenagem.",
+    descricao: "Orquídea epífita brasileira de crescimento simpodial, com pseudobulbos e folhas alongadas, formando touceiras estabelecidas. Produz flores solitárias, cerosas, amarelo-esverdeadas, com labelo alaranjado pontuado de castanho. As raízes requerem aeração e umidade equilibrada; evite substrato degradado, divisões frequentes e recipientes desproporcionais à touceira.",
     origem: "Brasil",
-    regiao: "Brasil · registros em formações tropicais e subtropicais",
-    habitat: "Epífita · florestas úmidas, inclusive matas ciliares.",
+    regiao: "Brasil · registros em florestas do Nordeste, Sudeste e Sul, inclusive regiões litorâneas.",
+    habitat: "Epífita de ambientes florestais, incluindo restingas arborizadas e florestas úmidas e estacionais. A ocorrência em baixadas e serras indica amplitude ambiental; limites altitudinais ainda não consolidados.",
     clima: "Quente a fresco · umidade regular e ventilação.",
-    climaFloracao: "Gosta de clima quente a intermediário, luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, desde que protegida de temperaturas extremas. A floração depende de novos crescimentos maduros e raízes saudáveis. Mantenha regas regulares durante a fase ativa e diminua um pouco a frequência quando a planta desacelerar. Não precisa de repouso seco rigoroso; touceiras bem estabelecidas costumam florescer melhor.",
+    climaFloracao: "O verão é a época preferencial indicativa de floração. Em cultivo, pode florescer em outras estações. No litoral quente, proteja as raízes do superaquecimento e mantenha ventilação e luz filtrada. Na montanha, ajuste as regas à menor evaporação em períodos frios. Não há comprovação de quebra térmica obrigatória nem necessidade de repouso seco rigoroso. Preserve os crescimentos maduros e as raízes saudáveis.",
     iluminacao: {
         sombrite: "50% a 60%",
         solDireto: "Permitido com restrição",
@@ -32,7 +32,7 @@ export const maxillariaBrasiliensis = {
         observacoes: "Prefere luminosidade moderada a intensa e filtrada, com boa ventilação. Um sombrite de 50% a 60% é uma referência inicial. Depois de aclimatada, admite sol muito suave somente no início da manhã, evitando o sol forte e o aquecimento das folhas. Folhas firmes, de verde médio, sugerem equilíbrio; folhagem muito escura e crescimento frouxo podem indicar pouca luz. Amarelecimento intenso e manchas secas pedem maior proteção. Ajuste a exposição gradualmente.",
         seloLuz: "amarelo"
     },
-    floracao: "Pode florescer em diferentes épocas do ano, com registro em novembro e possibilidade de floração também no outono. As hastes laterais curtas produzem uma flor cada, embora plantas adultas possam apresentar várias hastes floridas ao mesmo tempo. As flores são cerosas, com aproximadamente 1,5 a 2,5 cm, sépalas e pétalas amarelo-esverdeadas e labelo alaranjado pontuado de castanho. O perfume é pouco conhecido, assim como a duração das flores.",
+    floracao: "Floração preferencial indicativa no verão, entre dezembro e março, com possibilidade de florescer praticamente o ano inteiro em cultivo. As inflorescências laterais produzem uma flor cada; touceiras adultas podem emitir várias hastes. As flores são cerosas, amarelo-esverdeadas, com labelo alaranjado pontuado de castanho. Algumas podem apresentar cleistogamia, com autopolinização sem abertura completa. Perfume e duração ainda não estão suficientemente documentados.",
     adubacao: "🌿 Orgânica: Bokashi ou Himitsu (Alternativa: torta de mamona + farinha de osso), em porta-adubo ou aplicado longe dos brotos e raízes. 1 colher de chá (vaso pequeno, até cerca de 0,5 L) ou 1 colher de sopa (vaso grande, 1 L ou mais). <strong>Período:</strong> retire o adubo antigo e aplique uma nova dose 90 dias após a aplicação anterior.\n🧪 Mineral / Liberação lenta: FORTH Cote 15-09-12 5M, 2 g (½ colher de café) por vaso, em porta-adubo ou aplicado longe das raízes e dos brotos. <strong>Período:</strong> avalie a reposição a cada cinco meses após a aplicação.\n💧 Foliar / Líquido: FORTH Orquídeas Manutenção 20-20-20: 1 g (½ colher de café rasa) por litro de água. Hidrate previamente as raízes e aplique na face inferior das folhas. <strong>Período:</strong> repita a aplicação a cada 15 dias. Lave o substrato mensalmente com água pura.\n🌱 Bioestimulantes / Raízes: <strong>SeaCrop</strong> (1 mL por litro de água, a cada 15 dias) ou <strong>Rootex</strong> (0,5 g por litro de água, a cada 30 dias). Aplique nas raízes utilizando <strong>apenas um</strong> dos produtos (nunca simultaneamente).",
     rega: "Durante o crescimento, regue quando a mistura estiver próxima da secagem, mantendo umidade regular sem saturação prolongada. Depois da maturação, aumente discretamente o intervalo entre regas. Em períodos frios, úmidos ou nublados, ajuste a frequência à menor evaporação. Pseudobulbos enrugando enquanto o substrato continua molhado são sinal para verificar as raízes, não para aumentar automaticamente a rega.",
     suporte: "🥇 Vaso de barro pequeno e bem furado.\n🥈 Cachepô de madeira vazado.\n🥉 Placa de madeira ou cortiça apenas em ambiente com umidade suficiente para evitar desidratação rápida. O recipiente deve acomodar poucos novos crescimentos, sem grande volume de substrato no centro.",
@@ -42,7 +42,7 @@ export const maxillariaBrasiliensis = {
         destaque: "Vaso de Barro",
         resumo: "Epífita compacta de raízes finas e sensíveis a abafamento. Prefere vaso pequeno e bem furado, mistura aerada com umidade moderada e estabilidade da touceira. A porosidade do barro contribui para a evaporação e o peso do recipiente ajuda a manter a planta firme. O tamanho deve acompanhar a expansão dos pseudobulbos e o volume radicular. A escolha depende da estrutura da mistura, da ventilação disponível e da velocidade de secagem.",
         metodos: [
-            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Mais recomendado na ficha", texto: "Vaso pequeno e muito perfurado, apenas um pouco maior que a touceira, para secagem uniforme. Escolha um recipiente proporcional à touceira, com aberturas de drenagem desobstruídas e espaço para os próximos crescimentos. Posicione os pseudobulbos antigos próximos à borda e mantenha o rizoma superficial. Distribua os componentes indicados na ficha delicadamente, sem comprimir as raízes finas. Fixe a planta caso esteja instável durante o enraizamento. Regue uniformemente e observe a umidade interna antes de repetir a hidratação. Preserve as raízes saudáveis aderidas às paredes ao trocar o recipiente." },
+            { nome: "Vaso de Barro", asset: "vaso-barro", estrelas: null, status: "Mais recomendado na ficha", texto: "Escolha vaso de barro pequeno e perfurado, proporcional à touceira. Posicione o rizoma superficialmente, com espaço para novos crescimentos. Distribua o substrato sem comprimir as raízes e fixe a planta se necessário. Regue abundantemente, deixando o excesso escorrer. Replante quando houver emissão de raízes novas." },
             { nome: "Cachepô de Madeira", asset: "cesto-madeira", estrelas: null, status: "Alternativa", texto: "Cachepô vazado com mistura de partículas médias e umidade regular." },
             { nome: "Placa / tronco", asset: "placa-tronco", estrelas: null, status: "Uso condicional", texto: "Cortiça ou madeira durável somente com umidade ambiental e regas suficientes para evitar desidratação rápida." },
             { nome: "Vaso plástico vasado", asset: "vaso-plastico-vasado", estrelas: null, status: "Alternativa", texto: "Vaso pequeno e muito vazado, sem substrato compacto ou centro permanentemente úmido." }
@@ -80,7 +80,7 @@ export const maxillariaBrasiliensis = {
     "Exagerar no nitrogênio da adubação.",
     "Impor seca prolongada no crescimento."
 ],
-    dica: "🏆 Esta Maxillaria costuma responder melhor à estabilidade do que a mudanças frequentes de vaso. Preserve a touceira e replante apenas quando surgirem raízes novas, escolhendo recipiente proporcional ao volume atual. Mantenha o rizoma superficial e use substrato arejado, capaz de receber regas abundantes sem permanecer encharcado. Evite divisões pequenas e vasos grandes demais, que secam lentamente no centro. Observe a firmeza dos pseudobulbos e o crescimento radicular para ajustar a água; uma touceira estabelecida favorece florações regulares.",
+    dica: "🏆 Não confunda a ausência de flores completamente abertas com dificuldade de floração. Esta espécie pode produzir flores cleistógamas, capazes de realizar autopolinização sem abertura completa. Preserve touceiras adultas, mantenha o rizoma superficial e ofereça luminosidade filtrada, ventilação constante e umidade equilibrada. Evite impor repouso seco para estimular a floração. Em regiões litorâneas quentes, proteja as raízes do superaquecimento e acompanhe o desenvolvimento das novas brotações.",
     revisaoCientificaIAR: {
         "nome": "Maxillaria brasiliensis",
         "statusTaxonomico": "Espécie/nome infraespecífico tratado como aceito na revisão taxonômica de referência.",
@@ -100,7 +100,7 @@ export const maxillariaBrasiliensis = {
     indiceDificuldadeCultivo: {
         "versao": "IDC 3.2 — selo por facilidade",
         "escala": "dificuldade",
-        "indice": 25,
+        "indice": 22.5,
         "classificacao": "Muito Fácil",
         "cultivoEstrelas": 5,
         "criterios": {
@@ -129,7 +129,7 @@ export const maxillariaBrasiliensis = {
                 "peso": 10
             },
             "sazonalidade": {
-                "notaDificuldade": 2,
+                "notaDificuldade": 1,
                 "peso": 10
             },
             "floracao": {
@@ -150,15 +150,15 @@ export const maxillariaBrasiliensis = {
         "escala": "compatibilidade regional",
         "metodo": "notas atribuídas manualmente após confronto das fontes botânicas e horticulturais; não derivadas do texto da ficha",
         "litoralQuente": {
-            "indice": 47,
-            "estrelas": 3,
+            "indice": 86,
+            "estrelas": 4,
             "fatores": {
                 "habitatNatural": {
-                    "nota": 2,
+                    "nota": 5,
                     "peso": 30
                 },
                 "temperatura": {
-                    "nota": 2,
+                    "nota": 4,
                     "peso": 30
                 },
                 "aguaUmidade": {
@@ -170,7 +170,7 @@ export const maxillariaBrasiliensis = {
                     "peso": 5
                 },
                 "luminosidade": {
-                    "nota": 3,
+                    "nota": 4,
                     "peso": 5
                 },
                 "sazonalidade": {
@@ -178,21 +178,21 @@ export const maxillariaBrasiliensis = {
                     "peso": 5
                 },
                 "floracao": {
-                    "nota": 2,
+                    "nota": 4,
                     "peso": 20
                 }
             }
         },
         "montanhaFrio": {
-            "indice": 96,
-            "estrelas": 5,
+            "indice": 80,
+            "estrelas": 4,
             "fatores": {
                 "habitatNatural": {
-                    "nota": 5,
+                    "nota": 4,
                     "peso": 30
                 },
                 "temperatura": {
-                    "nota": 5,
+                    "nota": 4,
                     "peso": 30
                 },
                 "aguaUmidade": {
@@ -212,17 +212,17 @@ export const maxillariaBrasiliensis = {
                     "peso": 5
                 },
                 "floracao": {
-                    "nota": 5,
+                    "nota": 4,
                     "peso": 20
                 }
             }
         }
     },
         adaptacaoRegional: {
-        litoralQuente: { texto: "Adaptação moderada ao litoral quente, desde que protegida de temperaturas extremas. Cultive com ventilação constante, vaso justo e substrato estrutural, e evite retenção prolongada de água no centro do vaso. A floração depende de novos crescimentos maduros e raízes saudáveis." },
-        montanhaFrio: { texto: "Excelente adaptação em clima de montanha. Durante semanas frias e úmidas, aumente o intervalo entre regas, mantendo circulação de ar e sem impor seca prolongada. A floração depende de novos crescimentos maduros e raízes saudáveis, com luz filtrada e boa ventilação." }
+        litoralQuente: { texto: "Boa adaptação potencial ao litoral quente, com proteção contra superaquecimento, ventilação constante e umidade equilibrada. A ocorrência natural em restingas arborizadas sustenta essa avaliação, sem garantir floração sob calor extremo." },
+        montanhaFrio: { texto: "Boa adaptação potencial em clima de montanha, com luz filtrada e ventilação. Durante semanas frias e úmidas, aumente o intervalo entre regas sem impor seca prolongada." }
     },
-    mesesFloracao: [11],
+    mesesFloracao: [12, 1, 2, 3],
     mesesFloracaoIndicativos: true,
     "selosCultivo": {
         "rega": { "nivel": "frequente", "regime": "reduzir-repouso" },
