@@ -56,9 +56,9 @@ export const dryadellaLiliputiana = {
     substratoVisual: {
         titulo: "Substrato ideal",
         contexto: "Montagem principal com fina camada de esfagno; proposta para vaso miniatura ou cachepô",
-        resumo: "Em vaso raso, pinus fino, carvão pequeno e esfagno solto em partes iguais; manter umidade sem saturar raízes delicadas.",
+        resumo: "Mistura de casca de pinus fina, carvão vegetal pequeno, esfagno de fibra longa solto, com percentuais inteiros aproximados da referência original em partes iguais.",
         justificativa: "Dryadella lilliputiana pode ser montada em placa ou tronco com uma pequena quantidade de esfagno sob as raízes, desde que receba umidade frequente e boa ventilação. Em vaso miniatura raso, a casca de pinus fina oferece apoio, o carvão vegetal pequeno favorece a aeração e o esfagno solto conserva umidade. Evite compactação e não deixe a mistura permanecer saturada.",
-        receitaTexto: "Partes iguais (1:1:1 em volume): 33,3% casca de pinus fina + 33,3% carvão vegetal pequeno + 33,4% esfagno de fibra longa solto (arredondamento para totalizar 100%).",
+        receitaTexto: "35% casca de pinus fina + 30% carvão vegetal pequeno + 35% esfagno de fibra longa solto.",
         perfil: ["Micro-orquídea montana", "Sem pseudobulbos", "Raízes delicadas", "Umidade frequente", "Noites amenas"],
         comportamento: [
             { nome: "Retenção", valor: 4, icone: "💧" },
@@ -67,12 +67,12 @@ export const dryadellaLiliputiana = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "33,3%", nota: "estrutura", finalidade: "Oferece apoio às raízes finas sem compactação." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "33,3%", nota: "aeração", finalidade: "Complementa a porosidade da mistura em recipiente raso." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "33,4%", nota: "reserva hídrica", finalidade: "Mantém umidade entre regas; utilizar sem compressão junto ao rizoma." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "35%", nota: "estrutura", finalidade: "Oferece apoio às raízes finas sem compactação." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal pequeno", proporcao: "30%", nota: "aeração", finalidade: "Complementa a porosidade da mistura em recipiente raso." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "35%", nota: "reserva hídrica", finalidade: "Mantém umidade entre regas; utilizar sem compressão junto ao rizoma." }
         ],
         alerta: "Evitar noites quentes e abafadas, esfagno compactado ou encharcado, secagem por vários dias e divisão da touceira. Água em excesso não compensa temperatura elevada.",
-        notaEvidencia: "MACS 1.1: POWO/Kew aceita Dryadella lilliputiana; revisão taxonômica brasileira (Rodriguésia, 2024) documenta hábito epífito, sem testar substratos. Orquidário Matsuoka recomenda montagem em toco, sem proporções. O blog Orquídeas Encanto e Paixão publica para esta espécie vaso raso com partes iguais de pinus, carvão e esfagno: https://orquideasjph.wordpress.com/2018/12/09/dryadella-liliputiana/ . Proporção volumétrica 1:1:1 (33,3/33,3/33,4 após arredondamento) é orientação específica de blog de cultivo, NÃO homologação experimental. Uma fonte comercial brasileira da espécie (Orquidário Matsuoka) e uma fonte brasileira de orientação de cultivo (blog Orquídeas Encanto e Paixão) identificadas; somente o blog apresenta receita em partes iguais. Não equivale a duas receitas de produtores nem atinge a meta de 25. Alternativas qualitativas sem percentuais publicados; estrelas provisórias."
+        notaEvidencia: "MACS 1.1: POWO/Kew aceita Dryadella lilliputiana; revisão taxonômica brasileira (Rodriguésia, 2024) documenta hábito epífito, sem testar substratos. Orquidário Matsuoka recomenda montagem em toco, sem proporções. O blog Orquídeas Encanto e Paixão publica para esta espécie vaso raso com partes iguais de pinus, carvão e esfagno: https://orquideasjph.wordpress.com/2018/12/09/dryadella-liliputiana/ . Proporção volumétrica 1:1:1 (33,3/33,3/33,4 após arredondamento) é orientação específica de blog de cultivo, NÃO homologação experimental. Uma fonte comercial brasileira da espécie (Orquidário Matsuoka) e uma fonte brasileira de orientação de cultivo (blog Orquídeas Encanto e Paixão) identificadas; somente o blog apresenta receita em partes iguais. Não equivale a duas receitas de produtores nem atinge a meta de 25. Alternativas qualitativas sem percentuais publicados; estrelas provisórias. Padronização editorial posterior: 35/30/35% na ordem dos ingredientes, aproximação da referência 1:1:1, não proporção publicada nem homologada. Preservada a reserva de umidade do esfagno, reduzindo ligeiramente a fração de carvão. Indicadores físicos permanecem estimativas."
     },
     errosComuns: [
     "Manter a planta em noites quentes e abafadas.",
