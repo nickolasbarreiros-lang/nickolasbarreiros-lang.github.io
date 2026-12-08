@@ -52,9 +52,9 @@ export const miltoniaRegnellii = {
     substratoVisual: {
         titulo: "Substrato ideal",
         contexto: "Mistura de retenção moderada para vaso pequeno e bem ventilado",
-        resumo: "Partes iguais de casca de pinus, esfagno solto e carvão vegetal, conforme recomendação brasileira específica para a espécie.",
+        resumo: "Mistura de casca de pinus média, esfagno de fibra longa solto, carvão vegetal, com percentuais inteiros aproximados da referência original em partes iguais.",
         justificativa: "Miltonia regnellii se beneficia de umidade regular e raízes bem ventiladas. A casca de pinus média oferece apoio, o esfagno de fibra longa solto conserva umidade e o carvão vegetal ajuda a manter espaços de ar. Distribua os materiais sem compactar o esfagno e observe a secagem no centro do recipiente para ajustar as regas.",
-        receitaTexto: "Recomendação horticultural específica, sem ensaio experimental na espécie pura: 1/3 casca de pinus média + 1/3 esfagno de fibra longa solto + 1/3 carvão vegetal (partes iguais em volume; cerca de 33,3% cada).",
+        receitaTexto: "35% casca de pinus média + 35% esfagno de fibra longa solto + 30% carvão vegetal.",
         perfil: ["Epífita simpodial", "Raízes finas", "Pseudobulbos comprimidos", "Umidade regular", "Boa ventilação"],
         comportamento: [
             { nome: "Retenção", valor: 4, icone: "💧" },
@@ -63,12 +63,12 @@ export const miltoniaRegnellii = {
             { nome: "Compactação", valor: 3, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "1/3", nota: "estrutura", finalidade: "Sustenta raízes e mantém espaços de ar." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "1/3", nota: "reserva hídrica", finalidade: "Retém umidade; aplicar sem compactar." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "1/3", nota: "drenagem", finalidade: "Oferece estrutura rígida e porosidade." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta raízes e mantém espaços de ar." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "35%", nota: "reserva hídrica", finalidade: "Retém umidade; aplicar sem compactar." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "drenagem", finalidade: "Oferece estrutura rígida e porosidade." }
         ],
         alerta: "Evitar vaso grande, substrato degradado, seca prolongada dos brotos, sombra profunda e sais acumulados. Inspecionar as raízes antes de interpretar pseudobulbos murchos como falta de água.",
-        notaEvidencia: "MACS 1.1 — referência quantitativa horticultural específica para Miltonia regnellii: Julio Cesar Zanatta, Jardineiro.net, atualizado em 27/06/2026, recomenda partes iguais de casca de pinus, esfagno e carvão vegetal (https://www.jardineiro.net/plantas/violetinha-das-arvores-miltonia-regnellii.html). Receita visual 1/3 + 1/3 + 1/3 = 1 inteiro (100% em volume), sem arredondar incorretamente 33% × 3 para 100%. A mistura não foi comparada experimentalmente nesta espécie. Yamamoto et al. (2009), DOI 10.5433/1679-0359.2009v30n4Sup1p1035, estudaram mudas do HÍBRIDO Miltonia regnellii × Oncidium concolor, não a espécie pura; seus resultados não homologam a presente receita. POWO aceita Miltonia regnellii e Oncidium regnellii como sinônimo homotípico. Uma recomendação brasileira quantitativa específica identificada nesta passagem, sem atingir a meta de 25 produtores. Estrelas de recipientes não são validadas por ensaio."
+        notaEvidencia: "MACS 1.1 — referência quantitativa horticultural específica para Miltonia regnellii: Julio Cesar Zanatta, Jardineiro.net, atualizado em 27/06/2026, recomenda partes iguais de casca de pinus, esfagno e carvão vegetal (https://www.jardineiro.net/plantas/violetinha-das-arvores-miltonia-regnellii.html). Receita original em três partes iguais. A mistura não foi comparada experimentalmente nesta espécie. Yamamoto et al. (2009), DOI 10.5433/1679-0359.2009v30n4Sup1p1035, estudaram mudas do HÍBRIDO Miltonia regnellii × Oncidium concolor, não a espécie pura; seus resultados não homologam a presente receita. POWO aceita Miltonia regnellii e Oncidium regnellii como sinônimo homotípico. Uma recomendação brasileira quantitativa específica identificada nesta passagem, sem atingir a meta de 25 produtores. Estrelas de recipientes não são validadas por ensaio. Padronização editorial posterior: 35/35/30% na ordem dos ingredientes, aproximação da referência 1:1:1, não proporção publicada nem homologada. Preservada a reserva de umidade do esfagno, reduzindo ligeiramente a fração de carvão. Indicadores físicos permanecem estimativas."
     },
     "errosComuns": [
     "Manter substrato velho e compactado.",
