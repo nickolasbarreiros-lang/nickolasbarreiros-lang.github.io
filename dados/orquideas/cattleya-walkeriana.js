@@ -56,9 +56,9 @@ export const cattleyaWalkeriana = {
     "substratoVisual": {
         "titulo": "Substrato ideal",
         "contexto": "Proposta para recipiente muito ventilado; em placa não há mistura volumétrica",
-        "resumo": "Para recipiente aberto, pinus grosso, carvão e brita em partes iguais; montagem em madeira continua preferencial.",
+        "resumo": "Mistura de casca de pinus grossa, carvão vegetal, brita fina, com percentuais inteiros aproximados da referência original em partes iguais.",
         "justificativa": "Cattleya walkeriana se adapta bem à montagem em placa ou tronco, que mantém as raízes expostas e bem ventiladas. Para cachepô aberto, uma mistura de casca de pinus grossa, carvão vegetal e brita fina oferece apoio com drenagem rápida. Evite compactar os materiais e ajuste as regas à secagem das raízes, principalmente durante a emissão de novos crescimentos.",
-        "receitaTexto": "Partes iguais (1:1:1 em volume): 33,3% casca de pinus grossa + 33,3% carvão vegetal + 33,4% brita fina (ajuste de arredondamento para 100%).",
+        "receitaTexto": "30% casca de pinus grossa + 35% carvão vegetal + 35% brita fina.",
         "perfil": ["Raízes epífitas", "Aeração muito alta", "Secagem rápida", "Repouso sazonal mais seco", "Rizoma exposto"],
         "comportamento": [
             { "nome": "Retenção", "valor": 1, "icone": "💧" },
@@ -67,12 +67,12 @@ export const cattleyaWalkeriana = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "33,3%", "nota": "estrutura", "finalidade": "Sustenta as raízes em mistura grossa e ventilada." },
-            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "33,3%", "nota": "aeração", "finalidade": "Complementa a porosidade do recipiente aberto." },
-            { "asset": "brita-fina", "nome": "Brita fina", "proporcao": "33,4%", "nota": "drenagem", "finalidade": "Material mineral estável; controlar peso e secagem do recipiente." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "30%", "nota": "estrutura", "finalidade": "Sustenta as raízes em mistura grossa e ventilada." },
+            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "35%", "nota": "aeração", "finalidade": "Complementa a porosidade do recipiente aberto." },
+            { "asset": "brita-fina", "nome": "Brita fina", "proporcao": "35%", "nota": "drenagem", "finalidade": "Material mineral estável; controlar peso e secagem do recipiente." }
         ],
         "alerta": "Em placa, dispense substrato volumétrico. Não enterre o rizoma, não use vaso profundo e evite umidade contínua durante o repouso.",
-        "notaEvidencia": "MACS 1.1: POWO/Kew aceita Cattleya walkeriana como epífita ou litófita. ESALQ/USP recomenda suportes de madeira para a espécie. Estudo experimental do IFPB comparou esfagno, casca de neem e fibra de coco sobre discos de madeira, com melhor crescimento em esfagno nas condições do estudo; NÃO avaliou a mistura para vaso. Jardineiro.net publica para a espécie partes iguais de pinus, carvão e brita: https://www.jardineiro.net/plantas/cattleya-walkeriana-gardner-1843.html ; é divulgação especializada, NÃO orquidário ou homologação experimental. Orquidário Santa Clara cita pinus, carvão e pedrisco sem percentuais. Receita 1:1:1 é específica em orientação publicada, porém NÃO HOMOLOGADA experimentalmente. Um orquidário específico identificado, abaixo da meta 25. Alternativas qualitativas sem percentuais publicados; estrelas estimativas."
+        "notaEvidencia": "MACS 1.1: POWO/Kew aceita Cattleya walkeriana como epífita ou litófita. ESALQ/USP recomenda suportes de madeira para a espécie. Estudo experimental do IFPB comparou esfagno, casca de neem e fibra de coco sobre discos de madeira, com melhor crescimento em esfagno nas condições do estudo; NÃO avaliou a mistura para vaso. Jardineiro.net publica para a espécie partes iguais de pinus, carvão e brita: https://www.jardineiro.net/plantas/cattleya-walkeriana-gardner-1843.html ; é divulgação especializada, NÃO orquidário ou homologação experimental. Orquidário Santa Clara cita pinus, carvão e pedrisco sem percentuais. Receita 1:1:1 é específica em orientação publicada, porém NÃO HOMOLOGADA experimentalmente. Um orquidário específico identificado, abaixo da meta 25. Alternativas qualitativas sem percentuais publicados; estrelas estimativas. Padronização editorial posterior: 30/35/35% na ordem dos ingredientes, aproximação da referência 1:1:1, não proporção publicada nem homologada. Reduzida a fração de pinus degradável, mantendo os componentes estruturais. Indicadores físicos permanecem estimativas."
     },
     "errosComuns": [
     "Cultivar com pouca luz e prejudicar a floração.",
