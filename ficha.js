@@ -601,7 +601,7 @@ function criarSubstratoVisualV4(config, recomendados = []) {
                     <article class="ingrediente-substrato-v4">
                         ${item.proporcao ? `<span class="proporcao-substrato-v4">${item.proporcao}</span>` : `<span class="proporcao-substrato-v4 proporcao-pendente-v49" aria-label="Proporção ainda não definida">—</span>`}
                         ${criarImagemAssetCultivoV4(item.asset, item.assetInfo.nome, "imagem-substrato-v4")}
-                        <strong>${item.nome || item.assetInfo.nome}</strong>
+                        <strong>${item.asset === "brita-fina" ? "Brita" : (item.assetInfo.nome || item.nome)}</strong>
                         ${item.nota ? `<small>${item.nota}</small>` : ""}
                     </article>
                 `).join("")}
@@ -635,7 +635,7 @@ function criarSubstratoVisualV4(config, recomendados = []) {
                     <div class="grade-finalidades-substrato-v4 ${itensValidos.filter((item) => item.finalidade).length === 5 ? "cinco-cards" : ""}">
                         ${itensValidos.filter((item) => item.finalidade).map((item) => `
                             <article class="finalidade-item-substrato-v4">
-                                <strong>${item.nome || item.assetInfo.nome}</strong>
+                                <strong>${item.asset === "brita-fina" ? "Brita" : (item.assetInfo.nome || item.nome)}</strong>
                                 <span>${item.finalidade}</span>
                             </article>
                         `).join("")}
