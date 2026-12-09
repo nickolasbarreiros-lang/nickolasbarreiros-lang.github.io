@@ -75,7 +75,7 @@ export const aciantheraSonderiana = {
         titulo: "Substrato ideal",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura muito aerada, leve e com reserva hídrica moderada para raízes finas que não devem permanecer secas por longos períodos.",
-        justificativa: "A montagem principal em placa/tronco não emprega percentuais volumétricos. Acianthera sonderiana é uma epífita de raízes finas que precisa de umidade regular e boa circulação de ar. A montagem principal em placa ou tronco utiliza apenas uma camada muito fina de esfagno solto, mantendo as raízes ventiladas. Em vaso pequeno e perfurado, a casca de pinus, a casca de arroz carbonizada e o carvão preservam espaços de ar, enquanto o esfagno ajuda a conservar umidade. Em dias quentes, observe a secagem e ajuste a frequência das regas, sem compactar a mistura.",
+        justificativa: "Acianthera sonderiana possui raízes finas que precisam de umidade regular e boa circulação de ar. Em placa ou tronco, uma camada fina de esfagno solto ajuda a reduzir a secagem rápida. Em vaso pequeno e perfurado, a casca de pinus oferece apoio, a casca de arroz carbonizada e o carvão mantêm espaços de ar, enquanto o esfagno conserva umidade. Ajuste as regas à secagem do recipiente, sem compactar a mistura.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA, somente para vaso pequeno e perfurado: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% esfagno de fibra longa solto + 15% carvão vegetal pequeno. Ajustar granulometria e rega conforme secagem observada.",
         perfil: ["Raízes finas", "Alta aeração", "Umidade constante", "Secagem moderada", "Baixa compactação", "Vaso pequeno"],
         modeloComportamento: "MACS-1.2",
