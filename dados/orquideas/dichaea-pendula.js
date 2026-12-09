@@ -26,8 +26,8 @@ export const dichaeaPendula = {
     descricao: "Dichaea pendula forma longas hastes flexíveis que se arqueiam e pendem, revestidas por pequenas folhas em duas fileiras. Sem pseudobulbos, a planta lembra uma delicada cortina verde, pontuada por flores solitárias que surgem nas axilas das folhas. As flores são discretas, geralmente amareladas, com cerca de 1 a 2 cm e labelo de formato característico. Seus frutos podem apresentar pequenas projeções na superfície, detalhe útil para reconhecer a espécie. Distribui-se amplamente pela América tropical, em florestas úmidas de diferentes altitudes. No Brasil, ocorre na Amazônia e na Mata Atlântica.",
     origem: "América Tropical",
     regiao: "Caribe · América Central · América do Sul",
-    habitat: "Florestas úmidas tropicais · epífita ou rupícola · altitude variável.",
-    clima: "Quente a intermediário; populações montanas toleram condições mais frescas.",
+    habitat: "Cresce principalmente como epífita no interior de florestas tropicais úmidas, em locais protegidos da insolação direta. Existem também registros rupícolas no Brasil e populações montanas colombianas entre 1.700 e 2.440 metros de altitude.",
+    clima: "Condições úmidas e sombreadas, com temperaturas ajustadas à procedência; populações montanas podem exigir noites mais frescas.",
     climaFloracao: "Gosta de florestas úmidas e pode florescer em clima quente a intermediário, dependendo da procedência. No litoral, mantenha sombra luminosa e ventilação; na montanha, proteja do frio excessivo. Suas raízes finas precisam de umidade regular, sem períodos longos de seca. A floração depende de crescimento saudável, não de noites obrigatoriamente frias ou de repouso seco.",
         iluminacao: {
         sombrite: "70% a 80%",
