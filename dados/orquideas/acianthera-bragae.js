@@ -7,8 +7,8 @@ export const aciantheraBragae = {
     sinonimo: "Pleurothallis sarracenia; Physosiphon bragae",
     dificuldade: "Fácil",
     origem: "Brasil",
-    regiao: "Mata Atlântica do Sudeste e Sul do Brasil",
-    habitat: "Epífita ou litófita de floresta tropical úmida. Na Mata Atlântica, ocorre no Rio Grande do Sul, Santa Catarina, Paraná, São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo. Pode cobrir áreas extensas de troncos e galhos. Ocorre entre 700 e 1.000 m, em troncos sombreados, galhos ou madeira em decomposição, até cinco metros do chão.",
+    regiao: "Mata Atlântica do Sul e Sudeste do Brasil, com registro também em Poções, Bahia.",
+    habitat: "Epífita ou litófita de florestas tropicais úmidas. Cresce sobre troncos, galhos e, ocasionalmente, rochas. Ocorre no Sul e Sudeste do Brasil, com registro publicado em Poções, Bahia. Há referências de cultivo associadas a altitudes de 700 a 1.000 metros, sem representar os limites naturais da espécie.",
     descricao: "Acianthera bragae é uma pequena orquídea brasileira de crescimento rastejante, capaz de formar tapetes delicados sobre troncos e rochas. Seus caules curtos sustentam folhas espessas, enquanto as flores tubulares e eretas surgem próximas à folhagem, criando um contraste curioso com o porte diminuto da planta. Cada inflorescência costuma trazer duas flores, às vezes uma e raramente três, com cerca de 1,5 a 2 cm de altura. Associada a ambientes florestais úmidos e sombreados, a espécie apresenta rizoma horizontal e raízes superficiais. Essa arquitetura explica sua afinidade por superfícies abertas, nas quais pode expandir-se sem acumular umidade sobre a base dos novos crescimentos.",
     caracteristicas: ["Endêmica do Brasil", "Sudeste e Sul", "Epífita ou litófita", "700–1.000 m", "Crescimento reptante", "Flores ~1,5–2 cm", "Forma tapetes"],
     fotos: [
