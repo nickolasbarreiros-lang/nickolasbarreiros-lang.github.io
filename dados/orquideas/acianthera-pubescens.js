@@ -23,7 +23,7 @@ export const aciantheraPubescens = {
     },
         avaliacoes: { cultivo: 5, floracao: 4, perfume: 2, luminosidade: 2, agua: 4, raridade: 3 },
     mesesFloracao: [12, 1, 2, 3, 6],
-    clima: "Quente a fresco conforme procedência; preferencialmente úmido e ventilado.",
+    clima: "Quente a fresco conforme a origem da população, com umidade regular, luz filtrada e ventilação sem ressecamento prolongado.",
     climaFloracao: "Adapta-se a diferentes altitudes, mas a origem da planta influencia sua tolerância ao calor. Na montanha, a floração tende a ser mais fácil; no litoral, escolha um local fresco, sombreado e bem ventilado. Mantenha umidade regular e boa circulação de ar nas raízes. Não é necessário provocar seca ou frio intenso: o importante é evitar noites abafadas por longos períodos.",
     iluminacao: {
         sombrite: "60% a 70% como faixa inicial",
