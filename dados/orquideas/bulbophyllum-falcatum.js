@@ -116,28 +116,28 @@ export const bulbophyllumFalcatum = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "base estrutural",
-                "finalidade": "Conserva macroporos e suporte para raízes superficiais. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+                "finalidade": "Forma uma base firme, com espaços entre as cascas para as raízes superficiais acompanharem o rizoma rastejante. Use fragmentos médios e substitua os que estiverem se desfazendo, pois a compactação reduz a ventilação."
             },
             {
                 "asset": "chips-coco",
                 "nome": "Chips de coco médios preparados",
                 "proporcao": "25%",
                 "nota": "reserva hídrica",
-                "finalidade": "Evita perda de água excessivamente rápida entre regas. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+                "finalidade": "Os chips previamente lavados funcionam como reserva moderada de água entre regas, importante para raízes expostas em cesto suspenso. Evite excesso de partículas miúdas, que retêm água demais perto do rizoma."
             },
             {
                 "asset": "carvao",
                 "nome": "Carvão vegetal médio",
                 "proporcao": "25%",
                 "nota": "aeração",
-                "finalidade": "Mantém a estrutura aberta e facilita drenagem sem compactar. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+                "finalidade": "O carvão em grãos médios separa as frações orgânicas, deixando canais para o escoamento e a entrada de ar. Não substitui regas adequadas nem corrige um recipiente com pouca drenagem."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno de fibra longa solto",
                 "proporcao": "15%",
                 "nota": "umidade de segurança",
-                "finalidade": "Pequena fração sem compactar protege pontas de raízes novas. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+                "finalidade": "As fibras longas mantidas soltas conservam umidade localizada junto às raízes novas sem exigir preenchimento denso do cesto. Distribua pequenas porções afastadas do rizoma; esfagno comprimido pode permanecer molhado por tempo excessivo."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
