@@ -59,9 +59,9 @@ export const dendrobiumLoddigesii = {
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus grossa + 30% carvão vegetal + 25% brita pequena.",
         perfil: ["Hábito pendente", "Repouso sazonal", "Secagem rápida", "Alta luminosidade", "Hastes antigas preservadas"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura", finalidade: "Sustenta as raízes sem compactar e seca rapidamente. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "Mantém a mistura muito aberta durante todo o ciclo. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
-            { asset: "brita-fina", nome: "Brita pequena", proporcao: "25%", nota: "drenagem + peso", finalidade: "Acelera o escoamento e estabiliza vasos suspensos. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura", finalidade: "A casca de pinus grossa sustenta as raízes e facilita a secagem após cada rega. Sua estrutura aberta ajuda a controlar a umidade no repouso." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "O carvão vegetal acrescenta fragmentos rígidos à mistura e mantém canais de ar entre a casca e a brita. Evite material com cinzas ou pó." },
+            { asset: "brita-fina", nome: "Brita pequena", proporcao: "25%", nota: "drenagem + peso", finalidade: "A brita pequena lavada acrescenta estabilidade ao recipiente e reduz a proporção de materiais decomponíveis. Utilize pedras de tamanho adequado, sem preencher os poros com pedrisco fino." }
         ],
         alerta: "No repouso, reduza a água conforme a maturação das hastes e o clima; não transforme o período seco em desidratação extrema."
     },
