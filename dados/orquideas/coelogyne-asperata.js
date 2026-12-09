@@ -28,7 +28,7 @@ export const coelogyneAsperata = {
     "origem": "Malesia e Pacífico ocidental",
     "regiao": "Península Malaia · Sumatra · Java · Bornéu · Sulawesi · Molucas · Filipinas · Nova Guiné · Ilhas Salomão",
     "habitat": "Florestas tropicais úmidas do Sudeste Asiático e do Pacífico ocidental, inclusive matas pantanosas e margens de rios, do nível do mar a cerca de 1.900 metros, como epífita em locais sombreados e, ocasionalmente, sobre rochas.",
-    "clima": "Quente e úmido · sem repouso seco.",
+    "clima": "Quente e úmido, com luz filtrada, circulação de ar e disponibilidade regular de água durante o crescimento ativo.",
     "climaFloracao": "Prefere clima quente e úmido, sendo mais adequada ao litoral. Na montanha, pode florescer se ficar protegida do frio prolongado. Precisa de luz filtrada, raízes regularmente úmidas e pseudobulbos maduros. Touceiras grandes costumam produzir mais hastes. Não faça repouso seco nem provoque noites frias para estimular flores: mantenha o calor e ajuste as regas apenas quando a evaporação diminuir.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -67,10 +67,10 @@ export const coelogyneAsperata = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "chips-coco", "nome": "Chips de coco médios lavados", "proporcao": "35%", "nota": "reserva hídrica", "finalidade": "Conserva umidade entre regas sem eliminar os espaços de ar." },
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "30%", "nota": "estrutura", "finalidade": "Dá suporte às raízes e favorece drenagem." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Ajuda a manter a mistura porosa mesmo com regas frequentes." },
-            { "asset": "esfagno", "nome": "Esfagno de fibra longa solto", "proporcao": "10%", "nota": "retenção complementar", "finalidade": "Reduz secagem excessiva, sem formar camada compacta no centro." }
+            { "asset": "chips-coco", "nome": "Chips de coco médios lavados", "proporcao": "35%", "nota": "reserva hídrica", "finalidade": "Conserva umidade entre regas sem eliminar os espaços de ar. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "30%", "nota": "estrutura", "finalidade": "Dá suporte às raízes e favorece drenagem. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Ajuda a manter a mistura porosa mesmo com regas frequentes. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "esfagno", "nome": "Esfagno de fibra longa solto", "proporcao": "10%", "nota": "retenção complementar", "finalidade": "Reduz secagem excessiva, sem formar camada compacta no centro. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." }
         ],
         "alerta": "Não impor repouso seco severo, não dividir frequentemente e não deixar a planta secar durante crescimento ativo. Manter espaço para o avanço do rizoma e o caimento das hastes.",
         "notaEvidencia": "MACS 1.1 — revisão documental: POWO/Kew aceita Coelogyne asperata e Pleione asperata como sinônimo; Flora Malesiana registra rizoma rastejante, pseudobulbos separados e inflorescências com 6–35 flores. É epífita tropical de grande porte. A recomendação de vaso largo e estável ou cachepô amplo decorre da arquitetura da planta; não representa ensaio comparativo. Receita atual 35% chips de coco médios + 30% pinus médio + 25% perlita grossa + 10% esfagno solto = 100%. Recomendações gerais de cultivo do gênero Coelogyne não comprovam esta formulação específica. Nenhum produtor brasileiro com receita percentual específica da espécie confirmado nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS; preservar os demais campos."
