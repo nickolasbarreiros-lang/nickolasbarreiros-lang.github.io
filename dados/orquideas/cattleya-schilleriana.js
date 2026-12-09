@@ -26,7 +26,7 @@ export const cattleyaSchilleriana = {
     "origem": "Brasil",
     "regiao": "Leste da Bahia ao Espírito Santo",
     "habitat": "Vive como epífita ou sobre rochas em matas e paredões úmidos, perto de rios, do nível do mar a cerca de 800 metros de altitude, em ambientes de boa claridade e ventilação constante.",
-    "clima": "Quente a intermediário · muito ventilado.",
+    "clima": "Quente a intermediário, com umidade ambiental, boa luminosidade filtrada e circulação constante de ar junto às raízes.",
     "climaFloracao": "Muito adequada ao clima quente do litoral, prefere bastante claridade e raízes sempre bem ventiladas. Na montanha, pode florescer se protegida de frio prolongado. A floração depende de pseudobulbos maduros e raízes saudáveis. Após o crescimento, espace um pouco as regas, permitindo secagem rápida sem desidratação severa. Evite sombra excessiva e substrato constantemente molhado, que prejudicam a formação das flores.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -54,7 +54,7 @@ export const cattleyaSchilleriana = {
         "titulo": "Substrato recomendado (provisório)",
         "contexto": "Proposta técnica para cachepô pequeno e muito ventilado",
         "resumo": "Mistura de granulometria média a grossa para sustentar a planta sem manter as raízes continuamente molhadas.",
-        "justificativa": "Cattleya schilleriana se beneficia de raízes bem ventiladas e de secagem perceptível entre regas. Em cachepô pequeno e aberto, as cascas de macadâmia e pinus oferecem apoio, enquanto a perlita e o carvão mantêm a mistura drenante. Evite compactação e observe a secagem do recipiente, sobretudo durante a emissão de raízes novas.",
+        "justificativa": "Cattleya schilleriana se beneficia de raízes bem ventiladas e de secagem perceptível entre regas. Em cachepô pequeno e aberto, as cascas de macadâmia e pinus oferecem apoio, enquanto a perlita e o carvão mantêm a mistura drenante. Evite compactação e observe a secagem do recipiente, sobretudo durante a emissão de raízes novas. Mantenha o rizoma descoberto e renove os componentes orgânicos quando perderem sua estrutura.",
         "receitaTexto": "35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         "perfil": ["Raízes epífitas sensíveis", "Aeração alta", "Secagem rápida", "Fixação firme do rizoma", "Baixa compactação"],
         "comportamento": [
@@ -64,10 +64,10 @@ export const cattleyaSchilleriana = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-macadamia", "nome": "Casca de macadâmia média", "proporcao": "35%", "nota": "estrutura durável", "finalidade": "Ajuda a manter espaços de ar e sustentação sem compactar rapidamente." },
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "30%", "nota": "estrutura e reserva moderada", "finalidade": "Fornece suporte às raízes; substituir quando começar a se fragmentar." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "20%", "nota": "leveza e aeração", "finalidade": "Aumenta a porosidade da mistura, reduzindo pontos de saturação." },
-            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "15%", "nota": "drenagem", "finalidade": "Mantém a mistura aberta; usar granulação compatível com os demais componentes." }
+            { "asset": "casca-macadamia", "nome": "Casca de macadâmia média", "proporcao": "35%", "nota": "estrutura durável", "finalidade": "Ajuda a manter espaços de ar e sustentação sem compactar rapidamente. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "30%", "nota": "estrutura e reserva moderada", "finalidade": "Fornece suporte às raízes; substituir quando começar a se fragmentar. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "20%", "nota": "leveza e aeração", "finalidade": "Aumenta a porosidade da mistura, reduzindo pontos de saturação. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "15%", "nota": "drenagem", "finalidade": "Mantém a mistura aberta; usar granulação compatível com os demais componentes. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." }
         ],
         "alerta": "Replantar somente quando houver início de raízes novas. Evitar vasos grandes, substrato fino, rizoma enterrado e remoção agressiva de raízes aderidas.",
         "notaEvidencia": "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). Receita 35% macadâmia + 30% pinus + 20% perlita + 15% carvão = 100%, sem ensaio comparativo dos percentuais. Quatro suportes sem estrelas quantitativas. AOS recomenda replante apenas com novas raízes; não valida experimentalmente o ranking de suportes. Sem levantamento individualizado comprovado com 25 produtores brasileiros."
