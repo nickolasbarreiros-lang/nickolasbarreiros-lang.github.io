@@ -89,7 +89,7 @@ export const cochleanthesFlabelliformis = {
     "titulo": "Substrato ideal",
     "contexto": "Mistura para vaso raso e bem perfurado",
     "resumo": "Mistura de granulometria média que mantém umidade regular e deixa o ar circular entre as raízes finas.",
-    "justificativa": "A casca de pinus média forma a estrutura e deixa a água escorrer e o ar entrar depois de cada rega. Os chips de coco lavados guardam umidade e a liberam entre as regas, o que ajuda uma planta sem pseudobulbos, que não deve secar por muito tempo. A perlita grossa mantém espaços abertos e reduz a compactação. O esfagno, em pequena proporção, segura água junto às raízes novas sem encher o vaso. Use vaso raso e bem perfurado, com pouca altura de substrato, e renove a mistura quando começar a se decompor.",
+    "justificativa": "A casca de pinus média forma a estrutura e permite a drenagem após cada rega. Os chips de coco lavados conservam umidade, importante para esta planta sem pseudobulbos, que não deve permanecer seca por muito tempo. A perlita grossa mantém espaços de ar e reduz a compactação. O esfagno solto, em pequena proporção, conserva água junto às raízes novas. Use vaso raso e bem perfurado e renove a mistura quando começar a se decompor.",
     "receitaTexto": "35% casca de pinus média + 30% chips de coco + 20% perlita grossa + 15% esfagno.",
     "perfil": [
       "Sem pseudobulbos",
@@ -140,14 +140,14 @@ export const cochleanthesFlabelliformis = {
         "nome": "Perlita grossa",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Mantém espaços de ar entre os materiais orgânicos, reduz a compactação e ajuda a drenar após a rega."
+        "finalidade": "Mantém espaços de ar entre os materiais orgânicos, reduz a compactação e ajuda a drenar após a rega. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
       },
       {
         "asset": "esfagno",
         "nome": "Esfagno",
         "proporcao": "15%",
         "nota": "umidade",
-        "finalidade": "Distribua solto, sem apertar, junto às raízes novas. Segura água de forma gradual; em excesso, deixa o vaso encharcado."
+        "finalidade": "Distribua solto, sem apertar, junto às raízes novas. Segura água de forma gradual; em excesso, deixa o vaso encharcado. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
       }
     ],
     "alerta": "Não deixe o substrato secar por muitos dias nem ficar saturado. Evite sol direto, calor abafado, água muito salina e partículas finas que compactam. Renove a mistura antes que se decomponha e proteja as folhas de correntes de ar frio e de gotejamento.",
