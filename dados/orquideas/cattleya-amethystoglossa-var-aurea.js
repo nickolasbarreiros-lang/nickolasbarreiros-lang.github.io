@@ -41,7 +41,7 @@ export const cattleyaAmethystoglossaVarAurea = {
   },
   "mesesFloracao": [6,8,9,10,11,12],
   "mesesFloracaoIndicativos": true,
-  "clima": "Quente a intermediário, com ventilação constante e raízes arejadas.",
+  "clima": "Quente a intermediário, com boa luminosidade, circulação constante de ar e secagem perceptível das raízes entre regas.",
   "climaFloracao": "Gosta de clima quente a intermediário, bastante claridade e raízes bem ventiladas. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Pseudobulbos maduros e luz forte filtrada favorecem as flores. Depois do crescimento, aumente um pouco os intervalos entre regas conforme a secagem. Noites mais amenas podem ajudar, mas não é necessário provocar choque térmico ou seca severa.",
   "iluminacao": {
     "sombrite": "30–50% como ponto de partida, ajustando ao calor e à aclimatação",
@@ -102,7 +102,7 @@ export const cattleyaAmethystoglossaVarAurea = {
     "titulo": "Substrato ideal",
     "contexto": "Mistura drenante para cultivo em recipiente",
     "resumo": "Raízes grossas, retenção moderada e alta aeração.",
-    "justificativa": "Componentes estruturais favorecem a secagem entre regas e reduzem a compactação; ajuste a rega ao clima e ao recipiente.",
+    "justificativa": "Cattleya amethystoglossa precisa de raízes ventiladas e de um recipiente que permita a secagem entre regas. Os componentes estruturais oferecem apoio e preservam espaços de ar, enquanto a fração com maior retenção ajuda a evitar secagem brusca durante o crescimento. A fração mineral acrescenta estabilidade ao conjunto. Mantenha o rizoma descoberto, escolha um recipiente firme e ajuste as regas conforme a ventilação e a secagem observada.",
     "receitaTexto": "40% casca de pínus média + 25% chips de coco lavados + 20% carvão vegetal granulado + 15% brita fina lavada.",
     "perfil": [
       "Raízes grossas",
@@ -139,28 +139,28 @@ export const cattleyaAmethystoglossaVarAurea = {
         "nome": "Casca de pínus média",
         "proporcao": "40%",
         "nota": "estrutura",
-        "finalidade": "Preserva espaços de ar e ajuda na fixação das raízes."
+        "finalidade": "Preserva espaços de ar e ajuda na fixação das raízes. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
       },
       {
         "asset": "chips-coco",
         "nome": "Chips de coco lavados",
         "proporcao": "25%",
         "nota": "umidade",
-        "finalidade": "Retém umidade moderada sem compactar quando bem preparado."
+        "finalidade": "Retém umidade moderada sem compactar quando bem preparado. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal granulado",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Mantém a mistura solta e drenante."
+        "finalidade": "Mantém a mistura solta e drenante. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
       },
       {
         "asset": "brita-fina",
         "nome": "Brita fina lavada",
         "proporcao": "15%",
         "nota": "drenagem",
-        "finalidade": "Acrescenta peso e fração mineral sem reter muita água."
+        "finalidade": "Acrescenta peso e fração mineral sem reter muita água. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
       }
     ],
     "alerta": "Evite substrato compactado e encharcamento; mantenha a planta firme e o rizoma acima da mistura."
