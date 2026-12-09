@@ -26,7 +26,7 @@ export const cattleyaWalkerianaFAlbaGnomusXFAlbaSuprema = {
     origem: "Brasil",
     regiao: "Centro-Oeste e Sudeste, com registros na Bahia",
     habitat: "Como cruzamento de cultivo, não tem população natural própria. A espécie parental vive no cerrado e em matas sazonais, como epífita em árvores de casca rugosa ou sobre rochas, muitas vezes perto de córregos, até cerca de 2.000 metros de altitude, com muita luz e ventilação.",
-    clima: "Quente a intermediário · estação mais seca.",
+    clima: "Quente a intermediário, com boa luminosidade e ventilação, chuvas sazonais e intervalos mais secos após o crescimento.",
     climaFloracao: "Gosta de clima quente a intermediário, bastante claridade e boa circulação de ar. Pode florescer no litoral e na montanha com proteção contra frio intenso. Durante o crescimento, mantenha água e nutrição adequadas. Depois que os pseudobulbos amadurecerem, espace as regas para acompanhar a estação mais seca. As flores podem surgir de um broto curto e sem folha próximo ao rizoma. Evite seca extrema.",
     iluminacao: {
         sombrite: "30% a 50%; prefira maior proteção em ambientes muito quentes",
@@ -66,9 +66,9 @@ export const cattleyaWalkerianaFAlbaGnomusXFAlbaSuprema = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia grossa", proporcao: "45%", nota: "estrutura e suporte", finalidade: "Mantém a mistura aberta e dá apoio às raízes sem formar uma zona central compacta." },
-            { asset: "brita-fina", nome: "Brita pequena limpa e sem pó", proporcao: "30%", nota: "estrutura mineral drenante", finalidade: "Acrescenta estrutura mineral e peso; utilizar limpa e sem pó." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "25%", nota: "drenagem e estabilidade", finalidade: "Contribui para a estrutura aberta e facilita a drenagem." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia grossa", proporcao: "45%", nota: "estrutura e suporte", finalidade: "Mantém a mistura aberta e dá apoio às raízes sem formar uma zona central compacta. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { asset: "brita-fina", nome: "Brita pequena limpa e sem pó", proporcao: "30%", nota: "estrutura mineral drenante", finalidade: "Acrescenta estrutura mineral e peso; utilizar limpa e sem pó. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "25%", nota: "drenagem e estabilidade", finalidade: "Contribui para a estrutura aberta e facilita a drenagem. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." }
         ],
         alerta: "Em placa, não adicionar substrato volumétrico. Evitar esfagno no miolo, vasos grandes, rizoma enterrado e umidade constante durante o repouso.",
         notaEvidencia: "MACS 1.1 — revisão documental: Cattleya walkeriana f. alba Gnomus × f. alba Suprema é progênie entre clones albos da mesma espécie, não híbrido interespecífico. Montagem em placa/tronco é suporte principal, sem mistura volumosa; estrelas dos suportes permanecem sem atribuição por ausência de classificação técnica individual fundamentada. Receita visual alternativa para recipiente muito ventilado: 45% macadâmia grossa + 30% brita pequena limpa e sem pó + 25% carvão vegetal médio = 100%; receitaTexto e itens concordam. Exatamente duas outras misturas editoriais qualitativas sem percentuais: pinus/carvão/brita e macadâmia/carvão/argila expandida. Percentuais históricos de alternativas não integram a ficha exibida. Observar estabilidade, aeração e redução sazonal das regas sem seca absoluta. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
