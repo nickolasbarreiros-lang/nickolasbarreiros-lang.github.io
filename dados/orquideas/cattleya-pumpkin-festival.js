@@ -23,8 +23,8 @@ export const cattleyaPumpkinFestival = {
     descricao: "É difícil ignorar uma Cattleya Pumpkin Festival em flor! Este híbrido chama atenção pelas flores grandes, firmes e cerosas, geralmente em tons quentes de laranja, abóbora e cobre, muitas vezes acompanhados por garganta amarela e um labelo ondulado que reforça ainda mais o efeito tropical. A combinação de cor intensa, boa textura e crescimento vigoroso fez do grex uma presença marcante entre as Cattleyas de tonalidades alaranjadas. Como acontece com muitos híbridos complexos, pode existir variação entre plantas, mas exemplares bem cultivados respondem especialmente bem a bastante luminosidade, boa ventilação e raízes que alternem rega abundante com secagem rápida.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · híbrido horticultural",
-    habitat: "Sem habitat natural · aliança Cattleya.",
-    clima: "Quente a intermediário · luminoso.",
+    habitat: "Híbrido horticultural sem habitat natural próprio. A referência ecológica para seu cultivo vem das espécies da aliança Cattleya, que incluem epífitas de ambientes ventilados. A luminosidade e a frequência das regas devem ser ajustadas à resposta da planta.",
+    clima: "Quente a intermediário como referência de cultivo, com boa luminosidade, circulação de ar e secagem entre regas.",
     climaFloracao: "Gosta de clima quente a intermediário, muita claridade filtrada e ventilação. Pode florescer no litoral e na montanha, desde que fique protegida do frio intenso. A formação de pseudobulbos maduros é o principal passo para produzir botões. Depois do crescimento, diminua um pouco as regas conforme a secagem. Noites ligeiramente mais frescas podem favorecer o ciclo, mas não é necessário provocar choque térmico.",
     iluminacao: {
         sombrite: "40% a 50%; prefira 50% em ambientes muito quentes",
@@ -53,14 +53,14 @@ export const cattleyaPumpkinFestival = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cesto ou vaso",
         resumo: "Mistura grossa, estável e de secagem rápida, adequada ao padrão radicular das Cattleyas híbridas.",
-        justificativa: "Este híbrido não possui habitat natural, então a recomendação se baseia na fisiologia e no cultivo consolidado da aliança Cattleya: raízes grossas, alta necessidade de oxigênio e baixa tolerância à saturação prolongada.",
+        justificativa: "Este híbrido não possui habitat natural próprio, portanto a mistura proposta utiliza como referência o cultivo da aliança Cattleya. Os componentes estruturais sustentam as raízes e preservam espaços de ar, enquanto a fração mineral favorece a estabilidade do recipiente. Evite partículas muito finas e mantenha o rizoma descoberto. Ajuste as regas conforme a secagem interna e a atividade das raízes, sem impor um repouso rígido.",
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus grossa + 25% carvão vegetal + 20% brita fina lavada e sem pó + 10% casca de macadâmia.",
         perfil: ["Raízes grossas", "Alta aeração", "Secagem entre regas", "Alta luminosidade filtrada", "Vaso proporcional"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura", finalidade: "Sustenta raízes grossas e mantém grandes espaços de ar." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Mantém a mistura aberta e acelera a secagem." },
-            { asset: "brita-fina", nome: "Brita fina lavada e sem pó", proporcao: "20%", nota: "drenagem + estabilidade", finalidade: "Ajuda no escoamento e dá peso ao recipiente." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia grossa", proporcao: "10%", nota: "estrutura complementar", finalidade: "Acrescenta partículas duráveis sem aumentar muito a retenção." }
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura", finalidade: "Sustenta raízes grossas e mantém grandes espaços de ar. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Mantém a mistura aberta e acelera a secagem. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { asset: "brita-fina", nome: "Brita fina lavada e sem pó", proporcao: "20%", nota: "drenagem + estabilidade", finalidade: "Ajuda no escoamento e dá peso ao recipiente. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia grossa", proporcao: "10%", nota: "estrutura complementar", finalidade: "Acrescenta partículas duráveis sem aumentar muito a retenção. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." }
         ],
         alerta: "Nunca enterre o rizoma. Replante preferencialmente quando novas raízes começarem a surgir.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); nenhum ensaio comparativo dos percentuais ou suportes foi demonstrado. RHS registra o grex em 1978 como Naomi Kerns × Waianae Sunset; estudo UNESP sobre GA3 não valida substratos. MACS 1.1 — Classe D, NÃO HOMOLOGADA quantitativamente. Mistura principal 45% pinus + 25% carvão + 20% brita fina lavada + 10% casca de macadâmia = 100%. Duas alternativas qualitativas sem percentuais. Referências existentes de produtores e estudo com este híbrido não constituem comparação experimental das proporções ou suportes; estrelas dos suportes omitidas. IDC 3.2 e IAR 2.0 mantidos."
