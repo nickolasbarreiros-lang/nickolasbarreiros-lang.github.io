@@ -23,7 +23,7 @@ export const aspasiaLunata = {
     origem: "América do Sul",
     regiao: "Bolívia · Brasil (Centro-Oeste, Sudeste e Sul)",
     habitat: "Florestas tropicais úmidas; epífita sob luz filtrada. Ocorre na Bolívia e no Brasil, apoiada em árvores; na Mata Atlântica, cresce próximo a cursos d’água. Nesse ambiente, recebe umidade frequente, claridade moderada e circulação de ar, condições que servem de referência para o cultivo.",
-    clima: "Quente a fresco · úmido e ventilado.",
+    clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar; procedências mais elevadas podem apreciar noites amenas.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade equilibrada e luz filtrada. Pode florescer tanto no litoral quanto na montanha, desde que fique protegida do frio excessivo. Os pseudobulbos precisam amadurecer bem antes da floração. Regue normalmente durante o crescimento e aumente um pouco os intervalos quando a planta desacelerar. Não precisa de seca rigorosa nem de choque térmico. A ventilação constante ajuda em todas as fases.",
     iluminacao: {
         sombrite: "60% a 70%",
