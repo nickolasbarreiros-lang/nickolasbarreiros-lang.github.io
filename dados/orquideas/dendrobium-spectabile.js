@@ -23,8 +23,8 @@ export const dendrobiumSpectabile = {
     descricao: "Dendrobium spectabile é uma das espécies mais extravagantes do gênero. Suas flores parecem pequenas esculturas vivas: pétalas e sépalas retorcidas, onduladas e irregulares formam desenhos quase impossíveis de repetir de uma flor para outra. A planta desenvolve hastes robustas e, quando madura, produz cachos próximos ao topo com numerosas flores de aparência exótica. Apesar do visual incomum, vem de ambientes tropicais quentes e pode ser uma ótima espécie para coleções de clima litorâneo, desde que receba bastante luz, água durante o crescimento e raízes muito bem ventiladas. As inflorescências ganham volume à medida que as flores se abrem, criando uma silhueta tridimensional. Mesmo sem flores, os caules altos tornam a planta visualmente distinta de muitos outros Dendrobium.",
     origem: "Oceania tropical",
     regiao: "Nova Guiné · Ilhas Salomão · Vanuatu · Nova Caledônia",
-    habitat: "Epífita, ocasionalmente rupícola, de florestas tropicais úmidas, matas pantanosas, manguezais e matas montanas baixas, registrada desde o nível do mar até cerca de 2.000 metros de altitude, em ambientes quentes e úmidos.",
-    clima: "Quente a intermediário, úmido e muito ventilado.",
+    habitat: "Epífita tropical encontrada em florestas pantanosas de baixada, manguezais e matas montanas inferiores, também sobre árvores cultivadas e ocasionalmente sobre rochas. Na Nova Guiné e ilhas Salomão, há registros desde o nível do mar até 1.200 metros.",
+    clima: "Quente a intermediário, com umidade elevada, noites mais amenas e redução moderada das regas no inverno, sem seca severa.",
     climaFloracao: "Gosta de clima quente a intermediário, boa luminosidade e muita ventilação. O litoral favorece seu crescimento e pode oferecer boas condições de floração; na montanha, proteja do frio prolongado. Plantas adultas florescem melhor após formar hastes fortes e maduras. Uma fase um pouco mais fresca, com regas moderadamente reduzidas, pode ajudar a estimular os botões. Não precisa de seca extrema.",
     iluminacao: {
         sombrite: "60% a 70%",
