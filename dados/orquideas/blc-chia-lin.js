@@ -22,8 +22,8 @@ export const blcChiaLin = {
     descricao: "Rhyncholaeliocattleya Chia Lin é um híbrido da aliança Cattleya conhecido pelas flores grandes, espessas e de cores intensas, frequentemente em tons de vermelho, vinho, púrpura ou magenta. Algumas seleções também apresentam perfume, mas intensidade e características florais variam entre clones. Registrado em 1989, resulta do cruzamento entre Rlc. Oconee e Rlc. Maitland. Seus pseudobulbos sustentam folhas firmes e, quando maduros, podem produzir flores vistosas que se destacam acima da folhagem. Por ser um híbrido, não existe na natureza. O cultivo segue o das Cattleya.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · grex registrado em 1989",
-    habitat: "Sem habitat natural · Aliança Cattleya",
-    clima: "Quente–intermediário · luminoso · ventilado",
+    habitat: "Este híbrido foi produzido em cultivo e não possui habitat natural próprio. Como referência, as espécies da aliança Cattleya incluem epífitas que crescem sobre árvores, com raízes ventiladas e exposição variável à luminosidade.",
+    clima: "Como referência de cultivo, ambiente quente a intermediário, com boa luminosidade filtrada, circulação de ar e noites mais amenas.",
     climaFloracao: "Floresce bem em clima quente a intermediário, tanto no litoral quanto na montanha, se protegida do frio intenso. Precisa de muita claridade filtrada e pseudobulbos completamente maduros. Regue e adube durante o crescimento ativo; depois, reduza a adubação e acompanhe a secagem do substrato. Não é necessário provocar seca artificial ou grandes quedas de temperatura para estimular os botões.",
     iluminacao: {
         sombrite: "50% a 60%; comece próximo de 50% se o local não for excessivamente quente",
@@ -92,28 +92,28 @@ export const blcChiaLin = {
             "nome": "Casca de macadâmia média",
             "proporcao": "35%",
             "nota": "estrutura",
-            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes."
+            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes. Use material limpo e renove a mistura quando perder sua estrutura original."
         },
         {
             "asset": "casca-pinus",
             "nome": "Casca de pinus média/grossa",
             "proporcao": "30%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada."
+            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Renove quando a casca começar a se fragmentar."
         },
         {
             "asset": "brita-pura",
             "nome": "Brita pequena/média",
             "proporcao": "20%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente."
+            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Use partículas limpas e sem pó para preservar os espaços de ar."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal médio",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
+            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Escolha granulometria compatível com as raízes e lave o material antes do uso."
         }
     ],
     "alerta": "A receita ilustrada é um ponto de partida para planta adulta; ajuste conforme a resposta da planta. Observar secagem e manter drenagem.",
