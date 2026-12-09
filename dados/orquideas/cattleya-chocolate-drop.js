@@ -28,8 +28,8 @@ export const cattleyaChocolateDrop = {
     "descricao": "Cattlianthe Chocolate Drop é um híbrido primário da aliança Cattleya, resultante do cruzamento entre Cattleya guttata e Guarianthe aurantiaca. Apresenta crescimento ereto, pseudobulbos vigorosos e geralmente duas folhas por brotação madura. Suas inflorescências podem reunir diversas flores cerosas e brilhantes, em tonalidades que variam do laranja ao vermelho escuro e ao castanho, conforme o clone. A combinação das características dos parentais explica o aspecto multifloro e a textura firme das flores. Por ser um híbrido criado em cultivo, não possui distribuição natural nem habitat próprio, embora apresente características epífitas herdadas de suas espécies parentais.",
     "origem": "Híbrido horticultural",
     "regiao": "Sem distribuição natural · parentais com origem no Brasil e México/América Central",
-    "habitat": "Sem habitat natural · cultivo luminoso e ventilado",
-    "clima": "Quente a intermediário · alta luz",
+    "habitat": "Híbrido horticultural sem habitat natural próprio. Seus parentais pertencem à aliança Cattleya, que inclui plantas epífitas adaptadas ao crescimento sobre árvores. Para o cultivo, utilize como referência raízes ventiladas, boa luminosidade e secagem entre regas.",
+    "clima": "Quente a intermediário como referência de cultivo, com luminosidade elevada, ventilação regular e secagem entre regas.",
     "climaFloracao": "Gosta de clima quente a intermediário, muita claridade e boa ventilação. Pode florescer tanto no litoral quanto na montanha, desde que fique protegida do frio intenso. Precisa amadurecer bem os pseudobulbos para formar hastes fortes e cachos vistosos. Após o crescimento, reduza um pouco a adubação e espace as regas conforme a secagem. Não exige repouso seco rigoroso nem choque térmico.",
     "iluminacao": {
         "sombrite": "40% a 60%",
@@ -98,28 +98,28 @@ export const cattleyaChocolateDrop = {
             "nome": "Casca de pinus média",
             "proporcao": "35%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada."
+            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         },
         {
             "asset": "casca-macadamia",
             "nome": "Casca de macadâmia média",
             "proporcao": "30%",
             "nota": "estrutura",
-            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes."
+            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         },
         {
             "asset": "casca-arroz-carbonizada",
             "nome": "Casca de arroz carbonizada",
             "proporcao": "20%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente."
+            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         },
         {
             "asset": "carvao",
             "nome": "Carvão vegetal médio",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
+            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
