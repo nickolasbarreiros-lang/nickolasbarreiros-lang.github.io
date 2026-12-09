@@ -23,8 +23,8 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
     "descricao": "Um cruzamento brasileiro de aparência marcante, Cattleya schilleriana × Cruzeiro do Sul combina o charme das Cattleyas bifoliadas com flores de forte contraste. Dependendo do indivíduo, podem aparecer sépalas e pétalas pintalgadas ou manchadas, textura firme e um labelo magenta ou purpúreo bastante expressivo. Como plantas provenientes de semente nunca são cópias umas das outras, tamanho, formato, intensidade das cores, número de flores e vigor podem variar — e justamente essa imprevisibilidade torna cada exemplar interessante. No cultivo, vale respeitar uma característica herdada de C. schilleriana: raízes novas são preciosas. Recipientes pequenos, substrato muito arejado e replante somente quando o novo enraizamento estiver começando ajudam bastante no estabelecimento da planta.",
     "origem": "Híbrido horticultural",
     "regiao": "Sem distribuição natural · híbrido de cultivo brasileiro",
-    "habitat": "Sem habitat natural · híbrido de Cattleya.",
-    "clima": "Quente a intermediário · ventilado.",
+    "habitat": "Híbrido horticultural sem população natural própria. As espécies da aliança Cattleya oferecem referências para seu cultivo, especialmente quanto à ventilação das raízes e à luminosidade. As condições devem ser ajustadas conforme o crescimento e a resposta individual da planta.",
+    "clima": "Quente a intermediário como referência de cultivo, com luminosidade filtrada, ventilação regular e secagem perceptível entre regas.",
     "climaFloracao": "Este híbrido gosta de clima quente a intermediário e pode florescer tanto no litoral quanto na montanha, com proteção contra frio intenso. Ofereça bastante luz filtrada, ventilação e regas regulares durante o crescimento. Depois que o pseudobulbo amadurecer, reduza um pouco a água e a adubação nitrogenada. Não precisa de repouso seco rigoroso; o maior cuidado é evitar sombra excessiva e raízes encharcadas.",
     "iluminacao": {
         "sombrite": "40% a 50%",
@@ -63,11 +63,11 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         titulo: "Substrato ideal",
         contexto: "Vaso de barro pequeno e perfurado",
         resumo: "Mistura aberta de casca e carvão, com proporção institucional publicada para Cattleyas em geral; sem validação deste híbrido.",
-        justificativa: "Este híbrido de Cattleya se beneficia de recipiente pequeno e bem ventilado, com raízes que possam secar entre regas. A casca de pinus média oferece sustentação e o carvão vegetal horticultural ajuda a manter espaços de ar. Ajuste a frequência das regas à secagem real do vaso e evite compactar a mistura junto às raízes.",
+        justificativa: "Este híbrido de Cattleya se beneficia de recipiente pequeno e bem ventilado, com raízes que possam secar entre regas. A casca de pinus média oferece sustentação e alguma retenção de umidade, enquanto o carvão vegetal horticultural ajuda a manter espaços de ar. Ajuste a frequência das regas à secagem real do vaso e evite compactar a mistura junto às raízes. Renove a casca quando perder sua estrutura.",
         receitaTexto: "85% casca de pinus média + 15% carvão vegetal horticultural.",
         perfil: ["Aeração elevada", "Secagem entre regas", "Rizoma exposto"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "85%", nota: "estrutura e drenagem", finalidade: "Base porosa para raízes epífitas, com secagem entre regas." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "85%", nota: "estrutura e drenagem", finalidade: "Base porosa para raízes epífitas, com secagem entre regas. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
             { asset: "carvao-vegetal", nome: "Carvão vegetal horticultural", proporcao: "15%", nota: "aeração complementar", finalidade: "Complementa a estrutura da casca e favorece espaços de ar, desde que as partículas mantenham tamanho adequado e não sejam compactadas." }
         ],
         alerta: "Ajuste a granulometria ao volume das raízes, observe a secagem e mantenha a drenagem livre.",
