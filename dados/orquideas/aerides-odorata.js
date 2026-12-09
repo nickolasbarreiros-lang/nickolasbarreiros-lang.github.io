@@ -24,7 +24,7 @@ export const aeridesOdorata = {
     origem: "Ásia Tropical",
     regiao: "Himalaia · sul da China · Sudeste Asiático · Malesia",
     habitat: "Epífita de florestas tropicais úmidas, com raízes expostas. Distribui-se amplamente pela Ásia tropical, do nível do mar até cerca de 2.000 metros de altitude. As raízes ficam expostas ao ar sobre os troncos.",
-    clima: "Quente a intermediário, úmido e muito ventilado.",
+    clima: "Quente a intermediário, com umidade do ar elevada e ventilação abundante, permitindo que as raízes expostas sequem após as chuvas.",
     climaFloracao: "Prefere clima quente e úmido, sendo muito adequada ao litoral bem ventilado. Na montanha, também pode florescer se ficar protegida do frio prolongado. Precisa de boa luminosidade, raízes vigorosas e crescimento completo para formar suas hastes florais. Regue bem durante a fase ativa, deixando as raízes respirarem. Não precisa de frio intenso nem de repouso seco rigoroso. Mude de local gradualmente.",
     iluminacao: {
         sombrite: "50% a 60%",
