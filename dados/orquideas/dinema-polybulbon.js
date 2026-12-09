@@ -14,8 +14,8 @@ export const dinemaPolybulbon = {
   "descricao": "Uma miniatura que forma verdadeiros tapetes verdes! A Dinema polybulbon espalha seus pequenos pseudobulbos ao longo do suporte, criando uma touceira rastejante e cheia de movimento. Suas flores, relativamente grandes para o porte da planta, apresentam tons claros e detalhes amarelados ou castanhos que tornam o conjunto ainda mais interessante. Nativa do México, da América Central e do Caribe, costuma crescer em ambientes florestais, apoiada em troncos e galhos. O próprio nome polybulbon combina com sua aparência: muitos pseudobulbos pequenos, lado a lado, que podem cobrir uma boa parte da placa com o passar do tempo.",
   "origem": "México, América Central e Caribe",
   "regiao": "México, América Central e Caribe",
-  "habitat": "Cresce sobre troncos e galhos em ambientes florestais, espalhando seus pequenos pseudobulbos pela casca. O rizoma permanece à superfície e as raízes aproveitam a umidade sem ficar soterradas.",
-  "clima": "Quente a intermediário, úmido e ventilado; ajustar exposição à procedência.",
+  "habitat": "Cresce em florestas úmidas do México, América Central e Caribe, principalmente sobre troncos e galhos, mas também sobre rochas. Há registros entre 600 e 3.200 metros de altitude. Seu rizoma rastejante permite a expansão pela superfície do suporte.",
+  "clima": "Quente a fresco conforme a procedência, com luz filtrada, umidade regular e ventilação, evitando calor excessivo.",
   "climaFloracao": "Gosta de clima quente a intermediário, com luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Touceiras bem estabelecidas, com vários pseudobulbos maduros, costumam florescer melhor. Se cultivada montada, mantenha as raízes hidratadas sem impedir a secagem entre regas. Não precisa de choque térmico nem de repouso seco prolongado.",
   "iluminacao": {
     "sombrite": "60% a 70%",
@@ -292,28 +292,28 @@ export const dinemaPolybulbon = {
         "nome": "Casca de pinus pequena",
         "proporcao": "35%",
         "nota": "estrutura",
-        "finalidade": "Favorece fixação dos pseudobulbos rastejantes sem enterrar rizoma."
+        "finalidade": "A casca de pinus pequena oferece apoio às raízes superficiais e conserva alguma umidade. Substitua quando a decomposição começar a fechar os poros."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal pequeno",
         "proporcao": "25%",
         "nota": "ventilação",
-        "finalidade": "Mantém poros e evita umidade parada."
+        "finalidade": "O carvão vegetal pequeno mantém espaços entre os materiais orgânicos sem dificultar a expansão do rizoma. Utilize fragmentos limpos e sem pó."
       },
       {
         "asset": "esfagno",
         "nome": "Esfagno de fibra longa solto",
         "proporcao": "25%",
         "nota": "reserva hídrica",
-        "finalidade": "Protege raízes superficiais contra secagem excessiva em suporte pequeno."
+        "finalidade": "O esfagno conserva água junto às raízes superficiais da miniatura, reduzindo a secagem brusca. Distribua as fibras soltas, sem cobrir os pseudobulbos."
       },
       {
         "asset": "casca-arroz-carbonizada",
         "nome": "Casca de arroz carbonizada",
         "proporcao": "15%",
         "nota": "porosidade",
-        "finalidade": "Mantém leveza e oxigênio entre partículas."
+        "finalidade": "A casca de arroz carbonizada acrescenta partículas leves à mistura e ajuda a preservar a porosidade. Evite material pulverizado que preencha os espaços livres."
       }
     ],
     "alerta": "Não usar perlita grossa nas misturas recomendadas para esta miniatura de raízes superficiais. Não enterrar rizoma nem pseudobulbos; manter o esfagno solto e aeração constante. Receita visual é opcional para vaso pequeno, não para cobrir placas ou troncos.",
