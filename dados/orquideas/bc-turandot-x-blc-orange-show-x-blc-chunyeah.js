@@ -22,7 +22,7 @@ export const bcTurandotXBlcOrangeShowXBlcChunyeah = {
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · híbrido complexo da aliança Cattleya",
     habitat: "Sem habitat natural · aliança Cattleya epífita. É um híbrido produzido em cultivo, sem população na natureza. Como referência, seus parentes da aliança Cattleya costumam crescer sobre árvores, com raízes arejadas, boa claridade e alternância entre umidade e secagem.",
-    clima: "Quente a intermediário · bem ventilado.",
+    clima: "Como referência de cultivo, temperaturas quentes a intermediárias, boa luminosidade filtrada e ventilação, evitando calor abafado.",
     climaFloracao: "Este híbrido gosta de clima quente a intermediário e pode florescer no litoral ou na montanha, desde que não passe frio intenso. Ofereça bastante claridade filtrada, ventilação e regas regulares durante o crescimento. As flores aparecem com maior facilidade depois que os novos pseudobulbos amadurecem. Noites um pouco mais frescas podem ajudar, mas não é necessário forçar uma seca ou queda brusca de temperatura.",
     iluminacao: {
         sombrite: "50% como referência inicial",
