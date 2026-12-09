@@ -17,8 +17,8 @@ export const bulbophyllumRothschildianum = {
     descricao: "Uma das flores mais extravagantes entre os *Bulbophyllum*! *Bulbophyllum rothschildianum* forma uma planta relativamente pequena, mas surpreende com inflorescências em leque e flores de sépalas extremamente alongadas, que podem alcançar cerca de **17 cm** no conjunto. A combinação de tons púrpura, vinho e creme e o desenho quase exótico das flores fazem dela uma espécie difícil de confundir. Nativa do Himalaia Oriental até o sul da China e norte de Myanmar, vive em ambientes subtropicais úmidos. Seu nome homenageia a família Rothschild, historicamente ligada ao cultivo e à coleção de orquídeas.",
     origem: "Himalaia Oriental e sul da China",
     regiao: "Assam · Himalaia Oriental · sul de Yunnan · norte de Myanmar",
-    habitat: "Florestas subtropicais úmidas.",
-    clima: "Quente a fresco · úmido.",
+    habitat: "Epífita de florestas subtropicais úmidas, onde cresce apoiada sobre árvores. O rizoma avança lateralmente sobre o suporte. Para o cultivo, convém manter as raízes ventiladas e evitar tanto a secagem prolongada quanto o encharcamento.",
+    clima: "Quente a fresco conforme a estação, com umidade regular, claridade filtrada e circulação de ar junto às raízes.",
     climaFloracao: "Gosta de clima intermediário, umidade regular e noites um pouco mais frescas. A montanha costuma favorecer a floração; no litoral quente, procure um local ventilado, com luz filtrada e raízes protegidas do superaquecimento. Pseudobulbos maduros e boa hidratação ajudam na formação das hastes. Não é necessário provocar frio intenso nem deixar a planta passar por uma longa seca.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -97,28 +97,28 @@ export const bulbophyllumRothschildianum = {
                             "nome": "Pinus médio",
                             "proporcao": "35%",
                             "nota": "estrutura",
-                            "finalidade": "Permite expansão radicular com drenagem."
+                            "finalidade": "Permite expansão radicular com drenagem. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
             },
             {
                             "asset": "carvao-vegetal",
                             "nome": "Carvão vegetal",
                             "proporcao": "20%",
                             "nota": "aeração",
-                            "finalidade": "Conserva porosidade e reduz adensamento."
+                            "finalidade": "Conserva porosidade e reduz adensamento. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco",
                             "proporcao": "25%",
                             "nota": "umidade",
-                            "finalidade": "Amortece a secagem em recipiente aberto."
+                            "finalidade": "Amortece a secagem em recipiente aberto. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno solto",
                             "proporcao": "20%",
                             "nota": "retenção",
-                            "finalidade": "Mantém umidade local sem cobrir o rizoma."
+                            "finalidade": "Mantém umidade local sem cobrir o rizoma. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
             }
         ],
         "alerta": "Ajustar rega e ventilação conforme resposta das raízes, evitando secagem completa prolongada ou saturação persistente."
