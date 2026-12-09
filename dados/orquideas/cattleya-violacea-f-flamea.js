@@ -25,7 +25,7 @@ export const cattleyaViolaceaFFlamea = {
     "origem": "América do Sul tropical",
     "regiao": "Amazônia e norte da América do Sul",
     "habitat": "Vive como epífita em florestas tropicais úmidas, quentes e bem iluminadas, geralmente em árvores próximas a rios, lagos e igarapés, do nível do mar a cerca de 700 metros de altitude, com ventilação.",
-    "clima": "Quente e úmido · noites quentes.",
+    "clima": "Quente e úmido durante o ano, com noites geralmente quentes, boa luminosidade filtrada e ventilação regular.",
     "climaFloracao": "Prefere clima quente e úmido, com noites também quentes, sendo muito adequada ao litoral. Na montanha, pode ter dificuldade para florescer se as temperaturas caírem demais. Mantenha boa claridade, ventilação e umidade regular enquanto brotos e raízes crescem. A floração depende de pseudobulbos maduros e vigorosos. Não provoque frio nem seca prolongada: essas condições podem interromper o crescimento.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -240,10 +240,10 @@ export const cattleyaViolaceaFFlamea = {
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para cachepô de madeira aberto: 35% casca de pinus média + 25% casca de macadâmia média + 20% carvão vegetal médio + 20% fibra de coco lavada.",
         perfil: ["Umidade regular", "Raízes aeradas", "Secagem superficial", "Noites quentes"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Fornece suporte sem compactação." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "25%", nota: "estrutura", finalidade: "Mantém porosidade entre raízes." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração", finalidade: "Favorece drenagem e reduz compactação." },
-            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "20%", nota: "umidade", finalidade: "Prolonga hidratação sem bloquear espaços de ar." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "A casca de pinus sustenta as raízes e conserva alguma umidade entre regas; substitua quando começar a perder sua estrutura." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "25%", nota: "estrutura", finalidade: "A casca de macadâmia mantém espaços de ar entre as raízes e oferece apoio durável, desde que utilizada em partículas adequadas." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "20%", nota: "aeração", finalidade: "O carvão favorece a drenagem e conserva espaços de ar na mistura. Utilize pedaços limpos, sem excesso de pó ou resíduos." },
+            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "20%", nota: "umidade", finalidade: "A fibra de coco conserva umidade entre regas; utilize material lavado e preparado, distribuído sem apertar junto às raízes da planta." }
         ],
         alerta: "Não manter encharcado e não impor repouso seco severo. Fixe o rizoma acima da mistura.",
         notaEvidencia: "MACS 1.1 — revisão documental: Cattleya violacea f. flamea é padrão de coloração horticultural da espécie, não táxon formal distinto. Epífita tropical de clima quente e úmido, sem repouso seco severo. Cachepô de Madeira aberto é proposta principal; estrelas de suportes são heurísticas. Receita visual e textual coincidem: 35% pinus médio + 25% macadâmia média + 20% carvão vegetal médio + 20% fibra de coco lavada = 100%. Duas outras misturas qualitativas distintas, sem percentuais: pinus/fibra de coco lavada/carvão/casca de arroz carbonizada e macadâmia/pinus/fibra de coco lavada/carvão. Percentuais históricos 40/30/20/10 não integram as alternativas exibidas nem foram homologados. Monitorar secagem, retenção, salinidade e ventilação. Não há ensaio quantitativo específico para forma flamea nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
