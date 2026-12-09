@@ -140,14 +140,14 @@ export const cochleanthesFlabelliformis = {
         "nome": "Perlita grossa",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Mantém espaços de ar entre os materiais orgânicos, reduz a compactação e ajuda a drenar após a rega. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
+        "finalidade": "A perlita grossa mantém poros entre os materiais que absorvem água, permitindo oxigenação das raízes mesmo durante regas frequentes. Evite o excesso de pó."
       },
       {
         "asset": "esfagno",
         "nome": "Esfagno",
         "proporcao": "15%",
         "nota": "umidade",
-        "finalidade": "Distribua solto, sem apertar, junto às raízes novas. Segura água de forma gradual; em excesso, deixa o vaso encharcado. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
+        "finalidade": "O esfagno solto prolonga a disponibilidade de água para esta orquídea sem pseudobulbos. Distribua pequenas porções entre as raízes, evitando formar um núcleo encharcado."
       }
     ],
     "alerta": "Não deixe o substrato secar por muitos dias nem ficar saturado. Evite sol direto, calor abafado, água muito salina e partículas finas que compactam. Renove a mistura antes que se decomponha e proteja as folhas de correntes de ar frio e de gotejamento.",
