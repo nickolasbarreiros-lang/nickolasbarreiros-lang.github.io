@@ -94,21 +94,21 @@ export const cattleyaLeopoldiiDarkPrincess = {
             "nome": "Casca de pinus grossa",
             "proporcao": "50%",
             "nota": "estrutura e drenagem",
-            "finalidade": "Sustenta as raízes e mantém espaços de ar entre partículas grossas, devendo ser substituída quando apresentar perda de estrutura. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "A casca de pinus grossa sustenta as raízes e permite secagem entre regas. Substitua os fragmentos quando perderem firmeza e começarem a fechar os poros."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal horticultural grosso",
             "proporcao": "30%",
             "nota": "estabilidade estrutural",
-            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, ajudando a preservar macroporos e a drenagem ao longo do cultivo. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "O carvão vegetal acrescenta partículas resistentes à decomposição e mantém canais de ar entre o pinus e os chips. Retire cinzas e fragmentos pulverizados."
         },
         {
             "asset": "chips-coco",
             "nome": "Chips de coco grossos lavados",
             "proporcao": "20%",
             "nota": "reserva hídrica",
-            "finalidade": "Oferecem reserva moderada de água entre regas; utilize chips grossos lavados, de baixa salinidade, sem compactar a mistura. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "Os chips de coco conservam uma reserva moderada de água durante o crescimento dos pseudobulbos. Utilize fragmentos grossos, lavados e preparados para reduzir sais solúveis."
         }
     ],
     "alerta": "Evite chips com excesso de sais, carvão com resíduos de combustíveis e partículas finas acumuladas no centro do vaso. Observe a secagem interna e replante quando houver perda de estrutura, preferencialmente no início da emissão de raízes novas.",
