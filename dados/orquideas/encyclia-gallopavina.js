@@ -27,7 +27,7 @@ export const encycliaGallopavina = {
     origem: "Brasil",
     regiao: "Sudeste brasileiro: Espírito Santo, Rio de Janeiro e São Paulo",
     habitat: "Epífita sobre árvores antigas em florestas úmidas da Mata Atlântica do Espírito Santo, Rio de Janeiro e São Paulo, entre cerca de 100 e 500 metros de altitude, em ambiente quente.",
-    clima: "Quente a intermediário · ventilado.",
+    clima: "Quente a intermediário, com luminosidade filtrada, ventilação regular e umidade compatível com a secagem das raízes.",
     climaFloracao: "Prefere clima quente a intermediário, bastante luz filtrada e boa ventilação. O litoral oferece condições favoráveis; na montanha, proteja do frio intenso. A floração costuma acompanhar o amadurecimento dos pseudobulbos. Regue durante o crescimento e espace um pouco as regas quando a atividade diminuir, sem deixar a planta passar por seca prolongada. Raízes saudáveis e boa claridade ajudam a produzir hastes.",
         iluminacao: {
         sombrite: "40% a 50%",
