@@ -26,7 +26,7 @@ export const bulbophyllumAmbrosia = {
     origem: "Sul e Sudeste da Ásia",
     regiao: "Nepal · Assam · sul da China · Laos · Vietnã",
     habitat: "Florestas, calcário e rochas musgosas · 300–1.300 m. Ocorre do Nepal e Assam ao sul da China, Laos e Vietnã. Cresce sobre árvores e rochas musgosas, onde o rizoma avança exposto, com umidade frequente e circulação de ar.",
-    clima: "Quente a fresco · úmido e ventilado",
+    clima: "Predominantemente subtropical, com temperaturas variáveis conforme a estação e a altitude, umidade regular e boa circulação de ar.",
     climaFloracao: "Prefere clima intermediário a ameno, com umidade elevada e boa ventilação. A montanha costuma favorecer sua floração; no litoral quente, evite noites abafadas e suportes superaquecidos. Durante o inverno ou a fase menos ativa, reduza um pouco as regas conforme a secagem, sem deixar os pequenos pseudobulbos murcharem. Luz filtrada e raízes saudáveis ajudam na formação das flores durante todo o ciclo.",
     iluminacao: {
         sombrite: "60% a 70%",
