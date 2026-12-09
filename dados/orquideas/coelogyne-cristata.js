@@ -28,7 +28,7 @@ export const coelogyneCristata = {
     "origem": "Himalaia",
     "regiao": "Nepal · Butão · Índia · Tibete · Bangladesh",
     "habitat": "Montanhas do Himalaia, entre cerca de 1.000 e 2.600 metros de altitude, com verões úmidos e amenos e um inverno marcadamente mais frio e seco, que antecede a floração e orienta o repouso em cultivo.",
-    "clima": "Fresco a frio · noites frias essenciais.",
+    "clima": "Fresco a frio, com verão úmido e inverno mais seco, noites frias e ventilação sem desidratação excessiva.",
     "climaFloracao": "Prefere clima frio a ameno de montanha, com noites frias e inverno mais seco. No litoral quente, a floração costuma ser muito difícil sem resfriamento adequado. Após a maturação dos pseudobulbos, aumente a luz e reduza bastante as regas durante o inverno, mantendo apenas água suficiente para evitar murcha excessiva. A combinação de frio e repouso é importante para formar botões; retome as regas gradualmente quando surgirem.",
     "iluminacao": {
         "sombrite": "Cerca de 50% no verão; mais claridade no inverno, sem sol forte",
@@ -56,7 +56,7 @@ export const coelogyneCristata = {
         "titulo": "Substrato ideal",
         "contexto": "Proposta para cachepô largo e ventilado",
         "resumo": "Mistura drenante de referência para o gênero; a umidade na fase ativa depende do manejo e o inverno pede redução hídrica, sem seca extrema.",
-        "justificativa": "Coelogyne cristata precisa de raízes bem ventiladas, água abundante durante o crescimento ativo e redução das regas no período de repouso. A casca de pinus oferece apoio e a perlita mantém a mistura aberta e drenante. Observe a secagem do recipiente ao longo das estações. Noites mais frescas são importantes para favorecer a floração, independentemente da escolha do substrato.",
+        "justificativa": "Coelogyne cristata precisa de raízes ventiladas, água abundante durante o crescimento ativo e redução das regas no repouso. A casca de pinus oferece apoio e retenção moderada, enquanto a perlita mantém espaços de ar e favorece a drenagem. Observe a secagem do recipiente ao longo das estações e evite compactação. Noites frias durante o período adequado são importantes para a floração, independentemente da escolha do substrato.",
         "receitaTexto": "75% casca de pinus média + 25% perlita grossa.",
         "perfil": ["Raízes epífitas", "Touceira expansiva", "Umidade na fase ativa", "Repouso hídrico de inverno", "Exigência de noites frias para floração"],
         "comportamento": [
@@ -66,8 +66,8 @@ export const coelogyneCristata = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura e drenagem", "finalidade": "Oferece base aberta para o sistema radicular; observar secagem durante o crescimento." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Amplia porosidade e reduz compactação do meio." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura e drenagem", "finalidade": "Oferece base aberta para o sistema radicular; observar secagem durante o crescimento. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Amplia porosidade e reduz compactação do meio. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." }
         ],
         "alerta": "Em clima quente de litoral, a floração pode não ocorrer por falta de noites frias, mesmo com rega e substrato corretos. Não tente substituir o frio por seca extrema.",
         "notaEvidencia": "MACS 1.1: AOS Coelogyne Culture Sheet publica casca de pinus/perlita 3:1 (75/25) para o GÊNERO, não para C. cristata; fonte: https://www.aos.org/orchid-care/care-sheets/coelogyne-culture-sheet. Produtores brasileiros Mogi Mirim, Maripá, Nhá Mercedes e Graças Garden citam casca/pinus, carvão, esfagno e/ou coco, sem proporções específicas. POWO registra hábito principalmente litófito; AOS também registra hábito epífito/litófito. RHS recomenda regas abundantes no crescimento e redução no inverno. Evidência quantitativa publicada em nível de gênero, sem homologação experimental da espécie ou validação das estrelas. Noites frias e sazonalidade são essenciais para avaliar chance de floração; substrato não substitui frio."
