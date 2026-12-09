@@ -26,8 +26,8 @@ export const coelogyneOvalisVarMiniatum = {
     "descricao": "Uma Coelogyne pequena e elegante, de crescimento rastejante, que vai avançando pelo suporte à medida que forma novos pseudobulbos. Coelogyne ovalis produz flores perfumadas de cerca de 3–4 cm, geralmente em tons amarelo-esverdeados a castanhos, com um labelo bem marcado. O nome ovalis faz referência ao formato ovalado da parte central do labelo. O nome ‘Miniatum’ é um rótulo de cultivo, não uma variedade botânica reconhecida; vale conferir a identificação na próxima floração. A espécie ocorre em florestas montanas, sobre árvores e rochas, entre cerca de 600 e 2.100 m.",
     "origem": "Himalaia e Sudeste Asiático",
     "regiao": "Nepal · NE da Índia · sul da China · Indochina",
-    "habitat": "Florestas montanas · árvores/rochas · 600–2.100 m.",
-    "clima": "Intermediário a fresco · úmido e ventilado.",
+    "habitat": "Epífita ou litófita de florestas montanas, onde cresce sobre árvores ou rochas. O rizoma se expande sobre o suporte, em ambientes úmidos e ventilados. Essas características orientam o cultivo em recipientes rasos ou placas.",
+    "clima": "Intermediário a fresco, com umidade regular, luminosidade filtrada e boa circulação de ar junto às raízes.",
     "climaFloracao": "Prefere clima intermediário a fresco, com umidade regular e noites amenas. A montanha costuma favorecer sua floração; no litoral quente, procure um local bem ventilado e protegido do calor noturno. Pseudobulbos maduros, raízes ativas e luz filtrada ajudam a formar as flores. Não precisa de seca rigorosa nem de frio intenso. Observe o ciclo da planta, pois a época da florada pode variar.",
     "iluminacao": {
         "sombrite": "60% a 70%",
@@ -65,8 +65,8 @@ export const coelogyneOvalisVarMiniatum = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Base orgânica arejada, indicada para Coelogyne." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Aumenta porosidade e drenagem, sem compactar o rizoma." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Base orgânica arejada, indicada para Coelogyne. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Aumenta porosidade e drenagem, sem compactar o rizoma. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         "alerta": "Não enterrar o rizoma nem compactar o esfagno. O nome ‘Miniatum’ é um rótulo horticultural, não uma variedade botânica formal; confirmar a identificação na próxima floração.",
         "notaEvidencia": "MACS 1.1 — Evidência quantitativa publicada para o GÊNERO, não para esta espécie: AOS Coelogyne Culture Sheet descreve casca de pinus/perlita 3:1 (75/25), https://www.aos.org/orchid-care/care-sheets/coelogyne-culture-sheet. Quatro produtores brasileiros com orientação qualitativa para C. ovalis: Orquidário 4 Estações (pinus em cachepô/placa), Graças Garden (casca, carvão, coco, pedras e esfagno), Orquidário Aparecida (montagem em madeira) e Orquidário Mantovani (opções de recipiente); nenhum publica proporções específicas. POWO reconhece C. ovalis, mas ‘Miniatum’ não é variedade botânica formal confirmada para o exemplar. A receita principal é documentada somente em nível de gênero; não homologada experimentalmente para a espécie. Alternativas qualitativas sem percentuais inventados. Montagem e estrelas não validadas por ensaio comparativo."
