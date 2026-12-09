@@ -28,7 +28,7 @@ export const cattleyaWalkeriana = {
     "origem": "Brasil",
     "regiao": "Centro-Oeste e Sudeste, com registros na Bahia",
     "habitat": "Vive no cerrado e em matas sazonais, como epífita em árvores de casca rugosa ou sobre rochas, muitas vezes perto de córregos, até cerca de 2.000 metros de altitude, com muita luz e ventilação.",
-    "clima": "Quente a intermediário · sazonal e ventilado.",
+    "clima": "Quente a intermediário, com luminosidade elevada, circulação de ar e variação sazonal das chuvas e da temperatura.",
     "climaFloracao": "Prefere clima quente a intermediário, muita claridade e boa ventilação. Pode florescer no litoral e na montanha, desde que tenha uma fase mais seca após o crescimento. Regue bem enquanto surgem brotos e raízes; depois que os pseudobulbos amadurecerem, aumente os intervalos entre regas. Não deixe a planta desidratar excessivamente. Pouca luz e excesso de adubo nitrogenado podem reduzir a floração.",
     "iluminacao": {
         "sombrite": "30% a 50%; prefira maior proteção em ambientes muito quentes",
@@ -57,7 +57,7 @@ export const cattleyaWalkeriana = {
         "titulo": "Substrato ideal",
         "contexto": "Proposta para recipiente muito ventilado; em placa não há mistura volumétrica",
         "resumo": "Mistura de casca de pinus grossa, carvão vegetal, brita fina, com percentuais inteiros aproximados da referência original em partes iguais.",
-        "justificativa": "Cattleya walkeriana se adapta bem à montagem em placa ou tronco, que mantém as raízes expostas e bem ventiladas. Para cachepô aberto, uma mistura de casca de pinus grossa, carvão vegetal e brita fina oferece apoio com drenagem rápida. Evite compactar os materiais e ajuste as regas à secagem das raízes, principalmente durante a emissão de novos crescimentos.",
+        "justificativa": "Cattleya walkeriana se adapta bem à montagem em placa ou tronco, que mantém as raízes expostas e bem ventiladas. Para cachepô aberto, a casca de pinus grossa oferece apoio, o carvão vegetal mantém espaços de ar e a brita fina acrescenta estabilidade mineral. Evite compactar os materiais e ajuste as regas à secagem das raízes, principalmente durante a emissão de novos crescimentos.",
         "receitaTexto": "30% casca de pinus grossa + 35% carvão vegetal + 35% brita fina.",
         "perfil": ["Raízes epífitas", "Aeração muito alta", "Secagem rápida", "Repouso sazonal mais seco", "Rizoma exposto"],
         "comportamento": [
@@ -67,9 +67,9 @@ export const cattleyaWalkeriana = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "30%", "nota": "estrutura", "finalidade": "Sustenta as raízes em mistura grossa e ventilada." },
-            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "35%", "nota": "aeração", "finalidade": "Complementa a porosidade do recipiente aberto." },
-            { "asset": "brita-fina", "nome": "Brita fina", "proporcao": "35%", "nota": "drenagem", "finalidade": "Material mineral estável; controlar peso e secagem do recipiente." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "30%", "nota": "estrutura", "finalidade": "Sustenta as raízes em mistura grossa e ventilada. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "35%", "nota": "aeração", "finalidade": "Complementa a porosidade do recipiente aberto. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "brita-fina", "nome": "Brita fina", "proporcao": "35%", "nota": "drenagem", "finalidade": "Material mineral estável; controlar peso e secagem do recipiente. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." }
         ],
         "alerta": "Em placa, dispense substrato volumétrico. Não enterre o rizoma, não use vaso profundo e evite umidade contínua durante o repouso.",
         "notaEvidencia": "MACS 1.1: POWO/Kew aceita Cattleya walkeriana como epífita ou litófita. ESALQ/USP recomenda suportes de madeira para a espécie. Estudo experimental do IFPB comparou esfagno, casca de neem e fibra de coco sobre discos de madeira, com melhor crescimento em esfagno nas condições do estudo; NÃO avaliou a mistura para vaso. Jardineiro.net publica para a espécie partes iguais de pinus, carvão e brita: https://www.jardineiro.net/plantas/cattleya-walkeriana-gardner-1843.html ; é divulgação especializada, NÃO orquidário ou homologação experimental. Orquidário Santa Clara cita pinus, carvão e pedrisco sem percentuais. Receita 1:1:1 é específica em orientação publicada, porém NÃO HOMOLOGADA experimentalmente. Um orquidário específico identificado, abaixo da meta 25. Alternativas qualitativas sem percentuais publicados; estrelas estimativas. Padronização editorial posterior: 30/35/35% na ordem dos ingredientes, aproximação da referência 1:1:1, não proporção publicada nem homologada. Reduzida a fração de pinus degradável, mantendo os componentes estruturais. Indicadores físicos permanecem estimativas."
