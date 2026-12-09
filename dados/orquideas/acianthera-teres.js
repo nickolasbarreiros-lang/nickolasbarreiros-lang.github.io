@@ -12,9 +12,9 @@ export const aciantheraTeres = {
     "https://i.ytimg.com/vi/_ZDPqOCOaHI/sddefault.jpg"
   ],
   "descricao": "Uma brasileira de visual inconfundível! A Acianthera teres tem folhas estreitas, grossinhas e quase cilíndricas, que dão à touceira um aspecto diferente das orquídeas de folhas largas. Suas flores pequenas e discretas aparecem junto à folhagem e revelam detalhes delicados quando observadas de perto. Na natureza, destaca-se pela presença em afloramentos rochosos da Bahia e do Sudeste brasileiro, onde encontra muita claridade e excelente drenagem. É uma espécie que chama a atenção menos pelo tamanho das flores e mais pela forma singular da planta e pelo ambiente em que vive. No cultivo, reproduza a drenagem rápida sem prolongar a desidratação.",
-  "origem": "Brasil — Bahia e Sudeste",
-  "regiao": "Bahia e Sudeste do Brasil, sobretudo afloramentos rochosos e campos rupestres.",
-  "habitat": "Cresce principalmente sobre rochas expostas, com raízes presas em fendas e superfícies onde a água escoa rapidamente. Recebe bastante claridade, mas a temperatura das rochas e a umidade variam ao longo do dia. As plantas medem cerca de 4,5 a 9,5 cm de altura.",
+  "origem": "Brasil — Sudeste",
+  "regiao": "Minas Gerais, Espírito Santo e Rio de Janeiro; principalmente campos rupestres da Cadeia do Espinhaço.",
+  "habitat": "Predominantemente rupícola, cresce em afloramentos rochosos, campos rupestres e áreas de canga, principalmente na Cadeia do Espinhaço. Também ocorre em ambientes de Mata Atlântica. Suas folhas carnosas apresentam adaptações à exposição e à disponibilidade variável de água.",
   "clima": "Quente a intermediário, com alta circulação de ar e forte variação microclimática sobre rochas.",
   "climaFloracao": "Aprecia muita claridade, ventilação e raízes que sequem rapidamente após a rega, como acontece em seu ambiente rochoso. Pode florescer na montanha e também no litoral, desde que não superaqueça nas horas mais quentes. O amadurecimento dos novos brotos é importante para a floração. A secagem rápida entre regas não significa que precise passar por uma longa seca ou por noites frias.",
   "iluminacao": {
