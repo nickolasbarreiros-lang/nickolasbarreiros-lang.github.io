@@ -25,8 +25,8 @@ export const camaridiumCarinatum = {
     descricao: "Uma orquídea sul-americana de arquitetura curiosa, Maxillaria imbricata desenvolve um rizoma alongado, muitas vezes pendente, revestido por numerosos pseudobulbos estreitos e imbricados. Cada pseudobulbo sustenta uma folha alongada e firme, criando um conjunto de aspecto encadeado. Próximo à base surgem hastes curtas, geralmente com uma única flor creme ou amarela e labelo trilobado, detalhes delicados que recompensam a observação atenta. Durante muito tempo foi conhecida como Camaridium carinatum, nome ainda encontrado em coleções e estudos florísticos. Na natureza, vive sobre árvores em florestas úmidas da América do Sul tropical, onde seus ramos podem se estender livremente.",
     origem: "América do Sul tropical",
     regiao: "Bolívia, Brasil (Norte e Sudeste), Colômbia, Equador, Guiana, Peru e Venezuela",
-    habitat: "Florestas úmidas/nebulosas · 100–1.000 m.",
-    clima: "Quente a intermediário · úmido e ventilado.",
+    habitat: "Epífita associada a florestas úmidas e nebulosas, com rizoma alongado que pode assumir posição pendente. Cresce apoiada sobre árvores. Em cultivo, o porte da planta exige espaço para expansão e boa ventilação junto às raízes.",
+    clima: "Quente a intermediário, com umidade ambiental regular, luz filtrada e circulação de ar entre folhas e raízes.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade equilibrada e boa ventilação. Pode florescer no litoral e na montanha, desde que fique protegido de frio excessivo. Mantenha luz filtrada e raízes ativas durante o crescimento. As hastes surgem próximas à base dos pseudobulbos, por isso deixe essa região livre e arejada. Não precisa de repouso seco nem de choque térmico.",
     iluminacao: {
         sombrite: "50% a 60%; até 70% em local muito quente",
@@ -93,28 +93,28 @@ export const camaridiumCarinatum = {
             "nome": "Casca de pinus",
             "proporcao": "35%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada."
+            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
         },
         {
             "asset": "chips-coco",
             "nome": "Chips de coco grossos",
             "proporcao": "25%",
             "nota": "retenção",
-            "finalidade": "Prolongam a disponibilidade de umidade para raízes ativas; usar lavados."
+            "finalidade": "Prolongam a disponibilidade de umidade para raízes ativas; usar lavados. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
         },
         {
             "asset": "perlita",
             "nome": "Perlita grossa",
             "proporcao": "25%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente."
+            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
+            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
         }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
