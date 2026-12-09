@@ -26,8 +26,8 @@ export const cyrtopodiumPodophyllum = {
     "descricao": "Uma orquídea brasileira de presença marcante! Cyrtopodium flavum forma grandes pseudobulbos, perde as folhas naturalmente ao final do ciclo e, quando bem estabelecido, produz hastes ramificadas que podem chegar perto de 1,5 metro. Suas numerosas flores amarelas, perfumadas e duráveis medem em torno de 2,5–4 cm. É especialmente interessante por ocorrer desde ambientes costeiros arenosos e restingas próximas ao nível do mar até áreas mais elevadas, mostrando uma amplitude ecológica muito maior do que a ideia de uma planta exclusivamente de clima fresco. No cultivo, respeite a perda sazonal das folhas e ajuste a rega ao crescimento.",
     "origem": "Brasil",
     "regiao": "Brasil, do Nordeste ao Sul",
-    "habitat": "Restingas, areia e rochas · nível do mar a ~1.100 m.",
-    "clima": "Quente a intermediário · sazonal e muito luminoso.",
+    "habitat": "Orquídea associada a restingas e outros ambientes abertos, com ocorrência em solos arenosos e locais rochosos. A exposição à luz e a drenagem do terreno são referências importantes para o cultivo, respeitando a sazonalidade das chuvas.",
+    "clima": "Quente a intermediário, com luminosidade elevada, ventilação e disponibilidade de água variável conforme a estação e o crescimento.",
     "climaFloracao": "Aprecia clima quente a intermediário, muita luz e raízes bem arejadas. Pode florescer no litoral e na montanha, desde que receba claridade suficiente. Durante o crescimento, regue bem para formar pseudobulbos fortes. Quando as folhas começarem a amarelar e cair, reduza gradualmente as regas para acompanhar o descanso sazonal. Não precisa de frio intenso; respeitar o ritmo da planta é mais importante.",
     "iluminacao": {
         "sombrite": "30% a 50% durante a adaptação; reduzir conforme a resposta da planta",
@@ -65,9 +65,9 @@ export const cyrtopodiumPodophyllum = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "areia-grossa", "nome": "Areia grossa", "proporcao": "50%", "nota": "fração mineral", "finalidade": "Usar areia de grãos grossos e limpa; asset específico areia-grossa; não substituir por Brita." },
-            { "asset": "casca-pinus", "nome": "Casca de pinus", "proporcao": "25%", "nota": "estrutura", "finalidade": "Usar partículas médias/grossas, sem pó, para manter drenagem." },
-            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "25%", "nota": "aeração", "finalidade": "Usar partículas médias/grossas e evitar compactação." }
+            { "asset": "areia-grossa", "nome": "Areia grossa", "proporcao": "50%", "nota": "fração mineral", "finalidade": "A areia grossa lavada acrescenta peso e favorece o escoamento quando misturada aos demais materiais. Evite areia fina e resíduos de sais." },
+            { "asset": "casca-pinus", "nome": "Casca de pinus", "proporcao": "25%", "nota": "estrutura", "finalidade": "Usar partículas médias/grossas, sem pó, para manter drenagem. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "25%", "nota": "aeração", "finalidade": "Usar partículas médias/grossas e evitar compactação. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         "alerta": "Aclimatar gradualmente à alta luminosidade. Reduzir regas e suspender adubação quando a folhagem amarelar naturalmente; não manter prato com água.",
         "notaEvidencia": "MACS 1.1: receita de cultivador brasileiro específica com 50% Areia grossa e 50% de Casca de pinus, Carvão vegetal ou Brita, isolados ou combinados. A receita visual de 50% Areia grossa + 25% Casca de pinus + 25% Carvão vegetal tem a fração areia documental B e divisão restante inferida D, NÃO homologada experimentalmente. As duas alternativas de 50/50 são documentais B, também sem ensaio. POWO classifica a espécie como epífita, enquanto literatura brasileira registra hábito terrestre/rupícola em restinga: divergência registrada na matriz. Asset de Areia grossa cadastrado na biblioteca V4. Estrelas D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-035-CYRTOPODIUM-FLAVUM.md."
