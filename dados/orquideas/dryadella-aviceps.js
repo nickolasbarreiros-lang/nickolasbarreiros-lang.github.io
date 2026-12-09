@@ -26,8 +26,8 @@ export const dryadellaAviceps = {
     descricao: "Pequena no tamanho, mas cheia de detalhes, Dryadella aviceps forma tufos compactos de folhas firmes e produz flores discretas muito próximas à base da planta. Suas estruturas florais delicadas merecem observação de perto, pois o tamanho e a aparência podem passar despercebidos entre as folhas. Ocorre no Brasil e no Paraguai, inclusive em ambientes florestais sazonais e restingas arbóreas, mostrando uma distribuição ecológica mais ampla do que a de uma espécie exclusivamente montana. Em cultivo, a touceira aprecia sombra luminosa, umidade regular e raízes ventiladas. Uma placa pequena pode favorecer seu hábito epífito, desde que a secagem não seja excessiva.",
     origem: "América do Sul",
     regiao: "Brasil (PE, BA, ES, RJ, SP, PR e MS) · Paraguai",
-    habitat: "Epífita · florestas sazonais · ~310–1.500 m.",
-    clima: "Quente a fresco · úmido e ventilado.",
+    habitat: "Epífita de pequeno porte associada a ambientes florestais sazonais, onde cresce sobre árvores. A reduzida dimensão da planta e das raízes exige atenção à umidade junto ao suporte, sem eliminar a circulação de ar.",
+    clima: "Quente a fresco conforme a procedência, com luminosidade filtrada, umidade regular e ventilação junto às raízes.",
     climaFloracao: "Prefere ambiente úmido, sombreado e bem ventilado, com temperaturas intermediárias a amenas. A montanha costuma facilitar a floração; no litoral, escolha um local fresco e protegido do abafamento. Mantenha umidade regular nas raízes e permita que a touceira amadureça. Não precisa de frio intenso nem de seca prolongada. Plantas de origem mais quente podem se adaptar melhor ao litoral.",
         iluminacao: {
         sombrite: "60% a 70%",
