@@ -27,7 +27,7 @@ export const cattleyaWarneri = {
     "origem": "Brasil",
     "regiao": "Brasil: sul da Bahia, Espírito Santo, Minas Gerais e norte do Rio de Janeiro",
     "habitat": "Epífita da Mata Atlântica do leste do Brasil, registrada entre cerca de 100 e 800 metros de altitude, muitas vezes em árvores próximas a córregos, em ambientes com chuvas sazonais, boa claridade e ventilação entre as copas.",
-    "clima": "Quente a intermediário · noites mais amenas.",
+    "clima": "Quente a intermediário, com noites mais amenas, umidade ambiental sazonal, boa luminosidade filtrada e ventilação entre as raízes.",
     "climaFloracao": "Prefere clima quente a intermediário, com noites um pouco mais amenas e muita claridade. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Após a maturação dos pseudobulbos, espace as regas e mantenha boa luminosidade durante a fase menos ativa. Os botões podem aparecer dentro de espatas aparentemente secas. Não é necessário deixar a planta completamente sem água.",
     "iluminacao": {
         "sombrite": "40% a 50%",
@@ -66,10 +66,10 @@ export const cattleyaWarneri = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-macadamia", "nome": "Casca de macadâmia média", "proporcao": "35%", "nota": "estrutura", "finalidade": "Dá sustentação e preserva espaços de ar entre partículas." },
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "30%", "nota": "suporte e retenção moderada", "finalidade": "Mantém o contato das raízes com umidade transitória, sem dispensar drenagem." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "20%", "nota": "aeração", "finalidade": "Aumenta a porosidade da mistura e favorece a secagem." },
-            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "15%", "nota": "drenagem e estabilidade", "finalidade": "Ajuda a conservar a estrutura aberta da mistura." }
+            { "asset": "casca-macadamia", "nome": "Casca de macadâmia média", "proporcao": "35%", "nota": "estrutura", "finalidade": "Dá sustentação e preserva espaços de ar entre partículas. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "30%", "nota": "suporte e retenção moderada", "finalidade": "Mantém o contato das raízes com umidade transitória, sem dispensar drenagem. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "20%", "nota": "aeração", "finalidade": "Aumenta a porosidade da mistura e favorece a secagem. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "carvao-vegetal", "nome": "Carvão vegetal", "proporcao": "15%", "nota": "drenagem e estabilidade", "finalidade": "Ajuda a conservar a estrutura aberta da mistura. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." }
         ],
         "alerta": "Evite vasos grandes, mistura compactada e excesso de água durante a maturação. Não corte a espata apenas porque ficou seca: a floração pode ocorrer posteriormente.",
         "notaEvidencia": "MACS 1.1 — revisão documental: Cattleya warneri, epífita unifoliada de grande porte, requer suporte estável, aeração e secagem após maturação. Vaso de barro e cachepô madeira 5 estrelas, placa/tronco 4, plástico vasado 3: inferência horticultural, sem comparação quantitativa. Receita visual 35% macadâmia média + 30% pinus médio + 20% perlita grossa + 15% carvão = 100%. A receita principal textual e visual concordam (35% macadâmia, 30% pinus, 20% perlita, 15% carvão). Argila expandida e pinus grosso integram apenas a primeira alternativa qualitativa. POWO confirma distribuição nativa no Nordeste e Sudeste brasileiros. Pesquisa de Lone et al. (2008, DOI 10.4025/actasciagron.v30i4.5299) avaliou Cattleya intermedia na aclimatação; Schnitzer et al. (2010, DOI 10.4025/actasciagron.v32i1.714) avaliaram C. intermedia e Miltonia clowesii. Nenhum dos estudos testou C. warneri, macadâmia ou a mistura 35/30/20/15; não são homologação da receita. Meta de até 25 recomendações específicas de produtores brasileiros não atingida nesta passagem. Percentuais e estrelas NÃO HOMOLOGADOS; demais campos preservados."
