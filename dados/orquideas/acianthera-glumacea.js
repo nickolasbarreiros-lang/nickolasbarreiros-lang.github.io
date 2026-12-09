@@ -8,7 +8,7 @@ export const aciantheraGlumacea = {
     dificuldade: "Moderada",
     origem: "Brasil",
     regiao: "Mata Atlântica serrana do Sudeste e Sul do Brasil",
-    habitat: "Epífita de floresta primária úmida. Cresce principalmente sobre cascas ásperas e cobertas de musgo em florestas primárias úmidas do Sudeste e do Sul do Brasil, com referência de ocorrência em torno de 1.300 metros de altitude, em ambiente de temperaturas frescas.",
+    habitat: "Epífita de florestas do Sudeste e Sul do Brasil, inclusive em regiões com estação menos chuvosa. Cresce sobre troncos e ramos, onde a cobertura vegetal e o musgo podem conservar umidade mesmo quando as chuvas diminuem.",
     descricao: "Uma pequena orquídea brasileira que compensa o porte discreto com florações muito charmosas. A Acianthera glumacea forma touceiras compactas de folhas firmes e pode produzir mais de uma haste floral ao mesmo tempo, cada uma carregando várias flores amareladas de aproximadamente 1,9 cm, registradas também como perfumadas. Um detalhe especialmente interessante é sua capacidade de voltar a florescer a partir de crescimentos antigos durante vários anos. Por isso, ramicaules ainda verdes merecem ser preservados mesmo depois da floração: eles continuam fazendo parte do potencial ornamental da planta. Na natureza, cresce sobre árvores de florestas úmidas.",
     caracteristicas: ["Touceira cespitosa", "~1.300 m", "Flores ~1,9 cm", "4–9 flores por racemo", "Perfume presente", "Ramicaules podem reflorir", "Clima fresco"],
     fotos: [
@@ -24,7 +24,7 @@ export const aciantheraGlumacea = {
         avaliacoes: { cultivo: 3, floracao: 4, perfume: 2, luminosidade: 2, agua: 4, raridade: 3 },
     mesesFloracao: [7, 8, 9, 10, 11, 12, 1],
     mesesFloracaoIndicativos: true,
-    clima: "Intermediário a fresco, úmido e muito ventilado.",
+    clima: "Intermediário a fresco, com umidade junto às raízes e boa ventilação, mesmo durante períodos de menor precipitação.",
     climaFloracao: "Prefere clima intermediário a ameno, com boa umidade e circulação de ar. A montanha costuma favorecer sua floração, mas o litoral também pode funcionar quando a planta recebe luz filtrada e proteção contra calor abafado. Mantenha as raízes hidratadas e os novos crescimentos saudáveis. Noites um pouco mais frescas ajudam no conforto da planta, sem necessidade de impor frio ou seca.",
     iluminacao: {
         sombrite: "60% a 70%; em locais muito quentes, comece próximo de 70%",
