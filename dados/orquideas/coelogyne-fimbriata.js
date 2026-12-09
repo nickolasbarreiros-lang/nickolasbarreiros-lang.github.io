@@ -28,7 +28,7 @@ export const coelogyneFimbriata = {
     "origem": "Himalaia e Sudeste Asiático",
     "regiao": "Nepal · Butão · nordeste da Índia · sul da China · Mianmar · Tailândia · Indochina · Malásia",
     "habitat": "Florestas perenes úmidas do Himalaia ao Sudeste Asiático, até cerca de 2.300 metros de altitude, como epífita em troncos ou sobre rochas calcárias musgosas, muitas vezes ao longo de rios, onde forma colônias.",
-    "clima": "Intermediário · úmido e ventilado.",
+    "clima": "Intermediário como referência de cultivo, com umidade regular, luminosidade filtrada e circulação de ar junto às raízes.",
     "climaFloracao": "Gosta de clima intermediário, umidade regular e boa ventilação. A montanha costuma favorecer sua floração, mas também pode florescer no litoral se ficar protegida do calor abafado. Ofereça luz filtrada e deixe os pseudobulbos amadurecerem. Na fase menos ativa, diminua um pouco as regas sem secar completamente a planta. Não precisa do inverno rigoroso exigido por algumas outras Coelogynes.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -57,7 +57,7 @@ export const coelogyneFimbriata = {
         "titulo": "Substrato ideal",
         "contexto": "Proposta para cesto ou recipiente raso; placa requer apenas fixação leve",
         "resumo": "Mistura aberta de casca de pinus média e perlita grossa em proporção 3:1, para cesto ou recipiente raso.",
-        "justificativa": "Coelogyne fimbriata apresenta rizoma rastejante e precisa de espaço para se expandir lateralmente, com raízes ventiladas e umidade adequada. A proporção 3:1 com pinus é uma adaptação de misturas gerais para o gênero; ajuste conforme a secagem. Em recipiente largo, a casca de pinus média dá sustentação e a perlita grossa favorece a circulação de ar e a drenagem. Em placa ou tronco, fixe a planta com o rizoma exposto, sem aplicar a mistura volumétrica; uma pequena retenção localizada de umidade pode ser útil conforme a secagem das raízes.",
+        "justificativa": "Coelogyne fimbriata apresenta rizoma rastejante e precisa de espaço para expansão lateral, raízes ventiladas e umidade regular. A proporção proposta adapta misturas gerais para o gênero. Em recipiente largo, a casca de pinus média oferece sustentação e a perlita grossa favorece a circulação de ar e a drenagem. Em placa ou tronco, fixe a planta com o rizoma exposto, sem aplicar a mistura volumétrica. Ajuste as regas conforme a secagem.",
         "receitaTexto": "Adaptação técnica NÃO HOMOLOGADA para a espécie: 75% casca de pinus média + 25% perlita grossa (3:1 em volume). A orientação genérica da AOS utiliza casca de abeto, não pinus.",
         "perfil": ["Rizoma rastejante", "Expansão horizontal", "Raízes epífitas", "Umidade frequente", "Aeração alta"],
         "comportamento": [
@@ -67,8 +67,8 @@ export const coelogyneFimbriata = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Mantém a mistura aberta e sustenta as raízes em recipiente raso." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Conserva porosidade e facilita drenagem entre regas." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Mantém a mistura aberta e sustenta as raízes em recipiente raso. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Conserva porosidade e facilita drenagem entre regas. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas." }
         ],
         "alerta": "Não enterre o rizoma, não use recipiente profundo e evite tanto seca prolongada quanto encharcamento. Em placa, dispense mistura volumétrica.",
         "notaEvidencia": "MACS 1.1: Coelogyne fimbriata tem hábito epífito/litófito e rizoma rastejante; suporte largo ou placa é inferência morfológica, sem comparação experimental específica. AOS, em orientação PARA O GÊNERO Coelogyne, recomenda casca de ABETO e perlita em proporção 3:1; usar PINUS na ficha é adaptação não ensaiada: https://www.aos.org/orchid-care/care-sheets/coelogyne-culture-sheet . A receita 75% pinus + 25% perlita tem referência quantitativa genérica, mas NÃO é homologada para C. fimbriata. Não aplicar mistura volumétrica em placa. Duas alternativas qualitativas sem percentuais inventados; estrelas dos suportes sem validação comparativa. Orquidário Mantovani comercializa a espécie e sugere cultivo sombreado e opções de suporte, mas não receita percentual específica. Nenhum produtor brasileiro com fórmula quantitativa específica confirmado; meta até 25 não atingida."
