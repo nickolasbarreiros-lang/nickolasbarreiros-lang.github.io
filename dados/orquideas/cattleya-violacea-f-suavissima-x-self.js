@@ -24,8 +24,8 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
     "descricao": "Cattleya violacea f. suavissima × self identifica uma progênie obtida pela autofecundação de uma planta selecionada de Cattleya violacea, e não um cruzamento entre espécies diferentes. A espécie é uma Cattleya bifoliada de florestas tropicais úmidas da América do Sul, com pseudobulbos eretos e flores grandes, cerosas e frequentemente perfumadas. Nesta descendência, podem surgir tonalidades de rosa-claro, com diferenças individuais na intensidade da cor e no desenho do labelo. Como as mudas se originam de sementes, também podem variar em porte, vigor e época de floração, mesmo compartilhando a mesma planta-mãe.",
     "origem": "Seleção horticultural",
     "regiao": "Espécie-base nativa da América do Sul tropical",
-    "habitat": "Referência: florestas tropicais úmidas · baixa altitude.",
-    "clima": "Quente e úmido · sem seca prolongada.",
+    "habitat": "Progênie obtida por autofecundação em cultivo, sem população natural própria. A espécie parental cresce como epífita em florestas tropicais úmidas, frequentemente próximas a cursos de água, com temperaturas elevadas e boa circulação de ar.",
+    "clima": "Quente e úmido, com noites geralmente quentes, ventilação regular e regas ajustadas à secagem, sem repouso seco severo.",
     "climaFloracao": "Gosta de calor constante, umidade equilibrada e bastante luz filtrada. O litoral quente favorece sua floração; na montanha, precisa de proteção contra noites frias. Pseudobulbos maduros e raízes saudáveis são essenciais para formar flores de boa qualidade. Evite seca prolongada e tentativas de estimular botões com frio. A época da florada pode variar entre as plantas deste cruzamento.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -273,28 +273,28 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "estrutura",
-                "finalidade": "Suporte poroso."
+                "finalidade": "Suporte poroso. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
             },
             {
                 "asset": "casca-macadamia",
                 "nome": "Casca de macadâmia média",
                 "proporcao": "25%",
                 "nota": "aeração",
-                "finalidade": "Mantém espaços entre raízes."
+                "finalidade": "Mantém espaços entre raízes. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
             },
             {
                 "asset": "carvao",
                 "nome": "Carvão vegetal médio",
                 "proporcao": "20%",
                 "nota": "drenagem",
-                "finalidade": "Ajuda a evitar compactação."
+                "finalidade": "Ajuda a evitar compactação. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
             },
             {
                 "asset": "fibra-coco",
                 "nome": "Fibra de coco lavada",
                 "proporcao": "20%",
                 "nota": "umidade",
-                "finalidade": "Retém umidade sem eliminar ventilação."
+                "finalidade": "Retém umidade sem eliminar ventilação. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
             }
         ],
         "alerta": "Lave periodicamente para reduzir sais; evite encharcar e não enterre o rizoma.",
