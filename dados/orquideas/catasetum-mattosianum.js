@@ -23,8 +23,8 @@ export const catasetumMattosianum = {
     descricao: "Catasetum mattosianum é uma orquídea brasileira de pseudobulbos carnosos, alongados e cobertos por folhas finas e pregueadas durante o crescimento. Quando entra em dormência, perde a folhagem e mantém as reservas nos pseudobulbos. Suas hastes podem apresentar flores de cores variadas, agrupadas sobretudo na porção final da inflorescência. Como em outros Catasetum, flores masculinas e femininas diferem bastante na forma. A espécie ocorre como epífita em florestas úmidas e restingas da Mata Atlântica. Além da beleza das flores, chama atenção por seu ciclo sazonal bem marcado e pela vulnerabilidade de suas populações naturais.",
     origem: "Brasil",
     regiao: "Bahia ao Espírito Santo",
-    habitat: "Epífita de bioma tropical úmido.",
-    clima: "Quente · verão úmido e repouso sazonal.",
+    habitat: "Epífita de ambientes tropicais úmidos, apoiada sobre árvores. Apresenta crescimento sazonal, com formação de folhas e pseudobulbos durante a fase ativa. Em cultivo, a disponibilidade de água deve acompanhar o desenvolvimento das raízes e a dormência.",
+    clima: "Quente, com umidade durante o crescimento ativo, boa ventilação e redução das regas conforme a entrada em dormência.",
     climaFloracao: "Prefere clima quente, boa luminosidade e um verão úmido, condições favoráveis no litoral. Na montanha, precisa de proteção contra frio durante o crescimento. A floração depende de pseudobulbos fortes, formados com regas e adubação adequadas. Quando as folhas amarelecerem e caírem, reduza gradualmente a água para acompanhar a dormência. Não antecipe esse repouso enquanto a planta ainda estiver crescendo.",
     iluminacao: {
         sombrite: "40% a 50%",
@@ -107,28 +107,28 @@ export const catasetumMattosianum = {
                             "nome": "Chips de coco médios lavados",
                             "proporcao": "35%",
                             "nota": "umidade",
-                            "finalidade": "Reserva água durante crescimento ativo."
+                            "finalidade": "Reserva água durante crescimento ativo. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
             },
             {
                             "asset": "casca-pinus",
                             "nome": "Casca de pinus média",
                             "proporcao": "30%",
                             "nota": "estrutura",
-                            "finalidade": "Mantém espaços de ar e drenagem."
+                            "finalidade": "Mantém espaços de ar e drenagem. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita grossa",
                             "proporcao": "20%",
                             "nota": "aeração",
-                            "finalidade": "Evita adensamento do meio."
+                            "finalidade": "Evita adensamento do meio. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
             },
             {
                             "asset": "casca-arroz-carbonizada",
                             "nome": "Casca de arroz carbonizada",
                             "proporcao": "15%",
                             "nota": "leveza",
-                            "finalidade": "Contribui para porosidade e secagem no repouso."
+                            "finalidade": "Contribui para porosidade e secagem no repouso. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
             }
         ],
         "alerta": "Ajuste conforme a resposta das raízes, a fase de crescimento e as condições de cultivo.",
