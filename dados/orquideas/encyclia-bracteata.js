@@ -26,8 +26,8 @@ export const encycliaBracteata = {
     descricao: "Encyclia bracteata é uma das menores representantes brasileiras do gênero. Seus pseudobulbos cônicos sustentam uma única folha fina e estreita, enquanto hastes curtas podem surgir em mais de um ponto do mesmo pseudobulbo. Cada inflorescência costuma apresentar duas ou três flores delicadas, com cerca de 2,5 cm, em tons esverdeados ou amarelados e labelo contrastante. É uma epífita da Mata Atlântica, encontrada sobre troncos de árvores em regiões de baixa altitude. O pequeno porte e a possibilidade de várias hastes em uma única brotação tornam sua floração particularmente interessante para quem aprecia miniaturas botânicas.",
     origem: "Brasil",
     regiao: "Bahia e Sudeste brasileiro",
-    habitat: "Mata Atlântica · epífita · ~10–500 m.",
-    clima: "Quente a intermediário · ventilado.",
+    habitat: "Epífita de pequeno porte da Mata Atlântica, onde cresce apoiada sobre árvores. As raízes permanecem em contato com a casca do suporte, condição que orienta o cultivo em recipientes pequenos, arejados ou montagens abertas.",
+    clima: "Quente a intermediário, com luminosidade filtrada, circulação de ar e intervalos de secagem ajustados à atividade das raízes.",
     climaFloracao: "Gosta de clima quente a intermediário, sendo bem adaptada ao litoral. Na montanha, também pode florescer se protegida do frio prolongado. Ofereça muita claridade filtrada e boa ventilação para formar pseudobulbos fortes. Depois da maturação, aumente um pouco o intervalo entre regas. Não precisa de noites frias nem de seca intensa; luz insuficiente costuma ser um obstáculo maior à floração.",
         iluminacao: {
         sombrite: "40% a 50%",
