@@ -24,7 +24,7 @@ export const aciantheraBragae = {
         avaliacoes: { cultivo: 4, floracao: 3, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
     mesesFloracao: [8, 10, 11, 12, 1],
     mesesFloracaoIndicativos: true,
-    clima: "Quente a intermediário, úmido, sombreado e ventilado.",
+    clima: "Quente a intermediário, com umidade do ar elevada, luz filtrada pela vegetação e circulação de ar entre os ramos.",
     climaFloracao: "Aprecia clima úmido, sombra luminosa e boa ventilação. Na montanha, encontra condições favoráveis para florescer. No litoral quente, também pode florir se as noites não forem muito abafadas. Mantenha as raízes levemente úmidas e permita que os novos crescimentos amadureçam sem sofrer calor excessivo. Não precisa de frio intenso nem de repouso seco. Mude a planta de local aos poucos.",
     iluminacao: {
         sombrite: "70% como referência no litoral quente",
