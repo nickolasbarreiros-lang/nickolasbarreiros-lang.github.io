@@ -26,8 +26,8 @@ export const colmanaraWildcat = {
     "descricao": "Um dos híbridos pintalgados mais populares do grupo Oncidium! Oncostele Wildcat chama atenção pelas hastes altas, frequentemente ramificadas, carregadas de flores cerosas em combinações de amarelo, vinho, vermelho e castanho. É um grex bastante variável, por isso cultivares diferentes podem apresentar desenhos, cores e tamanhos distintos. Registrado em 1992 a partir de Oncostele Rustic Bridge × Oncidium Crowborough, tornou-se conhecido durante muitos anos pelo antigo nome Colmanara Wildcat. As flores medem cerca de 3 a 6 cm e apresentam perfume variável. Por ser um híbrido horticultural, não possui habitat natural próprio. Cultive com raízes aeradas.",
     "origem": "Híbrido horticultural",
     "regiao": "Sem ocorrência natural",
-    "habitat": "Cultivo em vaso/cesto · raízes finas e aeradas.",
-    "clima": "Intermediário a quente · noites amenas favorecem flores.",
+    "habitat": "Híbrido horticultural sem habitat natural próprio. As espécies da aliança Oncidium oferecem referências para o cultivo, especialmente quanto à necessidade de ventilação das raízes finas e à disponibilidade regular de umidade durante o crescimento.",
+    "clima": "Intermediário a quente como referência de cultivo, com noites amenas, luminosidade filtrada e ventilação sem ressecamento excessivo.",
     "climaFloracao": "Gosta de clima intermediário, com dias agradáveis e noites um pouco mais frescas. A montanha costuma facilitar a floração; no litoral, pode florescer se ficar longe do calor abafado. Mantenha luz filtrada abundante, boa ventilação e regas regulares durante o crescimento. Depois que os pseudobulbos amadurecerem, ajuste a água à secagem do substrato. Não é necessário provocar frio intenso ou repouso seco.",
     "iluminacao": {
         "sombrite": "60% a 70%",
@@ -65,9 +65,9 @@ export const colmanaraWildcat = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus", "proporcao": "50%", "nota": "estrutura", "finalidade": "Usar granulometria média para manter apoio radicular e porosidade." },
-            { "asset": "fibra-coco", "nome": "Fibra de coco", "proporcao": "30%", "nota": "reserva hídrica", "finalidade": "Usar fibra solta e condicionada conforme procedência, sem confundir com Chips de coco." },
-            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "20%", "nota": "aeração", "finalidade": "Usar partículas pequenas ou médias para manter drenagem e espaços de ar." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus", "proporcao": "50%", "nota": "estrutura", "finalidade": "Usar granulometria média para manter apoio radicular e porosidade. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "fibra-coco", "nome": "Fibra de coco", "proporcao": "30%", "nota": "reserva hídrica", "finalidade": "A fibra de coco solta e preparada conserva umidade entre regas. Evite compactar as fibras e não substitua por chips nesta receita." },
+            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "20%", "nota": "aeração", "finalidade": "Usar partículas pequenas ou médias para manter drenagem e espaços de ar. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         "alerta": "Evitar vaso grande e substrato envelhecido. Replantar preferencialmente quando o novo broto começar a emitir raízes curtas, preservando as raízes delicadas.",
         "notaEvidencia": "MACS 1.1: Oncostele Wildcat, antigo Colmanara Wildcat, grex registrado em 1992. AOS recomenda substrato baseado em casca e ventilação para calor; Orquidário Oriental publica para Wildcat Leopard mistura de Casca de pinus, Fibra de coco e Carvão vegetal, sem percentuais. New England Botanic Garden também recomenda mistura drenante, porém de composição distinta. R1 50% Casca de pinus + 30% Fibra de coco + 20% Carvão vegetal: composição B qualitativa específica, percentuais D inferenciais NÃO HOMOLOGADOS. R2/R3 também D. Corrigido asset de Fibra de coco, sem usar Chips de coco. Matriz: auditorias/MACS-1.1-MATRIZ-041-ONCOSTELE-WILDCAT.md."
