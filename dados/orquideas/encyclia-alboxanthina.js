@@ -24,7 +24,7 @@ export const encycliaAlboxanthina = {
     origem: "Brasil",
     regiao: "Bahia e Sergipe",
     habitat: "Registrada principalmente sobre rochas em campos rupestres, caatinga e cerrado, às vezes em areia branca; também é classificada como epífita de ambientes tropicais sazonalmente secos, em locais que recebem muita claridade.",
-    clima: "Quente a intermediário, claro e ventilado.",
+    clima: "Quente a intermediário, com luminosidade elevada, boa ventilação e alternância sazonal na disponibilidade de água.",
     climaFloracao: "Prefere clima quente a intermediário, bastante claridade e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegida de frio intenso. A floração depende de pseudobulbos maduros e raízes saudáveis. Regue bem durante o crescimento e permita uma secagem mais nítida depois da maturação. Não precisa de repouso seco rigoroso, mas raízes constantemente molhadas podem prejudicar a formação das flores.",
         iluminacao: {
         sombrite: "40% a 50%",
