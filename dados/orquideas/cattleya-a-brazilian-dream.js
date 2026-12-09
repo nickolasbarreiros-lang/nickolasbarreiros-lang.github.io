@@ -22,8 +22,8 @@ export const cattleyaABrazilianDream = {
     descricao: "Cattleya A Brazilian Dream é um híbrido primário resultante do cruzamento entre Cattleya nobilior e Cattleya loddigesii. Reúne características de duas espécies brasileiras, mas cada exemplar pode apresentar diferenças de porte, pseudobulbos, folhas e arquitetura das flores. A coloração, o perfume e a época de floração também podem variar entre plantas obtidas de sementes. Seu crescimento é simpodial, com novos brotos que formam raízes e estruturas de reserva. Por ser um grex criado em cultivo, não possui distribuição geográfica nem habitat natural próprios. A combinação dos parentais sugere afinidade por ambientes luminosos e bem ventilados, sem garantir comportamento idêntico em todos os indivíduos.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · híbrido horticultural",
-    habitat: "Não ocorre na natureza · ecologia derivada dos parentais.",
-    clima: "Quente a intermediário · luminoso e ventilado.",
+    habitat: "Híbrido horticultural sem habitat natural próprio. Seus parentais pertencem ao gênero Cattleya e apresentam adaptações ao crescimento sobre suportes naturais. Em cultivo, a ventilação das raízes e a secagem entre regas são referências, ajustadas conforme o clone.",
+    clima: "Quente a intermediário como referência de cultivo, com boa luminosidade filtrada, circulação de ar e regas ajustadas ao crescimento.",
     climaFloracao: "Gosta de clima quente a intermediário e bastante claridade, podendo florescer no litoral e na montanha sem frio intenso. Os botões dependem de pseudobulbos maduros, raízes saudáveis e boa ventilação. Regue normalmente durante o crescimento e aumente os intervalos quando a atividade diminuir. Evite tanto a seca extrema quanto o excesso de água nessa fase; acompanhe o ritmo da própria planta.",
     iluminacao: {
         sombrite: "40% a 60%; cerca de 50% em ambientes muito quentes",
@@ -91,28 +91,28 @@ export const cattleyaABrazilianDream = {
             "nome": "Casca de macadâmia média",
             "proporcao": "40%",
             "nota": "estrutura",
-            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes."
+            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
         },
         {
             "asset": "casca-pinus",
             "nome": "Casca de pinus média/grossa",
             "proporcao": "25%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada."
+            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
         },
         {
             "asset": "casca-arroz-carbonizada",
             "nome": "Casca de arroz carbonizada",
             "proporcao": "20%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente."
+            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
         },
         {
             "asset": "carvao",
             "nome": "Carvão vegetal médio",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta."
+            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
         }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
