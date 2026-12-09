@@ -19,8 +19,8 @@ export const bulbophyllumSikkimense = {
     descricao: "Conhecida em coleções como Bulbophyllum sikkimense, esta orquídea é atualmente incluída em Bulbophyllum roxburghii. Possui pequenos pseudobulbos sobre um rizoma rastejante e folhas que acompanham o porte compacto da planta. No conceito histórico de sikkimense, hastes curtas e eretas terminam em umbelas de aproximadamente dez a doze flores, com cerca de dois centímetros cada. O conjunto floral lembra um pequeno buquê suspenso acima da folhagem. Nativa dos contrafortes do Himalaia oriental, a planta ocorre em ambientes florestais quentes a intermediários. Seu antigo nome continua frequente nas etiquetas e ajuda a reconhecer essa apresentação particular das flores.",
     origem: "Himalaia Oriental",
     regiao: "Nepal oriental ao Bangladesh (conceito aceito); registros históricos em Sikkim",
-    habitat: "Contrafortes florestais · 300–500 m.",
-    clima: "Quente a intermediário.",
+    habitat: "Epífita associada a ambientes florestais dos contrafortes asiáticos. Cresce sobre suportes naturais, com rizoma rastejante e raízes superficiais. Em cultivo, essa característica orienta o uso de recipientes rasos, ventilados e com umidade regular.",
+    clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar, evitando secagem prolongada.",
     climaFloracao: "Prefere clima quente a intermediário e pode florescer tanto no litoral quanto na montanha, desde que não enfrente frio prolongado. Ofereça luz filtrada, ventilação e umidade regular durante o crescimento. A floração costuma acompanhar a maturação dos pseudobulbos. Não precisa de noites muito frias nem de repouso seco severo; evite principalmente o abafamento e o excesso de água parada.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -103,28 +103,28 @@ export const bulbophyllumSikkimense = {
                             "nome": "Casca de pinus média",
                             "proporcao": "35%",
                             "nota": "estrutura",
-                            "finalidade": "Mantém canais de ar em vaso raso."
+                            "finalidade": "Mantém canais de ar em vaso raso. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco médios lavados",
                             "proporcao": "25%",
                             "nota": "umidade",
-                            "finalidade": "Reserva hídrica moderada."
+                            "finalidade": "Reserva hídrica moderada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita grossa",
                             "proporcao": "25%",
                             "nota": "aeração",
-                            "finalidade": "Reduz compactação."
+                            "finalidade": "Reduz compactação. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno de fibra longa solto",
                             "proporcao": "15%",
                             "nota": "retenção",
-                            "finalidade": "Protege raízes novas sem encharcar."
+                            "finalidade": "Protege raízes novas sem encharcar. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
             }
         ],
         "alerta": "Ajuste conforme a resposta das raízes, a fase de crescimento e as condições de cultivo.",
