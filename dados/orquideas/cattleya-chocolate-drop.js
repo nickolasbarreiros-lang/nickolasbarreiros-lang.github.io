@@ -98,28 +98,28 @@ export const cattleyaChocolateDrop = {
             "nome": "Casca de pinus média",
             "proporcao": "35%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "A casca de pinus oferece apoio às raízes do híbrido e conserva parte da água das regas. Renove os fragmentos quando começarem a se decompor."
         },
         {
             "asset": "casca-macadamia",
             "nome": "Casca de macadâmia média",
             "proporcao": "30%",
             "nota": "estrutura",
-            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "A casca de macadâmia acrescenta fragmentos rígidos que mantêm espaços entre as raízes grossas. Utilize cascas sem restos de polpa ou resíduos oleosos."
         },
         {
             "asset": "casca-arroz-carbonizada",
             "nome": "Casca de arroz carbonizada",
             "proporcao": "20%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "A casca de arroz carbonizada torna a mistura mais leve e porosa. Evite material pulverizado, que pode preencher os espaços livres entre as cascas."
         },
         {
             "asset": "carvao",
             "nome": "Carvão vegetal médio",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
+            "finalidade": "O carvão vegetal complementa a estrutura com partículas firmes e pouco decomponíveis. Prefira fragmentos sem cinzas ou aditivos, adequados ao tamanho do recipiente."
         }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
