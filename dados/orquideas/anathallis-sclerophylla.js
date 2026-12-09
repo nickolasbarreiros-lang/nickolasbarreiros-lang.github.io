@@ -9,7 +9,7 @@ export const anathallisSclerophylla = {
     origem: "América do Sul tropical e Antilhas venezuelanas",
     regiao: "Antilhas venezuelanas · América do Sul tropical (incl. Brasil)",
     habitat: "Epífita de florestas úmidas e nebulosas, cerca de 480–3.100 m. No Brasil, também ocorre em mata de galeria associada a campo rupestre. Para o cultivo, isso reforça a importância de umidade frequente, ar renovado e proteção contra sol direto intenso.",
-    clima: "Intermediário a fresco, úmido e muito ventilado.",
+    clima: "Intermediário a fresco nas populações montanas, com umidade do ar elevada, luz filtrada e circulação de ar.",
     descricao: "Anathallis sclerophylla é uma pequena orquídea epífita de florestas úmidas, atualmente reconhecida por Kew como Stelis sclerophylla. Forma touceiras de folhas carnosas e alongadas, sustentadas por ramicaules eretos, e emite racemos que podem reunir dezenas de flores branco-amareladas. As sépalas são estreitas e compridas, contrastando com as pétalas discretas e o pequeno labelo. Estudos de exemplares brasileiros descrevem plantas de 8 a 23 cm e até cerca de 40 flores por inflorescência. A espécie ocorre em diferentes altitudes da América do Sul tropical. Suas raízes finas e seu hábito epífito ajudam a explicar a importância de umidade frequente, boa ventilação e proteção contra sol direto intenso.",
     caracteristicas: [
         "Miniatura a pequeno porte",
