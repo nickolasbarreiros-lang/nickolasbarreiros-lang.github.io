@@ -24,7 +24,7 @@ export const aciantheraAveniformis = {
         avaliacoes: { cultivo: 5, floracao: 3, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
     mesesFloracao: [7, 8, 9],
     mesesFloracaoIndicativos: true,
-    clima: "Quente a intermediário, úmido e muito ventilado.",
+    clima: "Quente a intermediário, com umidade do ar elevada, luz filtrada e circulação suave de ar junto às raízes.",
     climaFloracao: "Gosta de clima quente a intermediário, úmido e bem ventilado. Pode florescer tanto no litoral quanto na montanha, desde que não enfrente frio excessivo. Mantenha luz filtrada, umidade constante e raízes saudáveis durante o crescimento. Não precisa de noites muito frias nem de uma estação seca para produzir flores; o maior cuidado é evitar calor abafado e desidratação. Mude de local aos poucos.",
     iluminacao: {
         sombrite: "70% como referência inicial",
