@@ -28,7 +28,7 @@ export const dryadellaLiliputiana = {
     origem: "Brasil e Bolívia",
     regiao: "Sul/Sudeste do Brasil · Bolívia",
     habitat: "Epífita das matas úmidas da Mata Atlântica, entre cerca de 700 e 1.700 metros, encontrada em bordas de floresta e matas ciliares; no Sul, muitas vezes cresce sobre araucárias, em ambientes úmidos e arejados.",
-    clima: "Intermediário a fresco · úmido e ventilado.",
+    clima: "Intermediário a fresco, com umidade ambiental regular, luminosidade filtrada e circulação de ar sem desidratação excessiva.",
     climaFloracao: "Gosta de clima intermediário a fresco, umidade elevada e noites mais amenas. A montanha oferece boas condições de floração; no litoral quente, evite raízes superaquecidas e ar parado. Mantenha luz filtrada e umidade regular, deixando a água escoar bem. Não precisa de repouso seco para florescer. O desenvolvimento de uma touceira saudável é mais importante que provocar mudanças bruscas de temperatura.",
         iluminacao: {
         sombrite: "Cerca de 70%",
