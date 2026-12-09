@@ -10,7 +10,7 @@ export const aciantheraSonderiana = {
     dificuldade: "Moderada",
     origem: "América do Sul",
     regiao: "Brasil (ES · MG · RJ · SP · PR · SC · RS) · Paraguai · Uruguai · Argentina (Misiones)",
-    habitat: "Micro-orquídea principalmente epífita, ocasionalmente registrada como rupícola, associada a florestas úmidas, montanas, ombrófilas e matas ribeirinhas. Cresce sobre troncos e ramos em microambientes úmidos, ventilados e protegidos do sol forte.",
+    habitat: "Micro-orquídea epífita de florestas do sul da América do Sul, inclusive em regiões com estação menos chuvosa. Cresce sobre troncos e ramos, em locais protegidos do sol intenso, onde a umidade varia conforme a cobertura vegetal e as chuvas.",
     descricao: "Acianthera sonderiana é uma miniatura epífita que forma pequenas touceiras de ramicaules curtos, cada um com uma folha estreita, carnosa e levemente sulcada. As inflorescências eretas apresentam geralmente três a sete flores diminutas, amarelo-alaranjadas, com sépalas parcialmente unidas e labelo trilobado. O conjunto pode passar despercebido à distância, mas revela detalhes delicados quando observado de perto. Encontrada em florestas úmidas da América do Sul, vive principalmente sobre troncos e galhos protegidos do sol intenso. Suas raízes finas e superficiais acompanham o suporte, característica que favorece montagens abertas, desde que a umidade ambiental não falte por períodos prolongados.",
     caracteristicas: [
         "Micro-orquídea",
@@ -41,7 +41,7 @@ export const aciantheraSonderiana = {
         raridade: 2
     },
     mesesFloracao: [2, 3, 4, 5, 6, 7],
-    clima: "Intermediário a fresco, úmido e bem ventilado; evitar calor abafado prolongado.",
+    clima: "Intermediário a fresco, com umidade variável ao longo do ano e circulação de ar, evitando calor abafado prolongado.",
     climaFloracao: "Gosta de clima úmido e temperaturas amenas, com boa ventilação. A montanha oferece condições favoráveis à floração; no litoral, procure o local mais fresco e protegido do calor noturno. Mantenha luz filtrada e umidade regular, principalmente enquanto surgem novos crescimentos. Não precisa de repouso seco nem de uma queda brusca de temperatura para florescer. Mude de local sempre aos poucos.",
     iluminacao: {
         sombrite: "60% a 70%; em locais muito quentes, comece próximo de 70%",
