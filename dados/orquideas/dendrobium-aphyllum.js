@@ -354,7 +354,7 @@ export const dendrobiumAphyllum = {
     "habitatAltitudeClima": "Florestas sazonais e falésias calcárias, 100–1600 m; epífita ou litófita."
   },
   "regiao": "Sul e sudeste da Ásia",
-  "clima": "Tropical sazonal a intermediário",
+  "clima": "Tropical sazonal a intermediário, com chuvas durante o crescimento das canas e período mais seco após sua maturação.",
   "adaptacaoRegional": {
     "litoralQuente": {
       "texto": "O crescimento vegetativo pode ser vigoroso no litoral, mas noites persistentemente quentes podem dificultar a floração. Cultive suspenso, com luz filtrada e circulação de ar. Aproveite a estação mais amena para reduzir a rega após a maturação das canas, protegendo a planta de chuva contínua sem provocar desidratação intensa."
