@@ -28,7 +28,7 @@ export const coelogyneFlaccida = {
     "origem": "Himalaia e Sudeste Asiático",
     "regiao": "Nepal · Butão · Índia · Mianmar · sul da China · Indochina",
     "habitat": "Florestas montanas úmidas do Himalaia ao sul da China, entre cerca de 900 e 2.000 metros de altitude, como epífita ou ocasionalmente litófita, em locais sombreados e ventilados, com noites amenas e chuvas sazonais.",
-    "clima": "Intermediário a fresco · noites amenas.",
+    "clima": "Intermediário a fresco, com noites amenas, umidade durante o crescimento e redução sazonal das chuvas no inverno.",
     "climaFloracao": "Prefere clima intermediário a fresco, com noites amenas e boa ventilação. A montanha favorece a floração; no litoral quente, procure o local mais fresco do orquidário. Os pseudobulbos precisam amadurecer com luz filtrada e umidade equilibrada. Depois do crescimento, reduza moderadamente as regas, principalmente no inverno, sem deixar a planta secar por completo. Mantenha espaço livre para suas hastes pendentes.",
     "iluminacao": {
         "sombrite": "60% a 70%",
@@ -67,8 +67,8 @@ export const coelogyneFlaccida = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Sustenta as raízes e fornece porosidade na proporção 3:1." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Mantém espaços de ar e reduz compactação." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "75%", "nota": "estrutura", "finalidade": "Sustenta as raízes e fornece porosidade na proporção 3:1. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "25%", "nota": "aeração", "finalidade": "Mantém espaços de ar e reduz compactação. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         "alerta": "Não deixar secar completamente nem manter encharcado no inverno. Evitar calor abafado, vaso profundo e obstáculos ao desenvolvimento das hastes pendentes.",
         "notaEvidencia": "MACS 1.1: POWO aceita Coelogyne flaccida Lindl., epífita ou rupícola; BSI registra ocorrência em altitude. Orquidário Mogi Mirim recomenda para a espécie substrato poroso, rega frequente no crescimento e redução no inverno, sem percentuais. AOS apresenta para o GÊNERO Coelogyne mistura de casca de ABETO/perlita 3:1; a ficha adapta abeto para PINUS, sem equivalência experimental demonstrada: https://www.aos.org/orchid-care/care-sheets/coelogyne-culture-sheet . Receita 75/25 tem referência institucional quantitativa de gênero, NÃO HOMOLOGAÇÃO específica ou experimental para C. flaccida. Duas alternativas qualitativas sem percentuais; estrelas de recipientes heurísticas. Um produtor brasileiro específico identificado na passagem documental, abaixo da meta de 25."
