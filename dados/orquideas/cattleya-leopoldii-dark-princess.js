@@ -27,7 +27,7 @@ export const cattleyaLeopoldiiDarkPrincess = {
     "origem": "Brasil",
     "regiao": "Litoral do Sudeste e do Sul, com registro no sul da Bahia",
     "habitat": "Vive como epífita em árvores e arbustos de matas e restingas do litoral, geralmente em baixa altitude, perto de dunas ou áreas alagadiças, onde as copas recebem boa claridade e ventilação.",
-    "clima": "Quente a intermediário · alta luminosidade",
+    "clima": "Quente a intermediário, com luminosidade elevada, circulação de ar e variação sazonal da umidade ambiental.",
     "climaFloracao": "Gosta de clima quente, muita luminosidade e excelente ventilação, sendo bem adaptada ao litoral. Na montanha, proteja do frio prolongado. Precisa formar pseudobulbos altos e fortes antes de florescer. Após a maturação, deixe as raízes secarem bem entre regas e reduza um pouco o nitrogênio. Noites ligeiramente mais amenas podem ajudar, mas não é necessário provocar frio intenso ou repouso seco severo.",
     "iluminacao": {
         "sombrite": "35% a 50%",
@@ -94,21 +94,21 @@ export const cattleyaLeopoldiiDarkPrincess = {
             "nome": "Casca de pinus grossa",
             "proporcao": "50%",
             "nota": "estrutura e drenagem",
-            "finalidade": "Sustenta as raízes e mantém espaços de ar entre partículas grossas, devendo ser substituída quando apresentar perda de estrutura."
+            "finalidade": "Sustenta as raízes e mantém espaços de ar entre partículas grossas, devendo ser substituída quando apresentar perda de estrutura. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal horticultural grosso",
             "proporcao": "30%",
             "nota": "estabilidade estrutural",
-            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, ajudando a preservar macroporos e a drenagem ao longo do cultivo."
+            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, ajudando a preservar macroporos e a drenagem ao longo do cultivo. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         },
         {
             "asset": "chips-coco",
             "nome": "Chips de coco grossos lavados",
             "proporcao": "20%",
             "nota": "reserva hídrica",
-            "finalidade": "Oferecem reserva moderada de água entre regas; utilize chips grossos lavados, de baixa salinidade, sem compactar a mistura."
+            "finalidade": "Oferecem reserva moderada de água entre regas; utilize chips grossos lavados, de baixa salinidade, sem compactar a mistura. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente."
         }
     ],
     "alerta": "Evite chips com excesso de sais, carvão com resíduos de combustíveis e partículas finas acumuladas no centro do vaso. Observe a secagem interna e replante quando houver perda de estrutura, preferencialmente no início da emissão de raízes novas.",
