@@ -24,8 +24,8 @@ export const cattleyaAclandiaeTipo = {
     descricao: "Pequena no tamanho, enorme na personalidade! Cattleya aclandiae é uma das menores Cattleyas bifoliadas, com plantas adultas frequentemente em torno de 8 a 13 cm, mas capazes de produzir flores cerosas de aproximadamente 6 a 10 cm. Sépalas e pétalas verde-amareladas a oliva, pintalgadas de castanho ou púrpura, contrastam com o labelo magenta. O perfume pode ser marcante e levemente picante. Nativa de áreas quentes e sazonalmente secas do Brasil, cresce sobre árvores em locais de bastante luminosidade e circulação de ar. As folhas espessas podem adquirir pigmentação avermelhada naturalmente. Seu porte compacto contrasta com flores vistosas e raízes que apreciam suportes muito ventilados.",
     origem: "Brasil",
     regiao: "Bahia · endêmica",
-    habitat: "Áreas costeiras sazonais · 100–400 m.",
-    clima: "Quente · luminoso, ventilado e sazonalmente seco.",
+    habitat: "Epífita de ambientes costeiros sazonais da Bahia, onde cresce apoiada sobre árvores. Seu hábito rastejante favorece a expansão lateral do rizoma. Em cultivo, convém oferecer boa luminosidade, raízes ventiladas e secagem entre regas, sem desidratação prolongada.",
+    clima: "Quente, com boa luminosidade e ventilação, alternância sazonal das chuvas e regas ajustadas à atividade das raízes.",
     climaFloracao: "Prefere clima quente, muita claridade e excelente ventilação, sendo bem adaptada ao litoral. Na montanha, proteja-a de frio prolongado. A floração é favorecida por pseudobulbos maduros e por um período relativamente mais seco depois do crescimento. Reduza as regas nessa fase, sem deixar os pseudobulbos murcharem. Pouca luz e raízes constantemente molhadas podem impedir a formação de flores.",
     iluminacao: {
         sombrite: "30% a 50%; comece com 40% a 50% em ambientes muito quentes",
@@ -92,21 +92,21 @@ export const cattleyaAclandiaeTipo = {
             "nome": "Casca de pinus grossa",
             "proporcao": "50%",
             "nota": "estrutura",
-            "finalidade": "Oferece apoio às raízes e espaços de ar, desde que as partículas permaneçam grossas e não estejam em decomposição."
+            "finalidade": "Oferece apoio às raízes e espaços de ar, desde que as partículas permaneçam grossas e não estejam em decomposição. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal horticultural grosso",
             "proporcao": "30%",
             "nota": "aeração",
-            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, preservando espaços de ar quando a mistura não é compactada."
+            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, preservando espaços de ar quando a mistura não é compactada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
         },
         {
             "asset": "brita",
             "nome": "Brita",
             "proporcao": "20%",
             "nota": "estabilidade",
-            "finalidade": "Acrescenta estabilidade mineral e peso ao recipiente; escolha partículas compatíveis com o tamanho das raízes e a drenagem."
+            "finalidade": "Acrescenta estabilidade mineral e peso ao recipiente; escolha partículas compatíveis com o tamanho das raízes e a drenagem. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
         }
     ],
     "alerta": "Não preencha placas ou cachepôs abertos desnecessariamente. Evite brita pulverulenta, partículas finas e acúmulo de água. Em montagem aberta, acompanhe a hidratação durante o crescimento e aumente a frequência das regas quando necessário.",
