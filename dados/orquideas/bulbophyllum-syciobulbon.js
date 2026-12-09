@@ -25,8 +25,8 @@ export const bulbophyllumSyciobulbon = {
     descricao: "Uma pequena orquídea de crescimento aventureiro! *Bulbophyllum sicyobulbon* chama atenção menos pelo tamanho das flores e mais pelo conjunto: seus pseudobulbos ficam espaçados ao longo de um rizoma rastejante, permitindo que a planta se espalhe rapidamente pelo suporte. Quando adulta, produz inflorescências curtas e muito densas, repletas de flores diminutas, em torno de 6 mm, geralmente em tons amarelo-alaranjados. Originária da Indochina e associada a florestas montanas úmidas, é uma espécie que aprecia umidade e boa circulação de ar, mas sem raízes abafadas. Seu hábito bastante horizontal é uma característica importante também no cultivo: placas longas, galhos ou cestos largos permitem que a planta forme uma colônia sem precisar ser constantemente reacomodada.",
     origem: "Indochina",
     regiao: "Myanmar e Tailândia; registros históricos na Malásia",
-    habitat: "Floresta tropical úmida · ~50–1.400 m.",
-    clima: "Fresco a intermediário · úmido e ventilado.",
+    habitat: "Epífita de florestas tropicais úmidas, com rizoma que se estende lateralmente sobre o suporte. As raízes superficiais precisam de espaço para crescer. Em cultivo, mantenha umidade regular e ventilação, sem cobrir a base dos pseudobulbos.",
+    clima: "Intermediário a fresco como referência de cultivo, com umidade regular, claridade filtrada e boa circulação de ar.",
     climaFloracao: "Prefere clima ameno e úmido; na natureza há registros entre cerca de 50 e 1.400 m. A montanha oferece melhores condições de floração. No litoral quente, o desafio são as noites abafadas; mantenha a planta no ponto mais fresco e ventilado do orquidário. Luz filtrada, raízes saudáveis e pseudobulbos maduros favorecem as flores. Não imponha repouso seco, pois a planta precisa de umidade regular.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -109,28 +109,28 @@ export const bulbophyllumSyciobulbon = {
                             "nome": "Casca de pinus média",
                             "proporcao": "40%",
                             "nota": "estrutura",
-                            "finalidade": "Suporta raízes sem compactar o rizoma."
+                            "finalidade": "Suporta raízes sem compactar o rizoma. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco médios preparados",
                             "proporcao": "20%",
                             "nota": "umidade",
-                            "finalidade": "Conserva hidratação moderada."
+                            "finalidade": "Conserva hidratação moderada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita de granulometria compatível com raízes finas",
                             "proporcao": "25%",
                             "nota": "aeração",
-                            "finalidade": "Facilita drenagem."
+                            "finalidade": "Facilita drenagem. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno de fibra longa solto",
                             "proporcao": "15%",
                             "nota": "retenção",
-                            "finalidade": "Pequena reserva hídrica para brotos novos."
+                            "finalidade": "Pequena reserva hídrica para brotos novos. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
             }
         ],
         "alerta": "Mantenha rizoma e pseudobulbos expostos, deixe espaço para o crescimento lateral e ajuste as regas pela secagem real. Evite esfagno compactado, ar parado e calor noturno excessivo.",
