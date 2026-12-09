@@ -24,8 +24,8 @@ export const bulbophyllumElassonotum = {
     descricao: "Bulbophyllum elassonotum é uma pequena orquídea epífita asiática, com pseudobulbos espaçados sobre um rizoma rastejante. As inflorescências arqueadas ou pendentes carregam muitas flores miúdas, em tons amarelos a alaranjados, que contrastam com a folhagem discreta. Uma touceira bem desenvolvida pode produzir vários racemos e transformar uma planta de poucos centímetros em um conjunto muito vistoso. A espécie ocorre de Assam à Indochina, em ambientes tropicais úmidos e também em áreas de clima sazonal. Seu hábito de crescimento horizontal é uma característica marcante: as novas brotações avançam pelo suporte, enquanto as hastes florais se projetam para fora da touceira.",
     origem: "Sul e Sudeste da Ásia",
     regiao: "Assam · Myanmar · Tailândia · Camboja · Vietnã",
-    habitat: "Florestas sazonais e úmidas · 0–1.200 m",
-    clima: "Quente a fresco · ventilado",
+    habitat: "Epífita de ambientes tropicais úmidos do sul e sudeste da Ásia. Cresce apoiada sobre árvores, com rizoma superficial. Para o cultivo, essa condição orienta a escolha de suportes arejados e a manutenção de umidade sem encharcamento.",
+    clima: "Quente a intermediário, com umidade ambiental regular, luz filtrada e circulação de ar, evitando ressecamento prolongado.",
     climaFloracao: "Adapta-se a clima quente a intermediário, com luz filtrada, umidade regular e ventilação. O litoral pode oferecer boas condições de floração; na montanha, proteja a planta de frio prolongado. Os novos pseudobulbos precisam amadurecer com raízes saudáveis. Regue de acordo com a secagem do suporte, sem impor uma longa estação seca ou choque térmico para estimular flores.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -115,28 +115,28 @@ export const bulbophyllumElassonotum = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "estrutura",
-                "finalidade": "Sustenta as raízes com espaços de ar e secagem gradual."
+                "finalidade": "Sustenta as raízes com espaços de ar e secagem gradual. Renove a casca quando começar a se fragmentar e reter água demais."
             },
             {
                 "asset": "chips-coco",
                 "nome": "Chips de coco médios lavados",
                 "proporcao": "25%",
                 "nota": "umidade residual",
-                "finalidade": "Amortecem os intervalos entre irrigações."
+                "finalidade": "Amortecem os intervalos entre irrigações, mantendo umidade junto às raízes. Use chips lavados e preparados, substituindo o material quando começar a amolecer."
             },
             {
                 "asset": "perlita",
                 "nome": "Perlita grossa",
                 "proporcao": "25%",
                 "nota": "aeração",
-                "finalidade": "Evita que o meio se feche ao longo do uso."
+                "finalidade": "Evita que o meio se feche ao longo do uso. Misture uniformemente e evite partículas muito finas que possam reduzir a aeração."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno solto",
                 "proporcao": "15%",
                 "nota": "retenção controlada",
-                "finalidade": "Apenas uma fração pequena, sem cobrir o rizoma."
+                "finalidade": "Apenas uma fração pequena, sem cobrir o rizoma. Mantenha o esfagno solto e renove quando perder estrutura ou permanecer excessivamente úmido."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
