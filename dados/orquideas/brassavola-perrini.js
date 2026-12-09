@@ -23,7 +23,7 @@ export const brassavolaPerrini = {
     origem: "América do Sul",
     regiao: "Bolívia · Paraguai · Brasil · NE Argentina",
     habitat: "Epífita/litófita · formas históricas até ~2.580 m. Ocorre na Bolívia, no Paraguai, no Brasil e no nordeste da Argentina, sobre árvores ou rochas. Plantas de origens elevadas podem apreciar noites mais amenas que as de áreas baixas.",
-    clima: "Intermediário–fresco se de altitude · muita luz",
+    clima: "Quente a intermediário, com boa luminosidade, ventilação e variação sazonal das chuvas; procedências elevadas podem apreciar noites frescas.",
     climaFloracao: "Gosta de muita claridade, boa ventilação e raízes que não permaneçam encharcadas. Pode florescer no litoral quente e na montanha, desde que receba luz suficiente e proteção contra temperaturas extremas. O amadurecimento dos novos crescimentos ajuda a estimular as flores. Na fase menos ativa, espace um pouco as regas, sem deixar a planta desidratar. Não precisa de frio intenso, mas aprecia ventilação constante em todas as fases.",
     iluminacao: {
         sombrite: "30% a 40%",
