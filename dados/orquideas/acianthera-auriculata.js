@@ -24,7 +24,7 @@ export const aciantheraAuriculata = {
     avaliacoes: { cultivo: 5, floracao: 4, perfume: 1, luminosidade: 2, agua: 4, raridade: 4 },
     mesesFloracao: [11, 12, 1, 2],
     mesesFloracaoIndicativos: true,
-    clima: "Intermediário, úmido a moderadamente úmido e muito ventilado.",
+    clima: "Intermediário, com noites mais amenas nas áreas montanas, umidade regular e circulação de ar sem ressecamento excessivo.",
     climaFloracao: "Prefere clima ameno e úmido, com noites mais frescas e boa ventilação. Floresce com mais facilidade na montanha, mas também pode florir no litoral, desde que fique protegida do calor excessivo, principalmente à noite. Aprecia luminosidade filtrada e umidade regular nas raízes. Não precisa de frio intenso nem de um período de seca para florescer. Evite mudanças bruscas de local.",
     iluminacao: {
         sombrite: "70% como referência inicial",
