@@ -25,7 +25,7 @@ export const dendrobiumMoscatum = {
     "origem": "Himalaia e Sudeste Asiático",
     "regiao": "Sul da Ásia · Indochina",
     "habitat": "Predominantemente epífita, em troncos de florestas abertas do Himalaia à Indochina e ao sul da China, registrada entre cerca de 300 e 900 metros de altitude, em regiões de clima quente com chuvas sazonais de monção.",
-    "clima": "Quente a intermediário · monçônico.",
+    "clima": "Quente a intermediário, com chuvas sazonais de monção, boa circulação de ar e redução de umidade no inverno.",
     "climaFloracao": "Gosta de clima quente a intermediário, bastante claridade e boa ventilação. Pode florescer no litoral e na montanha, desde que fique protegido do frio intenso. Regue bem enquanto as hastes crescem e espere que amadureçam antes de espaçar as regas. Uma fase sazonal um pouco mais seca favorece a floração, mas não exige repouso extremo. Evite excesso de adubação nitrogenada depois da maturação.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -63,10 +63,10 @@ export const dendrobiumMoscatum = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "50%", "nota": "estrutura", "finalidade": "Mantém espaços amplos e drenagem para raízes de planta grande." },
-            { "asset": "casca-macadamia", "nome": "Casca de macadâmia grossa", "proporcao": "20%", "nota": "suporte", "finalidade": "Acrescenta partículas firmes e arejadas." },
-            { "asset": "carvao", "nome": "Carvão vegetal grosso", "proporcao": "15%", "nota": "aeração", "finalidade": "Ajuda a manter porosidade e drenagem." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "15%", "nota": "secagem", "finalidade": "Reduz compactação e favorece circulação de ar." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus grossa", "proporcao": "50%", "nota": "estrutura", "finalidade": "Mantém espaços amplos e drenagem para raízes de planta grande. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "casca-macadamia", "nome": "Casca de macadâmia grossa", "proporcao": "20%", "nota": "suporte", "finalidade": "Acrescenta partículas firmes e arejadas. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "carvao", "nome": "Carvão vegetal grosso", "proporcao": "15%", "nota": "aeração", "finalidade": "Ajuda a manter porosidade e drenagem. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "15%", "nota": "secagem", "finalidade": "Reduz compactação e favorece circulação de ar. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         "alerta": "Não restringir o arco das hastes nem usar vaso leve. Evitar encharcamento durante o repouso moderado, iniciado somente após as hastes amadurecerem.",
         "notaEvidencia": "MACS 1.1: composição C por convergência de fontes gerais para Dendrobium; percentuais D, estimados e NÃO HOMOLOGADOS para D. moschatum. Não é receita experimental nem publicada especificamente para esta espécie. Duas alternativas no menu, distintas da principal. Estrelas de suportes D, preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-028-DENDROBIUM-MOSCHATUM.md."
