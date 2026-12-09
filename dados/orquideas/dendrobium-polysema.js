@@ -28,7 +28,7 @@ export const dendrobiumPolysema = {
     "origem": "Nova Guiné",
     "regiao": "Papua-Nova Guiné; outras fontes citam também Ilhas Salomão e Vanuatu",
     "habitat": "Epífita em troncos e galhos grossos de florestas úmidas e musgosas, encontrada entre cerca de 1.200 e 1.900 metros de altitude na Nova Guiné; nas ilhas, ocorre mais baixo, de cerca de 150 a 750 metros.",
-    "clima": "Fresco · úmido · muito ventilado.",
+    "clima": "Fresco a intermediário conforme a procedência, com umidade ambiental regular, luminosidade filtrada e circulação de ar constante.",
     "climaFloracao": "Prefere clima fresco e úmido, com boa ventilação e noites amenas. A montanha oferece condições mais favoráveis para florescer. No litoral quente, o calor acumulado nas folhas e raízes pode dificultar a floração; mantenha a planta no ponto mais fresco do orquidário. Precisa de umidade regular e hastes maduras, sem repouso seco rigoroso. No período mais frio, diminua as regas apenas se a secagem ficar lenta.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -58,14 +58,14 @@ export const dendrobiumPolysema = {
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). A receita 45/20/20/15 soma 100%, mas não foi validada experimentalmente; os quatro suportes permanecem sem estrelas por ausência de comparação quantitativa. POWO e Cribb (1983) divergem quanto à distribuição por diferenças de circunscrição. A conferência visual de assets ocorrerá no ZIP final.",
         contexto: "Para cesto ou vaso ventilado",
         resumo: "Mistura aberta, moderadamente úmida e com secagem uniforme.",
-        justificativa: "Dendrobium polysema vem de florestas montanas úmidas da Nova Guiné; a receita busca manter umidade regular sem retirar o oxigênio das raízes, condição especialmente importante em clima quente.",
+        justificativa: "Dendrobium polysema se beneficia de umidade regular e raízes ventiladas, sem saturação prolongada. Os componentes estruturais da mistura oferecem apoio e preservam espaços de ar, enquanto a fração com maior retenção ajuda a evitar secagem brusca. Em recipiente aberto, acompanhe a umidade interna e ajuste as regas conforme a temperatura e a ventilação. Renove os materiais orgânicos quando perderem estrutura, evitando compactação junto às raízes.",
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus média + 20% carvão vegetal + 20% casca de macadâmia + 15% esfagno solto.",
         perfil: ["Umidade regular", "Boa ventilação", "Clima fresco a ameno", "Sem repouso seco severo", "Recipiente pequeno"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "45%", nota: "estrutura", finalidade: "Forma a base aerada sem compactar." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "Mantém canais de ar e ajuda na secagem entre regas." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "20%", nota: "estrutura + drenagem", finalidade: "Acrescenta partículas firmes e irregulares, mantendo a mistura aberta." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "15%", nota: "umidade moderada", finalidade: "Evita secagem completa rápida, importante para raízes acostumadas a ambiente úmido." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "45%", nota: "estrutura", finalidade: "Forma a base aerada sem compactar. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "Mantém canais de ar e ajuda na secagem entre regas. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "20%", nota: "estrutura + drenagem", finalidade: "Acrescenta partículas firmes e irregulares, mantendo a mistura aberta. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "15%", nota: "umidade moderada", finalidade: "Evita secagem completa rápida, importante para raízes acostumadas a ambiente úmido. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         alerta: "A mistura deve permanecer arejada mesmo quando úmida. Reduza o esfagno se o ambiente já tiver alta umidade."
     },
