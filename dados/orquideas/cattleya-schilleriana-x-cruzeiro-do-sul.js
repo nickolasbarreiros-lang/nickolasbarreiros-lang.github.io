@@ -67,7 +67,7 @@ export const cattleyaSchillerianaXCruzeiroDoSul = {
         receitaTexto: "85% casca de pinus média + 15% carvão vegetal horticultural.",
         perfil: ["Aeração elevada", "Secagem entre regas", "Rizoma exposto"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "85%", nota: "estrutura e drenagem", finalidade: "Base porosa para raízes epífitas, com secagem entre regas. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "85%", nota: "estrutura e drenagem", finalidade: "A casca de pinus oferece uma base porosa para fixação das raízes do híbrido e retenção moderada. Renove quando a decomposição começar a retardar a secagem." },
             { asset: "carvao-vegetal", nome: "Carvão vegetal horticultural", proporcao: "15%", nota: "aeração complementar", finalidade: "Complementa a estrutura da casca e favorece espaços de ar, desde que as partículas mantenham tamanho adequado e não sejam compactadas." }
         ],
         alerta: "Ajuste a granulometria ao volume das raízes, observe a secagem e mantenha a drenagem livre.",
