@@ -28,7 +28,7 @@ export const bifrenariaVerboonenii = {
     origem: "Brasil",
     regiao: "MG (conceito histórico); Nordeste e Sudeste do Brasil (táxon aceito amplo)",
     habitat: "Rupícola montana, 1.000–1.400 m no conceito histórico; epífita/litófita no táxon aceito amplo. No conceito histórico de Minas Gerais, cresce sobre rochas em florestas de montanha; no táxon aceito amplo, também vive sobre árvores, em regiões de estação seca marcada.",
-    clima: "Fresco · montano · inverno mais seco",
+    clima: "Intermediário a fresco nas procedências montanas, com variação sazonal das chuvas e boa circulação de ar.",
     climaFloracao: "Prefere clima ameno de montanha, com noites mais frescas e bastante claridade. No litoral quente, a floração pode ser mais difícil, especialmente onde as noites são abafadas. Deixe os pseudobulbos amadurecerem e reduza as regas na fase de menor crescimento, sem provocar desidratação excessiva. Boa ventilação e diferença moderada entre as temperaturas do dia e da noite favorecem seu desenvolvimento.",
     iluminacao: {
         sombrite: "40% a 50%",
