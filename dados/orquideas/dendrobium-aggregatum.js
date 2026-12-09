@@ -26,8 +26,8 @@ export const dendrobiumAggregatum = {
     "descricao": "Uma pequena orquídea capaz de produzir um espetáculo enorme! Dendrobium lindleyi forma touceiras compactas de pseudobulbos curtos, cada um geralmente com uma única folha, e na época certa solta cachos pendentes com 5–15 flores amarelo-ouro e perfumadas. As flores medem aproximadamente 2–5 cm e contrastam com o tamanho reduzido da planta. Na natureza vive em regiões de monções: cresce com bastante água no período quente e atravessa uma fase de inverno muito mais seca, mudança que tem papel importante na floração. A touceira ganha presença pelos cachos pendentes, criando uma cascata de flores. O contraste entre a estação de crescimento e o período mais seco é uma característica marcante de seu ambiente natural.",
     "origem": "Himalaia e Sudeste Asiático",
     "regiao": "NE da Índia · sul da China · Indochina",
-    "habitat": "Florestas sazonais · epífita · 400–1.300 m.",
-    "clima": "Quente a fresco · inverno mais seco e luminoso.",
+    "habitat": "Epífita de florestas sazonais asiáticas, onde cresce apoiada sobre árvores. A alternância entre períodos chuvosos e secos acompanha a formação e maturação dos pseudobulbos. Em cultivo, raízes ventiladas e secagem rápida são referências importantes.",
+    "clima": "Quente a fresco conforme a estação, com verão chuvoso e inverno mais seco, luminoso e ventilado.",
     "climaFloracao": "Floresce melhor com pseudobulbos maduros, bastante claridade e um inverno mais fresco e seco. A montanha costuma favorecer esse ciclo; no litoral quente, pode crescer bem e ainda ter dificuldade para florir se as noites permanecerem abafadas. Após o crescimento, reduza as regas e a adubação, mantendo apenas água suficiente para evitar murcha excessiva. Não tente substituir noites amenas por seca extrema.",
     "iluminacao": {
         "sombrite": "40% a 50%",
@@ -65,9 +65,9 @@ export const dendrobiumAggregatum = {
             { "nome": "Compactação", "valor": 1, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média/grossa", "proporcao": "60%", "nota": "estrutura", "finalidade": "Fornece suporte e aeração em cesto ou vaso raso." },
-            { "asset": "chips-coco", "nome": "Chips de coco lavados", "proporcao": "20%", "nota": "reserva hídrica", "finalidade": "Conserva umidade moderada durante o crescimento; usar chips lavados e soltos." },
-            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "20%", "nota": "aeração", "finalidade": "Acrescenta partículas firmes e espaços de ar." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média/grossa", "proporcao": "60%", "nota": "estrutura", "finalidade": "Fornece suporte e aeração em cesto ou vaso raso. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "chips-coco", "nome": "Chips de coco lavados", "proporcao": "20%", "nota": "reserva hídrica", "finalidade": "Conserva umidade moderada durante o crescimento; usar chips lavados e soltos. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "20%", "nota": "aeração", "finalidade": "Acrescenta partículas firmes e espaços de ar. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         "alerta": "Só iniciar a redução das regas depois de os pseudobulbos amadurecerem. Evitar chuva contínua e adubação nitrogenada intensa durante o repouso; não desidratar severamente a planta.",
         "notaEvidencia": "MACS 1.1: receita para cesto/vaso 60% pinus + 20% carvão + 20% chips de coco (por volume), documentada para Dendrobium genérico, NÃO especificamente validada para D. lindleyi (percentuais D). A montagem em placa/tronco permanece preferencial e dispensa mistura volumétrica. Estrelas de suporte D, preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-027-DENDROBIUM-LINDLEYI-AGGREGATUM.md."
