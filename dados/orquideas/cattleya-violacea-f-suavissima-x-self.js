@@ -273,28 +273,28 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "estrutura",
-                "finalidade": "Suporte poroso. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
+                "finalidade": "A casca de pinus média sustenta as raízes e conserva alguma umidade entre regas. Substitua quando começar a se fragmentar."
             },
             {
                 "asset": "casca-macadamia",
                 "nome": "Casca de macadâmia média",
                 "proporcao": "25%",
                 "nota": "aeração",
-                "finalidade": "Mantém espaços entre raízes. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
+                "finalidade": "A casca de macadâmia oferece apoio durável e mantém espaços de ar entre as raízes, desde que as partículas permaneçam íntegras."
             },
             {
                 "asset": "carvao",
                 "nome": "Carvão vegetal médio",
                 "proporcao": "20%",
                 "nota": "drenagem",
-                "finalidade": "Ajuda a evitar compactação. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
+                "finalidade": "O carvão vegetal médio complementa a estrutura da mistura e facilita o escoamento da água. Utilize pedaços limpos, sem excesso de pó."
             },
             {
                 "asset": "fibra-coco",
                 "nome": "Fibra de coco lavada",
                 "proporcao": "20%",
                 "nota": "umidade",
-                "finalidade": "Retém umidade sem eliminar ventilação. Distribua o material sem compactar e acompanhe a secagem interna do recipiente após as regas."
+                "finalidade": "A fibra de coco lavada conserva umidade entre regas e reduz a secagem brusca. Distribua as fibras soltas para evitar compactação."
             }
         ],
         "alerta": "Lave periodicamente para reduzir sais; evite encharcar e não enterre o rizoma.",
