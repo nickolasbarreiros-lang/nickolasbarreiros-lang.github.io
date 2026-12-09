@@ -20,7 +20,7 @@ export const bulbophyllumMiniatum = {
     origem: "África Tropical",
     regiao: "África O/C · Uganda · Quênia SW · Angola",
     habitat: "Habita florestas tropicais úmidas africanas, onde cresce como epífita sobre árvores, com rizoma exposto e raízes sujeitas à alternância entre molhamento e aeração. Ocorre entre cerca de 750 e 1.400 metros de altitude.",
-    clima: "Quente · úmido · ventilado.",
+    clima: "Quente, com umidade ambiental regular, claridade filtrada e boa circulação de ar entre as raízes superficiais.",
     climaFloracao: "Ambientes quentes a intermediários, com umidade regular, luz filtrada e circulação de ar, são referências favoráveis. Os registros de altitude, entre cerca de 750 e 1.400 metros, sugerem que a variedade também pode encontrar noites mais amenas na natureza. No litoral, evite calor noturno associado a abafamento; na montanha, proteja contra frio prolongado. Permita a maturação dos pseudobulbos sem interromper a hidratação. Não force frio nem repouso seco para estimular a floração.",
     iluminacao: {
         sombrite: "60% a 70%",
