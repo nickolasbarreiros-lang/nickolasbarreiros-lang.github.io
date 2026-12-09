@@ -24,8 +24,8 @@ export const dendrobiumLoddigesii = {
     "descricao": "Uma pequena joia pendente das florestas asiáticas! O Dendrobium loddigesii forma delicadas hastes articuladas que caem naturalmente e, na época certa, se cobrem de flores lilases com labelo franjado e centro amarelo-alaranjado. É nativo do sul da China e da Indochina, onde vive em florestas úmidas e musgosas, geralmente entre 1.000 e 1.500 m. Seu grande segredo é respeitar a sazonalidade: cresce com água e alimento na estação quente e responde melhor à floração quando as hastes maduras recebem um inverno mais seco, claro e com noites amenas. As flores surgem ao longo dos caules já formados, criando um efeito de cascata quando a planta está bem estabelecida.",
     "origem": "Sul da China e Indochina",
     "regiao": "Sul da China · Indochina",
-    "habitat": "Florestas musgosas · 1.000–1.500 m.",
-    "clima": "Fresco a intermediário · sazonal.",
+    "habitat": "Epífita de ambientes florestais sazonais da China e da Indochina, associada a suportes com musgos. A alternância entre estações úmidas e mais secas acompanha o desenvolvimento das hastes e orienta o manejo das regas.",
+    "clima": "Fresco a intermediário, com umidade durante o crescimento e período mais claro, fresco e seco após a maturação.",
     "climaFloracao": "Prefere clima intermediário a fresco, com noites amenas e boa luminosidade. A montanha favorece a floração; no litoral quente, procure um local ventilado e mais fresco. Deixe as hastes amadurecerem completamente antes de reduzir regas e adubação. Um inverno relativamente seco ajuda a estimular os botões, mas não deixe as hastes murcharem demais. Reduzir a água enquanto ainda crescem pode prejudicar a florada.",
     "iluminacao": {
         "sombrite": "40% a 50%",
@@ -55,13 +55,13 @@ export const dendrobiumLoddigesii = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cesto ou vaso suspenso",
         resumo: "Mistura grossa e de secagem muito rápida, preparada para permitir um repouso realmente mais seco no inverno.",
-        justificativa: "Dendrobium loddigesii cresce em regiões sazonais da China e Indochina e floresce melhor após hastes maduras passarem por período mais claro, fresco e seco. Por isso, a mistura não deve guardar água por muitos dias.",
+        justificativa: "Dendrobium loddigesii apresenta crescimento sazonal e se beneficia de uma mistura que permita a secagem das raízes entre regas. Os componentes estruturais oferecem apoio e mantêm espaços de ar, enquanto a fração mais pesada ajuda a estabilizar o recipiente. Durante a formação das hastes, forneça água conforme a secagem observada. Após a maturação, reduza as regas de acordo com as condições ambientais, evitando desidratação severa.",
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus grossa + 30% carvão vegetal + 25% brita pequena.",
         perfil: ["Hábito pendente", "Repouso sazonal", "Secagem rápida", "Alta luminosidade", "Hastes antigas preservadas"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura", finalidade: "Sustenta as raízes sem compactar e seca rapidamente." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "Mantém a mistura muito aberta durante todo o ciclo." },
-            { asset: "brita-fina", nome: "Brita pequena", proporcao: "25%", nota: "drenagem + peso", finalidade: "Acelera o escoamento e estabiliza vasos suspensos." }
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "45%", nota: "estrutura", finalidade: "Sustenta as raízes sem compactar e seca rapidamente. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "Mantém a mistura muito aberta durante todo o ciclo. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." },
+            { asset: "brita-fina", nome: "Brita pequena", proporcao: "25%", nota: "drenagem + peso", finalidade: "Acelera o escoamento e estabiliza vasos suspensos. Escolha partículas limpas e compatíveis com o recipiente, preservando os espaços de ar e evitando acúmulo de água junto às raízes." }
         ],
         alerta: "No repouso, reduza a água conforme a maturação das hastes e o clima; não transforme o período seco em desidratação extrema."
     },
