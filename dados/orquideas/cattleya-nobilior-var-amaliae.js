@@ -27,7 +27,7 @@ export const cattleyaNobiliorVarAmaliae = {
     origem: "Brasil",
     regiao: "Goiás e Tocantins, com registros também na Bahia",
     habitat: "Vive como epífita em árvores baixas do cerrado, em ambiente sazonalmente seco, com muita claridade e ventilação, até cerca de 900 metros de altitude; no período seco, a umidade da noite ajuda a hidratar as raízes.",
-    clima: "Quente · muito luminoso · inverno seco.",
+    clima: "Quente e luminoso, com chuvas sazonais, inverno mais seco e boa circulação de ar junto às raízes.",
     climaFloracao: "Prefere clima quente, muita luminosidade e estações bem definidas, com crescimento úmido e inverno mais seco. O litoral pode favorecer a floração se esse ritmo for respeitado; na montanha, proteja do frio intenso. Regue bem enquanto surgem brotos e raízes. Depois da maturação, reduza bastante a água para estimular as flores, sem deixar os pseudobulbos murcharem excessivamente. Não mantenha regas abundantes durante o repouso.",
     iluminacao: {
         sombrite: "30% a 50%; cerca de 40% como referência inicial",
@@ -67,9 +67,9 @@ export const cattleyaNobiliorVarAmaliae = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "50%", nota: "estrutura e suporte", finalidade: "Fornece sustentação com espaços de ar; substituir antes de se decompor e compactar." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "30%", nota: "drenagem e estabilidade", finalidade: "Mantém espaços entre partículas e favorece drenagem; lavar o substrato periodicamente para reduzir acúmulo de sais." },
-            { asset: "brita-fina", nome: "Brita pequena limpa e sem pó", proporcao: "20%", nota: "fração mineral drenante", finalidade: "Acrescenta peso e estrutura sem aumentar a retenção hídrica; utilizar limpa e sem pó." }
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "50%", nota: "estrutura e suporte", finalidade: "Fornece sustentação com espaços de ar; substituir antes de se decompor e compactar. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "30%", nota: "drenagem e estabilidade", finalidade: "Mantém espaços entre partículas e favorece drenagem; lavar o substrato periodicamente para reduzir acúmulo de sais. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." },
+            { asset: "brita-fina", nome: "Brita pequena limpa e sem pó", proporcao: "20%", nota: "fração mineral drenante", finalidade: "Acrescenta peso e estrutura sem aumentar a retenção hídrica; utilizar limpa e sem pó. Utilize partículas limpas, sem excesso de pó, e observe a secagem da mistura no recipiente." }
         ],
         alerta: "A montagem em placa dispensa mistura volumétrica. Em recipiente, evitar esfagno no miolo, excesso de chuva durante o repouso e vasos grandes ou profundos.",
         notaEvidencia: "MACS 1.1 — revisão documental: Cattleya nobilior var. amaliae é denominação tradicional de forma de C. nobilior, epífita sazonal com alta demanda de aeração e período relativamente mais seco após maturação. Suporte principal placa/tronco, sem substrato volumoso; estrelas dos suportes permanecem sem atribuição por ausência de classificação técnica individual fundamentada. Receita visual alternativa para cachepô/recipiente muito ventilado: 50% pinus grosso + 30% carvão vegetal médio + 20% brita pequena limpa e sem pó = 100%; receitaTexto e itens concordam. Exatamente duas outras misturas editoriais qualitativas sem percentuais: pinus/carvão/argila expandida e macadâmia/carvão/argila expandida. Percentuais históricos 50/30/20 e 45/35/20 não integram as alternativas exibidas nem foram homologados. Não atribuir a elas os percentuais visuais. Verificar peso, granulometria, secagem e proteção de chuvas persistentes no repouso. Não há ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
