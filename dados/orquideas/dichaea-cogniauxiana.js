@@ -25,7 +25,7 @@ export const dichaeaCogniauxiana = {
     origem: "Brasil",
     regiao: "Nordeste, Centro-Oeste, Sudeste e Sul",
     habitat: "Vive em florestas muito úmidas e sombreadas, muitas vezes perto de cursos d’água, entre cerca de 400 e 1.500 metros de altitude, crescendo como epífita sobre troncos ou como rupícola sobre rochas.",
-    clima: "Úmido · sombreado · intermediário a fresco.",
+    clima: "Intermediário a fresco, com umidade ambiental elevada, luminosidade filtrada pelo dossel e ventilação sem ressecamento excessivo.",
     climaFloracao: "Prefere clima intermediário a fresco, com sombra luminosa, umidade elevada e boa ventilação. A montanha costuma favorecer a floração; no litoral quente, procure um local protegido das noites abafadas. Mantenha as raízes hidratadas, sem deixar a planta secar por muito tempo. Noites amenas ajudam no conforto da planta, mas não é necessário provocar choque térmico nem repouso seco para estimular flores.",
         iluminacao: {
         sombrite: "70% a 80%",
