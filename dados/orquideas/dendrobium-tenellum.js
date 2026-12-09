@@ -27,8 +27,8 @@ export const dendrobiumTenellum = {
     "descricao": "Uma espécie incomum de Java, com aparência muito diferente dos Dendrobium mais conhecidos. O Dendrobium tenellum desenvolve caules eretos e estreitos, com numerosas folhas finas, e produz pequenas flores claras de aproximadamente 1 a 1,2 cm. Na natureza ocorre em florestas montanas úmidas ou sazonalmente mais secas, entre cerca de 1.500 e 2.200 m. A origem montana recomenda atenção às noites amenas e à ventilação. Em cultivo, suas hastes delicadas ficam especialmente elegantes quando têm espaço para crescer livremente. Embora existam relatos de adaptação a condições intermediárias, noites continuamente quentes podem dificultar seu desenvolvimento.",
     "origem": "Indonésia",
     "regiao": "Java · 1.500–2.200 m",
-    "habitat": "Florestas montanas úmidas a sazonais.",
-    "clima": "Fresco a frio · noites amenas.",
+    "habitat": "Em Java, ocorre em florestas montanas úmidas e sazonalmente secas, entre 1.500 e 2.200 metros. Cresce principalmente sobre árvores e ocasionalmente no solo, em condições mais frescas que as das florestas tropicais de baixada.",
+    "clima": "Fresco a frio, com noites amenas a frias e redução moderada das regas durante o inverno.",
     "climaFloracao": "Prefere clima fresco, com noites amenas e bastante luz filtrada. A montanha costuma favorecer a floração; no litoral quente, pode ter dificuldade se as noites permanecerem abafadas. Espere as hastes amadurecerem e reduza as regas e a adubação durante o inverno. Mantenha umidade no ambiente e não deixe as hastes enrugarem excessivamente. Não é necessário um repouso completamente seco.",
         "iluminacao": {
         "sombrite": "50% a 60%",
@@ -66,10 +66,10 @@ export const dendrobiumTenellum = {
             { "nome": "Compactação", "valor": 2, "icone": "🧱" }
         ],
         "itens": [
-            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "50%", "nota": "estrutura", "finalidade": "Sustenta as raízes e mantém drenagem sem compactar." },
-            { "asset": "chips-coco", "nome": "Chips de coco lavados", "proporcao": "20%", "nota": "umidade moderada", "finalidade": "Ajuda a conservar alguma umidade entre regas." },
-            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "15%", "nota": "aeração", "finalidade": "Mantém espaços de ar e evita saturação prolongada." },
-            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "15%", "nota": "drenagem", "finalidade": "Acrescenta partículas estáveis e drenantes." }
+            { "asset": "casca-pinus", "nome": "Casca de pinus média", "proporcao": "50%", "nota": "estrutura", "finalidade": "A casca de pinus oferece sustentação e retenção moderada de água. Renove o material quando a decomposição reduzir os espaços de ar." },
+            { "asset": "chips-coco", "nome": "Chips de coco lavados", "proporcao": "20%", "nota": "umidade moderada", "finalidade": "Os chips de coco conservam água entre regas e oferecem apoio às raízes. Utilize material lavado e preparado, sem compactar os fragmentos." },
+            { "asset": "perlita", "nome": "Perlita grossa", "proporcao": "15%", "nota": "aeração", "finalidade": "A perlita amplia a porosidade da mistura e reduz a compactação dos materiais orgânicos. Evite partículas muito finas que preencham os espaços livres." },
+            { "asset": "carvao", "nome": "Carvão vegetal", "proporcao": "15%", "nota": "drenagem", "finalidade": "O carvão vegetal acrescenta partículas firmes à mistura e ajuda a manter espaços de ar. Utilize material limpo, sem pó excessivo." }
         ],
         "alerta": "No inverno, reduzir água e adubação sem permitir que as hastes enruguem excessivamente. O suporte não substitui a necessidade de noites amenas; calor constante pode dificultar o cultivo.",
         "notaEvidencia": "MACS 1.1: formulação técnica homologada por fundamentação no perfil radicular e hídrico, sem comprovação experimental dos percentuais. Receita de 50% pinus médio, 20% chips de coco lavados, 15% perlita grossa e 15% carvão vegetal pequeno; soma 100%. Duas alternativas públicas qualitativas, sem percentuais. Estrelas dos suportes mantidas, sem validação experimental específica. Registro interno: auditorias/MACS-1.1-MATRIZ-026-DENDROBIUM-TENELLUM.md."
