@@ -25,8 +25,8 @@ export const bulbophyllumFalcatum = {
     descricao: "Difícil confundir esta orquídea quando ela floresce! Bulbophyllum falcatum é famoso pela inflorescência larga, achatada e ondulada, que lembra uma lâmina ou pequena foice. Em suas duas laterais alinham-se numerosas flores diminutas, geralmente com até cerca de 1,2 cm, criando um conjunto muito mais impressionante do que cada flor isoladamente. As cores variam bastante, passando por verdes, amarelos, creme, vermelho e púrpura conforme a planta e a procedência.\n\nÉ uma espécie africana de ampla distribuição, encontrada em diferentes tipos de floresta tropical e em uma faixa considerável de altitude. Seu crescimento rastejante pede espaço horizontal, e a inflorescência precisa ficar livre para se desenvolver sem encostar na borda do vaso — detalhe simples que faz grande diferença para apreciar plenamente sua floração tão peculiar.",
     origem: "África Tropical",
     regiao: "África Ocidental ao sudoeste do Quênia",
-    habitat: "Florestas baixas/submontanas · <1.800 m",
-    clima: "Quente a intermediário · úmido",
+    habitat: "Epífita de florestas africanas de baixa altitude e ambientes submontanos. Cresce sobre árvores, com rizoma rastejante e raízes superficiais. Em cultivo, essa forma de crescimento pede espaço lateral, umidade regular e boa circulação de ar.",
+    clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar junto às raízes.",
     climaFloracao: "Gosta de clima quente a intermediário, com umidade constante e boa ventilação. Pode florescer no litoral e na montanha, desde que fique protegido do frio intenso. A formação de pseudobulbos maduros e a luz filtrada ajudam na floração. No período mais fresco, diminua um pouco as regas se o suporte demorar a secar, mas não deixe a planta passar por seca prolongada.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -116,28 +116,28 @@ export const bulbophyllumFalcatum = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "base estrutural",
-                "finalidade": "Conserva macroporos e suporte para raízes superficiais."
+                "finalidade": "Conserva macroporos e suporte para raízes superficiais. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
             },
             {
                 "asset": "chips-coco",
                 "nome": "Chips de coco médios preparados",
                 "proporcao": "25%",
                 "nota": "reserva hídrica",
-                "finalidade": "Evita perda de água excessivamente rápida entre regas."
+                "finalidade": "Evita perda de água excessivamente rápida entre regas. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
             },
             {
                 "asset": "carvao",
                 "nome": "Carvão vegetal médio",
                 "proporcao": "25%",
                 "nota": "aeração",
-                "finalidade": "Mantém a estrutura aberta e facilita drenagem sem compactar."
+                "finalidade": "Mantém a estrutura aberta e facilita drenagem sem compactar. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno de fibra longa solto",
                 "proporcao": "15%",
                 "nota": "umidade de segurança",
-                "finalidade": "Pequena fração sem compactar protege pontas de raízes novas."
+                "finalidade": "Pequena fração sem compactar protege pontas de raízes novas. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
