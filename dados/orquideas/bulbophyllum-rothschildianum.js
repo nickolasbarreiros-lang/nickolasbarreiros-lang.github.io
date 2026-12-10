@@ -97,28 +97,28 @@ export const bulbophyllumRothschildianum = {
                             "nome": "Pinus médio",
                             "proporcao": "35%",
                             "nota": "estrutura",
-                            "finalidade": "Permite expansão radicular com drenagem. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+                            "finalidade": "Os fragmentos médios sustentam raízes epífitas enquanto o rizoma avança lateralmente pelo cachepô. A textura aberta favorece a circulação de ar e evita preenchimento excessivamente denso."
             },
             {
                             "asset": "carvao-vegetal",
                             "nome": "Carvão vegetal",
                             "proporcao": "20%",
                             "nota": "aeração",
-                            "finalidade": "Conserva porosidade e reduz adensamento. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+                            "finalidade": "O carvão mantém vazios entre as cascas e conserva a drenagem do recipiente largo. Empregue grãos sem pó para evitar a obstrução dos poros."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco",
                             "proporcao": "25%",
                             "nota": "umidade",
-                            "finalidade": "Amortece a secagem em recipiente aberto. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+                            "finalidade": "Os chips de coco moderam a perda de água nas bordas ventiladas do cachepô, onde as raízes secam rapidamente. Utilize material lavado para limitar sais residuais."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno solto",
                             "proporcao": "20%",
                             "nota": "retenção",
-                            "finalidade": "Mantém umidade local sem cobrir o rizoma. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+                            "finalidade": "O esfagno solto mantém umidade localizada perto das raízes em expansão, especialmente nas partes expostas do suporte. Evite acumular fibras sobre o rizoma rastejante."
             }
         ],
         "alerta": "Ajustar rega e ventilação conforme resposta das raízes, evitando secagem completa prolongada ou saturação persistente."
