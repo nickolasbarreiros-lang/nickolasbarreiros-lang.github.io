@@ -211,7 +211,7 @@ export const laeliaLundiiAlba = {
     origem: "América do Sul",
     regiao: "Forma clara de C. lundii · espécie nativa do Brasil, Bolívia, Paraguai e Argentina",
     habitat: "Como a espécie, vive como epífita, raramente sobre rochas, em matas úmidas a sazonalmente secas de regiões quentes, com registros entre cerca de 740 e 1.000 metros de altitude, onde as raízes recebem boa ventilação.",
-    clima: "Quente a intermediário · bem ventilado.",
+    clima: "Quente a intermediário, com ventilação regular, luminosidade filtrada e alternância sazonal na disponibilidade de água.",
     climaFloracao: "Gosta de clima quente a intermediário, boa ventilação e bastante claridade filtrada. Pode florescer no litoral e na montanha, com proteção contra frio intenso. A coloração branca das flores não significa que precise de sombra forte. Mantenha regas regulares enquanto os pseudobulbos crescem e aumente um pouco os intervalos depois da maturação. Não precisa de repouso seco rigoroso; touceiras adultas tendem a florescer melhor.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -251,10 +251,10 @@ export const laeliaLundiiAlba = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta raízes finas sem compactação." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio radicular", finalidade: "Oferece fixação e umidade moderada." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "20%", nota: "aeração", finalidade: "Mantém espaços de ar e drenagem." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "porosidade", finalidade: "Complementa a estrutura aberta." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média oferece apoio durável à miniatura em cesto pequeno, permitindo que as raízes se fixem sem preencher todo o espaço disponível com cascas." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio radicular", finalidade: "O pinus médio conserva água durante a emissão de raízes novas, complementando a macadâmia sem impedir a secagem necessária à forma alba entre as regas." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "20%", nota: "aeração", finalidade: "A casca de arroz carbonizada acrescenta porosidade com pouco peso, mantendo canais de ar no recipiente reduzido durante os períodos de irrigação mais frequente." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "porosidade", finalidade: "O carvão médio separa os fragmentos orgânicos e preserva espaços livres junto às raízes, favorecendo a ventilação da miniatura durante a alternância sazonal de umidade." }
         ],
         alerta: "Evitar sombra excessiva, sol forte direto, vaso grande, esfagno compactado, raízes constantemente molhadas e divisões frequentes de touceiras pequenas.",
         notaEvidencia: "MACS 1.1 — revisão documental: Cattleya lundii f. alba (nome histórico Laelia lundii f. alba), miniatura epífita de touceira compacta; principal suporte placa/tronco, raízes arejadas e secagem entre regas. Receita visual alternativa para recipiente pequeno: 35% macadâmia média + 30% pinus médio + 20% casca de arroz carbonizada + 15% carvão vegetal médio = 100%; receitaTexto e itens concordam. Duas alternativas editoriais qualitativas distintas, sem percentuais; antigas proporções 45/25/20/10 e 40/30/20/10 constam somente do histórico da matriz, sem validação experimental. Assets de macadâmia, pinus, casca de arroz carbonizada e carvão cadastrados na biblioteca de cultivo. Estrelas dos suportes são heurísticas, não ensaios. Não há homologação quantitativa específica nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
