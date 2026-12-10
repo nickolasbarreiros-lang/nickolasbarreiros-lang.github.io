@@ -103,28 +103,28 @@ export const bulbophyllumSikkimense = {
                             "nome": "Casca de pinus média",
                             "proporcao": "35%",
                             "nota": "estrutura",
-                            "finalidade": "Mantém canais de ar em vaso raso. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+                            "finalidade": "A casca média cria apoio para as raízes que acompanham o rizoma rastejante, sem exigir vaso profundo. Fragmentos íntegros preservam a passagem de ar."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco médios lavados",
                             "proporcao": "25%",
                             "nota": "umidade",
-                            "finalidade": "Reserva hídrica moderada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+                            "finalidade": "Os chips lavados liberam umidade gradualmente num cesto ventilado, reduzindo a secagem abrupta das raízes superficiais desta epífita de ambientes tropicais úmidos."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita grossa",
                             "proporcao": "25%",
                             "nota": "aeração",
-                            "finalidade": "Reduz compactação. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+                            "finalidade": "A perlita grossa mantém intervalos entre materiais orgânicos e facilita a saída da água após regas. Deve permanecer misturada aos componentes estruturais do recipiente."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno de fibra longa solto",
                             "proporcao": "15%",
                             "nota": "retenção",
-                            "finalidade": "Protege raízes novas sem encharcar. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+                            "finalidade": "O esfagno solto conserva água perto das raízes novas expostas ao ar. Distribua fibras esparsas, sem formar manta compacta junto à base dos pseudobulbos."
             }
         ],
         "alerta": "Ajuste conforme a resposta das raízes, a fase de crescimento e as condições de cultivo.",
