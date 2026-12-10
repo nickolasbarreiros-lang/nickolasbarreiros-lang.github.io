@@ -305,4 +305,6 @@ export const cattleyaViolaceaFSuavissimaXSelf = {
         climaFloracao: { faixa: "quente" }
     },
 
+    avaliacoes: { cultivo: 3, floracao: 4, perfume: 4, luminosidade: 4, agua: 4, raridade: 4 },
+    notaAvaliacoes: "Estimativas editoriais: cultivo moderado por exigência de calor e água de baixa salinidade; floração multifloral duradoura e perfume intenso documentados para a espécie; luz elevada e rega frequente conforme AOS. Raridade 4 provisória para a forma ou progênie específica, não para a espécie, sem levantamento comercial quantitativo. Fonte: https://www.aos.org/orchids/articles/cattleya-violacea e https://www.aos.org/orchids/articles/cattleya-violacea-part-2-color-forms. Características da espécie extrapoladas à forma, sem medição individual."
 };
