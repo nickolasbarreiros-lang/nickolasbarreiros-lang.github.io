@@ -53,7 +53,7 @@ export const aciantheraBragae = {
         titulo: "Substrato ideal",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura leve, aberta e de baixa compactação para uma micro-orquídea reptante que aprecia umidade frequente, mas exige oxigenação constante nas raízes.",
-        justificativa: "Acianthera bragae é uma miniatura epífita ou litófita de crescimento rasteiro. A montagem em placa ou tronco mantém o rizoma exposto e as raízes ventiladas, sem necessidade de uma camada volumosa de substrato. Em vaso raso e muito perfurado, a casca de pinus e a casca de arroz carbonizada mantêm a mistura aberta, o carvão favorece a drenagem e uma pequena porção de esfagno solto ajuda a conservar umidade. Mantenha regas frequentes conforme a secagem, sem compactar o esfagno nem cobrir o rizoma.",
+        justificativa: "O hábito epífita ou litófita de Acianthera bragae favorece superfícies abertas, nas quais o rizoma rasteiro encontra pontos de fixação sem ficar coberto. A placa reproduz essa disposição física. Na alternativa em vaso raso, o pinus oferece apoio, a casca de arroz carbonizada e o carvão mantêm a estrutura porosa, e o esfagno compensa a secagem das raízes expostas. A retenção deve ser moderada, sem formar uma camada compacta sobre o rizoma.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para vaso pequeno e muito perfurado (não se aplica à montagem principal em placa/tronco): 45% Casca de pinus — fina/média + 25% Casca de arroz carbonizada + 20% Carvão vegetal — pequeno + 10% Esfagno — fibra longa (solto).",
         perfil: ["Raízes finas", "Alta aeração", "Umidade frequente", "Secagem rápida", "Baixa compactação", "Rizoma exposto"],
         modeloComportamento: "MACS-1.2",
