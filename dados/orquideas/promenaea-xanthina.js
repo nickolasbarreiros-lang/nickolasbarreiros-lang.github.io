@@ -25,7 +25,7 @@ export const promenaeaXanthina = {
     origem: "Brasil",
     regiao: "Sudeste e Sul do Brasil",
     habitat: "Pequena epífita das matas úmidas e nubladas da Serra do Mar, no Sudeste e no Sul do Brasil. Cresce sobre galhos cobertos de musgo, às vezes sobre rochas, entre cerca de 700 e 1.700 metros de altitude.",
-    clima: "Intermediário a fresco, úmido e muito ventilado.",
+    clima: "Intermediário a fresco, com noites amenas, umidade regular, luz filtrada e ventilação sem ressecamento prolongado.",
     climaFloracao: "Gosta de clima intermediário a fresco, umidade elevada e noites amenas. A montanha oferece condições mais favoráveis à floração; no litoral quente, procure um local fresco e muito ventilado. Mantenha luz filtrada e regas regulares durante o crescimento. Depois que os pseudobulbos amadurecerem, reduza levemente a frequência, sem provocar seca prolongada. O calor noturno persistente pode dificultar a formação dos botões.",
     iluminacao: {
         sombrite: "70% a 80%",
@@ -68,9 +68,9 @@ export const promenaeaXanthina = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "Apoia raízes finas e mantém o substrato aberto." },
-            { asset: "perlita", nome: "Perlita de granulometria compatível com raízes finas", proporcao: "40%", nota: "aeração", finalidade: "Favorece drenagem e oxigenação radicular." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "15%", nota: "umidade", finalidade: "Retém umidade sem compactar quando usado em pequena quantidade." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "O pinus fino oferece ancoragem às raízes delicadas da miniatura montana, preservando espaços livres quando as noites frescas prolongam a secagem no vaso pequeno." },
+            { asset: "perlita", nome: "Perlita de granulometria compatível com raízes finas", proporcao: "40%", nota: "aeração", finalidade: "A perlita calibrada separa as cascas das fibras de esfagno, favorecendo a renovação do ar durante regas frequentes em condições semelhantes às matas nubladas." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "15%", nota: "umidade", finalidade: "O esfagno solto conserva água junto às raízes finas, reproduzindo parcialmente a umidade dos galhos musgosos sem formar bolsões saturados durante as noites amenas." }
         ],
         alerta: "Evitar sol forte, calor noturno acumulado, esfagno compactado e água acumulada em brotos ainda pequenos; após o enraizamento dos novos crescimentos, evitar encharcamento, secagem completa e repouso seco prolongado. O substrato não substitui noites mais amenas.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D), sem validação quantitativa dos percentuais ou comparação experimental dos suportes. MACS 1.1 — revisão documental: Promenaea xanthina (nome editorial; POWO trata como Promenaea stapelioides subsp. xanthina), miniatura epífita montana com raízes delicadas; requer umidade regular, ventilação e noites amenas. Vaso plástico vasado pequeno é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 45% pinus fino + 40% perlita de granulometria compatível com raízes finas + 15% esfagno de fibra longa solto = 100%. Exatamente duas outras misturas qualitativas distintas: chips de coco pequenos preparados/perlita/pinus fino e esfagno de fibra longa solto/perlita. Não fundamentam os percentuais visuais. A montagem com esfagno é método separado. Noites quentes podem limitar vigor e floração mesmo com substrato correto. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
