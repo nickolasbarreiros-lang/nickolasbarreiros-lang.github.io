@@ -8,7 +8,7 @@ export const epidendrumHokuleaSuperRed = {
     dificuldade: "Fácil",
     origem: "Híbrido hortícola",
     regiao: "Grex registrado por Puanani em 1986",
-    habitat: "Não possui habitat natural; 87,5% da composição genética deriva de Epidendrum cinnabarinum.",
+    habitat: "Híbrido horticultural sem habitat natural próprio, com predominância de Epidendrum cinnabarinum em sua ascendência. As características dos parentais orientam o cultivo em ambiente luminoso e ventilado, sem atribuir ao cruzamento uma distribuição geográfica natural.",
     descricao: "Um híbrido que chama atenção mesmo à distância. Epidendrum Hokulea ‘Super Red’ forma hastes eretas e vigorosas que terminam em grandes conjuntos de flores vermelho-intenso, capazes de abrir sucessivamente durante vários meses. O grex Hokulea foi registrado em 1986 a partir de Epidendrum Joseph Lii × Epidendrum cinnabarinum e sua composição genética é dominada por E. cinnabarinum, espécie brasileira associada inclusive a ambientes abertos, restingas e afloramentos rochosos. Essa herança aparece no gosto por calor, luminosidade elevada, raízes muito arejadas e crescimento vigoroso. ‘Super Red’ não é apenas um nome comercial: é um cultivar reconhecido pela American Orchid Society, com registros de premiação AM/AOS. Quando bem estabelecida, a planta forma uma touceira alta e muito ornamental, coroada por cabeças florais intensamente vermelhas — uma orquídea de presença forte e floração prolongada.",
     caracteristicas: ["Grex RHS registrado em 1986", "Cultivar ‘Super Red’ AM/AOS", "87,5% Epidendrum cinnabarinum", "Flores não ressupinadas", "Abertura sucessiva por meses", "Crescimento em canas", "Tolera calor", "Exige luz forte"],
     fotos: ["https://images.squarespace-cdn.com/content/v1/5122a27ee4b04a9f6b611a5a/1665350515066-VSME3IP83HK419MXBUE6/Epidendrum%2B%27Sexy%2BRed%27%2B%28Sassy%2BRed%2B-%2BDark%29.jpeg?format=1500w", "https://www.zynahorchids.com/image/cache/catalog/Epidendrum%20Red-500x500.jpg", "https://images.squarespace-cdn.com/content/v1/5122a27ee4b04a9f6b611a5a/c5433b01-bb70-4d63-8c01-b0ff56f5b40e/Epidendrum%2B%27Red%27.jpeg?format=1000w"],
@@ -18,7 +18,7 @@ export const epidendrumHokuleaSuperRed = {
         climaFloracao: { faixa: "quente" }
     },
     mesesFloracao: [4, 5],
-    clima: "Quente a intermediário · luminoso · muito ventilado",
+    clima: "Quente a intermediário como referência de cultivo, com luminosidade elevada, circulação de ar e secagem parcial entre regas.",
     climaFloracao: "A Atlanta Orchid Society recomenda cultivar Hokulea quente e com luz forte, em meio poroso que seque entre as regas. A predominância genética de E. cinnabarinum reforça a boa compatibilidade com calor. Para o litoral quente, a quebra térmica não é requisito central: a prioridade é maturar canas fortes sob luminosidade alta, sem superaquecer folhas e raízes.",
         iluminacao: {
         sombrite: "30% a 50%; iniciar com 40% a 50% em ambientes quentes",
@@ -51,10 +51,10 @@ export const epidendrumHokuleaSuperRed = {
         perfil: ["Raízes médias e vigorosas","Aeração muito alta","Retenção moderada-baixa","Secagem rápida","Alta estabilidade"],
         comportamento: { retencao: 2, aeracao: 5, secagem: 4, compactacao: 1 },
         itens: [
-            {asset:"macadamia",nome:"Casca de macadâmia média",proporcao:"35%",nota:"estrutura durável",finalidade:"Mantém macroporos e reduz a perda estrutural da mistura com o tempo."},
-            {asset:"casca-pinus",nome:"Casca de pinus média",proporcao:"25%",nota:"fração orgânica",finalidade:"Oferece retenção moderada e boa superfície para enraizamento."},
-            {asset:"carvao-vegetal",nome:"Carvão vegetal médio",proporcao:"25%",nota:"aeração",finalidade:"Mantém espaços de ar e acelera a drenagem."},
-            {asset:"casca-arroz-carbonizada",nome:"Casca de arroz carbonizada",proporcao:"15%",nota:"macroporos",finalidade:"Torna o conjunto leve e muito drenante."}
+            {asset:"macadamia",nome:"Casca de macadâmia média",proporcao:"35%",nota:"estrutura durável",finalidade:"A macadâmia média fornece uma base resistente para os caules do híbrido, mantendo espaços livres entre as raízes durante a formação de novos brotos."},
+            {asset:"casca-pinus",nome:"Casca de pinus média",proporcao:"25%",nota:"fração orgânica",finalidade:"O pinus médio conserva água durante o crescimento ativo, complementando a macadâmia sem contrariar a necessidade de secagem parcial entre regas em ambiente luminoso."},
+            {asset:"carvao-vegetal",nome:"Carvão vegetal médio",proporcao:"25%",nota:"aeração",finalidade:"O carvão médio separa os fragmentos de casca, favorecendo o escoamento das regas e evitando que a base dos caules permaneça em contato com material saturado."},
+            {asset:"casca-arroz-carbonizada",nome:"Casca de arroz carbonizada",proporcao:"15%",nota:"macroporos",finalidade:"A casca de arroz carbonizada acrescenta porosidade com pouco peso, mantendo canais de ar entre os componentes maiores durante as irrigações frequentes da fase vegetativa."}
         ],
         alerta: "O maior erro é combinar vaso grande demais com substrato fino e regas frequentes. O centro do vaso precisa respirar e secar entre irrigações.",
         notaEvidencia: "MACS 1.1 — revisão documental: Epidendrum Hokulea ‘Super Red’ é híbrido hortícola de canas eretas e raízes vigorosas, com demanda por luminosidade, ventilação e secagem parcial entre regas; não extrapolar para todo o gênero. Vaso plástico estável é o suporte principal. Receita principal PARA VASO: 35% macadâmia média + 25% pinus médio + 25% carvão vegetal médio + 15% casca de arroz carbonizada = 100% em volume, coerente entre receitaTexto, itens e campo substrato. Exatamente duas outras misturas qualitativas: macadâmia/pinus/carvão e macadâmia/arroz carbonizado/carvão, sem percentuais homologados. Divergência anterior resolvida: retiradas turfa e perlita grossa das alternativas, que não correspondiam à lógica da receita principal. O campo de justificativa descreve os quatro componentes da receita principal. Monitorar secagem em vaso plástico, estabilidade das canas e identificação correta do grex/cultivar. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS.",
