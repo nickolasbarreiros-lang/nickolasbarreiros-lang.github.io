@@ -23,7 +23,7 @@ export const maxillariaLeucaimata = {
     origem: "Brasil",
     regiao: "Guiana Francesa e regiões Norte, Nordeste, Sudeste e Sul do Brasil",
     habitat: "Orquídea da Mata Atlântica que cresce em locais abertos, com frequência sobre rochas e também sobre árvores. Há registros no litoral do Sudeste, em Minas Gerais e no Ceará, em ambientes de boa claridade e ventilação.",
-    clima: "Quente a fresco · úmido e ventilado.",
+    clima: "Quente a fresco conforme a procedência, com boa claridade, ventilação e secagem perceptível das raízes entre regas.",
     climaFloracao: "Gosta de clima quente a intermediário, boa claridade filtrada e raízes muito arejadas. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. Regue durante o crescimento e permita que as raízes respirem entre regas. Depois da maturação, reduza apenas um pouco a frequência. Não precisa de repouso seco prolongado. Touceiras adultas costumam produzir mais hastes florais.",
     iluminacao: {
         sombrite: "50% a 70%; preferir 60% a 70% em ambientes quentes",
@@ -62,10 +62,10 @@ export const maxillariaLeucaimata = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "35%", nota: "aeração", finalidade: "Mantém espaços de ar e reduz a compactação." },
-            { asset: "brita-fina", nome: "Brita fina/média", proporcao: "30%", nota: "drenagem", finalidade: "Favorece escoamento rápido e estabilidade física." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia triturada", proporcao: "25%", nota: "estrutura orgânica", finalidade: "Oferece apoio às raízes sem retenção excessiva." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "10%", nota: "umidade pontual", finalidade: "Acrescenta pequena reserva hídrica à mistura mineral." }
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "35%", nota: "aeração", finalidade: "A perlita grossa mantém poros na fração mineral, favorecendo o escoamento rápido necessário às raízes que ocupam suportes rochosos ou arbóreos em locais abertos." },
+            { asset: "brita-fina", nome: "Brita fina/média", proporcao: "30%", nota: "drenagem", finalidade: "A brita fina a média oferece apoio mineral e estabilidade ao vaso pequeno, exigindo atenção ao aquecimento das partículas quando expostas à luminosidade elevada." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia triturada", proporcao: "25%", nota: "estrutura orgânica", finalidade: "A macadâmia triturada fornece pontos de fixação entre as partículas minerais, conservando alguma água sem formar uma camada orgânica profunda junto às raízes rupícolas." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "10%", nota: "umidade pontual", finalidade: "O pinus médio complementa a reserva hídrica da mistura mineral durante a brotação, sem impedir a secagem rápida característica dos suportes expostos e ventilados." }
         ],
         alerta: "Evitar vaso grande, rizoma enterrado, substrato degradado ou saturado e seca prolongada. Observar o tempo real de secagem e replantar no início do enraizamento.",
         notaEvidencia: "MACS 1.1 — revisão documental: POWO aceita Maxillaria leucaimata Barb.Rodr. como epífita pseudobulbosa nativa da Guiana Francesa ao Brasil e lista M. leucaimata var. angustilabia como único sinônimo; WFO/Flora do Brasil também registra hábito rupícola. BR Orquídea comercializa a espécie e indica 50% de sombra, altitude 100–900 m e hábito epífita/rupícola, sem receita percentual. AOS fornece apenas orientação geral para Maxillaria. Receita 35% perlita + 30% brita + 25% macadâmia + 10% pinus e estrelas NÃO HOMOLOGADAS: não há comparação específica de desempenho ou validação dos percentuais; meta de até 25 produtores não atingida. Fontes: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:643560-1 ; https://www.worldfloraonline.org/taxon/wfo-0000238554 ; https://www.br-orquidea.com.br/espanol/default.asp?ct=1&id=plantas_detalhes2&pd=195 ; https://www.aos.org/explore/maxillaria ."
