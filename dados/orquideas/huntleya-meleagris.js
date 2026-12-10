@@ -18,7 +18,7 @@ export const huntleyaMeleagris = {
     origem: "América tropical",
     regiao: "Trinidad e América do Sul tropical, até o Sul do Brasil",
     habitat: "Habita florestas tropicais úmidas, crescendo como epífita sobre troncos e galhos protegidos pela copa. No Brasil ocorre também em florestas de encosta, restingas e matas estacionais, com registros entre cerca de 200 e 1.300 metros. A umidade ambiental e a circulação de ar favorecem a hidratação das raízes.",
-    clima: "Intermediário · úmido e muito ventilado.",
+    clima: "Intermediário a quente conforme a procedência, com umidade regular, luz filtrada e ventilação sem ressecar as raízes.",
     climaFloracao: "Ocorre em ambientes úmidos de baixa e média altitude, inclusive entre 200 e 600 metros no Brasil. Temperaturas diurnas amenas a quentes e noites mais frescas são uma boa orientação prática. Proteja a planta do calor abafado e de geadas, mantendo ventilação e hidratação durante a maturação dos leques. Não force queda de temperatura nem repouso seco para estimular a floração. A regularidade do crescimento favorece a formação das hastes.",
     iluminacao: {
         sombrite: "50% a 70%",
