@@ -23,7 +23,7 @@ export const leptotesUnicolor = {
     origem: "América do Sul",
     regiao: "Brasil · Paraguai · Argentina",
     habitat: "Epífita de matas da Mata Atlântica, inclusive sobre araucárias, e de campos com árvores, no Sul e Sudeste do Brasil, Paraguai e nordeste da Argentina, em luz filtrada, até cerca de 1.000 metros de altitude.",
-    clima: "Quente a fresco · muito ventilado.",
+    clima: "Quente a fresco conforme a procedência, com luz filtrada, ventilação regular e secagem das raízes entre regas.",
     climaFloracao: "Prefere clima quente a intermediário, boa claridade filtrada e raízes muito arejadas. Pode florescer no litoral e na montanha, desde que não enfrente frio intenso ou calor abafado. A montagem deve permitir secagem rápida após as regas, sem deixar a planta desidratar por muitos dias. Crescimentos maduros e ventilação favorecem as flores. Não precisa de repouso seco rigoroso nem de choque térmico.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -62,10 +62,10 @@ export const leptotesUnicolor = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Oferece apoio às raízes sem compactação." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio radicular", finalidade: "Permite fixação e pequena reserva de umidade." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "Mantém espaços de ar e drenagem." },
-            { asset: "carvao", nome: "Carvão vegetal", proporcao: "15%", nota: "porosidade", finalidade: "Complementa a estrutura aberta da mistura." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média oferece apoio durável à pequena epífita em cesto, mantendo espaços livres para as raízes que normalmente se fixam diretamente aos galhos." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio radicular", finalidade: "O pinus médio conserva uma pequena reserva de água junto às raízes ativas, compensando a evaporação do recipiente reduzido sem impedir a secagem entre regas." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa as cascas no pequeno recipiente, favorecendo a renovação do ar quando a umidade das matas de origem retarda a evaporação." },
+            { asset: "carvao", nome: "Carvão vegetal", proporcao: "15%", nota: "porosidade", finalidade: "O carvão granulado preserva canais de drenagem entre os componentes orgânicos, mantendo a exposição das raízes ao ar característica do cultivo desta pequena epífita." }
         ],
         alerta: "Evitar vaso grande, esfagno compactado, rizoma enterrado, sombra excessiva e amarração apertada. Fixar ou replantar preferencialmente durante emissão de raízes novas.",
         notaEvidencia: "MACS 1.1: POWO/Kew reconhece Leptotes unicolor como epífita; AOS recomenda para o gênero Leptotes cultivo em placas pequenas, regas frequentes e secagem radicular entre regas. Três produtores brasileiros com orientação específica foram encontrados: Orquidário 4 Estações prefere placas de madeira; Orquidário Matsuoka indica toco ou substrato genérico e informa envio em toco; Orquidário Hang recomenda meio bem drenado, sem fórmula percentual, e informa envio em leque de madeira. Nenhum publica os percentuais da mistura 35% macadâmia + 30% pinus + 20% perlita + 15% carvão; receita NÃO HOMOLOGADA. As duas alternativas são qualitativas e não possuem percentuais publicados. Estrelas são estimativas; meta de 25 produtores com receitas específicas não atingida. A soma de 100% é aritmética, não homologação científica."
