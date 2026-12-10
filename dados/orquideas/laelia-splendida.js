@@ -25,7 +25,7 @@ export const laeliaSplendida = {
     origem: "América do Sul",
     regiao: "Colômbia e Equador",
     habitat: "Epífita ou rupícola em matas secas da Colômbia e do Equador, muitas vezes à beira de rios, em locais claros, expostos e ventilados, geralmente entre cerca de 600 e 1.500 metros, podendo chegar a 3.300 metros.",
-    clima: "Quente a intermediário, luminoso e ventilado.",
+    clima: "Quente a intermediário conforme a procedência, com luminosidade elevada, ventilação e variação sazonal das chuvas.",
     climaFloracao: "Gosta de clima quente a intermediário, bastante claridade e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegida do frio intenso. Pseudobulbos maduros e raízes saudáveis favorecem hastes fortes. Regue bem durante o crescimento e permita boa secagem entre regas, especialmente quando a atividade diminuir. Não precisa de noites muito frias nem de seca rigorosa para florescer.",
     iluminacao: {
         sombrite: "30% a 50%",
@@ -68,10 +68,10 @@ export const laeliaSplendida = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Oferece sustentação às raízes sem compactação." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio radicular", finalidade: "Favorece fixação com umidade moderada." },
-            { asset: "perlita", nome: "Perlita grossa compatível com o cesto", proporcao: "20%", nota: "aeração", finalidade: "Mantém drenagem e espaços de ar." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "porosidade", finalidade: "Complementa a estrutura aberta do recipiente." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média fornece ancoragem resistente à planta robusta, mantendo espaços livres no cachepô necessário para sustentar os pseudobulbos e acomodar novas frentes de crescimento." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio radicular", finalidade: "O pinus médio complementa a fixação das raízes e conserva água durante a brotação, sem eliminar a secagem associada às matas sazonalmente secas." },
+            { asset: "perlita", nome: "Perlita grossa compatível com o cesto", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa reduz o peso do cachepô e separa as cascas, favorecendo a drenagem após irrigações abundantes em ambiente de alta luminosidade." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "porosidade", finalidade: "O carvão médio preserva canais de ar no interior do recipiente, evitando que as raízes adaptadas a suportes expostos permaneçam abafadas entre as regas." }
         ],
         alerta: "Evitar sombra excessiva, vaso profundo, substrato encharcado e exposição abrupta ao sol forte. Reservar espaço para as novas frentes e hastes florais longas.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); não equivale à homologação quantitativa de percentuais ou à superioridade comprovada de suportes. MACS 1.1 — revisão documental: Laelia splendida (sin. Schomburgkia splendida), epífita/rupícola robusta de hastes longas; alta luminosidade com aclimatação, suporte estável e raízes arejadas. Cachepô de Madeira bem vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% macadâmia média + 30% pinus médio + 20% perlita grossa compatível com cesto + 15% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/perlita/carvão/pequena fração de chips de coco grossos preparados e macadâmia/argila expandida/carvão/pinus grosso. Elas não fundamentam os percentuais visuais. Monitorar secagem, estabilidade e espaço para hastes. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
