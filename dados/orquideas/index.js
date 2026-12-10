@@ -1,7 +1,7 @@
 import { miltoniaFlavescens } from "./miltonia-flavescens.js";
 import { dendrobiumAphyllum } from "./dendrobium-aphyllum.js";
 import { papilionantheTeres } from "./papilionanthe-teres.js";
-import { maxillariaJenischiana } from "./maxillaria-jenischiana.js";
+import { maxillariaJenischiana } from "./maxillaria-jenischiana.js?v=20261210-avaliacoes6";
 import { maxillariaJohannis } from "./maxillaria-johannis.js";
 import { cattleyaAmethystoglossaVarAurea } from "./cattleya-amethystoglossa-var-aurea.js";
 import { epidendrumSecundum } from "./epidendrum-secundum.js";
