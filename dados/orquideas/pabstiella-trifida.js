@@ -205,7 +205,7 @@ export const pabstiellaTrifida = {
     "origem": "Brasil",
     "regiao": "Leste e Sul do Brasil",
     "habitat": "Epífita de florestas úmidas e sombreadas do leste e do sul do Brasil, sobre troncos cobertos de musgo. Pode crescer junto a cursos d'água e há registros em montanhas, entre cerca de 1.000 e 1.200 metros de altitude.",
-    "clima": "Intermediário a fresco · úmido.",
+    "clima": "Intermediário a fresco, com umidade regular, luz filtrada de baixa intensidade e ventilação sem ressecamento prolongado.",
     "climaFloracao": "Prefere clima intermediário a fresco, sombra luminosa, umidade elevada e ventilação constante. A montanha favorece a floração; no litoral quente, procure um local protegido das noites abafadas. Como tem pouca reserva de água, precisa de raízes hidratadas durante todo o ano. Não faça repouso seco. Temperaturas noturnas amenas e crescimento saudável ajudam na formação das flores.",
     "iluminacao": {
         "sombrite": "70% a 80%",
@@ -246,9 +246,9 @@ export const pabstiellaTrifida = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "40%", nota: "umidade", finalidade: "Ajudam a manter umidade moderada em recipientes muito abertos." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "Oferece suporte às raízes finas sem massa compacta." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "aeração", finalidade: "Favorece drenagem e oxigenação radicular." }
+            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "40%", nota: "umidade", finalidade: "A fibra de coco lavada conserva água junto às raízes capilares, compensando a evaporação do recipiente minúsculo sem formar uma camada saturada nas condições frescas." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "O pinus fino oferece ancoragem proporcional às raízes delicadas da miniatura, mantendo espaços livres semelhantes aos encontrados entre musgos e irregularidades dos troncos." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "aeração", finalidade: "A casca de arroz carbonizada separa a fibra dos fragmentos de pinus, favorecendo a oxigenação durante regas frequentes em condições de floresta montana sombreada." }
         ],
         alerta: "O substrato não compensa calor excessivo: manter a planta longe do telhado quente, em sombra clara e ventilação. Evitar esfagno compactado, sais, adubação forte e divisão de touceiras pequenas.",
         notaEvidencia: "MACS 1.1 — revisão documental: Pabstiella trifida é miniatura epífita sem pseudobulbos e de raízes capilares, associada a umidade elevada e noites relativamente frescas. Suporte principal placa/tronco com fina lâmina de esfagno solto. Receita visual alternativa para recipiente minúsculo e muito perfurado: 40% fibra de coco lavada + 30% pinus fino + 30% casca de arroz carbonizada = 100%; receitaTexto e itens concordam. Duas alternativas editoriais qualitativas, sem percentuais, distintas da receita principal; as antigas proporções 50/30/20 e 45/30/25 são apenas hipóteses históricas da matriz e não foram validadas. Temperatura e umidade do microclima são limitações independentes da mistura. Estrelas dos suportes são heurísticas. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
