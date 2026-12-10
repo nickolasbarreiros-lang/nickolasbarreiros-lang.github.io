@@ -24,7 +24,7 @@ export const miltoniaClowesii = {
     "origem": "Brasil",
     "regiao": "Sudeste do Brasil, principalmente Espírito Santo e Rio de Janeiro",
     "habitat": "Epífita da Mata Atlântica, em florestas de montanha entre cerca de 500 e 1.000 metros de altitude. Ocorre, por exemplo, na Serra dos Órgãos. Prefere locais úmidos e bem ventilados, protegidos do sol direto.",
-    "clima": "Intermediário a quente · noites amenas.",
+    "clima": "Intermediário a quente, com noites amenas, umidade regular e circulação de ar em ambiente protegido do sol intenso.",
     "climaFloracao": "Prefere clima intermediário, com noites um pouco mais amenas e bastante luz filtrada. A montanha costuma favorecer a floração; no litoral quente, procure um local fresco e ventilado. A haste floral aparece depois que o pseudobulbo amadurece completamente. Mantenha regas regulares durante o crescimento e evite seca prolongada. Uma diferença moderada entre dia e noite pode ajudar, mas não é necessário frio intenso.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -62,10 +62,10 @@ export const miltoniaClowesii = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "25%", nota: "estrutura", finalidade: "Usar granulometria compatível com raízes finas, mantendo o vaso bem aerado." },
-            { asset: "fibra-coco", nome: "Fibra de coco", proporcao: "25%", nota: "reserva hídrica", finalidade: "Usar fibra de procedência adequada, solta e condicionada conforme teor de sais; não substituir por Chips de coco." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "25%", nota: "porosidade", finalidade: "Manter o meio leve e bem drenado." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "estrutura", finalidade: "Usar partículas adequadas ao recipiente, sem tratamento com extrato pirolenhoso no T2." }
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "25%", nota: "estrutura", finalidade: "O pinus calibrado oferece ancoragem às raízes finas, mantendo espaços livres quando as noites amenas das condições montanas retardam a secagem do recipiente." },
+            { asset: "fibra-coco", nome: "Fibra de coco", proporcao: "25%", nota: "reserva hídrica", finalidade: "A fibra de coco condicionada conserva água junto às raízes ativas sem formar uma camada compacta; nesta composição não deve ser substituída por chips." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "25%", nota: "porosidade", finalidade: "A casca de arroz carbonizada acrescenta porosidade com pouco peso, favorecendo a drenagem após regas frequentes em condições semelhantes às florestas úmidas de montanha." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "estrutura", finalidade: "O carvão granulado separa a fibra das cascas, preservando canais de ar no recipiente; utilize material limpo, sem tratamento adicional com extrato pirolenhoso." }
         ],
         alerta: "Evitar vaso grande, substrato velho ou compacto, secagem na expansão foliar, sombra excessiva e água parada nas bainhas durante noites abafadas. Replantar no início de novas raízes.",
         notaEvidencia: "MACS 1.1: receita visual T2 de Schnitzer et al. (2010), Acta Scientiarum Agronomy, DOI 10.4025/actasciagron.v32i1.714: 25% Casca de pinus, 25% Fibra de coco, 25% Casca de arroz carbonizada, 25% Carvão vegetal, em mudas produzidas in vitro, avaliadas aos sete meses. Evidência A experimental específica PARA MUDAS, não homologação para adultos. Alternativas T1 e T5 em partes iguais também foram ensaiadas em mudas. T3 e T4 incluíram carvão tratado com extrato pirolenhoso e não são equivalentes a carvão comum. Nomes canônicos e assets próprios conferidos. Matriz: auditorias/MACS-1.1-MATRIZ-037-MILTONIA-CLOWESII.md."
