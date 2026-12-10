@@ -23,7 +23,7 @@ export const ludisiaDiscolor = {
     origem: "Sul da China e Sudeste Asiático",
     regiao: "China · Indochina · Malesia · Filipinas",
     habitat: "Terrestre ou rupícola em florestas úmidas e sombreadas da Ásia tropical, sobre serapilheira, húmus ou rochas e às margens de rios, onde os caules rastejantes formam tapetes sobre o chão.",
-    clima: "Quente a intermediário · úmido e sombreado.",
+    clima: "Quente a intermediário, com umidade regular, luz filtrada de baixa intensidade e ventilação suave junto à folhagem.",
     climaFloracao: "Prefere clima quente a intermediário, sombra luminosa e umidade constante, sendo bem adaptada ao litoral. Na montanha, proteja do frio intenso. As hastes florais costumam surgir depois que os caules amadurecem, muitas vezes com noites um pouco mais amenas. Mantenha o substrato levemente úmido e arejado, sem encharcar. Não precisa de seca nem de choque térmico para florescer.",
     iluminacao: {
         sombrite: "70% a 80%",
@@ -62,10 +62,10 @@ export const ludisiaDiscolor = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "terra-vegetal", nome: "Terra vegetal humosa, leve e peneirada", proporcao: "35%", nota: "base humosa", finalidade: "Fornece fração orgânica terrestre; usar material maturado, solto e de procedência confiável." },
-            { asset: "fibra-coco", nome: "Fibra de coco fina lavada", proporcao: "25%", nota: "umidade", finalidade: "Ajuda a manter umidade uniforme sem saturar o meio." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "20%", nota: "estrutura", finalidade: "Mantém textura e apoio para as raízes superficiais." },
-            { asset: "perlita", nome: "Perlita fina/média", proporcao: "20%", nota: "aeração", finalidade: "Favorece drenagem e reduz compactação da fração humosa." }
+            { asset: "terra-vegetal", nome: "Terra vegetal humosa, leve e peneirada", proporcao: "35%", nota: "base humosa", finalidade: "A terra vegetal maturada fornece a fração orgânica que sustenta as raízes terrestres, aproximando a textura da serapilheira sem recorrer a solo argiloso ou compactado." },
+            { asset: "fibra-coco", nome: "Fibra de coco fina lavada", proporcao: "25%", nota: "umidade", finalidade: "A fibra de coco lavada distribui a umidade junto às raízes superficiais, favorecendo o crescimento dos caules rastejantes sem manter água acumulada na base." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "20%", nota: "estrutura", finalidade: "O pinus fino acrescenta estrutura à fração humosa, preservando pequenos espaços de ar no substrato que sustenta as raízes próximas à superfície do vaso." },
+            { asset: "perlita", nome: "Perlita fina/média", proporcao: "20%", nota: "aeração", finalidade: "A perlita fina a média separa as partículas orgânicas e facilita o escoamento, evitando que a umidade necessária à orquídea terrestre resulte em saturação." }
         ],
         alerta: "Evitar sol direto, vaso sem drenagem, terrário hermético, substrato pesado e caules profundamente enterrados. Manter nós e caules sobre a superfície e cobrir apenas as raízes.",
         notaEvidencia: "MACS 1.1 — revisão documental corrigida: Ludisia discolor é orquídea terrestre de caules rastejantes; priorizar vaso largo e raso com meio humoso, úmido sem encharcar e boa aeração. Receita principal proposta: 35% terra vegetal humosa leve e peneirada + 25% fibra de coco fina lavada + 20% pinus fino + 20% perlita fina/média = 100%; receitaTexto e itens visuais coincidem. Asset terra-vegetal cadastrado na biblioteca e arquivo SVG existente. As duas outras misturas são alternativas qualitativas sem percentuais homologados. Terra vegetal comercial apresenta variabilidade de composição, por isso exigir material maturado, leve, sem argila excessiva e sem sais. A American Orchid Society recomenda meio terrestre uniformemente úmido semelhante ao de violetas-africanas; a extensão da North Carolina State University recomenda substrato terrestre bem drenado e vaso largo e raso, sem validar esta fórmula. Nenhuma receita percentual específica de produtor brasileiro foi confirmada nesta passagem; meta até 25 não atingida. Estrelas e percentuais NÃO HOMOLOGADOS",
