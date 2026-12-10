@@ -320,4 +320,6 @@ export const cattleyaChocolateDrop = {
         climaFloracao: { faixa: "quente" }
     },
 
+    avaliacoes: { cultivo: 5, floracao: 5, perfume: 4, luminosidade: 3, agua: 3, raridade: 2 },
+    notaAvaliacoes: "Cultivo fácil e perfume forte documentados para Kodama, extrapolação provisória ao grex; floração multifloral confirmada em estudo UEL; luz média e substrato drenante; água moderada estimada conforme secagem, não frequência universal; raridade 2 editorial pela popularidade histórica, sem levantamento comercial atual. Fontes: https://www.scielo.br/j/hb/a/psYNv6tY7DppxrBNVkHfZNp/?lang=pt ; https://ndl.ethernet.edu.et/bitstream/123456789/18804/1/10.pdf#page=62 ; https://apps.rhs.org.uk/horticulturaldatabase/orchidregister/orchiddetails.asp?ID=72296"
 };
