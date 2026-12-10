@@ -59,21 +59,21 @@ export const papilionantheTeres = {
         "proporcao": "40%",
         "nome": "Casca de pinus",
         "nota": "estrutura",
-        "finalidade": "Prefira fragmentos grossos e firmes, que ofereçam ancoragem e pequena reserva hídrica. Renove quando a casca se desfizer e começar a reduzir a circulação de ar."
+        "finalidade": "O pinus grosso ancora as raízes aéreas junto ao tutor vertical, oferecendo pequena reserva hídrica sem preencher os espaços necessários à ventilação dos caules ascendentes."
       },
       {
         "asset": "carvao-vegetal",
         "proporcao": "35%",
         "nome": "Carvão vegetal",
         "nota": "aeração",
-        "finalidade": "Use pedaços lavados de tamanho semelhante ao pinus. O carvão ajuda a manter a estrutura aberta; não substitui a lavagem periódica dos sais acumulados."
+        "finalidade": "O carvão granulado separa os fragmentos de pinus, mantendo canais de ar junto às raízes grossas durante irrigações frequentes sob alta luminosidade e vento."
       },
       {
         "asset": "brita",
         "proporcao": "25%",
         "nome": "Brita",
         "nota": "estabilidade",
-        "finalidade": "Brita lavada e sem pó acrescenta peso ao recipiente, útil para uma planta alta. Não use pedrisco fino que preencha os espaços entre as raízes."
+        "finalidade": "A brita lavada acrescenta peso à base do recipiente, estabilizando o tutor que sustenta os caules longos sem obstruir os espaços entre as raízes."
       }
     ],
     "titulo": "Substrato ideal",
@@ -369,7 +369,7 @@ export const papilionantheTeres = {
     "habitatAltitudeClima": "POWO: bioma tropical úmido. AOS: luz plena, rega frequente e preferência intermediária a intermediária-fria para espécies himalaias como P. teres."
   },
   "regiao": "Nepal, Índia, Bangladesh, sul da China e Indochina",
-  "clima": "Tropical a intermediário, conforme procedência.",
+  "clima": "Tropical a intermediário conforme a procedência, com luminosidade elevada, ventilação e hidratação ajustada à exposição solar.",
   "selosCultivo": {
     "rega": {
       "nivel": "frequente"
