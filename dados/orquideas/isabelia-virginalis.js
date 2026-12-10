@@ -17,7 +17,7 @@ export const isabeliaVirginalis = {
     origem: "América do Sul",
     regiao: "Sul e Sudeste do Brasil · Paraguai · Argentina (Misiones)",
     habitat: "Epífita ou rupícola em matas ciliares, capões e outras formações da Mata Atlântica, geralmente em locais bem iluminados, no alto das copas e nas bordas da floresta, em ambientes de ritmo sazonal.",
-    clima: "Intermediário · ventilado, com secagem rápida.",
+    clima: "Intermediário, com boa luminosidade, ventilação e alternância sazonal de umidade, favorecendo a secagem das raízes entre regas.",
     climaFloracao: "Gosta de clima intermediário, bastante claridade filtrada e raízes que sequem rapidamente após as regas. Pode florescer no litoral e na montanha, desde que não enfrente frio intenso ou abafamento constante. Os pequenos pseudobulbos precisam amadurecer em um ambiente bem ventilado. Quando o crescimento diminuir, espace um pouco as regas conforme a secagem. Não é necessário impor uma longa seca para estimular flores.",
     iluminacao: {
         sombrite: "40% a 60%",
@@ -56,9 +56,9 @@ export const isabeliaVirginalis = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "chips-coco", nome: "Chips de coco muito grossos lavados", proporcao: "45%", nota: "estrutura", finalidade: "Oferecem apoio aberto sem cobrir o rizoma." },
-            { asset: "argila-expandida", nome: "Argila expandida", proporcao: "35%", nota: "drenagem", finalidade: "Mantém vazios amplos e favorece secagem rápida." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "Complementa a porosidade e evita massa compacta." }
+            { asset: "chips-coco", nome: "Chips de coco muito grossos lavados", proporcao: "45%", nota: "estrutura", finalidade: "Os chips grossos lavados oferecem apoio à colônia de rizoma rastejante, conservando alguma água sem encobrir as bainhas fibrosas características dos pequenos pseudobulbos." },
+            { asset: "argila-expandida", nome: "Argila expandida", proporcao: "35%", nota: "drenagem", finalidade: "A argila expandida mantém grandes vazios no cesto raso, favorecendo a secagem das raízes adaptadas a suportes iluminados nas copas e bordas florestais." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "O carvão granulado complementa a estrutura aberta do cesto, separando os chips e permitindo que o rizoma avance sem permanecer sobre material orgânico saturado." }
         ],
         alerta: "Não retirar as bainhas fibrosas nem enterrar o rizoma. Evitar esfagno compactado, vaso profundo, sombra excessiva e longos períodos de encharcamento ou seca.",
         notaEvidencia: "MACS 1.1 — revisão documental: Isabelia virginalis, miniatura epífita/rupícola rastejante, rizoma e bainhas fibrosas expostos, raízes superficiais e secagem rápida. Suportes placa/tronco 5 estrelas, cachepô madeira 4, barro e plástico vasado 2; notas horticulturais não homologadas. Montagem principal sem substrato retentivo é coerente com suporte, mas NÃO é a primeira receita qualitativa do campo substrato. Receita visual alternativa para cesto raso: 45% chips coco muito grossos + 35% argila expandida + 20% carvão = 100%; receitaTexto e itens concordam. A receita visual para cesto raso coincide com a descrição textual; as duas alternativas qualitativas são distintas e não equivalem à principal. Verificar se 45% chips coco conserva umidade excessiva e se argila expandida mantém estabilidade para rizoma exposto; meta até 25 produtores brasileiros específicos não atingida. POWO aceita Isabelia virginalis, epífita ou rupícola do Sul e Sudeste do Brasil até Paraguai e Argentina. Flora do Brasil 2020 descreve pseudobulbos com bainhas reticuladas, folhas aciculares e flores branco-creme com labelo branco; estudo brasileiro na Rodriguésia registra flores róseo-claras com labelo alvo. AOS recomenda placas e ramos de madeira, sem ensaio quantitativo. Orquidários Matsuoka e Hang recomendam montagem em madeira, enquanto Aniela cita 70% de sombreamento, sem percentuais de substrato. Três produtores brasileiros qualitativos específicos e zero receitas quantitativas confirmadas nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
