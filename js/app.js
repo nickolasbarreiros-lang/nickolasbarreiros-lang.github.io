@@ -2,7 +2,7 @@
    IMPORTAÇÃO DOS DADOS
 ========================================================= */
 
-import { orquideas } from "../dados/orquideas/index.js";
+import { orquideas } from "../dados/orquideas/index.js?v=20261210-avaliacoes6";
 
 
 /* =========================================================
