@@ -254,5 +254,7 @@ export const octomeriaMicrantha = {
     selosCultivo: {
         rega: { nivel: "frequente" },
         climaFloracao: { faixa: "intermediario" }
-    }
+    },
+    avaliacoes: { cultivo: 3, floracao: 3, perfume: 2, luminosidade: 2, agua: 4, raridade: 4 },
+    notaAvaliacoes: "Cultivo 3 e água 4: estimativas horticulturais para epífita miniatura em musgos, com hidratação regular. Floração 3: 1–6 flores simultâneas e duas estações relatadas. Luz 2: sombra conforme IOSPE. Perfume 2: hipótese editorial de baixa intensidade, sem evidência específica; não significa ausência de odor. Raridade 4: estimativa comercial não quantificada; avaliação regional EN no Paraná não equivale a raridade comercial. Fontes: https://www.orchidspecies.com/octmicrantha.htm ; https://www.scielo.br/j/rod/a/qZKLcRVv3954cp5WWq6bCjL/ ; https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:646260-1"
 };
