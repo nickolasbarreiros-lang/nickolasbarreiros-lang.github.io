@@ -24,7 +24,7 @@ export const ornithocephalusMyrticola = {
     "origem": "Brasil",
     "regiao": "Norte, Centro-Oeste, Sudeste e Sul do Brasil",
     "habitat": "Pequena epífita que vive em matas frescas de montanha, em matas mais secas, como a mata de cipó da Bahia, e em áreas de savana. Ocorre também em terras baixas e quentes, presa a troncos e galhos.",
-    "clima": "Quente a fresco · boa umidade e ar.",
+    "clima": "Quente a fresco conforme a procedência, com umidade regular, luz filtrada e ventilação sem ressecamento prolongado.",
     "climaFloracao": "Gosta de clima quente a intermediário, umidade regular e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegido de temperaturas extremas. Plantas bem estabelecidas podem produzir várias hastes pequenas. Mantenha luz filtrada e raízes hidratadas, sem deixar água acumulada no centro das folhas. Não precisa de repouso seco. Evite principalmente noites abafadas e ar parado.",
     "iluminacao": {
         "sombrite": "70% a 80%",
@@ -63,9 +63,9 @@ export const ornithocephalusMyrticola = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "chips-coco", nome: "Chips de coco pequenos preparados", proporcao: "40%", nota: "umidade", finalidade: "Oferecem umidade moderada em suporte muito aberto." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "Apoia as raízes sem formar camada profunda." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "30%", nota: "aeração", finalidade: "Mantém drenagem e circulação de ar." }
+            { asset: "chips-coco", nome: "Chips de coco pequenos preparados", proporcao: "40%", nota: "umidade", finalidade: "Os chips pequenos preparados conservam água junto às raízes delicadas, compensando a evaporação do suporte muito aberto sem recobrir a base do leque." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "O pinus fino oferece pontos de fixação proporcionais à miniatura, mantendo espaços livres para as raízes superficiais sem criar uma camada profunda de substrato." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "30%", nota: "aeração", finalidade: "A perlita calibrada separa os chips das cascas, favorecendo a oxigenação junto às raízes durante regas frequentes sem abafar a base da planta." }
         ],
         alerta: "Evitar secagem por vários dias, água acumulada no centro do leque, madeira lisa, sol direto e folhas molhadas à noite. Umidade elevada exige ventilação constante.",
         notaEvidencia: "MACS 1.1 — revisão documental: Ornithocephalus myrticola, miniatura epífita sem pseudobulbos, raízes de velame delgado; montagem principal em placa rugosa com esfagno mínimo e hidratação frequente, sem saturação do leque. Suportes placa/tronco 5 estrelas; cachepô madeira, plástico vasado e árvore viva 3; notas não homologadas. Receita visual ALTERNATIVA para suporte muito vazado: 40% chips coco pequenos + 30% pinus fino + 30% perlita de granulometria adequada = 100%; receitaTexto e itens concordam. A receita percentual principal textual e visual coincidem; as duas alternativas qualitativas são distintas. A perlita deve ter granulometria compatível com raízes delicadas, sem presumir tamanho grosso. Avaliar risco de partículas grandes, desidratação ou abafamento; meta até 25 produtores brasileiros específicos não atingida. POWO aceita Ornithocephalus myrticola Lindl. (1840), epífita nativa das regiões Norte, Centro-Oeste, Sudeste e Sul do Brasil; Ornithocephalus chloroleucus, O. pygmaeus, O. reitzii e O. vosburghii são sinônimos heterotípicos. IOSPE descreve folhas em leque, hastes axilares pilosas de 4–8 cm, até 15 flores de cerca de 1 cm com aroma cítrico, mas cita Bolívia, não incluída na distribuição aceita por POWO. Orquidário Emanuel confirma cultivo em placa de madeira e Orquidário Oriental registra 70% de sombreamento, ambos sem receita percentual. Dois produtores brasileiros específicos qualitativos e zero receitas quantitativas específicas confirmadas nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
