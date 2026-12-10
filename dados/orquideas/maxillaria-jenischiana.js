@@ -17,7 +17,34 @@ export const maxillariaJenischiana = {
     "Ocorrência no noroeste venezuelano",
     "Ambiente tropical úmido"
   ],
-  "fotos": [],
+  "fotos": [
+  "https://d2seqvvyy3b8p2.cloudfront.net/a6b181c07bc10058bc43434d046dfcb1.jpg",
+  "https://d2seqvvyy3b8p2.cloudfront.net/fb985bc138aa76d1125b50d1fdd06500.jpg",
+  "https://images.tcdn.com.br/img/img_prod/1106264/maxillaria_jenischiana_adulta_649_1_69f825a8f41926487928f5ea720bffcb.jpg",
+  "https://images.tcdn.com.br/img/img_prod/1106264/maxillaria_jenischiana_adulta_649_3_c3a93673157d96289696b5265f647082.jpg"
+],
+  "creditosFotos": [
+  {
+    "autor": "Fonte Kew — fotógrafo a confirmar",
+    "origem": "https://d2seqvvyy3b8p2.cloudfront.net/a6b181c07bc10058bc43434d046dfcb1.jpg",
+    "nomeLicenca": "Não confirmada"
+  },
+  {
+    "autor": "Fonte Kew — fotógrafo a confirmar",
+    "origem": "https://d2seqvvyy3b8p2.cloudfront.net/fb985bc138aa76d1125b50d1fdd06500.jpg",
+    "nomeLicenca": "Não confirmada"
+  },
+  {
+    "autor": "Fonte comercial — fotógrafo a confirmar",
+    "origem": "https://images.tcdn.com.br/img/img_prod/1106264/maxillaria_jenischiana_adulta_649_1_69f825a8f41926487928f5ea720bffcb.jpg",
+    "nomeLicenca": "Não confirmada"
+  },
+  {
+    "autor": "Fonte comercial — fotógrafo a confirmar",
+    "origem": "https://images.tcdn.com.br/img/img_prod/1106264/maxillaria_jenischiana_adulta_649_3_c3a93673157d96289696b5265f647082.jpg",
+    "nomeLicenca": "Não confirmada"
+  }
+],
   "mesesFloracao": [
     3,
     4,
