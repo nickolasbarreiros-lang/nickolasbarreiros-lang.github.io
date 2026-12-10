@@ -45,7 +45,7 @@ export const oncidiumSphacelatum = {
     11
   ],
   "mesesFloracaoIndicativos": true,
-  "clima": "Quente a intermediário, com boa ventilação e umidade ambiente.",
+  "clima": "Quente a intermediário, com umidade regular, boa luminosidade filtrada e circulação de ar junto às grandes touceiras.",
   "climaFloracao": "Gosta de clima quente a intermediário, muita luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, desde que protegido do frio intenso. Os pseudobulbos precisam amadurecer com regas regulares e raízes saudáveis. Noites um pouco mais frescas podem favorecer as hastes, mas não são uma exigência rígida. Depois do crescimento, reduza moderadamente as regas, sem provocar seca severa.",
   "iluminacao": {
     "sombrite": "Cerca de 50% como referência inicial, ajustando ao calor",
@@ -143,28 +143,28 @@ export const oncidiumSphacelatum = {
         "nome": "Casca de pínus média",
         "proporcao": "45%",
         "nota": "estrutura",
-        "finalidade": "Forma a base drenante e preserva espaços de ar."
+        "finalidade": "O pinus médio oferece sustentação às grandes touceiras, mantendo espaços livres para a expansão das raízes durante o crescimento em condições de boa luminosidade."
       },
       {
         "asset": "chips-coco",
         "nome": "Chips de coco lavados",
         "proporcao": "25%",
         "nota": "umidade",
-        "finalidade": "Ajuda a manter umidade moderada no crescimento."
+        "finalidade": "Os chips lavados conservam água durante a formação dos pseudobulbos, compensando a demanda hídrica da planta vigorosa sem manter a base continuamente saturada."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal granulado",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Integra a fração granulada da mistura, sem substituir a drenagem do recipiente."
+        "finalidade": "O carvão granulado separa as cascas dos chips, preservando canais de ar no recipiente que sustenta a touceira; não substitui os furos de drenagem."
       },
       {
         "asset": "perlita",
         "nome": "Perlita grossa",
         "proporcao": "10%",
         "nota": "porosidade",
-        "finalidade": "Favorece aeração sem compactação."
+        "finalidade": "A perlita grossa reduz o peso da mistura e mantém poros entre os componentes orgânicos, favorecendo a oxigenação após regas abundantes durante o crescimento."
       }
     ],
     "alerta": "Evite encharcamento prolongado, especialmente no centro de recipientes grandes."
