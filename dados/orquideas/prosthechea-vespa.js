@@ -294,28 +294,28 @@ export const prosthecheaVespa = {
         "nome": "Casca de pinus média",
         "proporcao": "45%",
         "nota": "estrutura principal",
-        "finalidade": "Fornece apoio e secagem moderada aos pseudobulbos em crescimento."
+        "finalidade": "O pinus médio oferece ancoragem à touceira epífita ou rupícola, conservando água durante a expansão dos pseudobulbos sem impedir a secagem moderada entre regas."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal médio",
         "proporcao": "25%",
         "nota": "macroporos",
-        "finalidade": "Favorece ventilação e reduz compactação."
+        "finalidade": "O carvão médio separa as cascas da fração mineral, preservando canais de ar no vaso de barro durante o avanço das novas frentes de crescimento."
       },
       {
         "asset": "brita-pura",
         "nome": "Brita fina lavada e sem pó",
         "proporcao": "20%",
         "nota": "drenagem e lastro",
-        "finalidade": "Acelera a saída de água e estabiliza o vaso."
+        "finalidade": "A brita fina lavada acrescenta estabilidade ao recipiente e favorece o escoamento, aproximando a estrutura física da mistura dos suportes rochosos ocupados pela espécie."
       },
       {
         "asset": "perlita",
         "nome": "Perlita grossa compatível com o vaso",
         "proporcao": "10%",
         "nota": "aeração e leveza",
-        "finalidade": "Abre a mistura sem elevar excessivamente a retenção."
+        "finalidade": "A perlita grossa mantém poros entre a brita e as cascas, favorecendo a oxigenação junto às raízes sem aumentar excessivamente o peso do vaso."
       }
     ],
     "alerta": "Perlita grossa é permitida em fração moderada (10% na receita visual), com granulometria compatível com o vaso; não substituir por pó fino. Não enterrar a base dos pseudobulbos; preservar drenagem e circulação de ar. A receita é para vaso, não para revestir placas ou troncos.",
