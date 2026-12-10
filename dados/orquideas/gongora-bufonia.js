@@ -259,5 +259,7 @@ export const gongoraBufonia = {
     selosCultivo: {
         rega: { nivel: "frequente" },
         climaFloracao: { faixa: "intermediario" }
-    }
+    },
+    avaliacoes: { cultivo: 4, floracao: 4, perfume: 3, luminosidade: 3, agua: 5, raridade: 3 },
+    notaAvaliacoes: "AOS: cultivo geralmente fácil no gênero, umidade contínua e ventilação; IOSPE: hastes multiflorais e flores perfumadas, meia-sombra. Intensidade do perfume e raridade comercial estimadas, sem medição. https://www.aos.org/orchid-care/care-sheets/gongora-culture-sheet ; https://www.orchidspecies.com/gonbufonia.htm"
 };
