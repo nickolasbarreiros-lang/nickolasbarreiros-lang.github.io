@@ -18,7 +18,7 @@ export const isochilusLinearis = {
     origem: "América Tropical",
     regiao: "Caribe · América Central · América do Sul",
     habitat: "Florestas tropicais úmidas, muito comum à beira de cursos d’água na Mata Atlântica, em locais protegidos do sol direto. É principalmente epífita ou rupícola, às vezes terrestre, do nível do mar até cerca de 3.000 metros de altitude.",
-    clima: "Intermediário a quente · ampla tolerância.",
+    clima: "Intermediário a quente conforme a procedência, com umidade regular, luz filtrada e circulação de ar sem ressecamento prolongado.",
     climaFloracao: "Adapta-se a diferentes altitudes, mas prefere umidade regular, luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, conforme a procedência da planta; em regiões quentes, evite principalmente noites abafadas. Seus caules têm pouca reserva de água, por isso não devem passar por seca prolongada. Mantenha os novos crescimentos saudáveis e maduros, sem provocar choque térmico para estimular flores.",
     iluminacao: {
         sombrite: "50% a 70%",
@@ -57,9 +57,9 @@ export const isochilusLinearis = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "Mantém raízes apoiadas e a mistura porosa." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada a raízes finas", proporcao: "35%", nota: "aeração", finalidade: "Favorece drenagem sem comprimir as raízes finas." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "umidade moderada", finalidade: "Ajuda a evitar secagem prolongada, sem encharcar." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "O pinus fino ancora as raízes delicadas das touceiras de caules estreitos, mantendo contato com o substrato sem impedir a circulação de ar no cachepô." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada a raízes finas", proporcao: "35%", nota: "aeração", finalidade: "A perlita calibrada separa o pinus das fibras de esfagno, favorecendo a oxigenação durante regas frequentes necessárias à planta sem pseudobulbos de reserva." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "umidade moderada", finalidade: "O esfagno solto conserva água junto às raízes finas, reproduzindo parcialmente a umidade dos ambientes próximos a cursos de água sem manter o recipiente saturado." }
         ],
         alerta: "Evitar seca prolongada, vaso grande e profundo, sombra excessiva, calor abafado e substrato compactado. Preservar touceiras saudáveis.",
         notaEvidencia: "MACS 1.1 — revisão documental: Isochilus linearis, epífita/rupícola de caules finos sem pseudobulbos, ampla variação de procedências e altitudes; requer umidade regular e aeração, evitando secagem prolongada e calor abafado. Cachepô de Madeira bem vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 45% pinus fino + 35% perlita de granulometria adequada a raízes finas + 20% esfagno de fibra longa solto = 100%. Exatamente duas outras misturas qualitativas distintas: chips de coco pequenos preparados/perlita/pinus fino e esfagno de fibra longa solto/perlita. Elas não fundamentam os percentuais visuais; removida alegação incorreta de duas granulometrias de perlita e de montagem como receita principal. Monitorar secagem, retenção do esfagno e procedência altitudinal. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente"
