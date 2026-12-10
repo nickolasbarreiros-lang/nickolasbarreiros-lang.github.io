@@ -51,28 +51,28 @@ export const maxillariaImbricata = {
         "nome": "Casca de pinus",
         "proporcao": "50%",
         "nota": "estrutura",
-        "finalidade": "Use casca firme de tamanho compatível com as raízes, sem excesso de pó. Ela sustenta a planta e conserva espaços de ar; renove quando começar a se fragmentar."
+        "finalidade": "O pinus pequeno a médio oferece pontos de fixação ao rizoma alongado, permitindo sua expansão pelo recipiente raso sem enterrar os novos segmentos de crescimento."
       },
       {
         "asset": "chips-coco",
         "nome": "Chips de coco",
         "proporcao": "20%",
         "nota": "umidade",
-        "finalidade": "Chips de coco lavados e preparados ajudam a manter umidade entre as regas. Evite material muito fino e confira se o interior da mistura não permanece saturado."
+        "finalidade": "Os chips de coco lavados conservam água junto às raízes superficiais, reproduzindo parcialmente a umidade das florestas de neblina sem exigir esfagno na mistura."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Pedaços lavados de carvão mantêm a estrutura aberta entre os materiais orgânicos. Escolha granulometria compatível com o vaso e faça lavagens periódicas para reduzir sais."
+        "finalidade": "O carvão granulado separa as cascas dos chips, mantendo canais de ar quando a elevada umidade ambiental retarda a secagem no centro do recipiente."
       },
       {
         "asset": "perlita",
         "nome": "Perlita",
         "proporcao": "10%",
         "nota": "aeração",
-        "finalidade": "Use perlita hortícola sem pó, em tamanho compatível com a casca, distribuída pela mistura para preservar poros e evitar excesso de retenção junto às raízes."
+        "finalidade": "A perlita calibrada preserva poros entre os componentes orgânicos, favorecendo o escoamento após regas frequentes sem aumentar o peso do suporte do rizoma alongado."
       }
     ],
     "titulo": "Substrato ideal",
@@ -369,7 +369,7 @@ export const maxillariaImbricata = {
     "auditoriaGaleria": "Quatro links fornecidos pelo usuário; identidade, licença individual e carregamento ainda pendentes. IOSPE alerta que registros do Equador podem representar M. ferruginea. Galeria provisória."
   },
   "regiao": "Bolívia, Brasil (Norte e Sudeste), Colômbia, Equador, Guiana, Peru e Venezuela",
-  "clima": "Tropical úmido, quente",
+  "clima": "Tropical úmido, predominantemente quente, com luz filtrada, disponibilidade regular de água e ventilação junto às raízes.",
   "adaptacaoRegional": {
     "litoralQuente": {
       "texto": "Ambientes quentes e úmidos combinam com o hábito de epífita, desde que exista circulação de ar. Mantenha luz filtrada e acompanhe a hidratação dos segmentos em crescimento. O maior cuidado é evitar a combinação de calor, mistura encharcada e pouca ventilação; a facilidade de floração local ainda precisa de confirmação."
