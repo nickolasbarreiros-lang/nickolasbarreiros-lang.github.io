@@ -24,7 +24,7 @@ export const neobenthamiaGracilis = {
     "origem": "Tanzânia",
     "regiao": "Leste da Tanzânia",
     "habitat": "Planta da Tanzânia que cresce em encostas e paredões rochosos, muitas vezes entre musgos e folhas acumuladas, de cerca de 400 a 2.000 metros de altitude, em locais com bastante claridade e boa drenagem.",
-    "clima": "Quente a ameno · alta luz.",
+    "clima": "Quente a ameno conforme a altitude de procedência, com luminosidade elevada, ventilação e drenagem rápida após regas.",
     "climaFloracao": "Gosta de clima quente a ameno, muita claridade e excelente ventilação. Pode florescer no litoral e na montanha, desde que protegida de frio intenso. A floração depende de caules plenamente maduros, raízes saudáveis e crescimento vigoroso. Regue bem na fase ativa e diminua um pouco a frequência depois da maturação, sem provocar seca severa. Touceiras grandes costumam produzir inflorescências mais cheias.",
     "iluminacao": {
         "sombrite": "30% a 50%",
@@ -63,10 +63,10 @@ export const neobenthamiaGracilis = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Mantém espaços de ar e estrutura durável." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "25%", nota: "leveza", finalidade: "Contribui para porosidade e drenagem." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "Favorece oxigenação e saída do excesso de água." },
-            { asset: "fibra-coco", nome: "Fibra de coco grossa lavada", proporcao: "20%", nota: "umidade", finalidade: "Ajuda a reter umidade entre regas sem compactar." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média oferece sustentação à planta de grande porte, mantendo espaços livres no recipiente estável necessário para acomodar o desenvolvimento dos caules e raízes." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "25%", nota: "leveza", finalidade: "A casca de arroz carbonizada acrescenta porosidade com pouco peso, favorecendo a drenagem que caracteriza as encostas rochosas ocupadas pela espécie na Tanzânia." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa os componentes orgânicos, permitindo escoamento rápido após regas abundantes em condições de alta luminosidade sem aumentar excessivamente o peso do vaso." },
+            { asset: "fibra-coco", nome: "Fibra de coco grossa lavada", proporcao: "20%", nota: "umidade", finalidade: "A fibra de coco grossa lavada conserva água junto às raízes, reproduzindo parcialmente a reserva hídrica dos musgos e folhas acumulados nas saliências rochosas." }
         ],
         alerta: "Usar tutor e vaso estável. Evitar solo argiloso, encharcamento contínuo, sombra excessiva, matéria orgânica fresca junto às raízes e corte de caules verdes.",
         notaEvidencia: "MACS 1.1 — revisão documental: a ficha usa o nome aceito Polystachya neobenthamia (sin. Neobenthamia gracilis), espécie terrestre/rupícola de caules altos, requerendo estabilidade e drenagem. Vaso de barro 5 estrelas, plástico 4, cachepô e plástico vasado 3: hipótese horticultural sem comparação controlada. Receita visual 35% macadâmia média + 25% casca de arroz carbonizada + 20% perlita grossa + 20% fibra de coco grossa = 100%. Receita principal textual e visual concordam (35% macadâmia, 25% casca de arroz carbonizada, 20% perlita, 20% fibra de coco). As duas alternativas são qualitativas e não contêm macadâmia; não há equivalência quantitativa entre elas. POWO aceita Polystachya neobenthamia, com Neobenthamia gracilis como sinônimo homotípico; Flora of Tropical East Africa descreve faces rochosas expostas e saliências musgosas entre 450–1.800 m. IOSPE recomenda mistura à base de cascas em vaso, mas não a composição cadastrada. Sem evidência específica de produtores brasileiros para estes percentuais, nem comparação de suportes; meta de até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
