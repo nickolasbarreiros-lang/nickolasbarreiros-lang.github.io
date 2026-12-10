@@ -23,7 +23,7 @@ export const lockhartiaLunifera = {
     origem: "Brasil",
     regiao: "Brasil tropical e subtropical",
     habitat: "Epífita em florestas úmidas e estacionais e também no Cerrado, geralmente perto de rios, lagos ou riachos, do Norte ao Sul do Brasil, em galhos ventilados que recebem luz filtrada.",
-    clima: "Quente a intermediário · úmido e ventilado.",
+    clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar sem ressecamento prolongado.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade regular e boa ventilação, sendo adequada ao litoral. Na montanha, proteja do frio prolongado. A floração surge em caules maduros e pode continuar com flores sucessivas nas pontas. Mantenha luz filtrada abundante e regas regulares durante o crescimento. Não faça repouso seco e preserve os caules verdes, que ainda podem produzir flores.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -62,9 +62,9 @@ export const lockhartiaLunifera = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta as raízes e mantém porosidade no recipiente." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "Complementa a estrutura aberta da mistura." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "35%", nota: "reserva de umidade", finalidade: "Reduz desidratação entre regas, sem compactar ou manter saturação." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio fornece pontos de fixação às raízes na caixeta rasa, permitindo acomodar os caules inclinados sem formar uma camada profunda de substrato." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "O carvão granulado separa a casca das fibras de esfagno, mantendo canais de ar durante as regas frequentes associadas ao cultivo em ambientes úmidos." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "35%", nota: "reserva de umidade", finalidade: "O esfagno solto conserva água perto das raízes expostas, reproduzindo parcialmente a umidade dos galhos próximos a cursos de água sem manter o suporte saturado." }
         ],
         alerta: "Evitar seca prolongada, raízes saturadas, sombra excessiva e água parada entre as bainhas à noite. Não cortar caules ainda verdes após a floração.",
         notaEvidencia: "MACS 1.1: POWO/Kew aceita Lockhartia lunifera como epífita brasileira. Estudo florístico em Hoehnea registra plantas próximas a cursos de água. AOS recomenda para o GÊNERO placas pequenas, umidade frequente e secagem radicular, sem testar mistura desta espécie. Orquidário Maripá cita cascas, carvão, madeira e esfagno sem proporções; a referência anterior ao Orquidário Paulista não foi reconfirmada individualmente nesta passagem. Relato brasileiro Orquídeas Encanto e Paixão publica especificamente partes iguais de pinus, carvão e esfagno para vaso/caixeta rasa: https://orquideasjph.wordpress.com/2020/02/23/lockhartia-lunifera-2/ . Receita 1:1:1 é referência quantitativa de cultivador, NÃO HOMOLOGAÇÃO experimental. Duas alternativas qualitativas sem percentuais. Um orquidário com orientação qualitativa, um catálogo comercial e um relato quantitativo de cultivador foram identificados; a referência ao Orquidário Paulista permanece não reconfirmada, abaixo da meta de 25; estrelas heurísticas. Padronização editorial posterior: 35/30/35% na ordem dos ingredientes, aproximação da referência 1:1:1, não proporção publicada nem homologada. Preservada a reserva de umidade do esfagno, reduzindo ligeiramente a fração de carvão. Indicadores físicos permanecem estimativas."
