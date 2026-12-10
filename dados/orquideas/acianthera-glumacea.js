@@ -53,7 +53,7 @@ export const aciantheraGlumacea = {
         titulo: "Substrato ideal",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura aberta e estável, com boa aeração e uma reserva hídrica moderada para acompanhar o hábito epífito de ambientes florestais úmidos.",
-        justificativa: "Acianthera glumacea é uma epífita cujas raízes precisam de boa oxigenação e umidade moderada. Em vaso pequeno e ventilado, a casca de pinus oferece estrutura, a casca de arroz carbonizada e o carvão mantêm espaços de ar e o esfagno ajuda a conservar umidade junto às raízes. Evite compactar a mistura e ajuste as regas conforme a secagem do recipiente, sem deixar as raízes permanentemente encharcadas.",
+        justificativa: "A ocorrência de Acianthera glumacea em florestas com períodos menos chuvosos orienta uma mistura que conserva alguma água sem permanecer saturada. O esfagno solto funciona como reserva localizada, semelhante à proteção física oferecida pelo musgo sobre os ramos. A casca de pinus sustenta as raízes, enquanto o carvão e a casca de arroz carbonizada mantêm poros abertos. Durante períodos mais frescos, a secagem mais lenta do vaso deve orientar o intervalo entre regas.",
         receitaTexto: "45% Casca de pinus + 20% Casca de arroz carbonizada + 20% Carvão vegetal + 15% Esfagno. Percentuais por volume.",
         perfil: ["Raízes finas", "Boa aeração", "Umidade moderada", "Secagem moderada", "Baixa compactação", "Rizoma livre"],
         modeloComportamento: "MACS-1.2",
