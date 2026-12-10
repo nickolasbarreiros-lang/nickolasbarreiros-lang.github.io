@@ -24,7 +24,7 @@ export const miltoniaRegnellii = {
     "origem": "Brasil",
     "regiao": "Sul e Sudeste",
     "habitat": "Epífita da Mata Atlântica do Sul e do Sudeste, comum na Serra do Mar, do nível do mar até cerca de 1.200 metros. Gosta de boa claridade sem sol direto, umidade e noites frescas.",
-    "clima": "Intermediário a quente · ventilado.",
+    "clima": "Intermediário a quente, com noites amenas, umidade regular e boa circulação de ar em luz filtrada.",
     "climaFloracao": "Prefere clima intermediário a quente, com boa ventilação e luz filtrada abundante. Pode florescer no litoral e na montanha, desde que protegida de temperaturas extremas. Regue regularmente enquanto o novo pseudobulbo cresce. Depois que amadurecer, noites um pouco mais amenas e uma leve redução das regas podem favorecer as flores. Não faça repouso seco severo, pois as raízes finas podem desidratar.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -53,7 +53,7 @@ export const miltoniaRegnellii = {
         titulo: "Substrato ideal",
         contexto: "Mistura de retenção moderada para vaso pequeno e bem ventilado",
         resumo: "Mistura de casca de pinus média, esfagno de fibra longa solto, carvão vegetal, com percentuais inteiros aproximados da referência original em partes iguais.",
-        justificativa: "Miltonia regnellii se beneficia de umidade regular e raízes bem ventiladas. A casca de pinus média oferece apoio, o esfagno de fibra longa solto conserva umidade e o carvão vegetal ajuda a manter espaços de ar. Distribua os materiais sem compactar o esfagno e observe a secagem no centro do recipiente para ajustar as regas.",
+        justificativa: "Miltonia regnellii cresce sobre árvores da Mata Atlântica, incluindo ambientes da Serra do Mar com noites frescas e umidade frequente. O pinus médio oferece ancoragem às raízes, enquanto o esfagno solto conserva água durante a formação dos brotos. O carvão mantém espaços de ar entre esses componentes. Distribua as fibras sem compactar e ajuste a irrigação à evaporação mais lenta nas noites amenas.",
         receitaTexto: "35% casca de pinus média + 35% esfagno de fibra longa solto + 30% carvão vegetal.",
         perfil: ["Epífita simpodial", "Raízes finas", "Pseudobulbos comprimidos", "Umidade regular", "Boa ventilação"],
         comportamento: [
@@ -63,9 +63,9 @@ export const miltoniaRegnellii = {
             { nome: "Compactação", valor: 3, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta raízes e mantém espaços de ar." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "35%", nota: "reserva hídrica", finalidade: "Retém umidade; aplicar sem compactar." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "drenagem", finalidade: "Oferece estrutura rígida e porosidade." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece apoio às raízes da epífita da Serra do Mar, mantendo espaços livres quando as noites frescas retardam a evaporação no recipiente." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "35%", nota: "reserva hídrica", finalidade: "O esfagno solto conserva água junto às raízes durante a formação dos brotos, sem criar bolsões saturados nos períodos de temperaturas mais amenas." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "drenagem", finalidade: "O carvão granulado separa as cascas das fibras de esfagno, preservando canais de ar quando a umidade ambiental prolonga a secagem do substrato." }
         ],
         alerta: "Evitar vaso grande, substrato degradado, seca prolongada dos brotos, sombra profunda e sais acumulados. Inspecionar as raízes antes de interpretar pseudobulbos murchos como falta de água.",
         notaEvidencia: "MACS 1.1 — referência quantitativa horticultural específica para Miltonia regnellii: Julio Cesar Zanatta, Jardineiro.net, atualizado em 27/06/2026, recomenda partes iguais de casca de pinus, esfagno e carvão vegetal (https://www.jardineiro.net/plantas/violetinha-das-arvores-miltonia-regnellii.html). Receita original em três partes iguais. A mistura não foi comparada experimentalmente nesta espécie. Yamamoto et al. (2009), DOI 10.5433/1679-0359.2009v30n4Sup1p1035, estudaram mudas do HÍBRIDO Miltonia regnellii × Oncidium concolor, não a espécie pura; seus resultados não homologam a presente receita. POWO aceita Miltonia regnellii e Oncidium regnellii como sinônimo homotípico. Uma recomendação brasileira quantitativa específica identificada nesta passagem, sem atingir a meta de 25 produtores. Estrelas de recipientes não são validadas por ensaio. Padronização editorial posterior: 35/35/30% na ordem dos ingredientes, aproximação da referência 1:1:1, não proporção publicada nem homologada. Preservada a reserva de umidade do esfagno, reduzindo ligeiramente a fração de carvão. Indicadores físicos permanecem estimativas."
