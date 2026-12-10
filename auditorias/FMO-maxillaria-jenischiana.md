@@ -13,3 +13,10 @@ Sintaxe Node.js aprovada. IAR provisório litoral 63, montanha 75, ambos quatro 
 
 ## Bloqueios
 Quatro fotografias verificadas e licenciadas, assets, integração e testes de renderização. Não preencher lacunas com dados de Camaridium carinatum. IDC suspenso. Não alterar main até homologação.
+
+
+## Revisão da galeria — 10/12/2026
+- Kew POWO: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155110-2/images — quatro imagens catalogadas; direitos definidos individualmente. Metadados individuais não recuperados nesta consulta.
+- IOSPE: https://www.orchidspecies.com/maxjenischiana.htm — ilustração atribuída a Reichenbach; não contabilizar como fotografia.
+- Fotografias aprovadas para reprodução: 0/4. Não copiar imagens sem verificar autoria, licença e identidade. Manter fotos vazias até validação.
+- Revisão editorial aprovada no commit d25a6c6f5406848dd006f06757ab99ace48d9272; calendário indicativo e divergência taxonômica registrados internamente.
