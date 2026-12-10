@@ -106,7 +106,7 @@ export const oncidiumSphacelatum = {
     "titulo": "Substrato ideal",
     "contexto": "",
     "resumo": "Raízes aeradas, retenção moderada e boa estabilidade.",
-    "justificativa": "Casca de pínus média sustenta a estrutura da mistura; chips de coco lavados ajudam a moderar a secagem. Carvão granulado e perlita compõem a fração de partículas mais abertas, sem dispensar a avaliação da umidade no centro do recipiente.",
+    "justificativa": "Oncidium sphacelatum forma grandes touceiras sobre árvores e, ocasionalmente, rochas, exigindo sustentação e espaço para novas raízes. O pinus médio oferece ancoragem, enquanto os chips de coco lavados conservam água durante a formação dos pseudobulbos. O carvão e a perlita mantêm canais de ar entre os componentes orgânicos. Em recipiente proporcional à touceira, ajuste a irrigação ao crescimento e à secagem interna, mantendo os furos de drenagem livres.",
     "receitaTexto": "45% casca de pínus média + 25% chips de coco lavados + 20% carvão vegetal granulado + 10% perlita grossa.",
     "perfil": [
       "Raízes finas a médias",
