@@ -28,7 +28,7 @@ export const promenaeaGuttata = {
     "origem": "Brasil",
     "regiao": "Leste e Sul do Brasil",
     "habitat": "Pequena epífita brasileira de florestas úmidas do leste e do sul do país. Cresce sobre troncos e galhos, em clima de quente a fresco, com sombra luminosa, umidade alta e ar circulando ao redor das raízes.",
-    "clima": "Quente a ameno · úmido · sombreado.",
+    "clima": "Quente a ameno conforme a procedência, com umidade regular, sombra luminosa e ventilação junto às raízes.",
     "climaFloracao": "Prefere clima intermediário a ameno, com sombra luminosa, umidade elevada e boa ventilação. A montanha costuma favorecer a floração; no litoral quente, proteja principalmente das noites abafadas. Mantenha as raízes hidratadas, mas não deixe o substrato constantemente encharcado. Pseudobulbos maduros e temperaturas moderadas ajudam a produzir flores. Não precisa de repouso seco prolongado nem de frio intenso.",
     "iluminacao": {
         "sombrite": "70% a 80%",
@@ -67,9 +67,9 @@ export const promenaeaGuttata = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "40%", nota: "umidade", finalidade: "Mantêm umidade moderada em recipiente ventilado." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "Apoia raízes delicadas sem formar massa densa." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "30%", nota: "aeração", finalidade: "Favorece oxigenação e drenagem." }
+            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "40%", nota: "umidade", finalidade: "Os chips pequenos lavados conservam água junto às raízes delicadas da miniatura, compensando a ventilação do vaso perfurado sem manter a base continuamente saturada." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "O pinus fino oferece pontos de fixação proporcionais ao porte da planta, mantendo espaços livres no vaso pequeno durante a formação dos novos crescimentos." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "30%", nota: "aeração", finalidade: "A perlita calibrada separa os chips das cascas, favorecendo a oxigenação quando a sombra e a elevada umidade ambiental retardam a secagem do recipiente." }
         ],
         alerta: "Evitar sol direto, vaso grande, esfagno compactado, secagem por vários dias, adubação forte e calor acumulado no vaso. Alta umidade não significa substrato saturado.",
         notaEvidencia: "MACS 1.1 — revisão documental: Promenaea guttata (ficha indica tratamento POWO sob Promenaea stapelioides subsp. xanthina), miniatura epífita de raízes delicadas, úmidas porém aeradas. Suportes plástico vasado 5 estrelas, cachepô madeira 4, placa/tronco e barro 3; notas não validadas especificamente. Receita visual 40% chips coco pequenos + 30% pinus fino + 30% perlita de granulometria compatível com vaso pequeno = 100%; receitaTexto e itens concordam. Receita principal textual e visual coincidem; as duas alternativas qualitativas são distintas e não equivalem à principal. A perlita deve ter granulometria compatível com as raízes e o vaso, sem pressupor tamanho grosso. Conferir adequação de perlita grossa e 40% chips coco ao vaso pequeno e às raízes sensíveis; meta até 25 produtores brasileiros específicos não atingida. POWO e Flora do Brasil 2020 reconhecem Promenaea stapelioides subsp. xanthina, com P. guttata como sinônimo heterotípico; Meneguzzo (2020, Heringeriana) documenta variação floral e explica a sinonimização. O nome histórico P. guttata permanece no catálogo para busca e compatibilidade. Nenhuma receita quantitativa brasileira específica de P. guttata foi confirmada nesta passagem; meta até 25 produtores não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
