@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,6 +38,12 @@ jobs:
                   for(const word of ['Maxillaria jenischiana','amarelas','1,85','Esfagno']) assert.ok(body.toLowerCase().includes(word.toLowerCase()),word);
                 }
                 await page.evaluate(async()=>{for(const img of document.images){img.loading='eager';} await Promise.allSettled([...document.images].map(i=>i.decode()));});
+                if(id === 'maxillaria-jenischiana') {
+                  assert.equal(await page.locator('.galeria-v2').getAttribute('data-total-fotos'),'4');
+                  const photos = await page.locator('.galeria-v2 img').evaluateAll(imgs => imgs.map(i=>({src:i.src,loaded:i.complete && i.naturalWidth>0})));
+                  console.log('Fotos:',JSON.stringify(photos));
+                  assert.ok(photos.length>=4 && photos.every(i=>i.loaded),'Fotos externas não carregadas');
+                }
                 await page.screenshot({path:id+'-'+viewport.width+'.png',fullPage:true});
                 assert.deepEqual(errors,[],id);
                 await page.close();
