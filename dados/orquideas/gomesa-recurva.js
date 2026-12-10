@@ -18,7 +18,7 @@ export const gomesaRecurva = {
     origem: "América do Sul",
     regiao: "ES ao Sul do Brasil · Paraguai · Argentina (Misiones)",
     habitat: "Epífita ou terrestre em matas úmidas da Serra do Mar e em outras formações do Sudeste e Sul do Brasil, Paraguai e nordeste da Argentina, entre cerca de 50 e 1.400 metros de altitude.",
-    clima: "Intermediário a fresco · sazonal.",
+    clima: "Intermediário a fresco, com umidade regular, noites amenas e variação sazonal das regas conforme a secagem do suporte.",
     climaFloracao: "Prefere clima intermediário a ameno, com boa luminosidade filtrada e ventilação. A montanha costuma favorecer a floração; no litoral quente, procure o ponto mais fresco do orquidário. Regue normalmente enquanto os pseudobulbos crescem. Depois que amadurecerem, aumente moderadamente os intervalos entre regas, sem deixar a planta desidratar. Não precisa de frio intenso nem de repouso seco severo.",
     iluminacao: {
         sombrite: "Cerca de 50%; até 60% em locais muito quentes",
@@ -56,9 +56,9 @@ export const gomesaRecurva = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "55%", nota: "estrutura", finalidade: "Usar granulometria média, mantendo espaços de ar e apoio às raízes." },
-            { asset: "carvao", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Usar partículas pequenas ou médias e manter o recipiente bem drenado." },
-            { asset: "esfagno", nome: "Esfagno", proporcao: "20%", nota: "reserva hídrica", finalidade: "Dispor solto e sem compactar, ajustando as regas à secagem real." }
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "55%", nota: "estrutura", finalidade: "O pinus médio fornece ancoragem às raízes da planta em vaso, mantendo uma estrutura aberta quando as temperaturas mais frescas da Serra do Mar retardam a secagem." },
+            { asset: "carvao", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "O carvão pequeno a médio separa os fragmentos de pinus e esfagno, preservando canais de drenagem durante períodos de elevada umidade nas condições subtropicais." },
+            { asset: "esfagno", nome: "Esfagno", proporcao: "20%", nota: "reserva hídrica", finalidade: "O esfagno solto oferece água às raízes entre regas, compensando a exposição do suporte sem prolongar a saturação durante as noites mais frescas." }
         ],
         alerta: "Não cultivar em sombra excessiva ou ambiente abafado, nem usar vaso grande ou substrato envelhecido. Evitar seca severa e deixar espaço para as hastes arqueadas.",
         notaEvidencia: "MACS 1.1: Gomesa recurva possui indicação específica de Casca de pinus, Carvão vegetal e Esfagno pelo Orquidário Nhá Mercedes e cultivo em placa/tronco documentado por Orquídeas no Apê. Yassunaka também cita pinus, fibra de coco em cubos, brita e esfagno, sem proporções. Composição B qualitativa específica; percentuais R1/R2/R3 D inferenciais e NÃO HOMOLOGADOS. Duas alternativas distintas no menu; placa/tronco principal sem percentuais. Nomes e assets canônicos conferidos; estrelas D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-038-GOMESA-RECURVA.md."
