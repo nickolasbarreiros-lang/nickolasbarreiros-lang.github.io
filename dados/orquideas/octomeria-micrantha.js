@@ -204,7 +204,7 @@ export const octomeriaMicrantha = {
     "origem": "América do Sul",
     "regiao": "Sul e Sudeste do Brasil · Paraguai · Argentina (Misiones)",
     "habitat": "Pequena epífita de baixas altitudes, encontrada principalmente na floresta estacional semidecidual do Sul e do Sudeste do Brasil, além do Paraguai e do nordeste da Argentina. Cresce sobre troncos e galhos, entre musgos e líquens.",
-    "clima": "Quente a fresco · ventilado.",
+    "clima": "Quente a fresco, com luz filtrada, circulação de ar e disponibilidade de água ajustada à sazonalidade.",
     "climaFloracao": "Prefere clima quente a intermediário, sombra luminosa e boa umidade do ar. Pode florescer no litoral e na montanha, desde que não enfrente calor abafado ou frio intenso. Mantenha as raízes arejadas e permita uma leve secagem superficial do suporte entre regas. Não faça repouso seco prolongado nem provoque mudanças bruscas de temperatura. Crescimentos saudáveis favorecem a formação das pequenas flores.",
     "iluminacao": {
         "sombrite": "60% a 75%",
@@ -244,9 +244,9 @@ export const octomeriaMicrantha = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "40%", nota: "umidade", finalidade: "Oferece retenção moderada em cuia ou cesto." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "Apoia as raízes finas sem excesso de volume." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "aeração", finalidade: "Mantém drenagem e porosidade." }
+            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "40%", nota: "umidade", finalidade: "A fibra de coco lavada conserva água junto às raízes diminutas, compensando a exposição do cesto durante os períodos mais secos das florestas estacionais." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "O pinus fino oferece ancoragem à miniatura em recipiente raso, mantendo espaços livres para as raízes superficiais sem criar uma camada profunda de cascas." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "30%", nota: "aeração", finalidade: "A casca de arroz carbonizada separa as fibras dos fragmentos de pinus, favorecendo a drenagem após regas frequentes sem aumentar o volume do suporte." }
         ],
         alerta: "Evitar divisão em poucas hastes, substrato encharcado, vaso fundo, adubo concentrado e seca prolongada. Não mudar o suporte após a fixação das raízes.",
         notaEvidencia: "MACS 1.1 — revisão documental: Octomeria micrantha, miniatura epífita cespitosa de raízes finas; cultivo principal em placa/tronco com fina lâmina de esfagno solto e sem massa volumosa. Receita visual alternativa para cuia/cesto: 40% fibra de coco lavada + 30% pinus fino + 30% casca de arroz carbonizada = 100%; receitaTexto e itens concordam. As duas outras misturas são alternativas editoriais qualitativas distintas, sem percentuais; as proporções 50/50 e 55/25/20 constam apenas do histórico comparativo da matriz e não integram a ficha. Monitorar retenção e secagem em recipiente raso. Estrelas dos suportes são heurísticas e não homologadas. POWO/Kew e a monografia de Octomeria no Paraná confirmam taxonomia e hábito epífito, não as receitas. Levantamento documental não encontrou receitas volumétricas específicas nem ensaio comparativo; não foi possível cumprir a meta de 25 produtores brasileiros. Resultado da avaliação quantitativa: REPROVADO POR INSUFICIÊNCIA DE EVIDÊNCIAS; percentuais e estrelas NÃO HOMOLOGADOS",
