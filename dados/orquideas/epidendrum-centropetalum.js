@@ -25,7 +25,7 @@ export const epidendrumCentropetalum = {
     origem: "México e América Central",
     regiao: "Sul do México · América Central até o Panamá",
     habitat: "Epífita, às vezes terrestre, de florestas montanas úmidas do sul do México à América Central, geralmente entre cerca de 1.000 e 1.500 metros de altitude, com registros que chegam a aproximadamente 2.400 metros.",
-    clima: "Intermediário a fresco, úmido e muito ventilado.",
+    clima: "Intermediário a fresco, com umidade regular, noites amenas e circulação de ar característica dos ambientes montanos.",
     climaFloracao: "Prefere clima intermediário a fresco, com umidade elevada e noites amenas. A montanha favorece a floração; no litoral quente, escolha um local ventilado e protegido do calor noturno. Mantenha luz filtrada abundante e raízes hidratadas enquanto os caules crescem. Depois da maturação, reduza levemente as regas se a secagem ficar mais lenta. Não precisa de frio intenso nem de uma longa seca.",
         iluminacao: {
         sombrite: "50% a 60%",
@@ -68,9 +68,9 @@ export const epidendrumCentropetalum = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "Apoia raízes delicadas sem formar massa compacta." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada a raízes finas", proporcao: "35%", nota: "aeração", finalidade: "Favorece circulação de ar e drenagem." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "retenção leve", finalidade: "Ajuda a evitar secagem prolongada sem encharcar." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "O pinus fino oferece superfícies de fixação proporcionais às raízes delicadas desta epífita montana, mantendo contato com o substrato sem formar uma camada compacta." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada a raízes finas", proporcao: "35%", nota: "aeração", finalidade: "A perlita calibrada separa o pinus das fibras de esfagno, preservando canais de ar quando as noites frescas retardam a evaporação no cachepô." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "retenção leve", finalidade: "O esfagno solto conserva água perto das raízes aéreas dos caules finos, compensando a ventilação do suporte sem manter a base continuamente saturada." }
         ],
         alerta: "Evitar calor noturno abafado, sol forte do meio do dia, substrato encharcado e seca prolongada. Não retirar keikis antes de desenvolverem raízes suficientes.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); não equivale a validação quantitativa dos percentuais ou dos suportes. MACS 1.1 — revisão documental: Epidendrum centropetalum (sin. Oerstedella centradenia), epífita montana com caules finos, keikis e raízes aéreas; umidade regular, ventilação e noites menos abafadas são importantes. Cachepô de Madeira bem vazado é suporte principal; placa/tronco com esfagno fino é método alternativo, não receita principal. Receita visual e textual coincidem: 45% pinus fino + 35% perlita de granulometria adequada a raízes finas + 20% esfagno de fibra longa solto = 100%. Exatamente duas outras misturas qualitativas distintas: chips de coco pequenos preparados/perlita/pinus fino e esfagno de fibra longa solto/perlita. Não fundamentam os percentuais visuais. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
