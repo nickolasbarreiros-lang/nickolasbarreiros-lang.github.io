@@ -18,7 +18,7 @@ export const bulbophyllumRothschildianum = {
     origem: "Himalaia Oriental e sul da China",
     regiao: "Assam · Himalaia Oriental · sul de Yunnan · norte de Myanmar",
     habitat: "Epífita de florestas subtropicais úmidas, onde cresce apoiada sobre árvores. O rizoma avança lateralmente sobre o suporte. Para o cultivo, convém manter as raízes ventiladas e evitar tanto a secagem prolongada quanto o encharcamento.",
-    clima: "Quente a fresco conforme a estação, com umidade regular, claridade filtrada e circulação de ar junto às raízes.",
+    clima: "Subtropical, com verões úmidos e temperaturas mais amenas na estação fria, luz filtrada e ventilação regular.",
     climaFloracao: "Gosta de clima intermediário, umidade regular e noites um pouco mais frescas. A montanha costuma favorecer a floração; no litoral quente, procure um local ventilado, com luz filtrada e raízes protegidas do superaquecimento. Pseudobulbos maduros e boa hidratação ajudam na formação das hastes. Não é necessário provocar frio intenso nem deixar a planta passar por uma longa seca.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -66,7 +66,7 @@ export const bulbophyllumRothschildianum = {
         "titulo": "Substrato recomendado (provisório)",
         "contexto": "Receita para cultivo em vaso ou recipiente",
         "resumo": "Composição para recipiente; ajustar granulometria, rega e ventilação.",
-        "justificativa": "Bulbophyllum rothschildianum precisa de espaço para o crescimento lateral do rizoma e umidade regular com boa circulação de ar. Em cachepô largo, a casca de pinus oferece apoio, o carvão mantém a mistura aberta e os chips de coco e o esfagno solto ajudam a conservar umidade. Evite compactar os componentes e observe a secagem no centro do recipiente para ajustar as regas.",
+        "justificativa": "O rizoma rastejante de Bulbophyllum rothschildianum requer espaço lateral e um meio que não permaneça saturado quando as temperaturas diminuem. A casca de pinus oferece ancoragem, o carvão preserva os espaços de ar e os chips de coco amortecem a perda de água. O esfagno solto complementa a retenção junto às raízes novas. Em cachepô largo, essa combinação permite ajustar as regas à sazonalidade subtropical sem enterrar os pseudobulbos.",
         "receitaTexto": "35% pinus médio + 20% carvão vegetal + 25% chips de coco + 20% esfagno solto.",
         "perfil": ["Rizoma rasteiro", "Raízes epífitas", "Umidade regular", "Base exposta", "Boa aeração", "Secagem suave"],
         "comportamento": [
