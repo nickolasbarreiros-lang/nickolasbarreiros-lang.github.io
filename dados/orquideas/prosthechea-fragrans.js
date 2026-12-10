@@ -15,7 +15,7 @@ export const prosthecheaFragrans = {
   "origem": "América Tropical",
   "regiao": "México meridional à América tropical, incluindo o Norte do Brasil",
   "habitat": "Epífita de florestas tropicais do México à América do Sul, incluindo o Brasil, do nível do mar até cerca de 1.200 metros de altitude. Cresce sobre árvores, com as raízes bem arejadas e boa umidade no ar.",
-  "clima": "Quente a intermediário conforme procedência; evitar superaquecimento de vasos.",
+  "clima": "Quente a intermediário conforme a procedência, com luz filtrada, ventilação e proteção contra superaquecimento do vaso.",
   "climaFloracao": "Prefere clima quente a intermediário, luz filtrada abundante e boa ventilação. Pode florescer no litoral e na montanha, desde que protegida de temperaturas extremas. Regue durante a formação dos novos pseudobulbos e permita boa secagem entre regas. Crescimentos maduros e raízes saudáveis favorecem as flores perfumadas. Não precisa de choque térmico nem de repouso seco rigoroso.",
   "iluminacao": {
     "sombrite": "50% a 70%",
@@ -287,28 +287,28 @@ export const prosthecheaFragrans = {
         "nome": "Casca de pinus média",
         "proporcao": "45%",
         "nota": "suporte e umidade",
-        "finalidade": "Sustenta raízes e mantém umidade breve durante crescimento."
+        "finalidade": "O pinus médio oferece ancoragem às raízes novas durante a formação dos pseudobulbos, conservando alguma água sem impedir a secagem parcial após o amadurecimento."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal médio",
         "proporcao": "25%",
         "nota": "aeração",
-        "finalidade": "Ajuda a preservar espaços livres no vaso."
+        "finalidade": "O carvão médio separa os fragmentos de pinus, preservando canais de ar no vaso de barro durante as regas regulares da fase de crescimento."
       },
       {
         "asset": "casca-arroz-carbonizada",
         "nome": "Casca de arroz carbonizada",
         "proporcao": "20%",
         "nota": "porosidade",
-        "finalidade": "Reduz compactação e acelera drenagem."
+        "finalidade": "A casca de arroz carbonizada acrescenta porosidade com pouco peso, favorecendo o escoamento após irrigação sem manter a base dos pseudobulbos continuamente molhada."
       },
       {
         "asset": "perlita",
         "nome": "Perlita grossa compatível com o vaso",
         "proporcao": "10%",
         "nota": "leveza",
-        "finalidade": "Mantém a mistura arejada e facilita renovação radicular."
+        "finalidade": "A perlita grossa mantém poros entre as cascas, favorecendo a renovação do ar junto às raízes novas quando a umidade ambiental retarda a evaporação."
       }
     ],
     "alerta": "Não usar pedra-pomes. Não enterrar a base da planta; preservar drenagem e circulação de ar. A receita é para vaso, não para revestir integralmente placas ou troncos.",
