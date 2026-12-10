@@ -23,8 +23,8 @@ export const maxillariaSubulata = {
     "descricao": "Uma brasileira elegante, reconhecida pelas folhas muito estreitas e quase cilíndricas. A Maxillaria subulata forma touceiras compactas e produz flores solitárias de cerca de 1,1 a 2,3 cm, em diferentes épocas do ano, rente aos pseudobulbos. Ocorre do sudeste da Bahia a Santa Catarina, tanto sobre árvores quanto sobre rochas. Essa ampla distribuição explica sua boa tolerância térmica: pode crescer do quente ao fresco, desde que as raízes permaneçam ventiladas e sem encharcamento prolongado. As flores apresentam tons vinho ou vermelho-acastanhados, por vezes com áreas amareladas, e perfume frutado que lembra melancia. Prefira luz filtrada e regas regulares durante o crescimento.",
     "origem": "Brasil",
     "regiao": "Mata Atlântica · Bahia ao Sul",
-    "habitat": "Epífita/rupícola · florestas tropicais úmidas.",
-    "clima": "Quente a fresco · úmido e arejado.",
+    "habitat": "Epífita ou rupícola de florestas tropicais úmidas da Mata Atlântica, do sudeste da Bahia a Santa Catarina. Forma touceiras compactas de folhas estreitas sobre árvores ou rochas, com raízes expostas à circulação de ar.",
+    "clima": "Quente a fresco conforme a procedência, com umidade regular, luz filtrada e ventilação junto às raízes.",
     "climaFloracao": "Gosta de clima quente a intermediário, luz filtrada abundante e boa ventilação. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. A floração depende de crescimentos maduros e raízes saudáveis. Regue regularmente enquanto a planta cresce, deixando o suporte secar adequadamente entre regas. Não precisa de choque térmico nem de repouso seco rigoroso.",
     "iluminacao": {
         "sombrite": "60% a 70%",
@@ -62,10 +62,10 @@ export const maxillariaSubulata = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "35%", nota: "estrutura", finalidade: "Usar partículas médias, oferecendo apoio radicular e umidade moderada." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "30%", nota: "drenagem", finalidade: "Usar casca triturada em partículas médias, mantendo a mistura aberta e estável." },
-            { asset: "perlita", nome: "Perlita", proporcao: "25%", nota: "aeração", finalidade: "Usar partículas grossas, favorecendo oxigenação e drenagem." },
-            { asset: "fibra-coco", nome: "Fibra de coco", proporcao: "10%", nota: "reserva hídrica", finalidade: "Usar fibra grossa e solta, com preparo adequado; retém pouca água sem compactar." }
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece apoio às raízes finas da touceira compacta, conservando alguma água sem encobrir os pseudobulbos agrupados nem impedir a secagem entre regas." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "30%", nota: "drenagem", finalidade: "A macadâmia triturada complementa a estrutura do pinus, mantendo pontos de fixação e espaços livres para as raízes adaptadas a suportes arbóreos ou rochosos." },
+            { asset: "perlita", nome: "Perlita", proporcao: "25%", nota: "aeração", finalidade: "A perlita grossa separa as cascas da fibra de coco, favorecendo a oxigenação durante regas regulares mesmo quando as condições mais frescas retardam a evaporação." },
+            { asset: "fibra-coco", nome: "Fibra de coco", proporcao: "10%", nota: "reserva hídrica", finalidade: "A fibra de coco grossa preparada conserva água perto das raízes sensíveis, compensando a ventilação do recipiente sem formar uma camada compacta sobre a touceira." }
         ],
         alerta: "Evitar vaso grande, substrato compacto, rizoma enterrado, seca prolongada, divisões pequenas e replante fora da emissão de raízes novas.",
         notaEvidencia: "MACS 1.1: POWO aceita Maxillaria subulata e registra hábito epífito/rupícola; IOSPE e estudos de campo documentam morfologia e habitat. Não foi localizada receita específica publicada ou ensaio para substrato em vaso; Orquidário Aparecida comercializa a espécie, mas não publica receita específica. R1 35% Casca de pinus + 30% Casca de macadâmia + 25% Perlita + 10% Fibra de coco, e alternativas R2/R3, são inferências D NÃO HOMOLOGADAS. Nomes canônicos e quatro assets conferidos; estrelas D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-039-MAXILLARIA-SUBULATA.md."
