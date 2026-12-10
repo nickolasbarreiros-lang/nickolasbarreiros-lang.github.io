@@ -189,7 +189,7 @@ export const maxillariaJohannis = {
   "avaliacoes": {
     "cultivo": 3,
     "floracao": 3,
-    "perfume": null,
+    "perfume": 3,
     "luminosidade": 3,
     "agua": 4,
     "raridade": 3
@@ -386,5 +386,6 @@ export const maxillariaJohannis = {
       "https://static.ndmais.com.br/2025/10/lista_de_especies_de_vetais_catarinenses-2.pdf"
     ],
     "documentacao": "documentacao/IRR-1.0-INDICE-RARIDADE-RELATIVA.md"
-  }
+  },
+  "notaAvaliacoesPerfume": "Nota 3 exclusivamente como marcador editorial neutro provisório, não representa intensidade observada. Singer e Koehler (2004) documentam ausência de recompensa floral aparente, não ausência de perfume. Intensidade necessita observação direta. https://pmc.ncbi.nlm.nih.gov/articles/PMC4242263/ ; https://powo.science.kew.org/taxon/155113-2"
 };
