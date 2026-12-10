@@ -22,8 +22,8 @@ export const laeliaPraestans = {
     descricao: "Compacta na planta e generosa na flor! Cattleya praestans é uma espécie brasileira de pequeno porte que surpreende com flores de cerca de 7,5 a 10 cm, muito grandes em relação aos seus pseudobulbos curtos. Os tons variam do lilás ao púrpura, geralmente com labelo mais intenso e garganta clara ou amarelada. Vive como epífita nas florestas úmidas do Sudeste, com registros entre cerca de 700 e 900 metros, e não deve ser tratada como espécie estritamente fria. A época de floração pode variar, com registros que vão do outono à primavera.",
     origem: "Brasil",
     regiao: "Espírito Santo e Minas Gerais",
-    habitat: "Mata Atlântica úmida · epífita · 700–900 m.",
-    clima: "Quente a intermediário · úmido e ventilado.",
+    habitat: "Epífita compacta da Mata Atlântica úmida, com registros entre aproximadamente 700 e 900 metros de altitude. Cresce sobre suportes arbóreos, onde as raízes recebem água das chuvas e permanecem expostas ao ar.",
+    clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar junto às raízes.",
     climaFloracao: "Prefere clima quente a intermediário, com noites amenas, umidade equilibrada e boa ventilação. A montanha costuma favorecer a floração; no litoral, pode florescer se ficar protegida do calor abafado. Ofereça boa luminosidade filtrada e deixe os pseudobulbos amadurecerem. Depois do crescimento, reduza um pouco as regas conforme a secagem, sem impor repouso seco. Raízes saudáveis são essenciais para formar flores.",
     iluminacao: {
         sombrite: "40% a 60%; cerca de 50% como referência inicial",
@@ -62,10 +62,10 @@ export const laeliaPraestans = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta raízes sem compactar o recipiente." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio e umidade", finalidade: "Favorece enraizamento com umidade moderada." },
-            { asset: "perlita", nome: "Perlita grossa compatível com o recipiente", proporcao: "20%", nota: "aeração", finalidade: "Mantém espaços de ar e drenagem." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "porosidade", finalidade: "Complementa a estrutura aberta." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média oferece ancoragem à touceira compacta, preservando espaços livres no cachepô pequeno durante as regas regulares necessárias ao desenvolvimento das raízes novas." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "apoio e umidade", finalidade: "O pinus médio conserva água junto às raízes ativas, compensando a evaporação do cachepô vazado em condições semelhantes às da Mata Atlântica úmida." },
+            { asset: "perlita", nome: "Perlita grossa compatível com o recipiente", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa as cascas no recipiente reduzido, favorecendo a oxigenação mesmo quando a umidade ambiental prolonga a secagem dos componentes orgânicos." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "porosidade", finalidade: "O carvão médio mantém canais de drenagem entre as cascas, permitindo irrigação regular durante a brotação sem deixar a base da planta continuamente saturada." }
         ],
         alerta: "Evitar sombra excessiva, sol forte sem aclimatação, vaso grande, substrato compactado e excesso de água. Não enterrar o rizoma nem replantar fora da emissão de raízes novas sem necessidade.",
         notaEvidencia: "MACS 1.1 — revisão documental: Cattleya praestans (sin. Laelia praestans), epífita compacta de floresta úmida, raízes ventiladas e umidade regular durante crescimento ativo, sem repouso seco severo. Cachepô de Madeira pequeno e vazado é proposta principal; estrelas dos suportes não atribuídas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% macadâmia média + 30% pinus médio + 20% perlita grossa compatível com recipiente + 15% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/perlita/carvão/pequena fração de chips de coco grossos preparados e macadâmia/argila expandida/carvão/pinus. Nenhuma fundamenta os percentuais visuais; justificativa anterior de equivalência foi corrigida. Monitorar retenção, secagem, granulometria e aquecimento do recipiente. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas de suporte omitidas. Classe D — não homologada quantitativamente"
