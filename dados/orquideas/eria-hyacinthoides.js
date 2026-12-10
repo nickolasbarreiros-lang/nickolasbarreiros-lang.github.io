@@ -18,7 +18,7 @@ export const eriaHyacinthoides = {
     origem: "Sudeste Asiático",
     regiao: "Tailândia à Malesia ocidental e meridional",
     habitat: "Florestas úmidas · epífita/rupícola · 500–1.700 m. Vive no Sudeste Asiático, da Tailândia à Malésia ocidental e meridional, sobre árvores ou rochas, em ambiente de umidade elevada, claridade filtrada e boa circulação de ar.",
-    clima: "Quente a fresco · úmido e ventilado.",
+    clima: "Quente a fresco conforme a altitude de procedência, com umidade ambiental elevada, luz filtrada e circulação de ar.",
     climaFloracao: "Prefere clima quente a intermediário, com umidade elevada, luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, desde que não enfrente calor abafado ou frio intenso. Mantenha as raízes saudáveis e os novos crescimentos bem hidratados. Na fase mais fresca, reduza um pouco as regas se o suporte demorar a secar. Não precisa de repouso seco para produzir flores.",
         iluminacao: {
         sombrite: "60% a 70%",
@@ -108,28 +108,28 @@ export const eriaHyacinthoides = {
                 "nome": "Casca de pinus média",
                 "proporcao": "55%",
                 "nota": "estrutura e umidade moderada",
-                "finalidade": "Cria apoio para raízes epífitas sem enterrá-las em material fino. Renove a mistura quando a casca começar a se decompor e perder os espaços de ar."
+                "finalidade": "O pinus médio oferece pontos de fixação às raízes epífitas ou rupícolas, mantendo uma base firme no cachepô raso mesmo durante períodos de elevada umidade."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno solto",
                 "proporcao": "20%",
                 "nota": "reserva hídrica",
-                "finalidade": "Retém umidade moderada sem compactar as raízes finas. Use-o sempre solto e bem distribuído, trocando quando estiver compactado ou degradado."
+                "finalidade": "O esfagno solto conserva água junto às raízes superficiais, compensando a ventilação do recipiente sem prolongar a saturação quando as temperaturas montanas reduzem a evaporação."
             },
             {
                 "asset": "carvao-vegetal",
                 "nome": "Carvão vegetal pequeno",
                 "proporcao": "15%",
                 "nota": "estrutura e aeração",
-                "finalidade": "Acrescenta partículas firmes e espaços de ar. Em pedaços sem pó, ajuda também a água a escoar sem manter o centro encharcado."
+                "finalidade": "O carvão pequeno separa as cascas das fibras de esfagno, preservando canais de ar durante regas frequentes em condições semelhantes às das florestas úmidas."
             },
             {
                 "asset": "perlita",
                 "nome": "Perlita grossa",
                 "proporcao": "10%",
                 "nota": "aeração",
-                "finalidade": "Complementa a porosidade do substrato. Mistura bem com a casca, mantendo o conjunto leve e com boa passagem de água."
+                "finalidade": "A perlita grossa complementa a estrutura porosa com pouco peso, permitindo a renovação do ar no centro do cachepô quando o esfagno ainda está úmido."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
