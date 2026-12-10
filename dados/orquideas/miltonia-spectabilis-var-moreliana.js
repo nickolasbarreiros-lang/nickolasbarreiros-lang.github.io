@@ -24,7 +24,7 @@ export const miltoniaSpectabilisVarMoreliana = {
     "origem": "Brasil",
     "regiao": "Pernambuco, Alagoas, Bahia e Espírito Santo",
     "habitat": "Epífita de florestas úmidas da Mata Atlântica, entre cerca de 300 e 900 metros de altitude. Vive sobre as árvores, em locais úmidos e com muita claridade, mas protegidos do sol direto e forte.",
-    "clima": "Intermediário a quente · ventilado.",
+    "clima": "Intermediário a quente, com luminosidade filtrada abundante, umidade regular e ventilação junto ao rizoma expansivo.",
     "climaFloracao": "Prefere clima intermediário a quente, boa luminosidade filtrada e ventilação. Pode florescer no litoral e na montanha, com proteção contra temperaturas extremas. A flor surge depois que o pseudobulbo amadurece, por isso mantenha regas e nutrição adequadas durante o crescimento. Não precisa de frio intenso nem de repouso seco. Evite raízes encharcadas e falta de luz, que prejudicam a formação das flores.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -63,10 +63,10 @@ export const miltoniaSpectabilisVarMoreliana = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta as raízes sem formar massa compacta." },
-            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "30%", nota: "umidade", finalidade: "Ajuda a manter umidade regular durante a formação dos brotos." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "25%", nota: "aeração", finalidade: "Favorece a drenagem e a oxigenação das raízes capilares." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "porosidade", finalidade: "Contribui para a estrutura aberta do substrato." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece apoio às raízes delicadas ao longo do rizoma expansivo, permitindo que as novas frentes avancem pela superfície da cuia rasa." },
+            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "30%", nota: "umidade", finalidade: "Os chips pequenos lavados conservam água perto das raízes novas durante a expansão lateral do rizoma, sem exigir uma camada contínua de material retentivo." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "25%", nota: "aeração", finalidade: "A perlita calibrada separa os chips das cascas, mantendo canais de ar próximos às raízes capilares durante as regas regulares da fase vegetativa." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "porosidade", finalidade: "O carvão granulado preserva a drenagem na cuia rasa, evitando que a expansão lateral da touceira ocorra sobre uma camada orgânica compactada e saturada." }
         ],
         alerta: "Evitar vasos fundos, substrato compacto, sombra excessiva e adubação concentrada. Deixar espaço para a frente de crescimento e preservar vários pseudobulbos ao dividir a touceira.",
         notaEvidencia: "MACS 1.1 — revisão documental: Miltonia moreliana (arquivo histórico miltonia-spectabilis-var-moreliana), epífita de rizoma expansivo e raízes capilares, pede vaso raso e largo, umidade regular sem saturação. Suportes plástico vasado 5 estrelas, barro e cachepô madeira 4, placa/tronco 3; notas não homologadas. Receita visual 35% pinus médio + 30% chips coco + 25% perlita de granulometria adequada + 10% carvão = 100%; receitaTexto e itens concordam. Receita principal textual e visual coincidem; duas alternativas qualitativas distintas são apresentadas separadamente. Validar retenção e granulometria para raízes capilares em cuia ventilada; meta até 25 produtores brasileiros específicos não atingida. POWO aceita Miltonia moreliana A.Rich. (1848), com Miltonia spectabilis var. moreliana como sinônimo homotípico; não confundir com Miltonia spectabilis, também aceita. IOSPE registra pseudobulbos bifoliados, inflorescência geralmente uniflora e flores de cerca de 5 cm; publicação acadêmica argentina cita flores de 7–9 cm, indicando variação de dimensões. Orquidário 4 Estações recomenda musgo novo em vaso plástico, e Orquidário Thomes menciona substratos variados com boa drenagem, ambos qualitativos. Experimentos brasileiros de substratos com Miltonia clowesii e híbridos de M. regnellii não comprovam a receita desta espécie. Dois produtores brasileiros específicos qualitativos e zero receitas quantitativas confirmadas nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
