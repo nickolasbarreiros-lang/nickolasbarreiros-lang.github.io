@@ -176,7 +176,7 @@ export const papilionantheTeres = {
   "avaliacoes": {
     "cultivo": 5,
     "raridade": 1,
-    "perfume": null,
+    "perfume": 3,
     "floracao": 3,
     "luminosidade": 5,
     "agua": 4
@@ -386,5 +386,6 @@ export const papilionantheTeres = {
     "montanhaFrio": {
       "texto": "Noites amenas podem beneficiar plantas de origem montana, desde que os dias ofereçam luz suficiente. Proteja de geadas, ventos frios e chuva persistente em períodos de baixa temperatura. Diminua a rega quando a montagem secar lentamente, sem deixar as raízes desidratarem por vários dias."
     }
-  }
+  },
+  "notaAvaliacoesPerfume": "Perfume confirmado pelo IOSPE e Botanical Survey of India (Flora of Madhya Pradesh, vol. 3, p. 86); intensidade 3 provisória, sem medição. https://iospe.ja.bz/papiteres.htm"
 };
