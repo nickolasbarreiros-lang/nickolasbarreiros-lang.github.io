@@ -8,11 +8,11 @@ export const maxillariaJenischiana = {
   "origem": "Colômbia e Venezuela",
   "regiao": "Andes colombianos e noroeste da Venezuela",
   "habitat": "Epífita com pseudobulbos de ambientes tropicais úmidos. Na Colômbia, há registros andinos entre 1.000 e 1.500 metros de altitude. Essa faixa não representa necessariamente toda a distribuição da espécie.",
-  "descricao": "A Maxillaria jenischiana é uma orquídea epífita das florestas tropicais úmidas da Colômbia e da Venezuela. Seus pseudobulbos armazenam recursos que auxiliam a planta durante o desenvolvimento de novos crescimentos. As flores vermelhas são um importante traço de identificação, especialmente porque outras orquídeas foram divulgadas durante décadas com o mesmo nome. Seu ambiente natural sugere cultivo protegido do calor excessivo, com claridade filtrada e umidade regular. A planta merece atenção especial na identificação, pois descrições antigas de exemplares brasileiros com flores amarelas não correspondem necessariamente à verdadeira espécie. O tamanho das flores e o porte adulto ainda precisam de confirmação.",
+  "descricao": "A Maxillaria jenischiana é uma orquídea epífita das florestas tropicais úmidas da Colômbia e da Venezuela. Seus pseudobulbos armazenam recursos que auxiliam a planta durante o desenvolvimento de novos crescimentos. A identificação merece atenção porque outras orquídeas foram divulgadas durante décadas com o mesmo nome. Uma revisão taxonômica descreve flores vermelhas, enquanto a fotografia apresentada pelo Kew mostra uma flor amarela. Essa divergência ainda não foi esclarecida. Seu ambiente natural sugere cultivo protegido do calor excessivo, com claridade filtrada e umidade regular. O tamanho das flores, o porte adulto e a época de floração ainda precisam de confirmação.",
   "caracteristicas": [
     "Hábito epífita",
     "Presença de pseudobulbos",
-    "Flores vermelhas",
+    "Coloração floral em revisão",
     "Origem andina colombiana",
     "Ocorrência no noroeste venezuelano",
     "Ambiente tropical úmido"
@@ -28,7 +28,7 @@ export const maxillariaJenischiana = {
     "horario": "Somente início da manhã",
     "observacoes": "Ofereça claridade filtrada, começando com sombreamento entre 60% e 70% e ajustando conforme a resposta da planta. Evite que folhas e pseudobulbos aqueçam excessivamente sob o sol. Crescimentos fracos associados a folhas muito escuras podem sugerir iluminação insuficiente. Manchas secas após aumento de exposição pedem redução da intensidade luminosa. Faça mudanças graduais, especialmente após adquirir uma planta cultivada em condições diferentes. Em dias quentes, combine proteção luminosa com circulação de ar, sem manter a planta em sombra profunda."
   },
-  "floracao": "As flores vermelhas distinguem a verdadeira Maxillaria jenischiana de espécies que receberam esse nome incorretamente. A época de floração em cultivo brasileiro ainda não está determinada. Também faltam informações seguras sobre perfume, tamanho, quantidade de flores por haste e duração. Registre as florações do seu exemplar para acompanhar sua resposta às condições locais de cultivo.",
+  "floracao": "A coloração floral permanece em revisão: uma publicação taxonômica descreve flores vermelhas, enquanto a galeria do Kew apresenta uma flor amarela. Há relatos de floração no outono e inverno, mas as referências incluem identificações historicamente confundidas com outra espécie. Por isso, ainda não é possível indicar meses seguros, tamanho das flores, perfume, duração ou quantidade de flores por haste.",
   "rega": "Regue abundantemente, permitindo que a água atravesse o substrato e saia pelas aberturas do recipiente. Por sua origem em ambientes tropicais úmidos, recomenda-se evitar períodos prolongados de desidratação. Aguarde a redução da umidade superficial antes de realizar nova rega, sem deixar o substrato completamente seco por vários dias. Durante o desenvolvimento dos brotos, mantenha a hidratação mais regular. No verão, prefira regar no final da tarde; no inverno e nos dias frios, pela manhã. Evite deixar água acumulada entre as bainhas e os brotos durante a noite. Em períodos chuvosos, reduza a frequência conforme a umidade do substrato.",
   "adubacao": "<strong>🌿 Orgânica:</strong> Bokashi ou Himitsu, uma colher de chá rasa para vaso de aproximadamente 500 mL, em porta-adubo afastado dos brotos. Renovar a cada três meses.\n<strong>🧪 Mineral / Liberação lenta:</strong> FORTH Cote 15-09-12 5M, proposta de 4 g por vaso adequado, afastado das raízes; reduzir em recipientes pequenos.\n<strong>💧 Foliar / Líquido:</strong> FORTH 20-20-20, inicialmente 1 g (½ colher de café rasa) por litro, a cada 15 dias durante o crescimento. Hidrate previamente e aplique na face inferior das folhas.\n<strong>🌱 Bioestimulantes / Raízes:</strong> SeaCrop 1 mL/L a cada 15 dias ou Rootex 0,5 g/L a cada 30 dias. Não utilizar simultaneamente nem somar doses integrais de adubos.",
   "suporte": [
@@ -199,7 +199,7 @@ export const maxillariaJenischiana = {
     "nome": "Maxillaria jenischiana",
     "statusTaxonomico": "Nome aceito pelo POWO/Kew",
     "sinonimosPrincipais": "Ornithidium jenischianum Rchb.f.; Chelyella jenischiana (Rchb.f.) Szlach. & Sitko",
-    "morfologiaDimensoes": "Epífita com pseudobulbos; flores vermelhas segundo Blanco (2008). Dimensões não confirmadas.",
+    "morfologiaDimensoes": "Epífita com pseudobulbos. Blanco (2008) descreve flores vermelhas; imagem do Kew mostra flor amarela, sem identidade individual reconciliada com o tipo. Dimensões e fenologia não confirmadas.",
     "habitatAltitudeClima": "Epífita com pseudobulbos de ambientes tropicais úmidos. Na Colômbia, há registros andinos entre 1.000 e 1.500 metros de altitude. Essa faixa não representa necessariamente toda a distribuição da espécie.",
     "distribuicaoGeografica": "Andes colombianos e noroeste da Venezuela",
     "cultivoPremiacao": "Recomendações provisórias inferidas do habitat; sem ensaios específicos confirmados.",
@@ -208,7 +208,10 @@ export const maxillariaJenischiana = {
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155110-2",
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155110-2/general-information",
       "https://www.ipni.org/n/155110-2",
-      "https://www.researchgate.net/publication/232675147_On_Maxillaria_bomboizensis_and_Camaridium_carinatum_Orchidaceae"
+      "https://www.researchgate.net/publication/232675147_On_Maxillaria_bomboizensis_and_Camaridium_carinatum_Orchidaceae",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155110-2/images",
+      "https://www.orchidspecies.com/maxjenischiana.htm",
+      "https://doi.org/10.2478/v10119-012-0017-2"
     ]
   },
   "dificuldade": "Não avaliada",
@@ -222,10 +225,10 @@ export const maxillariaJenischiana = {
   },
   "selosCultivo": {
     "rega": {
-      "nivel": "Regular"
+      "nivel": "moderada"
     },
     "climaFloracao": {
-      "faixa": "Intermediário (provisório)"
+      "faixa": "intermediario"
     }
   }
 };
