@@ -27,8 +27,8 @@ export const speckliniaGrobyi = {
     "descricao": "Uma micro-orquídea para observar de perto! Specklinia grobyi forma pequenas touceiras de folhas firmes, sem pseudobulbos evidentes, e produz hastes racemosas delicadas, frequentemente mais longas que as folhas. Suas flores diminutas podem abrir sucessivamente e variar de tonalidade conforme a população. A espécie ocorre do sul do México à América do Sul tropical, em ambientes florestais diversos, inclusive locais úmidos e sombreados. Essa distribuição ampla não significa que todos os exemplares tolerem as mesmas temperaturas. Em cultivo, a montagem em placa pequena valoriza o hábito epífito e mantém as raízes finas ventiladas, desde que recebam umidade frequente sem permanecer abafadas.",
     "origem": "América Tropical",
     "regiao": "México · América Central · América do Sul tropical",
-    "habitat": "Epífita · florestas diversas · ~60–3.200 m.",
-    "clima": "Ampla faixa térmica · prefere umidade e ventilação.",
+    "habitat": "Pequena epífita de diferentes formações florestais, com ampla faixa altitudinal registrada, aproximadamente entre 60 e 3.200 metros. Cresce sobre suportes arbóreos, onde as raízes recebem umidade e permanecem expostas à circulação de ar.",
+    "clima": "Ampla tolerância térmica conforme a procedência, com umidade regular, luz filtrada e ventilação sem desidratação prolongada.",
     "climaFloracao": "Adapta-se a diferentes altitudes, mas a resposta ao calor varia conforme a procedência. Pode florescer no litoral e na montanha quando recebe sombra luminosa, umidade frequente e excelente ventilação. Mantenha as raízes arejadas e evite tanto a seca prolongada quanto o encharcamento. Não precisa de repouso seco nem de choque térmico. Crescimento contínuo favorece flores em diferentes épocas.",
     "iluminacao": {
         "sombrite": "60% a 70%",
@@ -67,8 +67,8 @@ export const speckliniaGrobyi = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "65%", nota: "umidade", finalidade: "Mantém reserva hídrica quando usado sem compressão." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "35%", nota: "aeração", finalidade: "Amplia espaços de ar e reduz saturação da mistura." }
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "65%", nota: "umidade", finalidade: "O esfagno de fibra longa solto conserva água junto às raízes diminutas, compensando a evaporação do recipiente mínimo sem formar uma massa compacta sobre a planta." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "35%", nota: "aeração", finalidade: "A perlita grossa mantém espaços livres entre as fibras de esfagno, favorecendo a oxigenação das raízes quando a umidade ambiental prolonga a secagem." }
         ],
         alerta: "Evitar sol direto, calor abafado, vasos grandes, esfagno comprimido e secagem completa por vários dias. Regar preferencialmente pela manhã e permitir secagem superficial rápida na placa.",
         notaEvidencia: "MACS 1.1: POWO aceita Specklinia grobyi como epífita de ampla distribuição; estudo florístico da região do Golfo Dulce registra ocorrência em florestas úmidas. Roehampton Orchids (Canadá) recomenda placa ou recipiente com esfagno/casca fina, sem proporções; Isle of Portland Orchids (Reino Unido) relata cultivo montado e regas diárias, mais frequentes em seca, sem ensaio comparativo. Canadian Orchid Congress recomenda, genericamente para Pleurothallidinae, vasos mínimos, meio drenante com alguma retenção e ventilação. Receita alternativa 65% esfagno solto + 35% perlita grossa NÃO HOMOLOGADA: não foram localizados ensaios ou produtores brasileiros com receita quantitativa específica nesta passagem. As duas alternativas não possuem percentuais publicados. Estrelas são estimativas; soma visual de 100% não comprova homologação científica."
