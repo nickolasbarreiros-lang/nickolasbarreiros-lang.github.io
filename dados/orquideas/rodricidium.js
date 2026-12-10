@@ -26,8 +26,8 @@ export const rodricidium = {
     "descricao": "Rodricidium é o nome usado para híbridos que combinam Oncidium e Rodriguezia. Em vez de representar uma única planta de características fixas, reúne cruzamentos que podem variar bastante, mas geralmente conservam crescimento simpodial, pseudobulbos comprimidos e hastes arqueadas com muitas flores. A influência de Rodriguezia costuma favorecer porte mais compacto e raízes finas, enquanto Oncidium pode acrescentar vigor, ramificação e maior diversidade de cores. No cultivo, o ponto em comum mais importante é simples: água regular durante o crescimento, mas sempre com bastante ar nas raízes e substrato que não permaneça encharcado.",
     "origem": "Híbrido horticultural",
     "regiao": "Sem distribuição natural · híbrido Oncidium × Rodriguezia",
-    "habitat": "Sem habitat natural; comportamento predominantemente epífito.",
-    "clima": "Intermediário a quente; úmido e ventilado.",
+    "habitat": "Grupo de híbridos horticulturais de Oncidium e Rodriguezia, sem habitat natural próprio. O comportamento predominantemente epífito orienta o cultivo em suportes ventilados, com disponibilidade de água ajustada às características de cada exemplar.",
+    "clima": "Intermediário a quente como referência de cultivo, com umidade regular, luz filtrada e ventilação junto às raízes.",
     "climaFloracao": "Este híbrido prefere clima quente a intermediário, boa luminosidade filtrada e ventilação. Pode florescer no litoral e na montanha, desde que protegido do frio intenso. Novos pseudobulbos maduros e raízes saudáveis favorecem a formação das hastes, que podem surgir mais de uma vez ao ano. Mantenha regas regulares durante o crescimento e boa drenagem. Não precisa de repouso seco rigoroso.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -66,10 +66,10 @@ export const rodricidium = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta as raízes e mantém porosidade." },
-            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "30%", nota: "umidade", finalidade: "Ajuda a manter hidratação entre regas." },
-            { asset: "perlita", nome: "Perlita grossa compatível com o recipiente", proporcao: "25%", nota: "aeração", finalidade: "Facilita secagem e oxigenação." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "10%", nota: "drenagem", finalidade: "Contribui para a estrutura aberta." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece ancoragem às raízes dos híbridos no cachepô vazado, mantendo espaços livres durante a formação de novos crescimentos conforme o exemplar cultivado." },
+            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "30%", nota: "umidade", finalidade: "Os chips médios preparados conservam água junto às raízes ativas, compensando a evaporação do cachepô sem impor a mesma frequência de irrigação a todos os híbridos." },
+            { asset: "perlita", nome: "Perlita grossa compatível com o recipiente", proporcao: "25%", nota: "aeração", finalidade: "A perlita grossa separa os chips das cascas, favorecendo a oxigenação do cachepô durante as regas ajustadas à resposta radicular de cada exemplar." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "10%", nota: "drenagem", finalidade: "O carvão médio preserva canais de drenagem entre os componentes orgânicos, permitindo ajustar a hidratação dos diferentes híbridos sem manter o recipiente continuamente saturado." }
         ],
         alerta: "Evitar sombra profunda, vasos grandes, encharcamento, seca prolongada e enterro do rizoma. Replantar preferencialmente na emissão de novas raízes.",
         notaEvidencia: "MACS 1.1 — Rodricidium é notogênero híbrido Oncidium × Rodriguezia, sem grex/parentais específicos identificados. Cachepô de Madeira pequeno e vazado é suporte sugerido, com estrelas dos suportes não atribuídas por ausência de avaliação individual fundamentada. Receita visual e textual coincidem: 35% pinus médio + 30% chips coco médios preparados + 25% perlita grossa compatível com recipiente + 10% carvão vegetal médio = 100%. Duas alternativas qualitativas sem percentuais; somente a receita principal é quantificada. Não são a origem dos percentuais visuais. Secagem em 1–2 dias é contextual, não universal. Sem identificação do grex, ensaio quantitativo ou consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS. ERRATA MACS 1.1 (2026-11-04): duas misturas alternativas sem percentuais; somente a principal totaliza 100%. Materiais escolhidos por adequação horticultural, não por disponibilidade de assets. Revisão corretiva aprovada na execução Chromium 41836563703; alterações posteriores exigem nova validação."
