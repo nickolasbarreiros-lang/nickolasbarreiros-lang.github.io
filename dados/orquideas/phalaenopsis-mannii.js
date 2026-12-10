@@ -208,7 +208,7 @@ export const phalaenopsisMannii = {
     "origem": "Himalaia Oriental e sul da China",
     "regiao": "Nepal · Assam · Myanmar · Vietnã · Yunnan",
     "habitat": "Epífita de florestas úmidas e sombreadas, junto a rios e córregos, do leste do Himalaia ao sul da China e Vietnã. Cresce sobre árvores de casca áspera, entre cerca de 500 e 1.500 metros de altitude.",
-    "clima": "Quente a ameno · úmido · inverno mais seco.",
+    "clima": "Quente a ameno, com luz filtrada, umidade regular e redução moderada das chuvas no inverno.",
     "climaFloracao": "Prefere clima quente a intermediário, boa umidade e ventilação. Pode florescer no litoral e na montanha, mas plantas de regiões mais altas podem preferir noites amenas. No período de crescimento, mantenha raízes ativas e regas regulares. Quando a atividade diminuir, espace moderadamente as regas para acompanhar a estação mais seca, sem desidratar a planta. Noites um pouco mais frescas podem favorecer as hastes.",
     "iluminacao": {
         "sombrite": "65% a 80%",
@@ -250,10 +250,10 @@ export const phalaenopsisMannii = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Apoia raízes e mantém espaços de ar." },
-            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "30%", nota: "umidade", finalidade: "Contribui para hidratação regular sem saturar a mistura." },
-            { asset: "brita-fina", nome: "Brita pequena limpa e sem pó", proporcao: "25%", nota: "aeração", finalidade: "Fornece estrutura mineral e drenagem, desde que limpa e sem pó." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "10%", nota: "porosidade", finalidade: "Ajuda a preservar a estrutura aberta." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece pontos de fixação às raízes da epífita pendente, mantendo espaços livres no cesto que substitui a montagem sobre casca áspera." },
+            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "30%", nota: "umidade", finalidade: "Os chips médios preparados conservam água junto às raízes durante o crescimento, compensando a evaporação do cesto sem impedir a redução moderada das regas no inverno." },
+            { asset: "brita-fina", nome: "Brita pequena limpa e sem pó", proporcao: "25%", nota: "aeração", finalidade: "A brita pequena lavada fornece apoio mineral às raízes e estabilidade ao recipiente, mantendo espaços livres para escoamento sem acumular pó junto à planta." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "10%", nota: "porosidade", finalidade: "O carvão médio separa os chips das cascas, preservando canais de ar quando a umidade das condições florestais retarda a secagem do suporte." }
         ],
         alerta: "Evitar água acumulada na coroa, sol forte, vasos abafados e substrato permanentemente molhado no inverno. Não cortar hastes ainda verdes; reduzir regas apenas moderadamente na estação mais seca.",
         notaEvidencia: "MACS 1.1 — revisão documental: Phalaenopsis mannii é epífita levemente pendente, de raízes ventiladas, com umidade no crescimento e inverno moderadamente mais seco. Placa/tronco com pequena almofada de esfagno de fibra longa solto é suporte principal; estrelas dos suportes permanecem sem atribuição por ausência de classificação técnica individual fundamentada. Receita visual alternativa para vaso vasado/cesto: 35% pinus médio + 30% chips coco médios preparados + 25% brita pequena limpa e sem pó + 10% carvão vegetal médio = 100%; receitaTexto e itens concordam. Duas alternativas qualitativas sem percentuais; somente a receita principal é quantificada. Não há demonstração experimental de superioridade. Preservar hastes verdes, evitar água na coroa e observar secagem sem repouso seco severo. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS ERRATA MACS 1.1 (2026-11-04): duas misturas alternativas sem percentuais; somente a principal totaliza 100%. Materiais escolhidos por adequação horticultural, não por disponibilidade de assets. Revisão corretiva validada em Chromium na execução 41836176480; alterações posteriores exigem nova validação.",
