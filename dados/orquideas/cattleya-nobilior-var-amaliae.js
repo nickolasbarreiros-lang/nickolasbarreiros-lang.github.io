@@ -259,5 +259,6 @@ export const cattleyaNobiliorVarAmaliae = {
         rega: { nivel: "sazonal", regime: "repouso-seco" },
         climaFloracao: { faixa: "quente" }
     },
-
+    avaliacoes: { cultivo: 2, floracao: 4, perfume: 5, luminosidade: 5, agua: 2, raridade: 4 },
+    notaAvaliacoes: "AOS e IOSPE documentam perfume intenso; Flora do Brasil confirma 1–3 flores e variedade de floração tardia. Luz alta e repouso sazonal fundamentados no habitat; cultivo e água são notas editoriais, raridade comercial provisória. https://iospe.ja.bz/cattwalkerianavarnobilior.htm ; https://monografiasfloradobrasil.jbrj.gov.br/cattleya.pdf ; https://www.aos.org/orchids/articles/cattleya-hunting-in-brazil"
 };
