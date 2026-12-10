@@ -52,10 +52,10 @@ export const sophronitisCernua = {
         receitaTexto: "Mistura-base sugerida: 40% casca de pinus grossa + 30% carvão vegetal + 20% brita pequena + 10% casca de macadâmia.",
         perfil: ["Raízes muito aeradas", "Secagem rápida", "Alta luminosidade", "Boa tolerância ao calor", "Vaso mínimo"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "40%", nota: "estrutura", finalidade: "A casca de pinus oferece apoio às raízes e conserva alguma umidade, mantendo espaços de ar quando utilizada em partículas adequadas." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "O carvão vegetal ajuda a manter a estrutura aberta e facilita a circulação de ar. Utilize material limpo e sem resíduos de combustão." },
-            { asset: "brita-fina", nome: "Brita pequena", proporcao: "20%", nota: "drenagem", finalidade: "A brita pequena dá estabilidade ao vaso e facilita a drenagem entre as partículas. Lave antes do uso e evite acúmulo de calor." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "10%", nota: "estrutura complementar", finalidade: "A casca de macadâmia complementa a estrutura da mistura e oferece apoio às raízes, com pequena reserva de umidade entre regas." }
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "40%", nota: "estrutura", finalidade: "O pinus grosso oferece pontos de fixação à pequena touceira, conservando alguma água sem impedir a secagem rápida característica dos suportes arbóreos ou rochosos expostos." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "30%", nota: "aeração", finalidade: "O carvão granulado separa as cascas da brita, preservando canais de ar no vaso pequeno durante regas frequentes em condições de elevada luminosidade." },
+            { asset: "brita-fina", nome: "Brita pequena", proporcao: "20%", nota: "drenagem", finalidade: "A brita pequena lavada oferece apoio mineral e estabilidade ao recipiente, exigindo atenção ao aquecimento das partículas quando a planta recebe luminosidade elevada." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "10%", nota: "estrutura complementar", finalidade: "A macadâmia complementa a ancoragem das raízes da miniatura, mantendo espaços livres entre as partículas e pequena reserva hídrica durante a formação dos brotos." }
         ],
         alerta: "Evite vasos grandes, substrato compactado e esfagno apertado ao redor das raízes. Em dias quentes, acompanhe a secagem para não desidratar a miniatura. Se optar por montagem em madeira, ajuste as regas à exposição e à umidade do ambiente."
     },
