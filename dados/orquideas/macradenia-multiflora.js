@@ -31,7 +31,7 @@ export const macradeniaMultiflora = {
     origem: "América do Sul",
     regiao: "Brasil (Norte · Centro-Oeste · Sudeste · Sul) · Paraguai",
     habitat: "Epífita de matas densas e secundárias, matas ciliares e formações úmidas ligadas ao Cerrado e à floresta tropical. Ocorre desde terras baixas até cerca de 1.000 metros de altitude, conforme a região.",
-    clima: "Intermediário a quente · úmido · boa circulação de ar.",
+    clima: "Intermediário a quente, com umidade regular, luminosidade filtrada e circulação de ar ao redor das raízes.",
 
     climaFloracao: "Gosta de clima quente a intermediário, umidade regular e boa ventilação. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Mantenha luz filtrada, raízes ativas e regas regulares ao longo do ano. Plantas bem estabelecidas podem produzir novas hastes e repetir a floração. Não precisa de repouso seco nem de noites muito frias para formar flores.",
 
@@ -82,9 +82,9 @@ export const macradeniaMultiflora = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "45%", nota: "estrutura e umidade", finalidade: "Oferece apoio radicular e umidade moderada sem compactação." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "30%", nota: "aeração", finalidade: "Amplia espaços de ar e drenagem." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "porosidade", finalidade: "Mantém estrutura aberta e drenante." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "45%", nota: "estrutura e umidade", finalidade: "O pinus médio oferece pontos de fixação às raízes da epífita no cachepô suspenso, conservando alguma água sem comprometer a ventilação dos suportes arbóreos." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "30%", nota: "aeração", finalidade: "A perlita grossa separa os fragmentos de casca, favorecendo a oxigenação das raízes quando o ambiente sombreado e úmido retarda a secagem do recipiente." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "porosidade", finalidade: "O carvão granulado preserva canais de drenagem no cachepô pequeno, mantendo espaços livres durante regas frequentes em condições semelhantes às das matas ciliares." }
         ],
         alerta: "Evitar sol direto forte, seca prolongada em montagem, substrato encharcado e repouso seco intenso. Deixar a haste floral pender livremente.",
         notaEvidencia: "MACS 1.1 — revisão documental: Orquídeas & Cia tem página específica com meia-sombra sem sol direto, rega frequente e opções de pinus, esfagno ou tronco (https://www.orquideacia.com.br/macradenia-multiflora). As referências anteriores a outros produtores não foram reconfirmadas nesta passagem e não são contadas como receitas verificadas. POWO aceita Macradenia multiflora e o sinônimo Trichopilia multiflora, com distribuição Brasil e Paraguai. Não há validação publicada nesta passagem para a receita visual 45% pinus médio + 30% perlita grossa + 25% carvão = 100%. Receita principal 45% pinus + 30% perlita + 25% carvão coincide com o visual; pinus, esfagno e perlita são apenas uma alternativa qualitativa sem percentuais. Cachepô suspenso 5 estrelas, placa e vasos 4: plausibilidade pela haste pendente, sem ensaio comparativo. Percentuais e estrelas NÃO HOMOLOGADOS; meta de até 25 produtores não atingida. Receita principal, duas alternativas e demais campos preservados nesta revisão documental."
