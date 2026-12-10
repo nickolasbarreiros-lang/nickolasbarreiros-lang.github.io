@@ -260,5 +260,7 @@ export const zygopetalumMaculatum = {
     selosCultivo: {
         rega: { nivel: "frequente" },
         climaFloracao: { faixa: "ameno" }
-    }
+    },
+    avaliacoes: { cultivo: 2, floracao: 4, perfume: 4, luminosidade: 3, agua: 5, raridade: 3 },
+    notaAvaliacoes: "IOSPE e Smithsonian documentam 8–12 flores perfumadas e habitat úmido de altitude. Cultivo 2 considera dificuldade em clima quente; água 5 e luz 3 são inferências horticulturais; perfume 4 é estimativa de intensidade, raridade 3 provisória sem levantamento comercial. Fontes: https://www.orchidspecies.com/zygmaculatum.htm ; http://n2t.net/ark:/65665/ax79cf5b214-773b-461d-a9dd-1fce82ca94b8"
 };
