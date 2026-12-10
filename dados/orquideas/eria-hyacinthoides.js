@@ -69,7 +69,7 @@ export const eriaHyacinthoides = {
         "titulo": "Substrato ideal",
         "contexto": "Receita para cultivo em vaso ou recipiente",
         "resumo": "Composição proposta para equilibrar a umidade necessária com oxigenação e drenagem das raízes.",
-        "justificativa": "Esta orquídea se beneficia de cachepô raso e ventilado, com umidade regular e boa circulação de ar junto às raízes. A casca de pinus oferece apoio, o esfagno solto conserva umidade e o carvão e a perlita mantêm a mistura aberta. Observe a secagem no centro do recipiente para ajustar as regas e evite compactar o esfagno. Renove o material degradado.",
+        "justificativa": "Eria hyacinthoides cresce sobre árvores ou rochas em florestas úmidas, condição que favorece um cachepô raso com raízes ventiladas e reserva hídrica moderada. O pinus oferece ancoragem, enquanto o esfagno solto reduz a secagem brusca das raízes. O carvão e a perlita preservam canais de ar entre os componentes. Nas procedências montanas, temperaturas mais baixas podem retardar a evaporação, exigindo atenção à umidade no centro do recipiente.",
         "receitaTexto": "55% casca de pinus média + 20% esfagno solto + 15% carvão vegetal pequeno + 10% perlita grossa.",
         "perfil": [
             "Raízes finas",
