@@ -22,8 +22,8 @@ export const mediocalcarDecoratum = {
     "descricao": "Uma pequena joia das montanhas da Nova Guiné! Esta micro-orquídea forma tapetes compactos de folhas carnosas e produz flores de apenas cerca de 6 mm, em formato de sininho, com cores que lembram pequenos doces alaranjados e amarelos. Apesar da aparência delicada, pode ocorrer numa faixa ampla de temperaturas; o ponto realmente importante é reproduzir seu ambiente montano úmido, sombreado e muito arejado. No litoral quente, o desafio é evitar noites abafadas e manter as raízes finas úmidas sem deixá-las sufocadas. As flores ficam próximas à folhagem e surpreendem pela forma arredondada e pelas cores contrastantes. O crescimento em pequenas touceiras valoriza suportes nos quais suas estruturas possam ser vistas de perto.",
     "origem": "Nova Guiné",
     "regiao": "Nova Guiné · regiões montanas",
-    "habitat": "Floresta montana úmida · 900–2.500 m.",
-    "clima": "Intermediário a fresco · úmido e ventilado.",
+    "habitat": "Associada a florestas montanas úmidas, entre aproximadamente 900 e 2.500 metros de altitude. A pequena planta cresce em condições de umidade frequente, com temperaturas influenciadas pela altitude e circulação de ar.",
+    "clima": "Intermediário a fresco, com umidade regular, luz filtrada e ventilação sem desidratação prolongada das raízes.",
     "climaFloracao": "Prefere clima intermediário a fresco, umidade elevada e noites amenas. A montanha oferece condições mais favoráveis à floração; no litoral quente, o calor noturno prolongado pode impedir a formação dos botões. Mantenha luz filtrada, boa ventilação e raízes hidratadas durante todo o ano. Não faça repouso seco. Touceiras maduras e temperaturas mais frescas favorecem a produção das pequenas flores.",
     "iluminacao": {
         "sombrite": "70% a 80%",
@@ -53,14 +53,14 @@ export const mediocalcarDecoratum = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para recipiente raso",
         resumo: "Mistura leve, úmida e muito aerada, adequada a uma micro-orquídea montana de crescimento em tapete.",
-        justificativa: "Mediocalcar decoratum ocorre em florestas montanas úmidas da Nova Guiné, entre aproximadamente 900 e 2.500 m. O cultivo deve evitar tanto a secagem completa quanto a saturação sem ar.",
+        justificativa: "Mediocalcar decoratum é uma miniatura de ambientes montanos úmidos, cuja pequena estrutura radicular requer disponibilidade regular de água sem saturação. O pinus fino oferece apoio, enquanto o esfagno solto conserva umidade junto às raízes. O carvão e a macadâmia mantêm espaços livres entre os componentes mais retentivos. Em recipiente proporcional ao porte da planta, ajuste as regas à evaporação mais lenta durante períodos frescos.",
         receitaTexto: "Mistura-base sugerida: 40% casca de pinus fina + 25% esfagno solto + 20% carvão vegetal + 15% casca de macadâmia.",
         perfil: ["Micro-orquídea", "Crescimento em tapete", "Umidade constante", "Clima ameno a fresco", "Alta ventilação"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "40%", nota: "estrutura", finalidade: "Forma uma base leve e porosa para raízes pequenas." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "25%", nota: "umidade estável", finalidade: "Mantém umidade entre regas sem compactar quando usado solto." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "Mantém canais de ar na mistura úmida." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "15%", nota: "estrutura + drenagem", finalidade: "Evita que a mistura fina forme um núcleo compacto." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "40%", nota: "estrutura", finalidade: "O pinus fino oferece apoio às raízes pequenas da miniatura, mantendo espaços livres no recipiente durante as regas frequentes em condições de floresta montana." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "25%", nota: "umidade estável", finalidade: "O esfagno solto conserva água junto às raízes superficiais, compensando a ventilação do suporte sem formar uma massa saturada durante as noites mais frescas." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "O carvão granulado separa as fibras de esfagno das cascas, preservando canais de ar quando a umidade elevada retarda a evaporação no recipiente." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "15%", nota: "estrutura + drenagem", finalidade: "A macadâmia triturada complementa a estrutura do pinus fino, mantendo espaços livres para a expansão da pequena planta sem adensar a mistura úmida." }
         ],
         alerta: "Use água de boa qualidade e evite secagem completa. Em clima quente, o desafio principal é manter as raízes frescas e oxigenadas."
     },
