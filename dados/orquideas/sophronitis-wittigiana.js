@@ -59,7 +59,7 @@ export const sophronitisWittigiana = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cultivo em recipiente",
         resumo: "Mistura muito aerada, com pequena reserva de umidade e baixa massa térmica.",
-        justificativa: "A espécie cresce sobre árvores musgosas de florestas serranas úmidas; no vaso, a prioridade é preservar oxigênio nas raízes sem permitir desidratação prolongada.",
+        justificativa: "Sophronitis wittigiana cresce sobre árvores musgosas das florestas serranas úmidas do Espírito Santo. O pinus médio oferece ancoragem às raízes, enquanto o carvão e a brita preservam espaços livres e favorecem o escoamento. O esfagno solto conserva água junto às raízes expostas, compensando a ventilação do recipiente. Ajuste a irrigação à evaporação mais lenta em noites frescas, sem compactar os materiais nem encobrir o rizoma.",
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus média + 25% carvão vegetal + 20% brita pequena + 10% esfagno solto.",
         perfil: ["Raízes epífitas finas", "Alta aeração", "Secagem rápida", "Umidade ambiental alta", "Vaso pequeno"],
         itens: [
