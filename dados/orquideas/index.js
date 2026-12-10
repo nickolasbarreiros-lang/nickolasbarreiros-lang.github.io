@@ -2,6 +2,7 @@ import { maxillariaImbricata } from "./maxillaria-imbricata.js";
 import { miltoniaFlavescens } from "./miltonia-flavescens.js";
 import { dendrobiumAphyllum } from "./dendrobium-aphyllum.js";
 import { papilionantheTeres } from "./papilionanthe-teres.js";
+import { maxillariaJenischiana } from "./maxillaria-jenischiana.js";
 import { maxillariaJohannis } from "./maxillaria-johannis.js";
 import { cattleyaAmethystoglossaVarAurea } from "./cattleya-amethystoglossa-var-aurea.js";
 import { epidendrumSecundum } from "./epidendrum-secundum.js";
@@ -161,6 +162,7 @@ import { dendrobiumSpectabile } from "./dendrobium-spectabile.js";
 import { aeridesOdorata } from "./aerides-odorata.js";
 import { anathallisSclerophylla } from "./anathallis-sclerophylla.js";
 export const orquideas = [
+    maxillariaJenischiana,
     maxillariaJohannis,
     anathallisSclerophylla,
     aeridesOdorata,
