@@ -24,8 +24,8 @@ export const bulbophyllumFalcatum = {
     ],
     descricao: "Difícil confundir esta orquídea quando ela floresce! Bulbophyllum falcatum é famoso pela inflorescência larga, achatada e ondulada, que lembra uma lâmina ou pequena foice. Em suas duas laterais alinham-se numerosas flores diminutas, geralmente com até cerca de 1,2 cm, criando um conjunto muito mais impressionante do que cada flor isoladamente. As cores variam bastante, passando por verdes, amarelos, creme, vermelho e púrpura conforme a planta e a procedência.\n\nÉ uma espécie africana de ampla distribuição, encontrada em diferentes tipos de floresta tropical e em uma faixa considerável de altitude. Seu crescimento rastejante pede espaço horizontal, e a inflorescência precisa ficar livre para se desenvolver sem encostar na borda do vaso — detalhe simples que faz grande diferença para apreciar plenamente sua floração tão peculiar.",
     origem: "África Tropical",
-    regiao: "África Ocidental ao sudoeste do Quênia",
-    habitat: "Epífita de florestas africanas de baixa altitude e ambientes submontanos. Cresce sobre árvores, com rizoma rastejante e raízes superficiais. Em cultivo, essa forma de crescimento pede espaço lateral, umidade regular e boa circulação de ar.",
+    regiao: "África tropical ocidental e central, estendendo-se até Uganda e sudoeste do Quênia",
+    habitat: "Epífita de florestas tropicais úmidas africanas, onde cresce sobre troncos e ramos. Seu rizoma rastejante ocupa lateralmente o suporte, com pseudobulbos expostos e raízes superficiais que recebem água das chuvas e permanecem em contato com o ar.",
     clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar junto às raízes.",
     climaFloracao: "Gosta de clima quente a intermediário, com umidade constante e boa ventilação. Pode florescer no litoral e na montanha, desde que fique protegido do frio intenso. A formação de pseudobulbos maduros e a luz filtrada ajudam na floração. No período mais fresco, diminua um pouco as regas se o suporte demorar a secar, mas não deixe a planta passar por seca prolongada.",
     iluminacao: {
