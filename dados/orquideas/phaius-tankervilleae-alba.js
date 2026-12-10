@@ -27,8 +27,8 @@ export const phaiusTankervilleaeAlba = {
     "descricao": "Uma gigante elegante entre as orquídeas terrestres! Esta forma alba chama atenção pelas folhas largas e plissadas e pelas hastes altas, que podem ultrapassar 1 metro e carregar flores grandes, claras e muito vistosas. No habitat, a espécie aparece em áreas úmidas, baixadas e florestas montanas de grande parte da Ásia tropical e subtropical até o Pacífico. É uma planta vigorosa, que responde muito bem quando recebe espaço para as raízes, água regular e nutrição constante durante a fase de crescimento. As flores podem alcançar cerca de 11,5 cm e a forma clara perde grande parte da pigmentação púrpura típica, destacando tons creme, branco e amarelo-esverdeado.",
     "origem": "Ásia tropical/subtropical ao Pacífico",
     "regiao": "Ásia oriental e Sudeste Asiático · Pacífico",
-    "habitat": "Baixadas úmidas e matas · até ~1.300 m.",
-    "clima": "Quente a ameno · úmido · meia-sombra.",
+    "habitat": "Como a espécie típica, esta forma alba é terrestre e está associada a baixadas úmidas e ambientes florestais, com referências até aproximadamente 1.300 metros de altitude. Cresce em locais com disponibilidade regular de água.",
+    "clima": "Quente a ameno, com umidade regular, meia-sombra e circulação de ar junto à folhagem.",
     "climaFloracao": "Gosta de clima quente a intermediário, meia-sombra e substrato úmido, porém arejado. Pode florescer no litoral e na montanha, com proteção contra frio intenso. Regue e adube bem enquanto folhas e pseudobulbos crescem, pois a floração depende dessas reservas. Depois da maturação, reduza moderadamente as regas se o crescimento desacelerar. Não precisa de repouso seco severo para produzir hastes.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -67,10 +67,10 @@ export const phaiusTankervilleaeAlba = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "fibra-coco", nome: "Fibra de coco grossa preparada", proporcao: "30%", nota: "umidade", finalidade: "Ajuda a manter umidade regular na zona radicular." },
-            { asset: "chips-coco", nome: "Chips de coco pequenos preparados", proporcao: "30%", nota: "estrutura", finalidade: "Retêm água e preservam espaços de ar." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "20%", nota: "drenagem", finalidade: "Reduz compactação e melhora porosidade." },
-            { asset: "perlita", nome: "Perlita média/grossa compatível com o vaso", proporcao: "20%", nota: "aeração", finalidade: "Mantém drenagem livre mesmo em recipiente profundo." }
+            { asset: "fibra-coco", nome: "Fibra de coco grossa preparada", proporcao: "30%", nota: "umidade", finalidade: "A fibra de coco grossa preparada conserva água na zona radicular da terrestre vigorosa, sem formar uma camada compacta no fundo do recipiente profundo." },
+            { asset: "chips-coco", nome: "Chips de coco pequenos preparados", proporcao: "30%", nota: "estrutura", finalidade: "Os chips pequenos preparados complementam a reserva hídrica durante a expansão das folhas, mantendo espaços livres entre as fibras de coco no vaso amplo." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "20%", nota: "drenagem", finalidade: "A casca de arroz carbonizada separa os componentes retentivos, favorecendo a renovação do ar na zona radicular durante as regas frequentes da fase vegetativa." },
+            { asset: "perlita", nome: "Perlita média/grossa compatível com o vaso", proporcao: "20%", nota: "aeração", finalidade: "A perlita calibrada preserva poros ao longo do recipiente profundo, permitindo escoamento do excesso de água sem comprometer a umidade necessária à planta terrestre." }
         ],
         alerta: "Evitar vaso pequeno, substrato compacto, secagem completa durante a expansão das folhas, água parada, sol forte e enterro profundo da base dos brotos.",
         notaEvidencia: "MACS 1.1 — revisão documental: Calanthe tankervilleae forma alba (sin. Phaius tankervilleae), terrestre de grande porte, requer vaso amplo e profundo com drenagem livre, umidade regular durante crescimento e aeração. Vaso plástico amplo e perfurado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 30% fibra de coco grossa preparada + 30% chips de coco pequenos preparados + 20% casca de arroz carbonizada + 20% perlita média/grossa compatível com o vaso = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/fibra de coco/perlita/pouca vermiculita e chips de coco/perlita/casca de arroz carbonizada/pouco esfagno solto. Elas não fundamentam os percentuais visuais; justificativa anterior de equivalência foi corrigida. Monitorar salinidade, compactação, estabilidade do vaso e resposta das raízes. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente"
