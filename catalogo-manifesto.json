@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "catalogo": "Orquidário Digital",
-  "quantidade_esperada": 157,
+  "quantidade_esperada": 158,
   "arquivos_esperados": [
     "acianthera-auriculata.js",
     "acianthera-aveniformis.js",
@@ -107,6 +107,7 @@
     "maxillaria-camaridii.js",
     "maxillaria-chrysantha.js",
     "maxillaria-imbricata.js",
+    "maxillaria-jenischiana.js",
     "maxillaria-johannis.js",
     "maxillaria-leucaimata.js",
     "maxillaria-picta.js",
