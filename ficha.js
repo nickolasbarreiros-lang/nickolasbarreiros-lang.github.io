@@ -1,5 +1,5 @@
 import { calcularMistura } from "./js/macs-comportamento-v1.js";
-import { orquideas } from "./dados/orquideas/index.js?v=luz-20261106";
+import { orquideas } from "./dados/orquideas/index.js?v=20261210-avaliacoes6";
 import { obterAssetCultivoV4 } from "./js/biblioteca-cultivo-v4.js";
 // Aplicação restrita ao lote auditado; fichas legadas preservam seus valores.
 const fichasComMisturaCalculada = new Set(["papilionanthe-teres","dendrobium-aphyllum","miltonia-flavescens","maxillaria-imbricata"]);
