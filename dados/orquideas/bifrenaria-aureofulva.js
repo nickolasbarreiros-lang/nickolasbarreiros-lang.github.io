@@ -52,7 +52,7 @@ export const bifrenariaAureofulva = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura de altíssima aeração e drenagem, com baixa retenção e estrutura durável.",
-        justificativa: "Bifrenaria aureofulva precisa de raízes bem oxigenadas e não deve permanecer encharcada por longos períodos. A brita favorece a drenagem e mantém espaços de ar, a casca de macadâmia oferece estrutura durável e o carvão ajuda a conservar a mistura aberta. A menor porção de pinus fornece alguma retenção de umidade sem comprometer a aeração. Observe a secagem do recipiente para ajustar a frequência das regas.",
+        justificativa: "Como epífita da Mata Atlântica, Bifrenaria aureofulva necessita de ancoragem firme sem que as raízes permaneçam saturadas após as chuvas. A macadâmia fornece estrutura para a fixação, enquanto a brita acrescenta estabilidade e reduz a proporção de material orgânico sujeito à decomposição. O carvão conserva intervalos entre os fragmentos e o pinus oferece retenção moderada. Em procedências montanas, a secagem mais lenta durante noites frescas deve ser considerada na irrigação.",
         receitaTexto: "35% brita pequena/média + 30% casca de macadâmia média + 20% carvão vegetal médio + 15% casca de pinus média. Mistura para recipiente, sem esfagno; ajustar a rega à secagem observada.",
         perfil: ["Raízes finas a médias", "Aeração máxima", "Baixa retenção", "Secagem muito rápida", "Alta estabilidade", "Baixa compactação"],
         itens: [
