@@ -18,7 +18,7 @@ export const encycliaOncidioides = {
     origem: "América tropical · Brasil incluído",
     regiao: "Brasil, Guianas, Venezuela e Trinidad",
     habitat: "Terrestre ou rupícola em areia branca e afloramentos rochosos, do nível do mar a cerca de 750 metros de altitude, em locais abertos, com muita luz, ventilação e raízes que secam rapidamente.",
-    clima: "Quente a intermediário · sazonal.",
+    clima: "Quente a intermediário, com luminosidade elevada, circulação de ar e alternância sazonal na disponibilidade de água.",
     climaFloracao: "Gosta de clima quente a intermediário, muita claridade e raízes que sequem bem entre regas. O litoral é favorável à floração; na montanha, proteja do frio prolongado. Durante o crescimento, ofereça água e nutrição para formar pseudobulbos fortes. Depois da maturação, aumente um pouco os intervalos entre regas. Não precisa de frio intenso nem de uma seca prolongada para florescer.",
         iluminacao: {
         sombrite: "40% a 50% como referência inicial; ajustar após aclimatação",
@@ -57,10 +57,10 @@ export const encycliaOncidioides = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta raízes com amplos espaços de ar." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "drenagem", finalidade: "Mantém a mistura aberta e de secagem regular." },
-            { asset: "perlita", nome: "Perlita grossa compatível com o vaso", proporcao: "20%", nota: "aeração", finalidade: "Reduz compactação e retenção excessiva." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "estrutura", finalidade: "Complementa porosidade e estabilidade do substrato." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média oferece ancoragem aos pseudobulbos robustos, mantendo espaços livres no vaso de barro para as raízes que precisam secar após a irrigação." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "drenagem", finalidade: "O pinus médio conserva alguma água durante a formação dos brotos, complementando a estrutura da macadâmia sem eliminar a secagem característica dos ambientes abertos." },
+            { asset: "perlita", nome: "Perlita grossa compatível com o vaso", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa as cascas no vaso justo, favorecendo a renovação do ar após regas abundantes e evitando o adensamento do centro." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "15%", nota: "estrutura", finalidade: "O carvão médio preserva canais entre os componentes orgânicos, favorecendo a drenagem necessária às raízes adaptadas a suportes expostos e à alternância hídrica." }
         ],
         alerta: "Evitar vaso grande ou profundo, rizoma enterrado, sombra excessiva e substrato constantemente molhado. Não impor repouso seco rigoroso nem cortar hastes ainda verdes.",
         notaEvidencia: "MACS 1.1 — revisão documental: Encyclia oncidioides, epífita/rupícola de luz alta, pseudobulbos robustos, raízes aeradas e secagem perceptível entre regas, sem repouso seco severo. Vaso de Barro justo e perfurado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% macadâmia média + 30% pinus médio + 20% perlita grossa compatível com vaso + 15% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: pinus/perlita/carvão/pequena fração de chips de coco grossos preparados e macadâmia/argila expandida/carvão/pinus. Elas não fundamentam os percentuais visuais; justificativa anterior de equivalência foi corrigida. Monitorar secagem em barro versus cachepô, estabilidade de hastes e retenção na fase ativa. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente"
