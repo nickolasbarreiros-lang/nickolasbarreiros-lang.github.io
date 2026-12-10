@@ -53,7 +53,7 @@ export const aciantheraPubescens = {
         titulo: "Substrato ideal",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura leve, muito aerada e de retenção moderada, adequada a raízes finas que pedem umidade regular sem compactação.",
-        justificativa: "Acianthera pubescens é uma epífita de crescimento rasteiro, sem pseudobulbos verdadeiros, cujas raízes precisam de umidade regular e boa oxigenação. Em vaso pequeno, a casca de pinus oferece apoio, a casca de arroz carbonizada e o carvão preservam espaços de ar e o esfagno solto mantém uma pequena reserva de umidade. Evite compactação e ajuste as regas para que a mistura seque parcialmente sem desidratar de forma abrupta.",
+        justificativa: "Sem pseudobulbos verdadeiros, Acianthera pubescens dispõe de reservas hídricas mais limitadas que muitas orquídeas epífitas. O esfagno solto ajuda a amortecer a perda de água entre regas, especialmente em condições quentes. A casca de pinus ancora as raízes, enquanto a casca de arroz carbonizada e o carvão mantêm a mistura porosa. Como a espécie ocorre em ampla faixa altitudinal, a frequência de irrigação deve acompanhar a temperatura e a secagem do vaso.",
         receitaTexto: "Mistura técnica NÃO HOMOLOGADA para vaso pequeno e drenante: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
         perfil: ["Raízes finas", "Alta aeração", "Umidade frequente", "Secagem moderada", "Baixa compactação", "Rizoma livre"],
         modeloComportamento: "MACS-1.2",
