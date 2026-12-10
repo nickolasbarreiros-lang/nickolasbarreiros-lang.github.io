@@ -23,7 +23,7 @@ export const ornithophoraRadicans = {
     origem: "Brasil",
     regiao: "Sul e Sudeste do Brasil",
     habitat: "Epífita das matas úmidas da Mata Atlântica, do Espírito Santo ao Rio Grande do Sul, registrada do nível do mar até cerca de 600 metros, com referências estrangeiras que chegam a aproximadamente 800 metros de altitude.",
-    clima: "Quente a intermediário · muito ventilado.",
+    clima: "Quente a intermediário, com umidade regular, luminosidade filtrada e circulação de ar junto às raízes aéreas.",
     climaFloracao: "Prefere clima quente a intermediário, luz filtrada e boa circulação de ar. O litoral pode oferecer condições favoráveis; na montanha, proteja do frio prolongado. Touceiras maduras e raízes bem arejadas favorecem a formação das hastes. Mantenha regas regulares durante o crescimento, permitindo boa drenagem. Noites ligeiramente mais amenas podem ajudar, mas não precisa de frio intenso nem de repouso seco severo.",
     iluminacao: {
         sombrite: "50% a 70%",
@@ -61,9 +61,9 @@ export const ornithophoraRadicans = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "34%", nota: "estrutura", finalidade: "Usar partículas pequenas/médias, sem pó, para apoiar raízes e manter ar." },
-            { asset: "carvao", nome: "Carvão vegetal", proporcao: "33%", nota: "aeração", finalidade: "Usar partículas pequenas/médias, preservando drenagem no recipiente." },
-            { asset: "esfagno", nome: "Esfagno", proporcao: "33%", nota: "reserva hídrica", finalidade: "Usar esfagno solto, sem compactar; observar secagem antes da próxima rega." }
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "34%", nota: "estrutura", finalidade: "O pinus pequeno a médio oferece pontos de fixação às raízes aéreas da miniatura, mantendo espaços livres na caixeta que substitui a montagem sobre madeira." },
+            { asset: "carvao", nome: "Carvão vegetal", proporcao: "33%", nota: "aeração", finalidade: "O carvão granulado separa as cascas das fibras de esfagno, preservando canais de drenagem no pequeno recipiente durante as regas frequentes em ambiente úmido." },
+            { asset: "esfagno", nome: "Esfagno", proporcao: "33%", nota: "reserva hídrica", finalidade: "O esfagno solto conserva água junto às raízes expostas, compensando a evaporação do suporte ventilado sem formar uma camada compacta sobre a pequena touceira." }
         ],
         alerta: "Evitar adubo concentrado, excesso de fertilizante de liberação lenta, esfagno compactado, pouca ventilação e bloqueio das hastes pendentes. Não cortar raízes finas saudáveis.",
         notaEvidencia: "MACS 1.1: Gomesa radicans (sin. Ornithophora radicans) é epífita e se adapta à montagem em placa/tronco, conforme IOSPE e fontes brasileiras. Para vaso/cachepô, Orquídeas Encanto e Paixão documenta receita específica em partes iguais de Casca de pinus, Carvão vegetal e Esfagno; Nhá Mercedes indica os mesmos ingredientes sem proporções. R1 visual 34/33/33 representa 1:1:1 arredondado, evidência B quantitativa horticultural, NÃO homologação experimental. R2 e R3 são alternativas com percentuais D inferenciais; a composição com Fibra de coco tem respaldo qualitativo no Orquidário Oriental e Orquídeas no Apê. Montagem principal sem percentuais. Assets e nomes canônicos conferidos. Matriz: auditorias/MACS-1.1-MATRIZ-043-GOMESA-RADICANS.md."
