@@ -29,7 +29,7 @@ export const sophronitisWittigiana = {
     "origem": "Brasil",
     "regiao": "Espírito Santo, Sudeste do Brasil",
     "habitat": "Mata Atlântica montana do Espírito Santo, como epífita entre cerca de 700 e 2.000 metros de altitude, em ravinas úmidas e brejosas, sobre cascas rugosas cobertas de musgo, com ar em movimento e muita umidade.",
-    "clima": "Intermediário a fresco · úmido e ventilado.",
+    "clima": "Intermediário a fresco, com umidade regular, luz filtrada e circulação de ar, especialmente durante noites amenas.",
     "climaFloracao": "Prefere clima intermediário a fresco, boa claridade filtrada e noites amenas. A montanha oferece condições mais favoráveis à floração; no litoral quente, o calor noturno persistente pode dificultar a formação dos botões. Mantenha raízes hidratadas e bem ventiladas durante o crescimento. Pseudobulbos maduros e temperaturas moderadas favorecem as flores. Não precisa de repouso seco rigoroso.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -63,10 +63,10 @@ export const sophronitisWittigiana = {
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus média + 25% carvão vegetal + 20% brita pequena + 10% esfagno solto.",
         perfil: ["Raízes epífitas finas", "Alta aeração", "Secagem rápida", "Umidade ambiental alta", "Vaso pequeno"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "45%", nota: "estrutura + aeração", finalidade: "Estrutura a mistura e mantém espaços de ar ao redor das raízes." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Mantém a mistura aberta e favorece secagem uniforme." },
-            { asset: "brita-fina", nome: "Brita pequena", proporcao: "20%", nota: "drenagem", finalidade: "Melhora drenagem e estabilidade sem reter excesso de água." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "10%", nota: "reserva de umidade", finalidade: "Compensa a secagem rápida em pequena quantidade, sem envolver o rizoma." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "45%", nota: "estrutura + aeração", finalidade: "O pinus médio oferece pontos de fixação às raízes da epífita montana, mantendo espaços livres quando a elevada umidade ambiental prolonga a secagem do recipiente." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "O carvão granulado separa as cascas das fibras de esfagno, preservando canais de ar durante regas frequentes em condições semelhantes às ravinas úmidas capixabas." },
+            { asset: "brita-fina", nome: "Brita pequena", proporcao: "20%", nota: "drenagem", finalidade: "A brita pequena acrescenta estabilidade e favorece o escoamento, evitando que a mistura permaneça saturada quando as temperaturas montanas reduzem a velocidade de evaporação." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "10%", nota: "reserva de umidade", finalidade: "O esfagno solto conserva água junto às raízes, reproduzindo parcialmente a umidade das cascas musgosas sem envolver o rizoma nem criar uma camada compacta." }
         ],
         alerta: "Não enterre o rizoma nem compacte a mistura. Em clima quente, priorize suporte fresco e ventilado."
     },
