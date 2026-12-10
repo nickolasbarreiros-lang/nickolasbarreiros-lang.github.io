@@ -25,7 +25,7 @@ export const phalaenopsisPulcherrima = {
     origem: "Sul e Sudeste da Ásia",
     regiao: "Assam · Indochina · Hainan · oeste da Malésia",
     habitat: "Cresce sobre rochas ou em solos arenosos, e às vezes sobre árvores, em florestas de baixada e margens de rios do sul e sudeste da Ásia, até cerca de 600 metros de altitude, em locais quentes e claros.",
-    clima: "Quente, úmido, claro e ventilado.",
+    clima: "Quente, com umidade regular, boa luminosidade filtrada e ventilação junto ao colo e às raízes.",
     climaFloracao: "Gosta de clima quente, bastante claridade e excelente drenagem, sendo muito adequada ao litoral. Na montanha, precisa de proteção contra frio prolongado. Mantenha as raízes ativas e regas regulares durante o crescimento. Boa luminosidade favorece hastes longas, que podem abrir flores sucessivamente. Não precisa de noites frias nem de repouso seco para florescer.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -68,10 +68,10 @@ export const phalaenopsisPulcherrima = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "35%", nota: "aeração", finalidade: "Mantém espaços de ar junto às raízes." },
-            { asset: "brita-fina", nome: "Brita fina/média lavada e sem pó", proporcao: "30%", nota: "drenagem", finalidade: "Oferece estabilidade mineral e drenagem rápida." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "25%", nota: "estrutura", finalidade: "Cria pontos de fixação sem compactar." },
-            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "10%", nota: "fração orgânica", finalidade: "Acrescenta retenção discreta à mistura." }
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "35%", nota: "aeração", finalidade: "A perlita grossa mantém poros na fração mineral, favorecendo a drenagem que caracteriza os suportes arenosos ou rochosos ocupados pela espécie em regiões quentes." },
+            { asset: "brita-fina", nome: "Brita fina/média lavada e sem pó", proporcao: "30%", nota: "drenagem", finalidade: "A brita lavada oferece apoio mineral e estabilidade ao vaso baixo, permitindo escoamento rápido sem preencher os espaços próximos ao colo com partículas finas." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "25%", nota: "estrutura", finalidade: "A macadâmia média fornece pontos de fixação entre as partículas minerais, conservando alguma água sem formar uma camada orgânica profunda junto às raízes." },
+            { asset: "casca-pinus", nome: "Casca de pinus grossa", proporcao: "10%", nota: "fração orgânica", finalidade: "O pinus grosso complementa a reserva hídrica da mistura mineral durante o crescimento, sem impedir a ventilação do colo nem a secagem entre regas." }
         ],
         alerta: "Evitar sombra profunda, encharcamento, vasos grandes, água acumulada na coroa e exposição súbita ao sol forte. Preservar hastes verdes que ainda produzam botões.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); receita e hierarquia dos suportes não validadas quantitativamente. MACS 1.1 — revisão documental: Phalaenopsis pulcherrima (sin. Doritis pulcherrima), terrestre ou litófita de rochas e solos arenosos, requer vaso baixo, colo ventilado e drenagem rápida com umidade ajustada ao clima. Vaso de Barro bem perfurado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% perlita grossa + 30% brita fina/média lavada e sem pó + 25% macadâmia média + 10% pinus grosso = 100% (65% fração mineral e 35% orgânica). Exatamente duas outras misturas qualitativas distintas: perlita/argila expandida pequena/carvão/pouco pinus e brita/perlita/carvão/pouco pinus. Elas não fundamentam os percentuais visuais. Os identificadores de assets perlita, brita-fina, casca-macadamia e casca-pinus constam no registro de biblioteca; inspeção de renderização pendente de execução automatizada. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
