@@ -262,5 +262,7 @@ export const laeliaLundiiAlba = {
     selosCultivo: {
         rega: { nivel: "frequente" },
         climaFloracao: { faixa: "quente" }
-    }
+    },
+    avaliacoes: { cultivo: 4, floracao: 3, perfume: 2, luminosidade: 4, agua: 2, raridade: 4 },
+    notaAvaliacoes: "Mantém parâmetros da espécie típica do catálogo; Smithsonian documenta 1 a 3 flores e perfume agradável, Kew registra bioma sazonalmente seco. Intensidade do perfume e raridade da forma alba estimadas, sem dados específicos. https://gardens.si.edu/collections/explore/object/ofeo-sg_2008-1129A ; https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60448106-2"
 };
