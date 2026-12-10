@@ -18,7 +18,7 @@ export const gongoraBufonia = {
     origem: "Brasil",
     regiao: "Leste do Brasil, da Bahia e de Pernambuco a Santa Catarina · Mata Atlântica",
     habitat: "Epífita de florestas úmidas e sombreadas da Mata Atlântica, registrada em fragmento de baixa altitude em Santa Catarina e estudada em mata estacional a cerca de 850 metros, em Botucatu, no interior de São Paulo.",
-    clima: "Quente a intermediário · úmido e ventilado.",
+    clima: "Quente a intermediário, com umidade ambiental regular, luz filtrada e circulação de ar ao redor do cesto suspenso.",
     climaFloracao: "Gosta de clima quente a intermediário, umidade elevada e boa ventilação, sendo adequada ao litoral. Na montanha, proteja do frio prolongado. Regue bem durante a formação dos pseudobulbos e mantenha umidade equilibrada depois da maturação. Não precisa de repouso seco para florescer. Deixe espaço livre abaixo da planta, pois suas hastes florais são longas e pendentes.",
     iluminacao: {
         sombrite: "60% a 70%",
@@ -59,10 +59,10 @@ export const gongoraBufonia = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "35%", nota: "umidade", finalidade: "Mantêm umidade moderada sem impedir a passagem das hastes." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "estrutura", finalidade: "Sustenta raízes com espaços de ar." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "20%", nota: "aeração", finalidade: "Favorece drenagem e reduz compactação." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "15%", nota: "retenção leve", finalidade: "Evita secagem completa durante o crescimento sem formar massa densa." }
+            { asset: "fibra-coco", nome: "Fibra de coco lavada", proporcao: "35%", nota: "umidade", finalidade: "A fibra de coco lavada conserva água junto às raízes no cesto suspenso, devendo ser distribuída sem bloquear as aberturas utilizadas pelas hastes florais descendentes." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "estrutura", finalidade: "O pinus médio oferece ancoragem aos pseudobulbos e mantém canais livres no cesto, permitindo a expansão das raízes e a passagem das inflorescências." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "20%", nota: "aeração", finalidade: "A casca de arroz carbonizada acrescenta porosidade com pouco peso ao cesto suspenso, favorecendo a drenagem após regas frequentes em condições de elevada umidade." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "15%", nota: "retenção leve", finalidade: "O esfagno solto conserva água durante o crescimento dos pseudobulbos, devendo ficar em pequenas porções para não formar barreiras à saída das hastes florais." }
         ],
         alerta: "Não bloquear o fundo do cesto, apoiar a planta onde as hastes não possam descer ou usar vaso fechado. Evitar sol forte, seca completa e calor abafado.",
         notaEvidencia: "MACS 1.1 — revisão documental: Gongora bufonia é epífita de ambiente úmido com inflorescências descendentes; priorizar cachepô de madeira suspenso, aberto no fundo e nas laterais. Receita visual e textual coincidem: 35% fibra de coco lavada + 30% pinus médio + 20% casca de arroz carbonizada + 15% esfagno de fibra longa solto = 100%. Duas alternativas qualitativas editoriais, sem percentuais, com macadâmia/esfagno ou pinus/carvão, distintas da principal; antigas proporções 40/30/20/10 constam somente do histórico da matriz, sem validação experimental. Retenção e aeração devem ser ajustadas à secagem e o fundo jamais pode obstruir as hastes. Estrelas dos suportes são heurísticas. Não há homologação quantitativa específica nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS",
