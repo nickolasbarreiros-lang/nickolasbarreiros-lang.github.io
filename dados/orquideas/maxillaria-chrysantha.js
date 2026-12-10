@@ -22,8 +22,8 @@ export const maxillariaChrysantha = {
     descricao: "Maxillaria chrysantha é uma orquídea epífita de pseudobulbos ovoides, estriados e com duas folhas firmes, unidos por um rizoma que pode deixar espaços entre os brotos. Da base dos pseudobulbos surgem hastes individuais com flores vistosas, amarelo-ouro, de até cerca de 5 cm, frequentemente acompanhadas por perfume adocicado. As flores carnosas contrastam com a folhagem verde e podem aparecer em conjunto numa planta adulta. A espécie vive em ambientes florestais do Sul e Sudeste do Brasil e alcança o nordeste da Argentina. Registros de altitude mostram populações montanas, mas sua distribuição não se limita a uma única elevação.",
     origem: "Brasil",
     regiao: "Sul e Sudeste do Brasil · nordeste da Argentina",
-    habitat: "Epífita de ambientes florestais, incluindo áreas montanas; registros em torno de 1.400 m.",
-    clima: "Intermediário a fresco · noites amenas.",
+    habitat: "Epífita de ambientes florestais, incluindo regiões montanas com registros em torno de 1.400 metros de altitude. Cresce sobre suportes arbóreos, onde as raízes recebem umidade das precipitações e permanecem expostas ao ar.",
+    clima: "Intermediário a fresco, com noites amenas, umidade regular e circulação de ar junto às raízes.",
     climaFloracao: "Prefere clima intermediário a fresco, com noites amenas, luz filtrada e boa ventilação. A montanha favorece a floração; no litoral quente, procure um local fresco, especialmente à noite. Os pseudobulbos precisam amadurecer antes da emissão das flores. Mantenha as raízes hidratadas e reduza um pouco as regas quando a evaporação diminuir. Não precisa de frio extremo nem de repouso seco rigoroso.",
     iluminacao: {
         sombrite: "60%; até 70% em ambientes muito quentes",
@@ -62,10 +62,10 @@ export const maxillariaChrysantha = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Oferece suporte às raízes com umidade moderada." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia triturada", proporcao: "30%", nota: "drenagem", finalidade: "Mantém estrutura aberta e estável." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "25%", nota: "aeração", finalidade: "Amplia drenagem e espaços de ar." },
-            { asset: "fibra-coco", nome: "Fibra de coco grossa lavada", proporcao: "10%", nota: "reserva hídrica", finalidade: "Retém pequena fração de umidade sem compactar." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece ancoragem às raízes no vaso pequeno, conservando alguma água durante a brotação sem impedir a secagem nas condições amenas de montanha." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia triturada", proporcao: "30%", nota: "drenagem", finalidade: "A macadâmia triturada complementa a estrutura do pinus, mantendo espaços livres quando as noites frescas prolongam a permanência de água nos componentes orgânicos." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "25%", nota: "aeração", finalidade: "A perlita grossa separa as cascas e favorece a drenagem, permitindo oxigenação das raízes mesmo nos períodos frios em que a evaporação diminui." },
+            { asset: "fibra-coco", nome: "Fibra de coco grossa lavada", proporcao: "10%", nota: "reserva hídrica", finalidade: "A fibra de coco grossa lavada conserva água perto das raízes ativas, compensando a ventilação do recipiente sem formar bolsões saturados durante noites amenas." }
         ],
         alerta: "O substrato não substitui noites amenas: calor noturno persistente pode limitar a floração. Evitar vaso grande, rizoma enterrado, substrato degradado e replante fora da emissão de raízes novas.",
         notaEvidencia: "MACS 1.1 — revisão documental: Maxillaria chrysantha (sin. Brasiliorchis chrysantha), epífita montana descrita na ficha como ocorrendo em torno de 1.400 m e favorecida por noites amenas. Vaso de barro 5 estrelas, cachepô madeira 4, placa e plástico vasado 3: escolha horticultural plausível, sem comparação controlada. Receita visual 35% pinus médio + 30% macadâmia triturada + 25% perlita grossa + 10% fibra de coco grossa = 100%. A receita principal textual coincide com o visual (35% pinus, 30% macadâmia, 25% perlita, 10% fibra de coco); esfagno consta apenas em uma alternativa qualitativa. Fontes botânicas citadas na ficha não homologam materiais nem proporções. Orquidário Oriental (https://www.orquidariooriental.com.br/produto/brasiliorchis-chrysantha%2C53448/) recomenda boa drenagem, casca de pinus e esfagno com cascas para a espécie, sem percentuais; uma orientação comercial brasileira específica identificada, nenhuma receita quantitativa homologada. POWO confirma ocorrência no Sul/Sudeste do Brasil e nordeste da Argentina, não apenas áreas serranas. Percentuais e estrelas NÃO HOMOLOGADOS; menu com exatamente duas alternativas, sem percentuais inventados."
