@@ -117,28 +117,28 @@ export const bulbophyllumAmbrosia = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "base porosa",
-                "finalidade": "Dá suporte ao rizoma superficial e conserva alguma umidade. Escolha pedaços sem pó e renove quando começarem a se decompor."
+                "finalidade": "O pinus fornece pontos de fixação ao rizoma rastejante desta miniatura, permitindo que as raízes ocupem a superfície do recipiente sem exigir preenchimento profundo."
             },
             {
                 "asset": "chips-coco",
                 "nome": "Chips de coco médios lavados",
                 "proporcao": "25%",
                 "nota": "retenção moderada",
-                "finalidade": "Protegem raízes jovens entre regas, sem usar fibras compactadas. Use material lavado e troque quando começar a amolecer, decompor ou compactar."
+                "finalidade": "Os chips lavados conservam água entre regas, compensando a rápida evaporação em recipientes rasos durante períodos quentes, sem formar uma camada contínua sobre o rizoma."
             },
             {
                 "asset": "perlita",
                 "nome": "Perlita de granulometria adequada",
                 "proporcao": "25%",
                 "nota": "macroporos",
-                "finalidade": "Favorece a renovação de ar na zona radicular. Em grãos sem pó, também ajuda a água a escoar, evitando acúmulo junto ao rizoma."
+                "finalidade": "A perlita separa as frações orgânicas próximas às raízes finas, permitindo que o ar penetre no meio mesmo quando os chips ainda estão úmidos."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno de fibra longa solto",
                 "proporcao": "15%",
                 "nota": "reserva hídrica",
-                "finalidade": "Reduz secagem excessiva, mas deve permanecer em pequenas porções. Use-o solto, sem cobrir os pseudobulbos, e troque-o quando se degradar."
+                "finalidade": "O esfagno solto oferece um microambiente úmido semelhante ao encontrado nos suportes musgosos da espécie, sem cobrir os pseudobulbos nem impedir o avanço do rizoma."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
