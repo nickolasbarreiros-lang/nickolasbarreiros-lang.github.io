@@ -22,19 +22,20 @@ for(let i=0;i<files.length;i++){
  if(keys.some((key,j)=>v.fatores?.[key]?.peso!==weights[j]||!Number.isInteger(notes[j])||notes[j]<1||notes[j]>5))errors.push(f+' '+region+': fatores inválidos');
  count++;
  }
- for(const k of ['id','nome','habitat','iluminacao','floracao','adubacao','indiceDificuldadeCultivo','indiceAdaptacaoRegional'])if(o[k]==null||o[k]==='')fields.push(f+': '+k);
+ for(const k of ['id','nome','habitat','iluminacao','floracao','adubacao','indiceAdaptacaoRegional'])if(o[k]==null||o[k]==='')fields.push(f+': '+k);
 }
 const idcWeights={temperatura:15,rega:15,umidade:10,ventilacao:10,luminosidade:10,raizesSubstrato:10,sazonalidade:10,floracao:20};
-let idcErrors=[];
+let idcErrors=[],idcSuspensos=[];
 for(let i=0;i<orquideas.length;i++){
  const v=orquideas[i].indiceDificuldadeCultivo;
+ if(!v && orquideas[i].dificuldade==='Não avaliada'){idcSuspensos.push(files[i]);continue;}
  const entries=Object.entries(idcWeights);
  if(!v||entries.some(([k,w])=>v.criterios?.[k]?.peso!==w||!Number.isInteger(v.criterios?.[k]?.notaDificuldade)||v.criterios[k].notaDificuldade<1||v.criterios[k].notaDificuldade>5)){idcErrors.push(files[i]+': critérios IDC inválidos');continue;}
  const n=Math.round((entries.reduce((s,[k,w])=>s+w*v.criterios[k].notaDificuldade,0)-100)/4);
  const [label,stars]=n<=25?['Muito fácil',5]:n<=35?['Fácil',4]:n<=50?['Moderada',3]:n<=89?['Difícil',2]:['Muito difícil',1];
  if(v.indice!==n||v.classificacao?.toLocaleLowerCase('pt-BR')!==label.toLocaleLowerCase('pt-BR')||v.cultivoEstrelas!==stars||orquideas[i].dificuldade!==label)idcErrors.push(files[i]+': IDC '+JSON.stringify([v.indice,v.classificacao,v.cultivoEstrelas])+' esperado '+JSON.stringify([n,label,stars]));
 }
-console.log(JSON.stringify({IDC_fichas:orquideas.length,IDC_erros:idcErrors},null,2));
+console.log(JSON.stringify({IDC_fichas:orquideas.length-idcSuspensos.length,IDC_suspensos:idcSuspensos,IDC_erros:idcErrors},null,2));
 if(idcErrors.length)process.exitCode=1;
 console.log(JSON.stringify({fichas:files.length,indices:count,divergencias:errors,camposAusentes:fields},null,2));
 if(errors.length||fields.length)process.exitCode=1;
