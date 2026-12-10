@@ -261,5 +261,7 @@ export const phalaenopsisMannii = {
     selosCultivo: {
         rega: { nivel: "frequente", regime: "reduzir-inverno" },
         climaFloracao: { faixa: "quente" }
-    }
+    },
+    avaliacoes: { cultivo: 3, floracao: 5, perfume: 2, luminosidade: 2, agua: 4, raridade: 4 },
+    notaAvaliacoes: "IOSPE e Smithsonian documentam flores sucessivas, perfume cítrico e habitat sombreado úmido. Manual Orchid Cambodia descreve perfume leve. AOS relata raridade em cultivo, sem levantamento comercial brasileiro atual. Cultivo e água são inferências horticulturais, com redução no inverno. Fontes: https://www.orchidspecies.com/phalmannii.htm ; https://collections.si.edu/search/detail/edanmdm%3Aofeo-sg_2017-0519A ; https://www.aos.org/orchid-care/phalaenopsis-the-genus"
 };
