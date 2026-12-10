@@ -251,13 +251,14 @@ export const maxillariaJenischiana = {
   },
   "dificuldade": "Não avaliada",
   "avaliacoes": {
-    "cultivo": null,
+    "cultivo": 3,
     "floracao": null,
     "perfume": null,
-    "luminosidade": null,
-    "agua": null,
+    "luminosidade": 3,
+    "agua": 3,
     "raridade": null
   },
+  "notaAvaliacoes": "Cultivo, luminosidade e água: estimativas provisórias coerentes com as recomendações de cultivo intermediário, luz filtrada e rega moderada. Floração, perfume e raridade sem dados suficientes para pontuação. IDC permanece suspenso.",
   "selosCultivo": {
     "rega": {
       "nivel": "moderada"
