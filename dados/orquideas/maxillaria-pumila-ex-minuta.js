@@ -24,7 +24,7 @@ export const maxillariaPumilaExMinuta = {
     "origem": "Guiana e Brasil",
     "regiao": "Guiana e regiões Norte, Sudeste e Sul do Brasil",
     "habitat": "Pequena epífita de florestas úmidas e de matas com uma estação mais seca, encontrada principalmente no Sudeste do Brasil e também nas Guianas. Forma touceiras compactas sobre troncos e galhos, geralmente em locais quentes.",
-    "clima": "Quente · úmido e muito ventilado.",
+    "clima": "Predominantemente quente, com umidade regular, luz filtrada e ventilação sem desidratação prolongada das raízes pequenas.",
     "climaFloracao": "Gosta de clima quente e úmido, sendo adequada ao litoral. Na montanha, proteja do frio prolongado. Precisa de luz filtrada, ventilação constante e raízes finas bem hidratadas, sem encharcamento. Touceiras estabelecidas e crescimentos maduros favorecem a floração. Não precisa de frio nem de repouso seco para produzir suas pequenas flores. Evite substrato compactado, que pode sufocar as raízes.",
     "iluminacao": {
         "sombrite": "65% a 75%",
@@ -63,10 +63,10 @@ export const maxillariaPumilaExMinuta = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus de granulometria compatível", proporcao: "35%", nota: "estrutura", finalidade: "Oferece apoio radicular sem saturação permanente." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia triturada", proporcao: "30%", nota: "estrutura leve", finalidade: "Ajuda a manter a mistura solta e estável." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "25%", nota: "aeração", finalidade: "Mantém espaços de ar e drenagem." },
-            { asset: "fibra-coco", nome: "Fibra de coco grossa lavada", proporcao: "10%", nota: "umidade pontual", finalidade: "Complementa umidade entre regas sem compactação." }
+            { asset: "casca-pinus", nome: "Casca de pinus de granulometria compatível", proporcao: "35%", nota: "estrutura", finalidade: "O pinus calibrado oferece pontos de fixação às raízes diminutas da miniatura, permitindo acomodar a touceira no microvaso sem criar uma camada profunda de cascas." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia triturada", proporcao: "30%", nota: "estrutura leve", finalidade: "A macadâmia triturada complementa a estrutura do pinus em partículas proporcionais ao pequeno porte da planta, preservando espaços livres junto às raízes superficiais." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "25%", nota: "aeração", finalidade: "A perlita calibrada separa as cascas da fibra de coco, favorecendo a oxigenação no microvaso durante as regas frequentes necessárias em condições quentes." },
+            { asset: "fibra-coco", nome: "Fibra de coco grossa lavada", proporcao: "10%", nota: "umidade pontual", finalidade: "A fibra de coco grossa lavada conserva água perto das raízes delicadas, compensando a evaporação rápida do microvaso perfurado sem recobrir a pequena touceira." }
         ],
         alerta: "Evitar vasos grandes, materiais grossos demais para raízes capilares, esfagno compactado, adubo concentrado e divisões pequenas. Fixar ou replantar durante emissão de raízes novas.",
         notaEvidencia: "MACS 1.1 — revisão documental: Maxillaria pumila (ex-minuta), miniatura epífita de raízes capilares; montagem principal em placa pequena com esfagno mínimo e umidade frequente. Suportes placa/tronco 5 estrelas, barro e plástico vasado 4, cachepô madeira 3; classificações não homologadas. Receita visual alternativa para microvaso: 35% pinus médio + 30% macadâmia triturada + 25% perlita grossa + 10% fibra de coco grossa = 100%; receitaTexto e itens concordam. A receita visual de microvaso não quantifica a primeira alternativa qualitativa, pois contém macadâmia em vez de chips; as duas alternativas textuais mantidas são distintas da composição visual. A mistura visual permanece apenas proposta para microvaso; montagem principal é placa. Validar granulometria e contato hídrico com raízes capilares, secagem e acúmulo de sais. POWO aceita Maxillaria pumila Hook. (1837) e trata Maxillaria minuta e Christensonella pumila como sinônimos. IOSPE descreve pseudobulbos ovoides unifoliados, haste de 1,5 cm e flor de 8 mm; o próprio IOSPE ressalva dúvidas históricas na delimitação de M. minuta, resolvidas de outra forma pela revisão de Koehler et al. (2012). Não foi verificada receita percentual de produtor brasileiro específica para a espécie nesta passagem; meta até 25 não atingida. Percentuais e estrelas NÃO HOMOLOGADOS.",
