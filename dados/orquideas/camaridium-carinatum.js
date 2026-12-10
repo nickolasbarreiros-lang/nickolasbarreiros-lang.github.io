@@ -93,28 +93,28 @@ export const camaridiumCarinatum = {
             "nome": "Casca de pinus",
             "proporcao": "35%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+            "finalidade": "A casca sustenta raízes epífitas ao longo do rizoma que pode pender do suporte. Fragmentos íntegros deixam passagens de ar mesmo sob o peso da planta."
         },
         {
             "asset": "chips-coco",
             "nome": "Chips de coco grossos",
             "proporcao": "25%",
             "nota": "retenção",
-            "finalidade": "Prolongam a disponibilidade de umidade para raízes ativas; usar lavados. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+            "finalidade": "Os chips grossos lavados amortecem a secagem rápida nas porções pendentes e ventiladas do recipiente, mantendo água disponível sem envolver os pseudobulbos."
         },
         {
             "asset": "perlita",
             "nome": "Perlita grossa",
             "proporcao": "25%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+            "finalidade": "A perlita grossa separa as frações orgânicas e reduz seu adensamento, preservando a ventilação das raízes onde o rizoma se apoia no recipiente."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+            "finalidade": "O carvão vegetal distribui pontos rígidos entre cascas e coco, favorecendo escoamento e ventilação. Evite pó de carvão, que pode obstruir os poros."
         }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
