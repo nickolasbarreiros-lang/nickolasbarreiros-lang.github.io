@@ -23,8 +23,8 @@ export const oncidiumTwinkle = {
     "descricao": "Pequeno no tamanho e enorme no perfume! Oncidium Twinkle é um híbrido compacto que forma touceiras cheias e pode produzir várias hastes ramificadas ao mesmo tempo, criando uma verdadeira nuvem de flores. O aroma é um de seus maiores atrativos, variando entre notas de baunilha, chocolate, frutas e confeitaria conforme o clone. Registrado em 1958, combina Oncidium cheirophorum e Oncidium sotoanum, dois parentais de ambientes úmidos e relativamente amenos; por isso, no litoral quente, ele aprecia especialmente noites mais frescas, raízes arejadas e boa ventilação. A folhagem estreita e os pseudobulbos discretos contrastam com a abundância de flores, que podem variar do branco ao amarelo e ao rosado entre diferentes cultivares.",
     "origem": "Híbrido horticultural",
     "regiao": "Sem distribuição natural · grex registrado em 1958",
-    "habitat": "Sem habitat natural · parentais montanos.",
-    "clima": "Intermediário · noites amenas.",
+    "habitat": "Híbrido horticultural sem habitat natural próprio, com ascendência de espécies associadas a ambientes montanos. As raízes relativamente finas orientam o cultivo em recipientes ventilados, com umidade regular e proteção contra secagem prolongada.",
+    "clima": "Intermediário, com noites amenas, luminosidade filtrada, umidade regular e ventilação junto às raízes finas.",
     "climaFloracao": "Prefere clima intermediário, com noites amenas, luz filtrada abundante e boa ventilação. A montanha costuma favorecer a floração; no litoral quente, escolha um local fresco, especialmente à noite. Touceiras com vários pseudobulbos maduros produzem mais hastes. Mantenha as raízes saudáveis e regas regulares, sem seca prolongada. Noites um pouco mais frescas ajudam, mas não é necessário provocar frio intenso.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -62,10 +62,10 @@ export const oncidiumTwinkle = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "55%", nota: "estrutura", finalidade: "Sustenta raízes finas com boa aeração e drenagem." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "25%", nota: "reserva hídrica", finalidade: "Mantém umidade disponível sem compactar as raízes." },
-            { asset: "chips-coco", nome: "Chips de coco pequenos e lavados", proporcao: "10%", nota: "umidade moderada", finalidade: "Complementa a retenção com espaços de ar; lavar antes do uso." },
-            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "10%", nota: "porosidade", finalidade: "Complementa a estrutura aberta e a aeração." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "55%", nota: "estrutura", finalidade: "O pinus fino a médio oferece ancoragem às raízes delicadas do híbrido, mantendo espaços livres no pequeno recipiente durante a formação de novos pseudobulbos." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "25%", nota: "reserva hídrica", finalidade: "O esfagno solto conserva água perto das raízes finas, compensando a ventilação do recipiente sem criar bolsões saturados durante as noites mais amenas." },
+            { asset: "chips-coco", nome: "Chips de coco pequenos e lavados", proporcao: "10%", nota: "umidade moderada", finalidade: "Os chips pequenos lavados complementam a reserva hídrica do esfagno, mantendo água disponível durante a brotação sem formar uma camada compacta sobre as raízes." },
+            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "10%", nota: "porosidade", finalidade: "O carvão pequeno separa as cascas dos componentes retentivos, preservando canais de ar quando a temperatura mais amena prolonga a secagem do substrato." }
         ],
         alerta: "Evitar vasos grandes, substrato degradado, sombra excessiva, adubação concentrada e secagem completa durante o crescimento. Preservar vários pseudobulbos ao dividir.",
         notaEvidencia: "MACS 1.1 — formulação quantitativa recomendada por convergência (composição C; percentuais C inferenciais por volume), NÃO validada experimentalmente nem receita percentual publicada especificamente para este híbrido. RHS e New England Botanic Garden documentam casca/esfagno; AOS fundamenta umidade para raízes finas. Estrelas dos suportes ainda não homologadas (D). No litoral quente, monitorar secagem e calor noturno. Matriz: auditorias/MACS-1.1-MATRIZ-025-ONCIDIUM-TWINKLE.md."
