@@ -300,28 +300,28 @@ export const isabeliaPulchella = {
         "nome": "Casca de pinus pequena",
         "proporcao": "40%",
         "nota": "estrutura e umidade",
-        "finalidade": "Permite umidade moderada com ventilação para raízes finas."
+        "finalidade": "O pinus pequeno oferece pontos de fixação ao rizoma rastejante da miniatura, permitindo que os pseudobulbos avancem pela superfície sem exigir um vaso profundo."
       },
       {
         "asset": "casca-arroz-carbonizada",
         "nome": "Casca de arroz carbonizada",
         "proporcao": "25%",
         "nota": "porosidade",
-        "finalidade": "Impede adensamento e facilita oxigenação."
+        "finalidade": "A casca de arroz carbonizada mantém canais de ar próximos às raízes superficiais, favorecendo a drenagem após regas frequentes em condições semelhantes às matas úmidas."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal pequeno",
         "proporcao": "20%",
         "nota": "estabilidade",
-        "finalidade": "Preserva espaços de ar e facilita renovação da mistura."
+        "finalidade": "O carvão pequeno separa os fragmentos orgânicos, preservando espaços livres no recipiente raso onde a expansão horizontal da colônia exige uma estrutura pouco compactada."
       },
       {
         "asset": "esfagno",
         "nome": "Esfagno de fibra longa solto",
         "proporcao": "15%",
         "nota": "reserva hídrica localizada",
-        "finalidade": "Evita desidratação de raízes pequenas; manter solto, nunca compactado."
+        "finalidade": "O esfagno solto conserva água junto às raízes diminutas, compensando a exposição do rizoma sem cobrir os pequenos pseudobulbos nem dificultar a ventilação."
       }
     ],
     "alerta": "Não usar perlita grossa. Não enterrar a base da planta; preservar drenagem e circulação de ar. A receita é para vaso, não para revestir integralmente placas ou troncos.",
