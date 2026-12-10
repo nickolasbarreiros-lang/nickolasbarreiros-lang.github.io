@@ -27,8 +27,8 @@ export const rodrigueziaVenusta = {
     "descricao": "Delicada no porte, mas muito marcante quando floresce. Rodriguezia bracteata forma pequenas touceiras e hastes arqueadas a pendentes com flores claras, geralmente brancas a creme, realçadas por amarelo e acompanhadas por perfume adocicado. O antigo nome Rodriguezia venusta ainda é muito conhecido entre cultivadores, mas hoje é tratado como sinônimo. Sua distribuição é ampla na América do Sul tropical, desde áreas baixas até aproximadamente 1.000 m em registros colombianos. As raízes finas pedem um equilíbrio importante: umidade frequente durante o crescimento, porém com secagem rápida e circulação de ar. Em placa, deixe espaço para o crescimento e o caimento das hastes.",
     "origem": "América do Sul tropical",
     "regiao": "Norte e leste da América do Sul, incluindo o Brasil",
-    "habitat": "Epífita de florestas tropicais; de baixadas a ~1.000 m.",
-    "clima": "Quente a intermediário; úmido e ventilado.",
+    "habitat": "Epífita de florestas tropicais, com referências desde as baixadas até aproximadamente 1.000 metros de altitude. Cresce sobre suportes arbóreos, onde as raízes recebem água das precipitações e permanecem expostas à circulação de ar.",
+    "clima": "Quente a intermediário, com umidade regular, luz filtrada e ventilação sem desidratação prolongada das raízes.",
     "climaFloracao": "Prefere clima quente a intermediário, luz filtrada abundante e boa ventilação. Pode florescer no litoral e na montanha, com proteção contra frio prolongado. Regue regularmente enquanto os pseudobulbos crescem e aumente um pouco os intervalos depois da maturação. Não precisa de repouso seco rigoroso. Touceiras adultas e pouco divididas costumam produzir mais hastes florais.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -66,10 +66,10 @@ export const rodrigueziaVenusta = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus pequena/média", proporcao: "55%", nota: "estrutura", finalidade: "Sustenta raízes finas com aeração em recipiente pequeno." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "20%", nota: "reserva hídrica", finalidade: "Conserva umidade para raízes finas sem compactação." },
-            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "15%", nota: "aeração", finalidade: "Complementa a estrutura aberta e a secagem." },
-            { asset: "chips-coco", nome: "Chips de coco lavados", proporcao: "10%", nota: "umidade moderada", finalidade: "Amortece a secagem sem dominar o volume; lavar antes do uso." }
+            { asset: "casca-pinus", nome: "Casca de pinus pequena/média", proporcao: "55%", nota: "estrutura", finalidade: "O pinus pequeno a médio oferece pontos de fixação às raízes finas, mantendo espaços livres no recipiente reduzido que substitui a montagem direta em madeira." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "20%", nota: "reserva hídrica", finalidade: "O esfagno solto conserva água junto às raízes expostas, compensando a evaporação do suporte ventilado sem formar uma camada compacta sobre a pequena planta." },
+            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "15%", nota: "aeração", finalidade: "O carvão pequeno separa as cascas dos materiais retentivos, preservando canais de ar quando a umidade das florestas tropicais retarda a secagem do recipiente." },
+            { asset: "chips-coco", nome: "Chips de coco lavados", proporcao: "10%", nota: "umidade moderada", finalidade: "Os chips lavados complementam a reserva hídrica do esfagno, moderando a secagem junto às raízes sem ocupar todo o volume disponível no recipiente pequeno." }
         ],
         alerta: "Evitar sombra profunda, vasos grandes, esfagno compactado e molhamento prolongado à noite. Não bloquear as hastes pendentes; regar preferencialmente pela manhã.",
         notaEvidencia: "MACS 1.1: composição B qualitativa específica (Orquivitro, Orquídeas no Apê, Nhá Mercedes); percentuais D inferenciais, NÃO HOMOLOGADOS para a espécie. Não há receita percentual específica publicada nem validação experimental. Placa/tronco continua principal sem enchimento; estrelas de suportes D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-029-RODRIGUEZIA-BRACTEATA-VENUSTA.md."
