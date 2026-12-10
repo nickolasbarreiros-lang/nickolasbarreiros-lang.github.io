@@ -977,6 +977,9 @@ function criarAvaliacao(
     nota,
     icone
 ) {
+    if (nota == null || nota === "" || !Number.isFinite(Number(nota))) {
+        return `<div class="avaliacao-v2"><div class="avaliacao-v2-cabecalho"><span class="avaliacao-v2-titulo">${icone} ${titulo}</span><span class="avaliacao-v2-nota">Não avaliada</span></div></div>`;
+    }
     const valor = Number(nota) || 0;
 
     return `
