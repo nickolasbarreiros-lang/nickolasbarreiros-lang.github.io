@@ -103,28 +103,28 @@ export const bulbophyllumMiniatum = {
                             "nome": "Casca de pinus média",
                             "proporcao": "35%",
                             "nota": "estrutura",
-                            "finalidade": "Oferece apoio às raízes superficiais e mantém espaços de ar entre os fragmentos, desde que a casca esteja íntegra e não seja triturada demais."
+                            "finalidade": "A casca média oferece pontos de fixação às raízes superficiais que acompanham o rizoma alongado. Os espaços entre fragmentos permitem alternar molhamento e aeração sem enterrar os pseudobulbos."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco médios lavados",
                             "proporcao": "25%",
                             "nota": "umidade",
-                            "finalidade": "Conserva parte da água entre as regas, reduzindo a secagem brusca das raízes. Use chips lavados e preparados para minimizar resíduos de sais."
+                            "finalidade": "Chips lavados conservam parte da água perdida rapidamente em recipientes rasos e ventilados, favorecendo a hidratação das raízes desta epífita de florestas tropicais úmidas."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita grossa",
                             "proporcao": "25%",
                             "nota": "aeração",
-                            "finalidade": "Mantém espaços de circulação de ar entre os componentes orgânicos e ajuda a reduzir a compactação da mistura, especialmente após regas repetidas."
+                            "finalidade": "A perlita grossa separa casca e coco, mantendo poros de ar após regas sucessivas. Por ser leve, não substitui a fixação mecânica do rizoma ao suporte."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno de fibra longa solto",
                             "proporcao": "15%",
                             "nota": "retenção",
-                            "finalidade": "Retém umidade próxima às raízes delicadas e às pontas em expansão. Distribua as fibras de maneira solta, sem cobrir o rizoma ou os pseudobulbos."
+                            "finalidade": "O esfagno de fibra longa conserva umidade junto às pontas radiculares em crescimento. Distribua fibras soltas entre as cascas, sem envolver a base dos pseudobulbos."
             }
         ],
         "alerta": "Ajuste a frequência das regas à secagem do recipiente e mantenha o rizoma descoberto.",
