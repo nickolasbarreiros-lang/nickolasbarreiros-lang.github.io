@@ -5,7 +5,7 @@ const csv=fs.readFileSync(new URL('../documentacao/auditorias/IAR-AUDITORIA-CIEN
 const parse=l=>[...l.matchAll(/(?:^|;)("(?:[^"]|"")*"|[^;]*)/g)].map(m=>m[1].replace(/^"|"$/g,'').replace(/""/g,'"'));
 const rows=new Map(csv.map(l=>{const a=parse(l);return [a[0],a]}));
 const idx=fs.readFileSync(new URL('../dados/orquideas/index.js',import.meta.url),'utf8');
-const imports=new Map([...idx.matchAll(/import\s*\{\s*(\w+)\s*\}\s*from\s*"\.\/([^"]+)"/g)].map(m=>[m[1],m[2]]));
+const imports=new Map([...idx.matchAll(/import\s*\{\s*(\w+)\s*\}\s*from\s*"\.\/([^"]+)"/g)].map(m=>[m[1],m[2].split('?')[0]]));
 const files=idx.split('export const orquideas = [')[1].split('].map')[0].split(',').map(s=>s.trim()).filter(Boolean).map(n=>imports.get(n));
 assert.equal(orquideas.length,157);assert.equal(rows.size,157);assert.equal(files.length,157);
 const keys=['habitatNatural','temperatura','aguaUmidade','ventilacao','luminosidade','sazonalidade','floracao'],weights=[30,30,5,5,5,5,20];
