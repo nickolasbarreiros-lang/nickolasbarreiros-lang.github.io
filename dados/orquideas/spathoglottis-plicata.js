@@ -27,8 +27,8 @@ export const spathoglottisPlicata = {
     "descricao": "Uma das orquídeas terrestres mais vigorosas para jardins tropicais! Spathoglottis plicata forma touceiras robustas de folhas longas e bem plissadas e produz hastes eretas que abrem flores sucessivamente por muitas semanas. As cores mais comuns vão do rosa ao roxo e magenta, com formas claras também conhecidas. Apesar do aspecto delicado das flores, é uma planta resistente e de crescimento rápido quando recebe bastante luz, água regular e um substrato fértil, porém muito bem drenado. Originária da Ásia-Pacífico tropical, habita campos e bordas de vegetação. Suas flores medem aproximadamente 3,5 a 5,5 cm.",
     "origem": "Ásia-Pacífico tropical",
     "regiao": "Sul e Sudeste da Ásia · Malesia · Austrália · ilhas do Pacífico",
-    "habitat": "Terrestre · áreas abertas, campos e bordas · ~700–2.000 m em muitos registros.",
-    "clima": "Quente a intermediário · alta luminosidade.",
+    "habitat": "Orquídea terrestre de áreas abertas, campos e bordas de vegetação, com registros frequentes entre aproximadamente 700 e 2.000 metros de altitude. Cresce com as raízes no solo, em ambientes de boa luminosidade.",
+    "clima": "Quente a intermediário, com luminosidade elevada, ventilação e disponibilidade regular de água durante o crescimento.",
     "climaFloracao": "Gosta de clima quente a intermediário, muita luminosidade e regas regulares, sendo bastante adequada ao litoral. Na montanha, proteja de frio intenso. Como é terrestre, precisa de raízes saudáveis e substrato úmido, mas bem drenado. Boa luz e nutrição equilibrada favorecem hastes sucessivas. Não precisa de noites frias nem de repouso seco para florescer; sombra excessiva costuma reduzir a floração.",
     "iluminacao": {
         "sombrite": "30% a 50%; reduzir gradualmente em plantas adaptadas",
@@ -55,7 +55,7 @@ export const spathoglottisPlicata = {
         titulo: "Substrato ideal",
         contexto: "Mistura terrestre leve para recipiente amplo e drenado",
         resumo: "Mistura terrestre fértil, estruturada e bem drenada, com terra vegetal e composto orgânico estável.",
-        justificativa: "Spathoglottis plicata é terrestre e se beneficia de substrato fértil, solto e bem drenado. A terra vegetal oferece base para as raízes, a casca de pinus mantém estrutura, a perlita melhora a aeração e o composto orgânico bem curtido acrescenta matéria orgânica. Evite materiais compactados ou encharcados e observe a umidade do vaso para ajustar as regas.",
+        justificativa: "Spathoglottis plicata é uma terrestre de áreas abertas, cuja expansão foliar exige espaço radicular e disponibilidade regular de água. A terra vegetal fornece a base orgânica, enquanto o pinus médio e a perlita preservam poros para drenagem. O composto maturado complementa a matéria orgânica sem substituir a estrutura do substrato. Ajuste a irrigação à umidade interna do vaso e evite enterrar os pseudobulbos.",
         receitaTexto: "40% Terra vegetal + 30% Casca de pinus + 20% Perlita + 10% Composto orgânico.",
         perfil: ["Orquídea terrestre", "Touceira expansiva", "Raízes em recipiente", "Umidade regular", "Drenagem elevada"],
         comportamento: [
@@ -65,10 +65,10 @@ export const spathoglottisPlicata = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "terra-vegetal", nome: "Terra vegetal", proporcao: "40%", nota: "base terrestre estruturada", finalidade: "Usar terra vegetal solta, fértil e sem compactação; asset dedicado terra-vegetal cadastrado." },
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "30%", nota: "estrutura", finalidade: "Usar granulometria média para criar espaços de ar." },
-            { asset: "perlita", nome: "Perlita", proporcao: "20%", nota: "aeração", finalidade: "Utilizar partículas grossas para favorecer a drenagem." },
-            { asset: "composto-organico", nome: "Composto orgânico", proporcao: "10%", nota: "fertilidade", finalidade: "Usar composto bem curtido e estabilizado, sem encostar nos pseudobulbos; asset dedicado composto-organico cadastrado." }
+            { asset: "terra-vegetal", nome: "Terra vegetal", proporcao: "40%", nota: "base terrestre estruturada", finalidade: "A terra vegetal solta fornece apoio às raízes terrestres e reserva de água durante a expansão das folhas, sem recorrer a solo argiloso compactado." },
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "30%", nota: "estrutura", finalidade: "O pinus médio acrescenta estrutura à fração terrestre, preservando espaços de ar no recipiente durante as regas frequentes necessárias ao crescimento dos pseudobulbos." },
+            { asset: "perlita", nome: "Perlita", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa as partículas orgânicas, favorecendo a drenagem do vaso quando a irrigação regular mantém a terra vegetal úmida durante o crescimento." },
+            { asset: "composto-organico", nome: "Composto orgânico", proporcao: "10%", nota: "fertilidade", finalidade: "O composto orgânico maturado acrescenta matéria orgânica à fração terrestre, favorecendo o desenvolvimento vegetativo sem colocar material em decomposição diretamente sobre os pseudobulbos." }
         ],
         alerta: "Evitar terra compacta, vasos sem furos, pratos com água e enterro profundo dos pseudobulbos. Não deixar a mistura secar completamente durante o crescimento ativo.",
         notaEvidencia: "MACS 1.1: receita documental específica publicada pelo Universo das Orquídeas (40% Terra vegetal, 30% Casca de pinus, 20% Perlita, 10% Composto orgânico), variante de 4:3:2:1 sem carvão opcional. Composição B específica e percentuais B documentais, mas NÃO HOMOLOGADOS EXPERIMENTALMENTE. Duas alternativas inferidas D no menu. Assets específicos terra-vegetal e composto-organico cadastrados na biblioteca V4. Matriz: auditorias/MACS-1.1-MATRIZ-034-SPATHOGLOTTIS-PLICATA.md."
