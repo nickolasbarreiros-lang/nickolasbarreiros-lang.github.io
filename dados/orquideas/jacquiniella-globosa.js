@@ -23,7 +23,7 @@ export const jacquiniellaGlobosa = {
     origem: "América Tropical",
     regiao: "América Central · Caribe · América do Sul (incl. Brasil)",
     habitat: "Epífita, às vezes sobre rochas, de florestas úmidas. No Brasil vive em matas da Amazônia e da Mata Atlântica; na América tropical, vai de perto do nível do mar até cerca de 2.400 metros de altitude.",
-    clima: "Quente a fresco · úmido · bem ventilado.",
+    clima: "Quente a fresco conforme a altitude de procedência, com umidade regular, luz filtrada e boa circulação de ar.",
     climaFloracao: "Gosta de clima úmido, luz filtrada e circulação constante de ar. Pode florescer no litoral ou na montanha, dependendo da procedência; plantas de altitude costumam preferir noites mais amenas. Mantenha as raízes hidratadas e deixe os caules amadurecerem. Não precisa de repouso seco nem de frio intenso para florescer. No litoral, proteja a planta do calor abafado e da desidratação.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -62,9 +62,9 @@ export const jacquiniellaGlobosa = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "Oferece apoio para raízes pequenas sem compactar." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "35%", nota: "aeração", finalidade: "Mantém espaços de ar e drenagem." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "retenção leve", finalidade: "Reduz desidratação sem deixar a base continuamente molhada." }
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "45%", nota: "estrutura", finalidade: "O pinus fino oferece pontos de fixação às raízes pequenas da epífita, mantendo contato com a superfície do vaso reduzido sem criar uma massa compacta." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "35%", nota: "aeração", finalidade: "A perlita calibrada separa as partículas de pinus das fibras de esfagno, preservando canais de ar mesmo quando o recipiente recebe água com frequência." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "20%", nota: "retenção leve", finalidade: "O esfagno solto conserva água perto das raízes expostas da miniatura, compensando a evaporação do suporte sem manter a base continuamente molhada após regas." }
         ],
         alerta: "Evitar sol direto forte, sombra profunda, ar parado, esfagno compactado, base enterrada, encharcamento constante e seca prolongada.",
         notaEvidencia: "MACS 1.1: estudos florísticos brasileiros documentam Jacquiniella globosa como epífita de florestas, inclusive em copas de árvores, mas não testam substratos de cultivo. AOS oferece orientação geral de montagem em placas pequenas, não um ensaio específico para Jacquiniella globosa, luz clara, regas regulares e secagem das raízes entre irrigações; não é ensaio específico de J. globosa. IOSPE registra ampla distribuição altitudinal e hábito epífito, sem receita quantitativa. A mistura para recipiente 45% pinus fino + 35% perlita + 20% esfagno solto é hipótese horticultural NÃO HOMOLOGADA; não há ensaio controlado localizado que valide estes percentuais ou as estrelas dos suportes. Nenhum orquidário brasileiro com composição percentual específica foi confirmado nesta passagem; meta de até 25 produtores não atingida. Os materiais visuais e textuais desta receita coincidem em nomes e proporções (45% + 35% + 20% = 100%); a confirmação da existência física dos arquivos de imagem depende de verificação separada no repositório."
