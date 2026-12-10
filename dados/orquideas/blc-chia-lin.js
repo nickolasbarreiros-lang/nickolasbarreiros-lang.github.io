@@ -314,4 +314,6 @@ export const blcChiaLin = {
         climaFloracao: { faixa: "quente" }
     },
 
+    avaliacoes: { cultivo: 4, floracao: 4, perfume: 3, luminosidade: 4, agua: 3, raridade: 2 },
+    notaAvaliacoes: "Estimativas editoriais: cultivo 4 pela adaptação horticultural da aliança Cattleya; floração 4 por flores grandes e 2–3 por haste; perfume 3 por presença documentada em clones, intensidade variável; luz 4 filtrada forte; água 3 com secagem entre regas; raridade 2 provisória pela oferta histórica em catálogo comercial, sem levantamento brasileiro atual. Fontes: https://apps.rhs.org.uk/horticulturaldatabase/orchidregister/orchiddetails.asp?ID=85628 ; https://www.lusorquideas.com/uploads/2/4/8/4/24844734/catalogue_cattleya_2016.pdf ; https://orchidguidelab.com/en/orchids/rhyncholaeliocattleya/rhyncholaeliocattleya-chia-lin/"
 };
