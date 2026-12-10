@@ -109,28 +109,28 @@ export const bulbophyllumSyciobulbon = {
                             "nome": "Casca de pinus média",
                             "proporcao": "40%",
                             "nota": "estrutura",
-                            "finalidade": "Suporta raízes sem compactar o rizoma. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+                            "finalidade": "A casca média sustenta as raízes ao longo do rizoma espaçado, preservando áreas livres para avanço lateral. Evite preencher o recipiente acima dos pseudobulbos."
             },
             {
                             "asset": "chips-coco",
                             "nome": "Chips de coco médios preparados",
                             "proporcao": "20%",
                             "nota": "umidade",
-                            "finalidade": "Conserva hidratação moderada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+                            "finalidade": "Chips preparados conservam umidade moderada nas zonas ventiladas do vaso raso. A fração deve permanecer solta para não formar bolsões saturados junto às raízes."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita de granulometria compatível com raízes finas",
                             "proporcao": "25%",
                             "nota": "aeração",
-                            "finalidade": "Facilita drenagem. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+                            "finalidade": "A perlita separa os componentes orgânicos e preserva caminhos de ar entre raízes finas. Sua granulometria deve evitar o preenchimento dos poros menores."
             },
             {
                             "asset": "esfagno",
                             "nome": "Esfagno de fibra longa solto",
                             "proporcao": "15%",
                             "nota": "retenção",
-                            "finalidade": "Pequena reserva hídrica para brotos novos. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+                            "finalidade": "O esfagno solto mantém umidade perto das pontas radiculares em crescimento. Coloque fibras esparsas entre materiais abertos, sem envolver a base da planta."
             }
         ],
         "alerta": "Mantenha rizoma e pseudobulbos expostos, deixe espaço para o crescimento lateral e ajuste as regas pela secagem real. Evite esfagno compactado, ar parado e calor noturno excessivo.",
