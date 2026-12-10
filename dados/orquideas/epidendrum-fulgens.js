@@ -152,21 +152,21 @@ export const epidendrumFulgens = {
         "nome": "Areia grossa lavada",
         "proporcao": "60%",
         "nota": "base mineral",
-        "finalidade": "Aproxima a textura arenosa dos solos de restinga e mantém boa drenagem."
+        "finalidade": "A areia grossa lavada fornece uma base mineral próxima à textura dos ambientes de restinga, permitindo o escoamento rápido da água junto às raízes terrestres."
       },
       {
         "asset": "casca-pinus",
         "nome": "Casca de pínus média",
         "proporcao": "20%",
         "nota": "fração orgânica",
-        "finalidade": "Acrescenta estrutura orgânica e alguma retenção sem dominar a mistura."
+        "finalidade": "O pinus médio acrescenta matéria orgânica estruturada à base arenosa, oferecendo alguma retenção durante a formação dos caules sem transformar a mistura em solo compacto."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal granulado",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Ajuda a manter espaços de ar e reduz a compactação da mistura."
+        "finalidade": "O carvão granulado separa partículas minerais e orgânicas, preservando canais de drenagem no recipiente exposto à luminosidade elevada e às regas durante o crescimento."
       }
     ],
     "alerta": "Use partículas médias a grossas e recipiente com drenagem livre; evite terra fina compactada."
