@@ -27,8 +27,8 @@ export const rodrigueziaLanceolata = {
     "descricao": "Uma Rodriguezia de floração alegre e abundante. Esta pequena epífita forma touceiras compactas e produz hastes arqueadas de até cerca de 35 cm, com numerosas flores rosa a vermelho-púrpura concentradas no mesmo lado da inflorescência. Na natureza cresce sobre galhos menores de florestas tropicais úmidas, geralmente sob boa luminosidade, e pode florescer em diferentes épocas do ano, com maior frequência na primavera. Suas raízes são finas: gostam de água durante o crescimento, mas respondem muito melhor quando secam rapidamente e recebem ar constante. As flores medem aproximadamente 1 a 3 cm e geralmente não apresentam perfume perceptível.",
     "origem": "América Tropical",
     "regiao": "Panamá · Caribe · norte da América do Sul · Brasil",
-    "habitat": "Epífita de florestas úmidas, sobre galhos claros; ~650–1.500 m.",
-    "clima": "Quente a intermediário, úmido e ventilado.",
+    "habitat": "Epífita de florestas úmidas, com referências entre aproximadamente 650 e 1.500 metros de altitude. Cresce sobre galhos que recebem claridade, onde as raízes ficam expostas à circulação de ar e às precipitações.",
+    "clima": "Quente a intermediário, com umidade regular, boa luminosidade filtrada e circulação de ar junto às raízes.",
     "climaFloracao": "Gosta de clima quente a intermediário, umidade regular e boa ventilação. Pode florescer no litoral e na montanha, com proteção contra frio intenso. Mantenha meia-sombra clara e raízes ativas durante o crescimento. Pseudobulbos maduros favorecem hastes longas, e plantas vigorosas podem repetir a floração. Não precisa de repouso seco; evite apenas raízes constantemente encharcadas.",
     "iluminacao": {
         "sombrite": "50% a 70%",
@@ -56,7 +56,7 @@ export const rodrigueziaLanceolata = {
         titulo: "Substrato ideal",
         contexto: "Mistura alternativa para cachepô ou vaso; montagem principal em placa/tronco sem enchimento",
         resumo: "Na placa ou tronco, manter raízes expostas e bem ventiladas, sem preencher a montagem com a mistura percentual. Em cachepô ou vaso, utilizar substrato aberto de partículas médias e umidade moderada.",
-        justificativa: "Rodriguezia lanceolata desenvolve-se bem com as raízes fixadas em placa ou tronco, onde recebem bastante ar e secam sem permanecer encharcadas. Quando cultivada em cachepô ou vaso pequeno, a casca de pinus e a perlita mantêm a mistura aberta; o esfagno solto oferece uma reserva moderada de umidade, enquanto o carvão ajuda a preservar os espaços de ar. Use partículas compatíveis com as raízes finas e evite compactar o substrato. A montagem em placa ou tronco continua sendo a forma principal de cultivo, sem necessidade de preenchimento com essa mistura.",
+        justificativa: "Rodriguezia lanceolata desenvolve raízes finas sobre suportes arbóreos, favorecendo a montagem em placa ou tronco. Para cachepô ou vaso pequeno, o pinus oferece ancoragem e a perlita preserva poros entre as partículas. O esfagno solto conserva água junto às raízes, enquanto o carvão complementa a drenagem. Ajuste a irrigação à secagem do suporte, evitando compactação. A montagem principal dispensa o preenchimento com essa mistura.",
         receitaTexto: "55% casca de pinus pequena/média + 20% perlita grossa + 15% esfagno solto + 10% carvão vegetal pequeno.",
         perfil: ["Epífita compacta", "Raízes finas", "Hastes pendentes", "Umidade moderada", "Ventilação alta"],
         comportamento: [
@@ -66,10 +66,10 @@ export const rodrigueziaLanceolata = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus pequena/média", proporcao: "55%", nota: "estrutura", finalidade: "Mantém espaços de ar e apoio às raízes finas." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "Mantém a mistura aberta e com drenagem." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "15%", nota: "reserva hídrica", finalidade: "Reserva moderada de umidade sem compactação." },
-            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "10%", nota: "porosidade", finalidade: "Complementa a estrutura aberta da mistura." }
+            { asset: "casca-pinus", nome: "Casca de pinus pequena/média", proporcao: "55%", nota: "estrutura", finalidade: "O pinus pequeno a médio oferece ancoragem às raízes finas no cachepô, mantendo espaços livres semelhantes aos do suporte arbóreo utilizado na montagem principal." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa as cascas das fibras de esfagno, favorecendo a drenagem após regas frequentes em condições semelhantes às das florestas úmidas." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "15%", nota: "reserva hídrica", finalidade: "O esfagno solto conserva água junto às raízes expostas, compensando a ventilação do recipiente pequeno sem criar uma camada compacta sobre a base da planta." },
+            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "10%", nota: "porosidade", finalidade: "O carvão pequeno preserva canais de ar entre os componentes retentivos, permitindo hidratação regular sem prolongar a saturação do cachepô após cada rega." }
         ],
         alerta: "Evitar sombra profunda, recipientes grandes, substrato compactado e raízes encharcadas. Regar preferencialmente no início da manhã; replantar quando surgirem novas raízes.",
         notaEvidencia: "MACS 1.1: pinus/perlita documentados em orientação horticultural específica, esfagno/carvão por inferência; composição completa D quanto à especificidade e percentuais D, NÃO HOMOLOGADOS. Montagem em madeira documentada por produtores brasileiros; estrelas de suporte D preservadas. A receita de recipiente não deve ser aplicada à placa/tronco. Matriz: auditorias/MACS-1.1-MATRIZ-030-RODRIGUEZIA-LANCEOLATA.md."
