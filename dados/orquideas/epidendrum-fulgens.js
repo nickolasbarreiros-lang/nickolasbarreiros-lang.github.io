@@ -54,7 +54,7 @@ export const epidendrumFulgens = {
     12
   ],
   "mesesFloracaoIndicativos": true,
-  "clima": "Quente a intermediário, com alta luminosidade, ventilação e boa drenagem.",
+  "clima": "Quente a intermediário, com alta luminosidade, ventilação constante e secagem rápida do substrato arenoso após chuvas.",
   "climaFloracao": "Muito adaptado ao litoral, gosta de clima quente a intermediário, sol abundante e excelente drenagem. Também pode florescer na montanha, desde que protegido de frio intenso. Caules maduros e boa luminosidade favorecem a formação das flores. Regue conforme a secagem do substrato, sem deixar as raízes constantemente encharcadas. Não precisa de noites frias nem de repouso seco obrigatório para florir.",
   "iluminacao": {
     "sombrite": "0–30% em plantas aclimatadas; proteção temporária após mudanças de ambiente",
