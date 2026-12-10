@@ -55,10 +55,10 @@ export const encycliaMineirinha = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "Sustenta raízes e mantém espaços de ar." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "drenagem", finalidade: "Ajuda a manter a mistura porosa." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "Reduz compactação e acelera a drenagem." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "15%", nota: "estabilidade", finalidade: "Complementa a estrutura aberta do substrato." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura", finalidade: "A macadâmia média fornece ancoragem às raízes do híbrido em recipiente pequeno, mantendo uma estrutura resistente durante sucessivos ciclos de irrigação e secagem parcial." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "30%", nota: "drenagem", finalidade: "O pinus médio oferece retenção moderada durante a formação dos novos brotos, complementando a macadâmia sem prolongar excessivamente a umidade no centro do vaso." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "20%", nota: "aeração", finalidade: "A perlita grossa separa os fragmentos orgânicos no recipiente reduzido, preservando canais de ar que permitem a secagem perceptível das raízes entre as irrigações." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "15%", nota: "estabilidade", finalidade: "O carvão granulado complementa a estrutura aberta da mistura, favorecendo o escoamento após regas abundantes sem exigir uma camada adicional que reduza o espaço radicular." }
         ],
         alerta: "Não catalogar como espécie pura: é híbrido de E. patens × E. oliveirana. Evitar sombra excessiva, rizoma enterrado, vaso grande e substrato compacto.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D). Receita 35% macadâmia + 30% pinus + 20% perlita + 15% carvão = 100%, sem ensaio quantitativo. Quatro suportes sem estrelas comparativas. Orquidário Wolf confirma cruzamento E. patens × E. oliveirana e variação floral, mas não valida percentuais nem hierarquia de suportes. POWO confirma a ecologia dos parentais. Não comprovados registro RHS do nome comercial, premiação AOS específica ou confronto individualizado com 25 produtores brasileiros."
