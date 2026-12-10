@@ -23,7 +23,7 @@ export const notyliaPubescens = {
     "origem": "Brasil",
     "regiao": "Nordeste, Centro-Oeste, Sudeste e Sul do Brasil",
     "habitat": "Epífita brasileira de matas úmidas e também de matas mais secas, como a mata de cipó da Bahia. Costuma aparecer nos trechos densos e sombreados, onde forma pequenas touceiras presas aos troncos e galhos.",
-    "clima": "Quente a ameno · úmido.",
+    "clima": "Quente a ameno, com umidade regular, luz filtrada e circulação de ar junto às pequenas touceiras.",
     "climaFloracao": "Prefere clima quente a intermediário, umidade regular e luz filtrada. Pode florescer no litoral e na montanha, desde que protegida de frio intenso. Mantenha os novos crescimentos saudáveis e boa circulação de ar, especialmente durante a formação dos cachos. Não precisa de noites frias nem de repouso seco para produzir flores. Evite deixar água acumulada entre as folhas e secar demais as raízes.",
     "iluminacao": {
         "sombrite": "60% a 75%",
@@ -62,10 +62,10 @@ export const notyliaPubescens = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Oferece fixação às raízes em recipientes rasos." },
-            { asset: "chips-coco", nome: "Chips de coco pequenos preparados", proporcao: "30%", nota: "umidade", finalidade: "Retém umidade moderada entre regas." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "25%", nota: "aeração", finalidade: "Mantém espaços de ar e drenagem rápida." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "porosidade", finalidade: "Ajuda a manter o substrato aberto." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece pontos de fixação às raízes finas da pequena epífita, mantendo a estrutura aberta da cuia rasa destinada às inflorescências pendentes." },
+            { asset: "chips-coco", nome: "Chips de coco pequenos preparados", proporcao: "30%", nota: "umidade", finalidade: "Os chips pequenos preparados conservam água perto das raízes expostas, compensando a evaporação do cesto suspenso sem bloquear as aberturas necessárias à saída das hastes." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada", proporcao: "25%", nota: "aeração", finalidade: "A perlita calibrada separa os chips das cascas, favorecendo a oxigenação durante regas regulares em condições semelhantes às dos trechos sombreados das matas." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "porosidade", finalidade: "O carvão granulado mantém canais de drenagem no recipiente raso, evitando o adensamento da mistura junto às raízes e à base dos racemos pendentes." }
         ],
         alerta: "Não bloquear as hastes pendentes, usar esfagno espesso ou deixar água na base da folha. Evitar sol direto e movimentação durante a formação dos cachos.",
         notaEvidencia: "MACS 1.1 — revisão documental: Notylia pubescens, epífita compacta com raízes finas e racemos pendentes; montagem principal suspensa em placa/tronco sem substrato volumoso, regas frequentes e ventilação. Suportes placa/tronco 5 estrelas, cachepô madeira 4, plástico vasado 3, barro 2; notas não homologadas. Receita visual alternativa para recipiente 35% pinus médio + 30% chips coco + 25% perlita de granulometria adequada + 10% carvão = 100%; receitaTexto e itens concordam. A receita percentual textual e visual coincidem; as duas alternativas qualitativas são distintas e não equivalem à principal. Validar retenção/ventilação para raízes finas e passagem livre das hastes pendentes; meta até 25 produtores brasileiros específicos não atingida. POWO aceita Notylia pubescens Lindl. (1842), nativa do Nordeste, Centro-Oeste, Sudeste e Sul do Brasil; N. hemitricha, N. longispicata e N. stenantha são sinônimos heterotípicos. IOSPE documenta pseudobulbos unifoliados, inflorescências racemosas densas de 15–30 cm e flores perfumadas de 1,25–1,5 mm. A revisão taxonômica brasileira de Oliveira et al. (2026) reconhece 14 espécies nacionais de Notylia; não é ensaio de substratos. AOS recomenda montagem em placas pequenas para o gênero, sem proporções. Nenhuma receita quantitativa brasileira específica para Notylia pubescens foi confirmada nesta passagem; meta até 25 produtores não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
