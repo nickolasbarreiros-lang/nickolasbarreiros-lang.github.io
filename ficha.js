@@ -128,6 +128,10 @@ function criarNavegacaoEntreFichas(itemAtual) {
                 </span>
             </a>
         </nav>
+        <nav class="navegacao-flutuante-especies" aria-label="Navegação rápida entre espécies">
+            <a href="orquidea.html?id=${encodeURIComponent(anterior.id)}" aria-label="Orquídea anterior: ${anterior.nome}" title="Anterior: ${anterior.nome}"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m7 7-7-7 7-7"/></svg></a>
+            <a href="orquidea.html?id=${encodeURIComponent(proxima.id)}" aria-label="Próxima orquídea: ${proxima.nome}" title="Próxima: ${proxima.nome}"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+        </nav>
     `;
 }
 
