@@ -24,7 +24,7 @@ jobs:
           const browser = await chromium.launch();
           try {
             for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
-              for (const id of ['maxillaria-jenischiana','maxillaria-imbricata','dendrobium-polysema']) {
+              for (const id of ['maxillaria-jenischiana','dendrobium-polysema']) {
                 const page = await browser.newPage({viewport});
                 const errors = [];
                 page.on('pageerror', e => errors.push(e.message));
@@ -42,6 +42,10 @@ jobs:
                 assert.deepEqual(errors,[],id);
                 await page.close();
               }
+              const inactive = await browser.newPage({viewport});
+              await inactive.goto('http://localhost:8765/orquidea.html?id=maxillaria-imbricata');
+              await inactive.locator('#ficha-nao-encontrada').waitFor({state:'visible'});
+              await inactive.close();
             }
           } finally {await browser.close();}
           JS
