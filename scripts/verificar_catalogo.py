@@ -11,6 +11,7 @@ def main():
  if not INDEX.exists():sys.exit('ERRO: index.js não encontrado')
  s=INDEX.read_text(encoding='utf-8')
  pairs=re.findall(r'import\s*\{\s*([\w$]+)\s*\}\s*from\s*["\']\./([^"\']+)["\']',s)
+ pairs=[(name,file.split('?',1)[0]) for name,file in pairs]
  imports=[file for _,file in pairs]
  section=s.split('export const orquideas = [',1)
  if len(section)!=2:sys.exit('ERRO: array orquideas não encontrado')
