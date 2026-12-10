@@ -92,21 +92,21 @@ export const cattleyaAclandiaeTipo = {
             "nome": "Casca de pinus grossa",
             "proporcao": "50%",
             "nota": "estrutura",
-            "finalidade": "Oferece apoio às raízes e espaços de ar, desde que as partículas permaneçam grossas e não estejam em decomposição. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+            "finalidade": "A casca grossa serve de ancoragem às raízes desta Cattleya rastejante, deixando grandes espaços para circulação de ar e secagem rápida após as regas."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal horticultural grosso",
             "proporcao": "30%",
             "nota": "aeração",
-            "finalidade": "Complementa a estrutura com partículas resistentes à decomposição, preservando espaços de ar quando a mistura não é compactada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+            "finalidade": "O carvão horticultural grosso mantém o preenchimento aberto e facilita a saída da água. Sua retenção limitada complementa o pinus em recipientes muito ventilados."
         },
         {
             "asset": "brita",
             "nome": "Brita",
             "proporcao": "20%",
             "nota": "estabilidade",
-            "finalidade": "Acrescenta estabilidade mineral e peso ao recipiente; escolha partículas compatíveis com o tamanho das raízes e a drenagem. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+            "finalidade": "A brita lavada acrescenta estabilidade ao recipiente raso durante o crescimento lateral. Escolha grãos que não preencham os espaços de ar entre as raízes."
         }
     ],
     "alerta": "Não preencha placas ou cachepôs abertos desnecessariamente. Evite brita pulverulenta, partículas finas e acúmulo de água. Em montagem aberta, acompanhe a hidratação durante o crescimento e aumente a frequência das regas quando necessário.",
