@@ -1,4 +1,3 @@
-import { maxillariaImbricata } from "./maxillaria-imbricata.js";
 import { miltoniaFlavescens } from "./miltonia-flavescens.js";
 import { dendrobiumAphyllum } from "./dendrobium-aphyllum.js";
 import { papilionantheTeres } from "./papilionanthe-teres.js";
@@ -319,7 +318,6 @@ bulbophyllumSyciobulbon,
     papilionantheTeres,
     dendrobiumAphyllum,
     miltoniaFlavescens,
-    maxillariaImbricata,
 ].map(orquidea => {
     // IDC 3.2: fonte única da classificação exibida no catálogo.
     const indice = orquidea.indiceDificuldadeCultivo?.indice;
