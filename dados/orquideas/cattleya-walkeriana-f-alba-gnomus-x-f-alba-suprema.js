@@ -257,5 +257,7 @@ export const cattleyaWalkerianaFAlbaGnomusXFAlbaSuprema = {
     selosCultivo: {
         rega: { nivel: "sazonal", regime: "reduzir-repouso" },
         climaFloracao: { faixa: "quente" }
-    }
+    },
+    avaliacoes: { cultivo: 3, floracao: 4, perfume: 5, luminosidade: 4, agua: 3, raridade: 4 },
+    notaAvaliacoes: "AOS e ICMBio documentam perfume forte e 1–3 flores na espécie. Extrapolação provisória à descendência alba, sem ensaio do cruzamento. Luz e água estimadas conforme manejo sazonal da ficha; raridade comercial não quantificada. https://www.aos.org/orchids/orchid-breeding-and-hybridizing/hereditary-influences-of-the-cattleya-alliance ; https://iospe.ja.bz/catleyawalkeriana.htm"
 };
