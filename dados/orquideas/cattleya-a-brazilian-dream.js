@@ -311,5 +311,6 @@ export const cattleyaABrazilianDream = {
         rega: { nivel: "moderada" },
         climaFloracao: { faixa: "quente" }
     },
-
+    avaliacoes: { cultivo: 2, floracao: 3, perfume: 3, luminosidade: 4, agua: 3, raridade: 4 },
+    notaAvaliacoes: "RHS confirma cruzamento nobilior × loddigesii registrado em 2019, distinto de Brazilian Dream. Notas inferidas da parentagem e manejo da ficha: cultivo exigente, luz forte filtrada, rega moderada, floração e perfume intermediários provisórios; raridade comercial 4 estimada sem levantamento quantitativo. https://www.rhs.org.uk/about-us/pdfs/publications/orchid-hybrid-lists/orchid-reg-nhl-1329-oct-dec-2019.pdf ; https://monografiasfloradobrasil.jbrj.gov.br/cattleya.pdf"
 };
