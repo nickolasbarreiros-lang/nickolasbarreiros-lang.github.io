@@ -107,28 +107,28 @@ export const catasetumMattosianum = {
                             "nome": "Chips de coco médios lavados",
                             "proporcao": "35%",
                             "nota": "umidade",
-                            "finalidade": "Reserva água durante crescimento ativo. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+                            "finalidade": "Durante a formação de raízes e pseudobulbos, os chips lavados armazenam água entre regas. Na dormência, essa retenção exige redução cuidadosa da irrigação."
             },
             {
                             "asset": "casca-pinus",
                             "nome": "Casca de pinus média",
                             "proporcao": "30%",
                             "nota": "estrutura",
-                            "finalidade": "Mantém espaços de ar e drenagem. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+                            "finalidade": "A casca média oferece apoio aos novos sistemas radiculares e mantém canais de escoamento durante o crescimento. Material degradado pode prolongar a umidade na dormência."
             },
             {
                             "asset": "perlita",
                             "nome": "Perlita grossa",
                             "proporcao": "20%",
                             "nota": "aeração",
-                            "finalidade": "Evita adensamento do meio. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+                            "finalidade": "A perlita grossa conserva espaços de ar entre os componentes mais úmidos durante o crescimento vigoroso, sem substituir a redução sazonal das regas."
             },
             {
                             "asset": "casca-arroz-carbonizada",
                             "nome": "Casca de arroz carbonizada",
                             "proporcao": "15%",
                             "nota": "leveza",
-                            "finalidade": "Contribui para porosidade e secagem no repouso. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+                            "finalidade": "A casca de arroz carbonizada mantém poros entre coco e pinus e facilita a drenagem. Utilize material limpo, sem acúmulo de cinzas ou pó."
             }
         ],
         "alerta": "Ajuste conforme a resposta das raízes, a fase de crescimento e as condições de cultivo.",
