@@ -36,7 +36,7 @@ export const oncidiumSummerWind = {
     substrato:["Casca de pinus média + carvão vegetal médio + perlita grossa","Casca de macadâmia média + casca de pinus média + carvão vegetal médio"],
     substratoVisual:{
         titulo:"Substrato ideal",contexto:"Para cultivo em vaso",resumo:"Mistura aberta proposta para vaso plástico estável, adaptada de práticas brasileiras; percentuais não homologados para o híbrido.",
-        justificativa:"Oncidium Summer Wind apresenta pseudobulbos e hastes longas, por isso precisa de recipiente estável e raízes ventiladas. As cascas de macadâmia e pinus oferecem apoio, enquanto o carvão e a casca de arroz carbonizada mantêm a mistura aberta. Durante o crescimento, forneça umidade regular sem saturação prolongada e ajuste as regas conforme a secagem do vaso.",
+        justificativa:"Oncidium Summer Wind apresenta pseudobulbos e hastes longas, que exigem sustentação firme e espaço para novas frentes de crescimento. A macadâmia oferece ancoragem durável, enquanto o pinus conserva água durante a brotação. O carvão e a casca de arroz carbonizada preservam espaços de ar entre as cascas. Em recipiente estável, mantenha o rizoma superficial e ajuste as regas à secagem interna, especialmente após o amadurecimento dos pseudobulbos.",
         receitaTexto:"35% casca de macadâmia média + 30% casca de pinus média + 25% carvão vegetal médio + 10% casca de arroz carbonizada.",
         perfil:["Raízes finas a médias","Aeração muito alta","Retenção moderada","Secagem rápida","Boa estabilidade"],comportamento:{retencao:3,aeracao:5,secagem:4,compactacao:1},
         itens:[
