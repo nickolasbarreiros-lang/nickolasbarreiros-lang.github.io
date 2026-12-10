@@ -100,28 +100,28 @@ export const masdevalliaInfracta = {
         "nome": "Casca de pinus fina/média",
         "proporcao": "35%",
         "nota": "estrutura + retenção moderada",
-        "finalidade": "Forma a estrutura principal sem compactar rapidamente; substituir quando começar a fragmentar."
+        "finalidade": "O pinus fino a médio oferece ancoragem às raízes delicadas desta epífita serrana, mantendo espaços de ar mesmo quando as temperaturas amenas retardam a evaporação."
     },
     {
         "asset": "casca-arroz-carbonizada",
         "nome": "Casca de arroz carbonizada",
         "proporcao": "25%",
         "nota": "macroporos + leveza",
-        "finalidade": "Mantém espaços de ar e reduz compactação ao redor das raízes finas."
+        "finalidade": "A casca de arroz carbonizada facilita a drenagem após regas frequentes, permitindo renovar o ar próximo às raízes que necessitam de umidade regular."
     },
     {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal pequeno",
         "proporcao": "20%",
         "nota": "aeração + estabilidade",
-        "finalidade": "Ajuda a manter a mistura aberta; faça lavagem periódica para evitar acúmulo de sais."
+        "finalidade": "O carvão pequeno separa os fragmentos de casca das fibras de esfagno, evitando adensamento do vaso quando a elevada umidade ambiental prolonga a secagem."
     },
     {
         "asset": "esfagno",
         "nome": "Esfagno de fibra longa solto",
         "proporcao": "20%",
         "nota": "reserva hídrica controlada",
-        "finalidade": "Retém umidade entre regas sem formar uma massa compacta quando usado solto e em baixa proporção."
+        "finalidade": "O esfagno solto conserva água junto às raízes finas durante os intervalos entre regas, compensando a ventilação do suporte sem agravar o abafamento no calor."
     }
 ], alerta: "Replante antes que a mistura compacte ou permaneça molhada por tempo muito maior que quando nova; preserve a base dos ramicaules arejada.", notaEvidencia: "MACS 1.1 — revisão documental: Masdevallia infracta, epífita de raízes finas, demanda umidade frequente e aeração alta, com risco de calor noturno em clima quente; hastes verdes podem reflorir. Placa / tronco com mínima camada de esfagno é suporte principal. Receita visual opcional PARA VASO PEQUENO MUITO VENTILADO: 35% pinus fino/médio + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 20% esfagno de fibra longa solto = 100% em volume. Exatamente duas outras misturas qualitativas: pinus fino/perlita de granulometria adequada/esfagno solto e chips de coco pequenos preparados/carvão pequeno/esfagno solto. Não fundamentam percentuais visuais. Orquidário Aparecida documenta ripinha, não esta formulação percentual. Monitorar retenção do esfagno, temperatura, ventilação e secagem. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais e estrelas NÃO HOMOLOGADOS."
     },
