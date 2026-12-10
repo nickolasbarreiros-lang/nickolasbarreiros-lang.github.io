@@ -52,6 +52,14 @@ body.pagina-ficha a.voltar.voltar-ficha-v3>span{display:inline-flex;align-items:
 body.pagina-ficha a.voltar.voltar-ficha-v3:hover{background:#194632;color:#fff;box-shadow:0 5px 12px #19463235;transform:translateY(-1px)}
 body.pagina-ficha a.voltar.voltar-ficha-v3:focus-visible{outline:3px solid #b9974d;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){body.pagina-ficha a.voltar.voltar-ficha-v3{transition:none}body.pagina-ficha a.voltar.voltar-ficha-v3:hover{transform:none}}
+
+body.pagina-ficha .navegacao-flutuante-especies{position:fixed;right:32px;bottom:calc(88px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px;z-index:90}
+body.pagina-ficha .navegacao-flutuante-especies a{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#246747;color:#fff;border:1px solid #ffffff70;box-shadow:0 4px 12px #19463230;text-decoration:none;transition:background .18s,transform .18s}
+body.pagina-ficha .navegacao-flutuante-especies a:hover{background:#194632;transform:translateY(-2px)}
+body.pagina-ficha .navegacao-flutuante-especies a:focus-visible{outline:3px solid #b9974d;outline-offset:3px}
+@media(max-width:700px){body.pagina-ficha .navegacao-flutuante-especies{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));gap:8px}body.pagina-ficha .navegacao-flutuante-especies a{width:44px;height:44px}}
+@media print{body.pagina-ficha .navegacao-flutuante-especies{display:none!important}}
+@media(prefers-reduced-motion:reduce){body.pagina-ficha .navegacao-flutuante-especies a{transition:none;transform:none!important}}
 </style>
 </head>
 
@@ -110,7 +118,7 @@ body.pagina-ficha a.voltar.voltar-ficha-v3:focus-visible{outline:3px solid #b997
     </footer>
 
     <script type="module">
-import './ficha.js?v=20261210-avaliacoes6';
+import './ficha.js?v=20261210-nav-flutuante';
 const layout=document.querySelector('.layout-formas-foco-v41');
 const original=document.querySelector('.card-adubacao-v2');
 const cab=layout?.parentElement.querySelector('.cabecalho-formas-v4');
