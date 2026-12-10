@@ -17,8 +17,8 @@ export const howearaLavaBurst = {
     descricao: "Pequena no porte e exuberante na floração, Leomesezia Lava Burst forma touceiras compactas de pseudobulbos pequenos e folhas estreitas. Hastes ramificadas sustentam numerosas flores diminutas, vermelho-alaranjadas, frequentemente com detalhes mais claros no centro. Trata-se de um híbrido horticultural registrado em 1993 por Puanani, resultado do cruzamento Leomesezia Mini-Primi × Rodriguezia lanceolata. O nome anterior, Howeara Lava Burst, ainda aparece com frequência nas coleções. O clone ‘Puanani’ é um dos mais conhecidos, mas não representa todos os exemplares do híbrido. Sem habitat natural próprio, reúne características de ancestrais epífitos americanos e pode produzir novas hastes ao amadurecer os brotos.",
     origem: "Híbrido horticultural",
     regiao: "Ancestrais tropicais americanos",
-    habitat: "Sem habitat natural · herança epífita.",
-    clima: "Intermediário a quente · úmido e ventilado.",
+    habitat: "Híbrido horticultural sem habitat natural próprio, de ascendência epífita. Suas raízes finas e pequenos pseudobulbos orientam o cultivo em recipientes ventilados, com disponibilidade regular de água e proteção contra secagem prolongada.",
+    clima: "Intermediário a quente como referência de cultivo, com luz filtrada, umidade regular e ventilação junto às raízes.",
     climaFloracao: "Este híbrido gosta de clima quente a intermediário, luz filtrada e boa ventilação. Pode florescer no litoral e na montanha, desde que protegido do frio intenso. Seus pequenos pseudobulbos e raízes finas precisam de umidade regular, sem encharcamento. A floração acompanha o amadurecimento dos novos crescimentos. Não provoque seca prolongada nem frio intenso para estimular flores.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -57,10 +57,10 @@ export const howearaLavaBurst = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Acomoda raízes finas sem compactar o vaso." },
-            { asset: "chips-coco", nome: "Chips de coco médios lavados", proporcao: "30%", nota: "umidade moderada", finalidade: "Retém parte da umidade entre regas." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "25%", nota: "aeração", finalidade: "Melhora drenagem e mantém espaços de ar." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "estrutura", finalidade: "Complementa a porosidade do substrato." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece ancoragem às raízes finas do híbrido, preservando espaços de ar no vaso pequeno durante as regas necessárias ao crescimento dos pseudobulbos." },
+            { asset: "chips-coco", nome: "Chips de coco médios lavados", proporcao: "30%", nota: "umidade moderada", finalidade: "Os chips lavados conservam água entre irrigações, reduzindo oscilações de umidade junto às raízes delicadas sem exigir uma camada compacta de material retentivo." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "25%", nota: "aeração", finalidade: "A perlita grossa separa os fragmentos de coco e pinus, favorecendo a oxigenação quando a irrigação frequente mantém os componentes orgânicos ainda úmidos." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "10%", nota: "estrutura", finalidade: "O carvão granulado mantém canais livres entre os materiais orgânicos, evitando o adensamento do pequeno recipiente durante o desenvolvimento de novos brotos e raízes." }
         ],
         alerta: "Não impor seca para forçar floração, usar vaso grande ou manter água parada na base da touceira. Evitar sombra profunda e fertilizantes concentrados.",
         notaEvidencia: "MACS 1.1 — revisão documental: OrchidRoots/Orchids.org registra nome RHS aceito Leomesezia Lava Burst, cruzamento Leomesezia Mini-Primi x Rodriguezia lanceolata, registrado em 1993 por Puanani. Evidência genealógica não comprova substrato. Receita 35% pinus médio + 30% chips de coco médios lavados + 25% perlita grossa + 10% carvão = 100%, e estrelas dos suportes, NÃO HOMOLOGADAS. Nenhum produtor brasileiro com recomendação percentual específica do híbrido confirmado nesta passagem; meta até 25 não atingida. O texto de rega orienta umidade leve e regular; eventual selo divergente precisa ser verificado no componente que o produz, sem presumir que esta ficha controle o selo. Fonte: https://www.orchids.org/grexes/leomesezia-lava-burst"
