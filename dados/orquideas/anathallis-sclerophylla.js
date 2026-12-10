@@ -71,7 +71,7 @@ export const anathallisSclerophylla = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Placa / tronco; mistura opcional para vaso pequeno.",
         resumo: "Para vaso pequeno: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% esfagno de fibra longa solto + 15% carvão vegetal pequeno.",
-        justificativa: "Anathallis sclerophylla possui raízes finas que precisam de umidade regular e boa circulação de ar. Em placa ou tronco, uma camada fina de esfagno ajuda a evitar secagem brusca. Em vaso pequeno e perfurado, a casca de pinus oferece apoio, a casca de arroz carbonizada e o carvão mantêm espaços de ar, enquanto o esfagno conserva umidade. Evite compactação e ajuste as regas à secagem observada. A composição é uma proposta de cultivo, não uma receita experimentalmente comprovada.",
+        justificativa: "A presença de Anathallis sclerophylla em florestas nebulosas e matas de galeria orienta a manutenção de um microambiente úmido, sem substituir a circulação de ar por excesso de água. Na montagem, o esfagno reduz a desidratação das raízes expostas. Em vaso perfurado, o pinus oferece ancoragem, a casca de arroz carbonizada e o carvão mantêm poros, e o esfagno conserva água entre regas. Em condições montanas frescas, observe a secagem antes de irrigar novamente.",
         receitaTexto: "Placa / tronco: raízes expostas e fina camada de esfagno de fibra longa solto. Para vaso pequeno: 35% casca de pinus fina/média + 30% casca de arroz carbonizada + 20% esfagno de fibra longa solto + 15% carvão vegetal pequeno.",
         perfil: ["Epífita de ambiente úmido", "Raízes oxigenadas", "Umidade frequente", "Boa ventilação", "Evitar compactação"],
         modeloComportamento: "MACS-1.2",
