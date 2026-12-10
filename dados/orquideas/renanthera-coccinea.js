@@ -26,8 +26,8 @@ export const renantheraCoccinea = {
     "descricao": "Uma explosão de vermelho em uma planta de presença imponente! A Renanthera coccinea cresce verticalmente como uma grande Vanda e, quando adulta, pode produzir hastes ramificadas de 60 a 90 cm cobertas por flores vermelho-alaranjadas de cerca de 5 a 6,25 cm. Na natureza aparece tanto como epífita em florestas quanto sobre rochas e paredões muito claros, entre aproximadamente 100 e 1.200 m. Essa combinação explica seu cultivo: gosta de muito ar, muita luz e raízes livres, mas também de regas generosas durante o calor. É uma excelente candidata para regiões quentes quando recebe espaço vertical e luminosidade suficiente.",
     "origem": "Sul da China e Indochina",
     "regiao": "Sul da China · Myanmar · Laos · Vietnã · Tailândia",
-    "habitat": "Rochas abertas e florestas · 100–1.200 m.",
-    "clima": "Quente a ameno · muito claro · ventilado.",
+    "habitat": "Associada a florestas e ambientes rochosos abertos, com referências entre aproximadamente 100 e 1.200 metros de altitude. Desenvolve raízes aéreas que se fixam aos suportes e permanecem expostas à circulação de ar.",
+    "clima": "Quente a ameno conforme a procedência, com luminosidade elevada, ventilação e hidratação regular das raízes aéreas.",
     "climaFloracao": "Gosta de clima quente a intermediário, sol abundante após aclimatação e excelente ventilação. O litoral é favorável à floração; na montanha, proteja de frio prolongado. Plantas adultas precisam de muita luminosidade e raízes ativas para formar hastes florais. Regue bem durante o crescimento, deixando as raízes respirarem entre regas. Não precisa de repouso seco nem de frio intenso; sombra excessiva costuma impedir as flores.",
     "iluminacao": {
         "sombrite": "20% a 40%; reduzir gradualmente conforme a aclimatação",
@@ -55,7 +55,7 @@ export const renantheraCoccinea = {
         titulo: "Substrato ideal",
         contexto: "Mistura grossa e descontínua para cesto muito aberto",
         resumo: "A espécie prefere raízes amplamente expostas ao ar. Pouco substrato grosso serve à estabilidade, com secagem rápida após regas abundantes.",
-        justificativa: "Renanthera coccinea desenvolve raízes aéreas que precisam de ampla ventilação e espaço para crescimento. Em cachepô muito aberto, uma pequena quantidade de casca de pinus grossa, carvão vegetal e chips de coco preparados serve principalmente para ancorar a planta, sem abafar as raízes. Observe a secagem e mantenha boa circulação de ar, especialmente após as regas.",
+        justificativa: "Renanthera coccinea desenvolve raízes aéreas que precisam de ampla ventilação e espaço para crescimento. Em cachepô muito aberto, o pinus grosso oferece pontos de ancoragem, o carvão preserva espaços livres e os chips preparados acrescentam pequena reserva hídrica. A mistura serve principalmente para estabilizar a planta, sem envolver todas as raízes. Ajuste a irrigação à exposição luminosa e à secagem do suporte.",
         receitaTexto: "60% Casca de pinus + 30% Carvão vegetal + 10% Chips de coco.",
         perfil: ["Monopodial trepadora", "Raízes aéreas", "Porte grande", "Alta luminosidade", "Secagem rápida"],
         comportamento: [
@@ -65,9 +65,9 @@ export const renantheraCoccinea = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "60%", nota: "estrutura grossa", finalidade: "Utilizar partículas grossas e descontínuas apenas para ancoragem, sem cobrir raízes aéreas." },
-            { asset: "carvao", nome: "Carvão vegetal", proporcao: "30%", nota: "estrutura grossa", finalidade: "Utilizar partículas grossas para manter espaços amplos e secagem rápida." },
-            { asset: "chips-coco", nome: "Chips de coco", proporcao: "10%", nota: "reserva hídrica limitada", finalidade: "Usar chips grossos; verificar sais e lavar/condicionar conforme a procedência, sem compactar." }
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "60%", nota: "estrutura grossa", finalidade: "O pinus grosso oferece pontos descontínuos de ancoragem à planta no cachepô aberto, sem envolver as raízes aéreas que precisam permanecer expostas à ventilação." },
+            { asset: "carvao", nome: "Carvão vegetal", proporcao: "30%", nota: "estrutura grossa", finalidade: "O carvão grosso separa os poucos fragmentos orgânicos do suporte, mantendo espaços amplos para as raízes aéreas secarem após irrigação em ambiente muito luminoso." },
+            { asset: "chips-coco", nome: "Chips de coco", proporcao: "10%", nota: "reserva hídrica limitada", finalidade: "Os chips grossos preparados oferecem pequena reserva hídrica junto aos pontos de fixação, sem formar uma camada contínua sobre as raízes aéreas da planta." }
         ],
         alerta: "Evitar sombra excessiva, vasos pequenos, mistura fina, cortes de raízes aéreas e falta de tutor. Aumentar a exposição ao sol gradualmente; manter água abundante com secagem rápida.",
         notaEvidencia: "MACS 1.1: composição C por convergência de orientações gerais de Vanda e raízes aéreas; percentuais D inferenciais e NÃO HOMOLOGADOS para Renanthera coccinea. Não há receita específica percentual auditável nesta rodada. Apenas pequeno volume para fixação no cesto, sem preencher raízes. Estrelas D preservadas. Nomes canônicos de materiais; preparo separado. Matriz: auditorias/MACS-1.1-MATRIZ-033-RENANTHERA-COCCINEA.md."
