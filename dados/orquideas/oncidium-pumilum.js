@@ -27,8 +27,8 @@ export const oncidiumPumilum = {
     "descricao": "Uma miniatura que floresce como se fosse uma planta grande! O Trichocentrum pumilum forma touceiras compactas, com pseudobulbos discretos e folhas firmes, e quando amadurece lança hastes ramificadas cobertas por dezenas de pequenas flores amarelas de cerca de 4–6 mm. É uma espécie sul-americana muito adaptável, encontrada tanto em regiões quentes de baixa altitude quanto em ambientes montanos mais amenos. Em cultivo, responde melhor com bastante claridade filtrada, ventilação constante e raízes que recebam água com regularidade, mas sequem rapidamente entre as regas. As flores apresentam pequenas manchas castanhas e perfume adocicado que lembra mel.",
     "origem": "América do Sul",
     "regiao": "Brasil ao NE da Argentina",
-    "habitat": "Savanas e matas abertas · ~200–1.000 m.",
-    "clima": "Quente a intermediário · luminoso.",
+    "habitat": "Pequena epífita associada a savanas e matas abertas, com referências entre aproximadamente 200 e 1.000 metros de altitude. Cresce sobre suportes arbóreos expostos à claridade, onde as raízes recebem água e ventilação.",
+    "clima": "Quente a intermediário, com luminosidade elevada, circulação de ar e secagem perceptível das raízes entre regas.",
     "climaFloracao": "Prefere clima quente a intermediário, muita claridade filtrada e boa ventilação. O litoral oferece condições favoráveis; na montanha, proteja do frio prolongado. Touceiras adultas, com vários crescimentos maduros, costumam produzir mais hastes. Regue normalmente na fase ativa e aumente um pouco os intervalos quando o crescimento diminuir. Não precisa de seca rigorosa nem de noites frias para florescer.",
     "iluminacao": {
         "sombrite": "40% a 50%",
@@ -66,10 +66,10 @@ export const oncidiumPumilum = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus pequena/média", proporcao: "55%", nota: "estrutura", finalidade: "Sustenta raízes epífitas em recipiente pequeno e ventilado." },
-            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "25%", nota: "aeração", finalidade: "Mantém partículas firmes e espaços de ar." },
-            { asset: "chips-coco", nome: "Chips de coco lavados", proporcao: "10%", nota: "umidade moderada", finalidade: "Oferece reserva hídrica limitada; lavar e usar chips soltos." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "10%", nota: "aeração", finalidade: "Complementa a porosidade e a drenagem." }
+            { asset: "casca-pinus", nome: "Casca de pinus pequena/média", proporcao: "55%", nota: "estrutura", finalidade: "O pinus pequeno a médio oferece pontos de fixação à miniatura, mantendo espaços livres no recipiente reduzido que substitui a montagem direta sobre madeira." },
+            { asset: "carvao", nome: "Carvão vegetal pequeno", proporcao: "25%", nota: "aeração", finalidade: "O carvão pequeno separa os componentes orgânicos, preservando canais de ar junto às raízes adaptadas aos suportes expostos das savanas e matas abertas." },
+            { asset: "chips-coco", nome: "Chips de coco lavados", proporcao: "10%", nota: "umidade moderada", finalidade: "Os chips lavados conservam uma reserva limitada de água junto às raízes, compensando a evaporação do pequeno recipiente sem impedir a secagem entre regas." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "10%", nota: "aeração", finalidade: "A perlita grossa mantém poros entre as cascas e os chips, favorecendo a drenagem após irrigação em ambiente de elevada luminosidade e ventilação." }
         ],
         alerta: "Evitar sombra densa, vasos grandes, encharcamento, excesso de esfagno, adubação concentrada e divisão de touceiras pequenas.",
         notaEvidencia: "MACS 1.1: composição C por convergência das propriedades gerais dos materiais; percentuais D inferenciais e NÃO HOMOLOGADOS. Relatos anteriores sobre receitas específicas ainda aguardam verificação de fontes primárias; não constituem homologação. Placa/tronco continua principal e dispensa enchimento; estrelas de suporte D preservadas. Matriz: auditorias/MACS-1.1-MATRIZ-031-TRICHOCENTRUM-PUMILUM.md."
