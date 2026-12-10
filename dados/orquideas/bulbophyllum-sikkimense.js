@@ -19,7 +19,7 @@ export const bulbophyllumSikkimense = {
     descricao: "Conhecida em coleções como Bulbophyllum sikkimense, esta orquídea é atualmente incluída em Bulbophyllum roxburghii. Possui pequenos pseudobulbos sobre um rizoma rastejante e folhas que acompanham o porte compacto da planta. No conceito histórico de sikkimense, hastes curtas e eretas terminam em umbelas de aproximadamente dez a doze flores, com cerca de dois centímetros cada. O conjunto floral lembra um pequeno buquê suspenso acima da folhagem. Nativa dos contrafortes do Himalaia oriental, a planta ocorre em ambientes florestais quentes a intermediários. Seu antigo nome continua frequente nas etiquetas e ajuda a reconhecer essa apresentação particular das flores.",
     origem: "Himalaia Oriental",
     regiao: "Nepal oriental ao Bangladesh (conceito aceito); registros históricos em Sikkim",
-    habitat: "Epífita dos contrafortes do Himalaia oriental, com registros históricos em Sikkim entre 300 e 500 metros de altitude. Apresenta pseudobulbos pequenos e crescimento sobre árvores, onde as raízes ficam expostas à umidade atmosférica e à circulação de ar.",
+    habitat: "Epífita dos contrafortes do Himalaia oriental, com registros históricos em Sikkim. Apresenta pseudobulbos pequenos e crescimento sobre árvores, onde as raízes superficiais recebem água das chuvas e ficam expostas à umidade atmosférica e à circulação de ar.",
     clima: "Quente a intermediário, com umidade regular, luz filtrada e circulação de ar, evitando secagem prolongada.",
     climaFloracao: "Prefere clima quente a intermediário e pode florescer tanto no litoral quanto na montanha, desde que não enfrente frio prolongado. Ofereça luz filtrada, ventilação e umidade regular durante o crescimento. A floração costuma acompanhar a maturação dos pseudobulbos. Não precisa de noites muito frias nem de repouso seco severo; evite principalmente o abafamento e o excesso de água parada.",
     iluminacao: {
@@ -72,7 +72,7 @@ export const bulbophyllumSikkimense = {
         "titulo": "Substrato ideal",
         "contexto": "Receita para cultivo em vaso ou recipiente",
         "resumo": "Mistura aberta para vaso ou cesto, com umidade regular e boa ventilação.",
-        "justificativa": "Bulbophyllum roxburghii (sin. B. sikkimense) cresce com rizoma rasteiro e se beneficia de um vaso ou cesto que permita boa circulação de ar ao redor das raízes. A casca de pinus e os chips de coco mantêm a mistura estruturada, enquanto a perlita amplia os espaços de ar e o esfagno solto ajuda a conservar umidade entre as regas. Evite enterrar a base dos pseudobulbos e mantenha o substrato levemente úmido, sem encharcar. Ajuste a frequência de rega à ventilação e à velocidade de secagem do recipiente.",
+        "justificativa": "O rizoma rasteiro de Bulbophyllum roxburghii (sin. B. sikkimense) ocupa a superfície do recipiente, favorecendo um cesto raso com espaço para novos pseudobulbos. O pinus oferece ancoragem, os chips de coco conservam água durante a atividade radicular e a perlita separa as partículas orgânicas. O esfagno solto complementa a retenção junto às raízes novas. Ajuste a irrigação à sazonalidade das chuvas e mantenha o rizoma descoberto.",
         "receitaTexto": "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% casca de pinus média + 25% chips de coco médios lavados + 25% perlita grossa + 15% esfagno de fibra longa solto.",
         "perfil": ["Pseudobulbos curtos", "Rizoma rasteiro", "Água regular", "Base exposta", "Boa aeração", "Secagem parcial"],
         "comportamento": [
