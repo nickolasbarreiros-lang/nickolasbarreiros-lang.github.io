@@ -58,19 +58,19 @@ export const miltoniaFlavescens = {
         "nome": "Casca de pinus",
         "proporcao": "70%",
         "nota": "estrutura",
-        "finalidade": "Escolha casca de granulometria pequena a média, sem pó, para apoiar raízes finas. Substitua quando a decomposição diminuir os espaços de ar e retardar a drenagem."
+        "finalidade": "O pinus fino a médio oferece ancoragem às raízes das grandes touceiras, preservando espaços livres no recipiente raso durante o crescimento em ambiente bem iluminado."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal",
         "proporcao": "15%",
         "nota": "aeração",
-        "finalidade": "Fragmentos lavados de carvão ajudam a preservar a porosidade entre a casca e os materiais mais retentivos. Evite partículas pulverizadas e lave a mistura periodicamente."
+        "finalidade": "O carvão granulado separa os fragmentos de casca, mantendo canais de drenagem durante regas abundantes e permitindo lavagens periódicas para reduzir sais acumulados."
       },
       {
         "nome": "Perlita",
         "nota": "aeração",
-        "finalidade": "Use perlita hortícola de granulometria compatível com a casca, sem pó. Ela oferece porosidade com baixo peso e ajuda a preservar a drenagem em recipiente raso.",
+        "finalidade": "A perlita calibrada reduz o peso da mistura e mantém poros entre as cascas, favorecendo a oxigenação das raízes finas no recipiente raso.",
         "asset": "perlita",
         "proporcao": "15%"
       }
@@ -344,7 +344,7 @@ export const miltoniaFlavescens = {
     "confianca": "preliminar"
   },
   "regiao": "Brasil (Nordeste, Centro-Oeste, Sudeste e Sul) · Paraguai · nordeste da Argentina",
-  "clima": "Tropical a intermediário",
+  "clima": "Tropical a intermediário, com boa luminosidade filtrada, umidade regular e ventilação junto às grandes touceiras.",
   "adaptacaoRegional": {
     "litoralQuente": {
       "texto": "A espécie tem boa chance em regiões quentes, desde que a luminosidade seja filtrada e as raízes recebam água regularmente. Use placa se puder acompanhar a secagem ou recipiente raso e aerado quando a evaporação for intensa. Evite o sol forte sobre as folhas e o abafamento noturno."
