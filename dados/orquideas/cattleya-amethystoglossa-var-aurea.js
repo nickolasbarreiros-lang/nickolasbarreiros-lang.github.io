@@ -139,28 +139,28 @@ export const cattleyaAmethystoglossaVarAurea = {
         "nome": "Casca de pínus média",
         "proporcao": "40%",
         "nota": "estrutura",
-        "finalidade": "Preserva espaços de ar e ajuda na fixação das raízes. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+        "finalidade": "A casca de pinus média oferece fixação para raízes grossas e passagem de ar junto à base dos pseudobulbos altos, enquanto os fragmentos permanecem íntegros."
       },
       {
         "asset": "chips-coco",
         "nome": "Chips de coco lavados",
         "proporcao": "25%",
         "nota": "umidade",
-        "finalidade": "Retém umidade moderada sem compactar quando bem preparado. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+        "finalidade": "Os chips lavados conservam uma reserva moderada de água durante o crescimento dos pseudobulbos vigorosos, sem exigir que toda a mistura permaneça continuamente úmida."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal granulado",
         "proporcao": "20%",
         "nota": "aeração",
-        "finalidade": "Mantém a mistura solta e drenante. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+        "finalidade": "O carvão granulado separa cascas e chips, favorecendo escoamento e entrada de ar junto às raízes grossas. Utilize grãos limpos, sem excesso de pó."
       },
       {
         "asset": "brita-fina",
         "nome": "Brita fina lavada",
         "proporcao": "15%",
         "nota": "drenagem",
-        "finalidade": "Acrescenta peso e fração mineral sem reter muita água. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+        "finalidade": "A brita fina lavada acrescenta peso ao vaso, estabilizando esta Cattleya de grande porte. Evite granulometria que forme uma camada compacta e prejudique a drenagem."
       }
     ],
     "alerta": "Evite substrato compactado e encharcamento; mantenha a planta firme e o rizoma acima da mistura."
