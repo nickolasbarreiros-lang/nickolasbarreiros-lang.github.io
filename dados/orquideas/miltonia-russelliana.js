@@ -24,7 +24,7 @@ export const miltoniaRusselliana = {
     origem: "Brasil",
     regiao: "Sudeste e Sul do Brasil",
     habitat: "Epífita encontrada somente no Brasil, nas regiões Sudeste e Sul. Cresce sobre árvores em florestas, em clima de quente a fresco, e se desenvolve melhor com boa umidade, luz filtrada e ar em movimento.",
-    clima: "Intermediário a ameno, úmido e ventilado.",
+    clima: "Intermediário a ameno, com umidade regular, luz filtrada e circulação de ar junto às raízes.",
     climaFloracao: "Gosta de clima intermediário a ameno, com umidade regular e noites mais frescas. A montanha costuma favorecer a floração; no litoral quente, escolha um local ventilado e protegido do calor noturno. Ofereça boa luminosidade filtrada e mantenha as raízes ativas durante o crescimento. Não precisa de seca rigorosa. Noites amenas ajudam a estimular a floração, especialmente no período mais fresco do ano.",
     iluminacao: {
         sombrite: "50% a 60%",
@@ -67,10 +67,10 @@ export const miltoniaRusselliana = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "Oferece suporte às raízes com umidade moderada." },
-            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "30%", nota: "umidade", finalidade: "Ajuda a regular a disponibilidade hídrica entre regas." },
-            { asset: "perlita", nome: "Perlita grossa compatível com o cachepô", proporcao: "25%", nota: "aeração", finalidade: "Favorece drenagem e circulação de ar." },
-            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "10%", nota: "porosidade", finalidade: "Contribui para a estrutura aberta da mistura." }
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus médio oferece ancoragem à touceira compacta no cachepô vazado, mantendo espaços livres durante a emissão de raízes novas e o crescimento dos pseudobulbos." },
+            { asset: "chips-coco", nome: "Chips de coco médios preparados", proporcao: "30%", nota: "umidade", finalidade: "Os chips médios preparados conservam água perto das raízes ativas, compensando a evaporação pelas aberturas do cachepô sem manter a base da touceira saturada." },
+            { asset: "perlita", nome: "Perlita grossa compatível com o cachepô", proporcao: "25%", nota: "aeração", finalidade: "A perlita grossa separa os chips das cascas, favorecendo a oxigenação do interior do cachepô durante as regas regulares necessárias à fase de crescimento." },
+            { asset: "carvao", nome: "Carvão vegetal médio", proporcao: "10%", nota: "porosidade", finalidade: "O carvão médio preserva canais de drenagem entre os componentes orgânicos, permitindo hidratar a touceira compacta sem prolongar a saturação em condições mais amenas." }
         ],
         alerta: "Evitar sombra profunda, vaso grande, substrato constantemente encharcado, secagem prolongada durante crescimento e divisão em porções pequenas. Preservar ventilação mesmo com umidade elevada.",
         notaEvidencia: "HOMOLOGAÇÃO DOCUMENTAL CONCLUÍDA — MACS 1.1 PROVISÓRIA (Classe D); não equivale à validação quantitativa dos percentuais ou à comparação experimental de suportes. MACS 1.1 — revisão documental: Miltonia russelliana, epífita simpodial de touceira compacta e hastes arqueadas; umidade regular, ventilação e preservação de pseudobulbos saudáveis são importantes. Cachepô de Madeira vazado é suporte principal; estrelas dos suportes omitidas por ausência de validação quantitativa. Receita visual e textual coincidem: 35% pinus médio + 30% chips de coco médios preparados + 25% perlita grossa compatível com cachepô + 10% carvão vegetal médio = 100%. Exatamente duas outras misturas qualitativas distintas: macadâmia/pinus/perlita/pequena fração de fibra de coco grossa preparada e pinus/perlita/argila expandida pequena/pouco esfagno de fibra longa solto. Elas não fundamentam os percentuais visuais. Monitorar retenção de chips de coco, secagem e ventilação em clima quente. Sem ensaio quantitativo específico nem consulta individualizada a até 25 produtores brasileiros; percentuais NÃO HOMOLOGADOS; estrelas dos suportes omitidas. Classe D — não homologada quantitativamente."
