@@ -41,7 +41,7 @@ export const cattleyaAmethystoglossaVarAurea = {
   },
   "mesesFloracao": [6,8,9,10,11,12],
   "mesesFloracaoIndicativos": true,
-  "clima": "Quente a intermediário, com boa luminosidade, circulação constante de ar e secagem perceptível das raízes entre regas.",
+  "clima": "Tropical quente, com sazonalidade das chuvas, boa luminosidade, ventilação constante e secagem perceptível das raízes entre regas.",
   "climaFloracao": "Gosta de clima quente a intermediário, bastante claridade e raízes bem ventiladas. Pode florescer no litoral e na montanha, desde que não passe frio intenso. Pseudobulbos maduros e luz forte filtrada favorecem as flores. Depois do crescimento, aumente um pouco os intervalos entre regas conforme a secagem. Noites mais amenas podem ajudar, mas não é necessário provocar choque térmico ou seca severa.",
   "iluminacao": {
     "sombrite": "30–50% como ponto de partida, ajustando ao calor e à aclimatação",
@@ -102,7 +102,7 @@ export const cattleyaAmethystoglossaVarAurea = {
     "titulo": "Substrato ideal",
     "contexto": "Mistura drenante para cultivo em recipiente",
     "resumo": "Raízes grossas, retenção moderada e alta aeração.",
-    "justificativa": "Cattleya amethystoglossa precisa de raízes ventiladas e de um recipiente que permita a secagem entre regas. Os componentes estruturais oferecem apoio e preservam espaços de ar, enquanto a fração com maior retenção ajuda a evitar secagem brusca durante o crescimento. A fração mineral acrescenta estabilidade ao conjunto. Mantenha o rizoma descoberto, escolha um recipiente firme e ajuste as regas conforme a ventilação e a secagem observada.",
+    "justificativa": "Cattleya amethystoglossa apresenta pseudobulbos altos e raízes epífitas que necessitam de fixação firme e aeração. A casca de pinus fornece apoio, enquanto os chips de coco moderam a perda de água durante a formação dos brotos. O carvão granulado preserva espaços de ar entre os materiais orgânicos, e a brita acrescenta estabilidade ao recipiente. A composição favorece a secagem entre regas, coerente com a sazonalidade climática da espécie, sem impor desidratação prolongada às raízes ativas.",
     "receitaTexto": "40% casca de pínus média + 25% chips de coco lavados + 20% carvão vegetal granulado + 15% brita fina lavada.",
     "perfil": [
       "Raízes grossas",
