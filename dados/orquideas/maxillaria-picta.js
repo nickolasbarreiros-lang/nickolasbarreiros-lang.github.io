@@ -24,7 +24,7 @@ export const maxillariaPicta = {
     "origem": "América do Sul",
     "regiao": "Sul e Sudeste do Brasil · Paraguai · nordeste da Argentina",
     "habitat": "Epífita ou, às vezes, sobre rochas cobertas de musgo, em matas úmidas do Rio de Janeiro ao Rio Grande do Sul e em Misiones, na Argentina, geralmente entre cerca de 600 e 1.200 metros de altitude.",
-    "clima": "Quente a fresco · noites amenas favorecem.",
+    "clima": "Quente a fresco conforme a procedência, com noites amenas, umidade moderada e circulação de ar.",
     "climaFloracao": "Prefere clima intermediário a ameno, com boa luminosidade filtrada e noites mais frescas. A montanha costuma favorecer a floração; no litoral, escolha um local ventilado e protegido do calor noturno. Pseudobulbos maduros e uma redução moderada das temperaturas podem estimular os botões. Espace levemente as regas após o crescimento, mas não provoque seca intensa para compensar a falta de noites amenas.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -63,8 +63,8 @@ export const maxillariaPicta = {
             { nome: "Compactação", valor: 3, icone: "🧱" }
         ],
         itens: [
-            { asset: "vermiculita", nome: "Vermiculita", proporcao: "50%", nota: "retenção hídrica", finalidade: "Retém água; manter aeração e evitar compactação." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "50%", nota: "estrutura e drenagem", finalidade: "Contrabalança a retenção da vermiculita com partículas rígidas." }
+            { asset: "vermiculita", nome: "Vermiculita", proporcao: "50%", nota: "retenção hídrica", finalidade: "A vermiculita conserva água junto às raízes durante os intervalos entre regas, reproduzindo parcialmente a umidade dos suportes musgosos sem justificar saturação contínua do vaso." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "50%", nota: "estrutura e drenagem", finalidade: "O carvão granulado separa as partículas retentivas de vermiculita, preservando canais de ar quando as temperaturas amenas retardam a evaporação no interior do recipiente cerâmico." }
         ],
         alerta: "Evitar vaso grande, rizoma enterrado, substrato degradado, sombra profunda e replante fora da emissão de raízes novas. Não arrancar bainhas firmes nem deixar água acumulada junto aos botões basais.",
         notaEvidencia: "MACS 1.1 — evidência experimental específica: Faria, Rego, Bernardi e Molinari (2001), Brazilian Archives of Biology and Technology, DOI 10.1590/S1516-89132001000400003, compararam 13 tratamentos em Maxillaria picta, com dez repetições e oito meses de observação, em vasos cerâmicos e casa de vegetação com 50% de sombreamento. Misturas em proporção 1:1; vermiculita + carvão e vermiculita + casca de arroz carbonizada foram alternativas destacadas ao xaxim. A receita visual 50/50 reproduz um tratamento efetivamente ensaiado, mas NÃO é homologação universal para outros climas e regimes de rega. A receita anterior com pinus/macadamia/perlita/fibra de coco não tinha validação específica e foi substituída. Produtores brasileiros com receita percentual própria específica identificados nesta passagem: 0; a fonte acadêmica é experimento brasileiro, não orquidário comercial. POWO aceita Maxillaria picta e Brasiliorchis picta como sinônimo."
