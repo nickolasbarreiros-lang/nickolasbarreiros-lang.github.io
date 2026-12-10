@@ -256,5 +256,7 @@ export const pabstiellaTrifida = {
     selosCultivo: {
         rega: { nivel: "muito-frequente" },
         climaFloracao: { faixa: "ameno" }
-    }
+    },
+    avaliacoes: { cultivo: 2, floracao: 2, perfume: 2, luminosidade: 1, agua: 5, raridade: 4 },
+    notaAvaliacoes: "Kew confirma epífita de bioma úmido; estudo Hoehnea documenta 1–2 flores simultâneas e ocorrência junto a curso de água; IOSPE indica sombra intensa. Cultivo 2 e água 5 são inferências horticulturais; perfume 2 e raridade 4 são estimativas de baixa confiança, sem medição ou levantamento comercial. https://powo.science.kew.org/taxon/77094139-1 ; https://www.orchidspecies.com/pleurtrifida.htm ; https://new.scielo.br/j/hoehnea/a/WSxwFWtMWhZMNkjBJnmCqyp/"
 };
