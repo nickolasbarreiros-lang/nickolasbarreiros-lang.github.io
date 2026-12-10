@@ -16,8 +16,8 @@ export const encycliaMineirinha = {
     descricao: "Uma Encyclia brasileira de aparência delicada, mas cultivo bastante rústico! ‘Mineirinha’ é um híbrido primário de Encyclia patens × Encyclia oliveirana, combinação que reúne a resistência de um parental amplamente distribuído pelo leste e sul do Brasil com a influência de E. oliveirana, espécie mineira de ambientes sazonais. Forma pseudobulbos firmes, folhas coriáceas e hastes altas com várias flores em tons verde-acastanhados, geralmente acompanhadas de labelo mais claro; o perfume pode variar, e um dos parentais é muito perfumado. Em cultivo, responde melhor a muita claridade, raízes bem arejadas e secagem rápida entre as regas. As flores pequenas e numerosas criam um efeito leve ao longo das hastes, especialmente quando observadas contra a folhagem. Sua arquitetura epífita favorece a exposição das raízes ao ar.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · E. patens × E. oliveirana · parentais brasileiros",
-    habitat: "Sem habitat natural · parentais de florestas e ambientes sazonais.",
-    clima: "Quente a intermediário · ventilado.",
+    habitat: "Híbrido horticultural sem habitat natural próprio, obtido de Encyclia patens e Encyclia oliveirana. Seus parentais brasileiros estão associados a ambientes florestais e sazonais, que oferecem referências para o cultivo, sem definir uma distribuição natural para o cruzamento.",
+    clima: "Quente a intermediário como referência de cultivo, com luminosidade elevada, ventilação e secagem das raízes entre regas.",
     climaFloracao: "Este híbrido gosta de clima quente a intermediário e pode florescer tanto no litoral quanto na montanha, com proteção contra frio intenso. Precisa de bastante claridade, ventilação e pseudobulbos maduros. Mantenha regas e adubação durante o crescimento; depois, aumente moderadamente os intervalos entre regas. Não é necessário provocar frio ou repouso seco rigoroso para estimular flores.",
         iluminacao: {
         sombrite: "40% a 50%",
@@ -45,7 +45,7 @@ export const encycliaMineirinha = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Mistura para vaso de barro com furos laterais ou cachepô vazado",
         resumo: "Partículas médias e grossas, com drenagem rápida, boa aeração e secagem clara entre regas.",
-        justificativa: "Encyclia mineirinha se beneficia de recipiente pequeno, boa ventilação e secagem perceptível entre regas. As cascas de macadâmia e pinus oferecem apoio às raízes, enquanto a perlita e o carvão ajudam a manter espaços de ar e drenagem. Observe a secagem no centro do vaso e ajuste a granulometria ao tamanho das raízes, evitando compactação.",
+        justificativa: "Encyclia ‘Mineirinha’ reúne parentais brasileiros de ambientes florestais e sazonais, com pseudobulbos que permitem alguma reserva de água. A macadâmia fornece ancoragem à touceira, o pinus modera a secagem durante a brotação e a perlita mantém poros entre as cascas. O carvão complementa a estrutura drenante. Em vaso de barro proporcional ao porte da planta, a composição permite irrigar durante o crescimento e ampliar os intervalos após o amadurecimento dos pseudobulbos.",
         receitaTexto: "35% casca de macadâmia média + 30% casca de pinus média + 20% perlita grossa + 15% carvão vegetal.",
         perfil: ["Híbrido primário", "Pseudobulbos firmes", "Luz alta filtrada", "Raízes arejadas", "Secagem rápida"],
         comportamento: [
