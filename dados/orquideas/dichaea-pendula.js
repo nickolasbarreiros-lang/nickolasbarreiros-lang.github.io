@@ -66,9 +66,9 @@ export const dichaeaPendula = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "40%", nota: "umidade", finalidade: "Ajuda a manter umidade frequente sem encharcar." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura", finalidade: "Oferece apoio às raízes e espaços de ar." },
-            { asset: "perlita", nome: "Perlita grossa", proporcao: "25%", nota: "aeração", finalidade: "Reduz compactação e favorece drenagem." }
+            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "40%", nota: "umidade", finalidade: "Os chips pequenos lavados fornecem água entre regas às raízes finas desta orquídea sem pseudobulbos, especialmente quando os ramos pendentes ficam expostos à ventilação." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina/média", proporcao: "35%", nota: "estrutura", finalidade: "O pinus fino a médio ancora as raízes sem exigir que os caules pendentes sejam enterrados, preservando espaços livres para a expansão da planta." },
+            { asset: "perlita", nome: "Perlita grossa", proporcao: "25%", nota: "aeração", finalidade: "A perlita grossa separa os fragmentos de coco e pinus, permitindo oxigenação das raízes mesmo sob irrigação frequente em condições florestais úmidas e sombreadas." }
         ],
         alerta: "Evitar secagem completa, sol direto forte, calor noturno abafado e água parada nas axilas. Regar de modo a hidratar as raízes sem prolongar o molhamento das folhas.",
         notaEvidencia: "MACS 1.1 — revisão documental: Dichaea pendula, epífita pendente sem pseudobulbos, exige umidade frequente, aeração e proteção contra secas prolongadas. Suportes placa/tronco e cachepô madeira 5 estrelas, plástico vasado 4, barro 3; estimativas sem validação específica. Receita visual para recipiente 40% chips coco pequenos + 35% pinus fino/médio + 25% perlita grossa = 100%; receitaTexto e itens concordam. Receita principal textual e visual coincidem; duas alternativas qualitativas distintas, sendo a segunda uma inferência horticultural explicitamente identificada. Montagem principal em placa com fina camada de esfagno difere da receita visual para cesto/vaso. Avaliar retenção e secagem para espécie sem pseudobulbos; meta até 25 produtores brasileiros específicos não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
