@@ -64,11 +64,11 @@ export const arpophyllumGiganteum = {
             { nome: "Compactação", valor: 2, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura + durabilidade", finalidade: "Forma a base estrutural da mistura, preservando espaços de ar e reduzindo a perda rápida de granulometria. Seca de forma gradual." },
-            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "25%", nota: "estrutura + umidade", finalidade: "Complementa a estrutura e oferece equilíbrio entre aeração e retenção, com uso consolidado em orquidários brasileiros. Ajuda as raízes a se fixarem." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "macroporos + estabilidade", finalidade: "Mantém a mistura aberta e estruturalmente estável. Também ajuda a escoar a água da rega, evitando bolsões encharcados junto às raízes." },
-            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "10%", nota: "leveza + porosidade", finalidade: "Aumenta a porosidade sem elevar muito a retenção ou o peso do vaso. Renove-a quando começar a esfarelar e perder espaços de ar." },
-            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "10%", nota: "reserva hídrica", finalidade: "Fornece pequena reserva de umidade entre regas sem compactar a mistura. Use pouco, bem distribuído e solto, sem apertá-lo contra as raízes." }
+            { asset: "casca-macadamia", nome: "Casca de macadâmia média", proporcao: "35%", nota: "estrutura + durabilidade", finalidade: "A macadâmia média forma uma base durável para a touceira volumosa, oferecendo ancoragem às raízes e reduzindo a necessidade de replantios motivados pela perda de estrutura." },
+            { asset: "casca-pinus", nome: "Casca de pinus média", proporcao: "25%", nota: "estrutura + umidade", finalidade: "O pinus médio complementa a fixação das raízes e conserva alguma água durante o crescimento dos novos caules, sem preencher completamente os espaços entre as cascas." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal médio", proporcao: "20%", nota: "macroporos + estabilidade", finalidade: "O carvão médio preserva canais de drenagem no interior do recipiente maior, onde a água pode permanecer por mais tempo que nas bordas ventiladas." },
+            { asset: "casca-arroz-carbonizada", nome: "Casca de arroz carbonizada", proporcao: "10%", nota: "leveza + porosidade", finalidade: "A casca de arroz carbonizada acrescenta porosidade com pouco peso, característica útil para recipientes que já precisam sustentar uma touceira adulta de porte elevado." },
+            { asset: "esfagno", nome: "Esfagno de fibra longa solto", proporcao: "10%", nota: "reserva hídrica", finalidade: "O esfagno solto conserva uma reserva localizada de água para as raízes ativas, compensando a ventilação do recipiente sem manter o centro da touceira saturado." }
         ],
         alerta: "Evite compactar o substrato ao redor da base. Inspecione periodicamente a integridade do substrato e replante quando houver degradação, perda de drenagem ou necessidade de espaço; evite divisões e perturbações desnecessárias, mas não mantenha mistura deteriorada."
     },
