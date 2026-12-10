@@ -52,7 +52,7 @@ export const bifrenariaHarrisoniae = {
         titulo: "Substrato ideal",
         contexto: "Para cultivo em cesto ou vaso",
         resumo: "Mistura de altíssima aeração e drenagem, com baixa retenção e estrutura durável.",
-        justificativa: "Bifrenaria harrisoniae se beneficia de substrato aberto e de cesto ou vaso bem perfurado. A brita contribui para drenagem e estabilidade, a casca de macadâmia oferece apoio, o carvão mantém espaços de ar e o pinus conserva uma pequena reserva de umidade. Como a brita aumenta o peso do conjunto, escolha um suporte firme. Ajuste as regas conforme a secagem e a ventilação do local.",
+        justificativa: "O hábito epífita ou rupícola de Bifrenaria harrisoniae orienta uma composição resistente ao adensamento, adequada à fixação de suas raízes e à sustentação da touceira. A brita estabiliza o recipiente, reproduzindo parcialmente a natureza mineral dos suportes rochosos. A macadâmia oferece pontos de ancoragem, o carvão separa os fragmentos e o pinus conserva alguma água durante a formação dos brotos. A mistura deve secar perceptivelmente entre regas, especialmente quando o crescimento diminui.",
         receitaTexto: "Proposta horticultural NÃO HOMOLOGADA para a espécie: 35% brita pequena/média + 30% casca de macadâmia média + 20% carvão vegetal médio + 15% casca de pinus média. Mistura para recipiente, sem esfagno; ajustar a rega à secagem observada.",
         perfil: ["Raízes médias a robustas", "Aeração máxima", "Baixa retenção", "Secagem muito rápida", "Alta estabilidade", "Baixa compactação"],
         itens: [
