@@ -23,8 +23,8 @@ export const maxillariaTenuifolia = {
     "descricao": "A famosa “orquídea-coco” é uma das Maxillaria mais fáceis de reconhecer: basta chegar perto de uma flor aberta para perceber seu perfume intenso e adocicado de coco. As flores medem cerca de 4–5 cm e surgem na base dos pseudobulbos, enquanto o rizoma cresce para cima em forma de escada. Nativa do México à América Central, ocorre desde baixas altitudes até cerca de 1.500 m e tolera do quente ao fresco. No litoral, cresce muito bem quando recebe bastante claridade filtrada, ventilação e espaço para o rizoma ascendente. As flores apresentam tons vinho e labelo claro salpicado de vermelho.",
     "origem": "México e América Central",
     "regiao": "México · Guatemala · Belize · El Salvador · Honduras · Nicarágua · Costa Rica",
-    "habitat": "Epífita · florestas abertas ou densas · até 1.500 m.",
-    "clima": "Quente a fresco · úmido e ventilado.",
+    "habitat": "Epífita de florestas abertas ou densas, com registros até aproximadamente 1.500 metros de altitude. Cresce sobre suportes arbóreos, onde suas raízes recebem água das precipitações e permanecem expostas à circulação de ar.",
+    "clima": "Quente a fresco conforme a procedência, com umidade moderada, luz filtrada e ventilação junto às raízes.",
     "climaFloracao": "Adapta-se a clima quente a intermediário, com boa claridade filtrada e ventilação. Pode florescer no litoral e na montanha, desde que protegida do frio intenso. Pseudobulbos maduros e raízes saudáveis favorecem a formação das flores perfumadas. Mantenha regas regulares durante o crescimento e reduza moderadamente a frequência na fase menos ativa, sem deixar os pseudobulbos murcharem.",
     "iluminacao": {
         "sombrite": "50% a 60%",
@@ -62,9 +62,9 @@ export const maxillariaTenuifolia = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "50%", nota: "estrutura", finalidade: "Usar partículas médias, sem pó, para sustentar raízes e manter porosidade." },
-            { asset: "fibra-coco", nome: "Fibra de coco", proporcao: "30%", nota: "reserva hídrica", finalidade: "Usar fibra solta, de procedência adequada e condicionada conforme sais; não confundir com Chips de coco." },
-            { asset: "carvao", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "Usar partículas pequenas/médias, mantendo drenagem e renovação de ar." }
+            { asset: "casca-pinus", nome: "Casca de pinus", proporcao: "50%", nota: "estrutura", finalidade: "O pinus médio oferece ancoragem às raízes ao longo do tutor vertical, mantendo espaços livres para a expansão dos novos crescimentos sem compactar o suporte." },
+            { asset: "fibra-coco", nome: "Fibra de coco", proporcao: "30%", nota: "reserva hídrica", finalidade: "A fibra de coco condicionada conserva água junto às raízes expostas no tutor, sem formar uma camada densa; não deve ser confundida com chips de coco." },
+            { asset: "carvao", nome: "Carvão vegetal", proporcao: "20%", nota: "aeração", finalidade: "O carvão granulado separa a fibra das cascas, mantendo canais de drenagem no vaso enquanto as raízes se expandem em direção ao suporte vertical." }
         ],
         alerta: "Não enterrar nem cortar rizomas aéreos sem raízes próprias. Evitar sombra profunda, vaso grande e encharcamento no frio. Aumentar luminosidade gradualmente quando houver crescimento vigoroso sem floração.",
         notaEvidencia: "MACS 1.1: AOS e RHS documentam cultivo específico em mistura drenante à base de casca; Orquidário Mogi Mirim cita pinus/carvão/esfagno, Maripá cita cascas/carvão/madeira, e Orquídeas no Apê cita pinus/carvão/fibra de coco, sem percentuais. Receita visual R1 50% Casca de pinus + 30% Fibra de coco + 20% Carvão vegetal: composição B qualitativa específica, percentuais D inferenciais NÃO HOMOLOGADOS. Alternativas R2/R3 distintas, também D. Fonte estrangeira South Coast Orchid Society publicou mistura 2:1 de casca/turfa, composição diferente da receita adotada, não prova de R1. Nomes canônicos, assets adequados; evitar asset chips-coco que reutiliza imagem de fibra. Matriz: auditorias/MACS-1.1-MATRIZ-040-MAXILLARIA-TENUIFOLIA.md."
