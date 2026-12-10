@@ -58,7 +58,7 @@ export const bifrenariaVerboonenii = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura muito aberta, predominantemente mineral e estrutural, pensada para secar rapidamente sem perder estabilidade.",
-        justificativa: "Esta bifrenária, associada a ambientes rochosos, se beneficia de raízes bem ventiladas e drenagem rápida. A brita oferece estabilidade e espaços de ar, a casca de macadâmia mantém a estrutura, o carvão ajuda na aeração e a menor fração de pinus retém um pouco de umidade. Use recipiente firme e observe a secagem antes de regar novamente. Renove o material degradado.",
+        justificativa: "As populações montanas historicamente chamadas Bifrenaria verboonenii ocupam suportes rochosos sujeitos à variação sazonal de água. A brita fornece uma base mineral estável, enquanto a macadâmia permite a fixação das raízes sem exigir preenchimento denso. O carvão preserva intervalos entre partículas e o pinus modera a secagem durante o crescimento. Na estação menos chuvosa, a baixa retenção da composição facilita reduzir a irrigação sem impor seca prolongada às raízes ativas.",
         receitaTexto: "Mistura para recipiente: 40% brita pequena/média + 25% casca de macadâmia média + 20% carvão vegetal médio + 15% casca de pinus média. Mistura para recipiente, sem esfagno; ajustar a rega à secagem observada.",
         perfil: ["Raízes robustas", "Aeração máxima", "Baixa retenção", "Secagem muito rápida", "Alta estabilidade", "Baixa compactação"],
         modeloComportamento: "MACS-1.2",
