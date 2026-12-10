@@ -23,8 +23,8 @@ export const maxillariaSchunkeana = {
     "descricao": "Uma das joias mais famosas do Espírito Santo! Conhecida como “orquídea-negra”, esta pequena Maxillaria produz flores de cerca de 1 cm em um vinho-púrpura tão escuro que parecem negras à primeira vista. É endêmica da Mata Atlântica capixaba e cresce naturalmente em ambiente quente, úmido e ventilado, por volta de 600–700 m de altitude. Apesar da aparência exótica, não exige frio intenso; no litoral, o ponto mais importante é evitar calor abafado e manter as raízes sempre arejadas. As flores discretas aparecem próximas à base da folhagem e exigem observação atenta para revelar seus detalhes. Os pseudobulbos pequenos e as folhas estreitas dão à planta um aspecto delicado mesmo fora da floração.",
     "origem": "Brasil",
     "regiao": "Mata Atlântica capixaba",
-    "habitat": "Epífita · floresta costeira · 600–700 m.",
-    "clima": "Quente · úmido, sombreado e ventilado.",
+    "habitat": "Epífita da Mata Atlântica do Espírito Santo, associada a florestas úmidas, com referências de ocorrência em torno de 600 a 700 metros de altitude. Forma pequenas touceiras sobre suportes arbóreos em ambientes protegidos pela copa.",
+    "clima": "Quente a intermediário, com umidade regular, luminosidade filtrada de baixa intensidade e ventilação junto às raízes.",
     "climaFloracao": "Prefere clima quente a intermediário, com umidade regular e boa ventilação. Pode florescer no litoral e na montanha, desde que protegida do frio intenso. A floração acompanha a maturação dos pseudobulbos e não depende de noites frias. Mantenha luz filtrada, raízes saudáveis e regas adequadas à secagem do suporte. Evite calor abafado junto com substrato constantemente molhado.",
     "iluminacao": {
         "sombrite": "70% a 80%",
@@ -54,14 +54,14 @@ export const maxillariaSchunkeana = {
         titulo: "Substrato recomendado (provisório)",
         contexto: "Para cultivo em vaso",
         resumo: "Mistura leve e aerada, com retenção moderada para uma espécie de floresta úmida.",
-        justificativa: "Kew reconhece Maxillaria schunkeana como epífita do bioma tropical úmido, e registros de cultivo a situam em torno de 600–700 m. A receita busca umidade regular sem transformar o vaso em um núcleo abafado.",
+        justificativa: "Maxillaria schunkeana forma pequenas touceiras de pseudobulbos bifoliados em ambientes úmidos da Mata Atlântica capixaba. O pinus oferece ancoragem às raízes, enquanto o carvão e a macadâmia preservam espaços de ar no recipiente. O esfagno solto complementa a reserva hídrica entre regas. Essa composição favorece a hidratação sem saturação prolongada, particularmente importante no litoral quente, onde a combinação de calor e umidade excessiva pode prejudicar as raízes.",
         receitaTexto: "Mistura-base sugerida: 45% casca de pinus média/fina + 25% carvão vegetal + 20% casca de macadâmia + 10% esfagno solto.",
         perfil: ["Raízes finas", "Umidade regular", "Sombra clara", "Boa ventilação", "Vaso pequeno"],
         itens: [
-            { asset: "casca-pinus", nome: "Casca de pinus média/fina", proporcao: "45%", nota: "estrutura", finalidade: "Mantém umidade moderada com boa porosidade." },
-            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "Ajuda a manter a mistura aberta e evita saturação prolongada." },
-            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "20%", nota: "estrutura + drenagem", finalidade: "Cria espaços irregulares e melhora a circulação de ar." },
-            { asset: "esfagno", nome: "Esfagno solto", proporcao: "10%", nota: "reserva de umidade", finalidade: "Reduz a desidratação entre regas sem compactar as raízes." }
+            { asset: "casca-pinus", nome: "Casca de pinus média/fina", proporcao: "45%", nota: "estrutura", finalidade: "O pinus fino a médio oferece ancoragem às raízes da pequena touceira, conservando água sem preencher todos os espaços do recipiente em condições de sombra." },
+            { asset: "carvao-vegetal", nome: "Carvão vegetal", proporcao: "25%", nota: "aeração", finalidade: "O carvão granulado separa os componentes orgânicos, mantendo canais de ar quando a baixa luminosidade do cultivo prolonga a secagem no interior do vaso." },
+            { asset: "casca-macadamia", nome: "Casca de macadâmia", proporcao: "20%", nota: "estrutura + drenagem", finalidade: "A macadâmia complementa a estrutura do pinus, oferecendo apoio aos pequenos pseudobulbos sem formar uma camada compacta ao redor das raízes da epífita capixaba." },
+            { asset: "esfagno", nome: "Esfagno solto", proporcao: "10%", nota: "reserva de umidade", finalidade: "O esfagno solto conserva água junto às raízes pequenas, compensando a ventilação necessária no litoral quente sem manter a base da touceira continuamente saturada." }
         ],
         alerta: "Evite aquecimento do vaso e excesso de retenção. A espécie prefere sombra clara, não escuridão."
     },
