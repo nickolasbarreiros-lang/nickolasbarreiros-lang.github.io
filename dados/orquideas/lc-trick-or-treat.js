@@ -21,8 +21,8 @@ export const lcTrickOrTreat = {
     descricao: "Um clássico laranja que nunca passa despercebido! Cattlianthe Trick or Treat é um híbrido vigoroso de Lc. Icarus × Lc. Chit Chat, registrado em 1973, famoso pelas hastes altas carregadas de flores em tons de laranja vivo. Forma touceiras de pseudobulbos próximos, com folhas firmes, e costuma recompensar boa luminosidade com florações abundantes. As inflorescências eretas a arqueadas podem reunir numerosas flores de cores quentes, criando um efeito marcante acima da folhagem. Como todo grex, pode variar bastante entre clones em porte, formato e número de flores; cultivares como 'Orange Magic' e 'Orange Beauty' ajudaram a torná-lo popular. Em cultivo, aprecia calor com ventilação e raízes bem arejadas.",
     origem: "Híbrido horticultural",
     regiao: "Sem distribuição natural · Lc. Icarus × Lc. Chit Chat, grex registrado em 1973",
-    habitat: "Sem habitat natural · grex híbrido.",
-    clima: "Intermediário a quente · luminoso.",
+    habitat: "Híbrido horticultural sem habitat natural próprio. Seu crescimento vigoroso e a formação de touceiras orientam o cultivo em suporte ventilado, com espaço para novas raízes e disponibilidade de água ajustada à fase vegetativa.",
+    clima: "Intermediário a quente como referência de cultivo, com luminosidade elevada, circulação de ar e secagem parcial entre regas.",
     climaFloracao: "Este híbrido gosta de clima quente a intermediário, muita claridade filtrada e boa ventilação. Pode florescer no litoral e na montanha, com proteção contra frio intenso. Cada novo pseudobulbo bem amadurecido pode produzir uma haste floral. Regue e adube durante o crescimento, reduzindo o nitrogênio depois da maturação. Pouca luz costuma dificultar mais a floração do que a falta de noites frias.",
     iluminacao: {
         sombrite: "40% a 50%",
@@ -86,14 +86,14 @@ export const lcTrickOrTreat = {
             "nome": "Casca de pinus média",
             "proporcao": "75%",
             "nota": "estrutura e sustentação",
-            "finalidade": "Oferece apoio às raízes e reserva moderada de água, mantendo espaços de ar enquanto as partículas conservam sua estrutura."
+            "finalidade": "O pinus médio fornece apoio às raízes novas do híbrido vigoroso, conservando água durante a expansão da touceira sem exigir um recipiente excessivamente grande."
         },
         {
             "asset": "perlita",
             "nome": "Perlita grossa",
             "proporcao": "25%",
             "nota": "porosidade e drenagem",
-            "finalidade": "Complementa a porosidade com partículas minerais leves e resistentes à decomposição, reduzindo a fração orgânica degradável da mistura."
+            "finalidade": "A perlita grossa separa os fragmentos de pinus e mantém poros minerais resistentes à decomposição, favorecendo a secagem interna do vaso durante períodos chuvosos."
         }
     ],
     "alerta": "Evite perlita fina, compactação e vasos grandes demais. Umedeça a perlita antes do manuseio para reduzir poeira. A casca continua sujeita à decomposição; replante quando perder estrutura e acompanhe a secagem interna antes de regar novamente.",
