@@ -53,7 +53,7 @@ export const aciantheraAveniformis = {
         titulo: "Substrato ideal",
         contexto: "Receita para cultivo em vaso",
         resumo: "Embora a placa ou o tronco sejam preferenciais, esta mistura é indicada para cultivo em vaso pequeno e bem ventilado.",
-        justificativa: "Acianthera aveniformis é uma epífita pequena, de raízes muito finas, que precisa de umidade frequente sem perder a circulação de ar. Em vaso pequeno, raso e perfurado, a casca de pinus sustenta a mistura, a casca de arroz carbonizada e o carvão ajudam a manter espaços de ar e o esfagno solto conserva uma pequena reserva de umidade. Deixe o rizoma exposto e observe a velocidade de secagem para ajustar as regas, evitando tanto o encharcamento quanto a desidratação prolongada.",
+        justificativa: "O crescimento reptante de Acianthera aveniformis favorece recipientes rasos, nos quais o rizoma pode avançar sem ficar enterrado. Como a espécie ocorre em ambientes quentes e úmidos, o pequeno volume de substrato não deve secar abruptamente. O pinus fornece pontos de fixação, a casca de arroz carbonizada e o carvão preservam a porosidade, enquanto o esfagno solto mantém água disponível perto das raízes finas entre regas.",
         receitaTexto: "Mistura-base sugerida para vaso pequeno, raso e muito perfurado: 40% casca de pinus fina/média + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno solto.",
         perfil: ["Raízes epífitas muito finas", "Aeração muito alta", "Umidade frequente", "Secagem relativamente rápida", "Baixa compactação", "Rizoma sempre exposto"],
         modeloComportamento: "MACS-1.2",
