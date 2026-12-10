@@ -63,7 +63,7 @@ export const maxillariaJenischiana = {
     "horario": "Somente início da manhã",
     "observacoes": "Ofereça claridade filtrada, começando com sombreamento entre 60% e 70% e ajustando conforme a resposta da planta. Evite que folhas e pseudobulbos aqueçam excessivamente sob o sol. Crescimentos fracos associados a folhas muito escuras podem sugerir iluminação insuficiente. Manchas secas após aumento de exposição pedem redução da intensidade luminosa. Faça mudanças graduais, especialmente após adquirir uma planta cultivada em condições diferentes. Em dias quentes, combine proteção luminosa com circulação de ar, sem manter a planta em sombra profunda."
   },
-  "floracao": "A Maxillaria jenischiana apresenta pequenas flores amarelas, com aproximadamente 1,85 cm de diâmetro, que se destacam entre suas folhas verdes e brilhantes. A floração é relatada principalmente durante o outono e o inverno, podendo apresentar de uma a três hastes florais curtas, cada uma sustentando uma única flor. O período de floração pode variar conforme as condições climáticas do cultivo. Não há informações seguras sobre perfume e duração das flores.",
+  "floracao": "A Maxillaria jenischiana apresenta pequenas flores amarelas, com aproximadamente 1,85 cm de diâmetro, que se destacam entre suas folhas verdes e brilhantes. A floração é relatada principalmente durante o outono e o inverno, podendo apresentar de uma a três hastes florais curtas, cada uma sustentando uma única flor. O período de floração pode variar conforme as condições climáticas do cultivo. Há relato científico de odor intenso e desagradável, com identidade botânica a confirmar. A duração das flores permanece sem confirmação.",
   "rega": "Regue abundantemente, permitindo que a água atravesse o substrato e saia pelas aberturas do recipiente. Por sua origem em ambientes tropicais úmidos, recomenda-se evitar períodos prolongados de desidratação. Aguarde a redução da umidade superficial antes de realizar nova rega, sem deixar o substrato completamente seco por vários dias. Durante o desenvolvimento dos brotos, mantenha a hidratação mais regular. No verão, prefira regar no final da tarde; no inverno e nos dias frios, pela manhã. Evite deixar água acumulada entre as bainhas e os brotos durante a noite. Em períodos chuvosos, reduza a frequência conforme a umidade do substrato.",
   "adubacao": "<strong>🌿 Orgânica:</strong> Bokashi ou Himitsu, uma colher de chá rasa para vaso de aproximadamente 500 mL, em porta-adubo afastado dos brotos. Renovar a cada três meses.\n<strong>🧪 Mineral / Liberação lenta:</strong> FORTH Cote 15-09-12 5M, proposta de 4 g por vaso adequado, afastado das raízes; reduzir em recipientes pequenos.\n<strong>💧 Foliar / Líquido:</strong> FORTH 20-20-20, inicialmente 1 g (½ colher de café rasa) por litro, a cada 15 dias durante o crescimento. Hidrate previamente e aplique na face inferior das folhas.\n<strong>🌱 Bioestimulantes / Raízes:</strong> SeaCrop 1 mL/L a cada 15 dias ou Rootex 0,5 g/L a cada 30 dias. Não utilizar simultaneamente nem somar doses integrais de adubos.",
   "suporte": [
@@ -246,19 +246,21 @@ export const maxillariaJenischiana = {
       "https://www.researchgate.net/publication/232675147_On_Maxillaria_bomboizensis_and_Camaridium_carinatum_Orchidaceae",
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:155110-2/images",
       "https://www.orchidspecies.com/maxjenischiana.htm",
-      "https://doi.org/10.2478/v10119-012-0017-2"
+      "https://doi.org/10.2478/v10119-012-0017-2",
+      "https://doi.org/10.1023/B:JOEC.0000028466.50392.ED",
+      "https://pubmed.ncbi.nlm.nih.gov/15274447/"
     ]
   },
   "dificuldade": "Não avaliada",
   "avaliacoes": {
     "cultivo": 3,
-    "floracao": null,
-    "perfume": null,
+    "floracao": 3,
+    "perfume": 4,
     "luminosidade": 3,
     "agua": 3,
-    "raridade": null
+    "raridade": 4
   },
-  "notaAvaliacoes": "Cultivo, luminosidade e água: estimativas provisórias coerentes com as recomendações de cultivo intermediário, luz filtrada e rega moderada. Floração, perfume e raridade sem dados suficientes para pontuação. IDC permanece suspenso.",
+  "notaAvaliacoes": "Notas editoriais provisórias: cultivo 3 (clima intermediário e ventilação); floração 3 (hastes uniflorais sazonais, IOSPE); perfume 4 (intensidade, não agradabilidade, Flach et al. 2004, identificação histórica a confirmar); luz 3 (filtrada); água 3 (umidade regular sem saturação); raridade 4 (disponibilidade comercial aparentemente limitada, sem levantamento quantitativo; não equivale a ameaça de extinção). IDC permanece suspenso.",
   "selosCultivo": {
     "rega": {
       "nivel": "moderada"
