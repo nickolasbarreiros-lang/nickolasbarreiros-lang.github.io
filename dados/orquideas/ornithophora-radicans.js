@@ -51,7 +51,7 @@ export const ornithophoraRadicans = {
         titulo: "Substrato ideal",
         contexto: "Mistura aberta para cachepô ou vaso raso; placa sem substrato volumoso",
         resumo: "A montagem principal em placa prioriza raízes expostas e umidade regular. Em recipiente pequeno, a mistura documentada em partes iguais de pinus, carvão e esfagno requer boa aeração e controle da secagem.",
-        justificativa: "Ornithophora radicans se beneficia de montagem em placa ou tronco, mantendo as raízes aéreas expostas. Em vaso ou caixeta pequena, a casca de pinus oferece apoio, o carvão vegetal favorece a ventilação e o esfagno solto conserva umidade próxima às raízes. Distribua os materiais sem compactação e observe a secagem entre regas.",
+        justificativa: "Ornithophora radicans é uma pequena epífita de raízes aéreas, favorecida pela montagem direta em madeira. Quando cultivada em caixeta ou vaso pequeno, o pinus oferece pontos de fixação, o carvão mantém espaços livres e o esfagno solto conserva água junto às raízes expostas. A composição compensa a evaporação do suporte ventilado sem exigir uma camada profunda de substrato. Ajuste as regas à secagem e mantenha a touceira descoberta.",
         receitaTexto: "34% Casca de pinus + 33% Carvão vegetal + 33% Esfagno (equivalente arredondado a 1:1:1 por volume).",
         perfil: ["Miniatura epífita", "Raízes filiformes", "Touceira pendente", "Alta ventilação", "Umidade regular"],
         comportamento: [
