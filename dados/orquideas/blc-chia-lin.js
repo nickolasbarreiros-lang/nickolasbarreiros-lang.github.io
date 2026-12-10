@@ -92,28 +92,28 @@ export const blcChiaLin = {
             "nome": "Casca de macadâmia média",
             "proporcao": "35%",
             "nota": "estrutura",
-            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes. Use material limpo e renove a mistura quando perder sua estrutura original."
+            "finalidade": "A macadâmia fornece uma base resistente para a touceira vigorosa do híbrido, permitindo a fixação das raízes grossas sem reduzir os espaços de ventilação."
         },
         {
             "asset": "casca-pinus",
             "nome": "Casca de pinus média/grossa",
             "proporcao": "30%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Renove quando a casca começar a se fragmentar."
+            "finalidade": "O pinus médio a grosso modera a secagem no vaso de barro durante a emissão de raízes novas, complementando a menor retenção dos componentes minerais."
         },
         {
             "asset": "brita-pura",
             "nome": "Brita pequena/média",
             "proporcao": "20%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Use partículas limpas e sem pó para preservar os espaços de ar."
+            "finalidade": "A brita acrescenta peso ao recipiente, ajudando a estabilizar os pseudobulbos e as hastes florais do híbrido. Sua granulometria deve preservar os vazios entre as cascas."
         },
         {
             "asset": "carvao-vegetal",
             "nome": "Carvão vegetal médio",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Escolha granulometria compatível com as raízes e lave o material antes do uso."
+            "finalidade": "O carvão médio separa as frações de pinus e macadâmia, favorecendo o escoamento após regas abundantes. Evite pó acumulado junto às raízes grossas."
         }
     ],
     "alerta": "A receita ilustrada é um ponto de partida para planta adulta; ajuste conforme a resposta da planta. Observar secagem e manter drenagem.",
