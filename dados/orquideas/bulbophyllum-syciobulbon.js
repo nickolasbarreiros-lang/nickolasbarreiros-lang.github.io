@@ -24,7 +24,7 @@ export const bulbophyllumSyciobulbon = {
     ],
     descricao: "Uma pequena orquídea de crescimento aventureiro! *Bulbophyllum sicyobulbon* chama atenção menos pelo tamanho das flores e mais pelo conjunto: seus pseudobulbos ficam espaçados ao longo de um rizoma rastejante, permitindo que a planta se espalhe rapidamente pelo suporte. Quando adulta, produz inflorescências curtas e muito densas, repletas de flores diminutas, em torno de 6 mm, geralmente em tons amarelo-alaranjados. Originária da Indochina e associada a florestas montanas úmidas, é uma espécie que aprecia umidade e boa circulação de ar, mas sem raízes abafadas. Seu hábito bastante horizontal é uma característica importante também no cultivo: placas longas, galhos ou cestos largos permitem que a planta forme uma colônia sem precisar ser constantemente reacomodada.",
     origem: "Indochina",
-    regiao: "Myanmar e Tailândia; registros históricos na Malásia",
+    regiao: "Myanmar e Tailândia; ocorrência na Península Malaia considerada duvidosa.",
     habitat: "Epífita de florestas tropicais úmidas, com rizoma que se estende lateralmente sobre o suporte. As raízes superficiais precisam de espaço para crescer. Em cultivo, mantenha umidade regular e ventilação, sem cobrir a base dos pseudobulbos.",
     clima: "Intermediário a fresco como referência de cultivo, com umidade regular, claridade filtrada e boa circulação de ar.",
     climaFloracao: "Prefere clima ameno e úmido; na natureza há registros entre cerca de 50 e 1.400 m. A montanha oferece melhores condições de floração. No litoral quente, o desafio são as noites abafadas; mantenha a planta no ponto mais fresco e ventilado do orquidário. Luz filtrada, raízes saudáveis e pseudobulbos maduros favorecem as flores. Não imponha repouso seco, pois a planta precisa de umidade regular.",
@@ -78,7 +78,7 @@ export const bulbophyllumSyciobulbon = {
         "titulo": "Substrato ideal",
         "contexto": "Receita para vaso plástico vasado amplo e raso, com rizoma exposto",
         "resumo": "Mistura arejada para recipiente amplo e raso; ajustar granulometria, rega e ventilação.",
-        "justificativa": "Bulbophyllum sicyobulbon possui rizoma espaçado e precisa de espaço para crescer lateralmente, com raízes ventiladas e umidade moderada. O vaso plástico vasado, amplo e raso favorece essa expansão; uma placa longa ou um cachepô amplo também podem acomodar o avanço do rizoma. A casca de pinus e os chips de coco dão estrutura à mistura, a perlita melhora a aeração e o esfagno solto ajuda a conservar umidade sem compactar as raízes. Mantenha o rizoma exposto e ajuste as regas conforme a secagem. A umidade do substrato não substitui noites mais frescas.",
+        "justificativa": "Bulbophyllum sicyobulbon possui rizoma espaçado, que exige espaço lateral e raízes ventiladas. A casca de pinus sustenta a planta no recipiente raso, enquanto os chips de coco moderam a perda de água. A perlita mantém espaços de ar entre os materiais orgânicos e o esfagno solto protege as pontas radiculares da secagem brusca. A combinação favorece umidade regular sem saturação, desde que o rizoma permaneça exposto e as regas acompanhem a secagem efetiva.",
         "receitaTexto": "40% casca de pinus média + 20% chips de coco médios preparados + 25% perlita de granulometria compatível com raízes finas + 15% esfagno de fibra longa solto.",
         "perfil": ["Rizoma trepador", "Crescimento lateral", "Raízes epífitas", "Secagem parcial", "Boa aeração", "Umidade variável"],
         "comportamento": [
