@@ -53,7 +53,7 @@ export const aciantheraAuriculata = {
         titulo: "Substrato ideal",
         contexto: "Placa / tronco principal; mistura opcional para vaso pequeno muito perfurado",
         resumo: "Mistura aberta para manter umidade regular sem eliminar os macroporos de que as raízes epífitas precisam.",
-        justificativa: "Acianthera auriculata é uma microepífita de raízes finas que precisa de umidade regular e boa oxigenação. A montagem principal em placa ou tronco mantém as raízes expostas, com apenas uma fina camada de esfagno solto. Em vaso pequeno e muito perfurado, a casca de pinus dá apoio, a casca de arroz carbonizada e o carvão favorecem a aeração e o esfagno ajuda a conservar umidade. Não compacte o substrato nem deixe as raízes ressecarem por períodos prolongados.",
+        justificativa: "Os registros montanos de Acianthera auriculata ajudam a entender a necessidade de proteger suas raízes finas contra a secagem rápida, sobretudo em dias quentes. A placa permite que a água escorra livremente, enquanto uma camada fina de esfagno prolonga a hidratação. Na alternativa em vaso, o pinus fornece apoio, a casca de arroz carbonizada e o carvão evitam o adensamento, e o esfagno compensa a perda de água pelas perfurações.",
         receitaTexto: "Placa / tronco: raízes expostas e fina camada de esfagno de fibra longa solto. Para vaso pequeno muito perfurado: 40% casca de pinus fina/média + 25% casca de arroz carbonizada + 20% carvão vegetal pequeno + 15% esfagno de fibra longa solto.",
         perfil: ["Raízes epífitas finas", "Aeração muito alta", "Umidade regular", "Secagem controlada", "Baixa compactação", "Base da planta exposta"],
         modeloComportamento: "MACS-1.2",
