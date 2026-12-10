@@ -1,0 +1,62 @@
+name: Homologação FMO Jenischiana
+on:
+  push:
+    branches: [fmo/maxillaria-jenischiana]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Testar fichas
+        run: |
+          python3 -m http.server 8765 > /tmp/fmo-server.log 2>&1 &
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import assert from 'node:assert/strict';
+          const browser = await chromium.launch();
+          try {
+            for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
+              for (const id of ['maxillaria-jenischiana','dendrobium-polysema']) {
+                const page = await browser.newPage({viewport});
+                const errors = [];
+                page.on('pageerror', e => errors.push(e.message));
+                page.on('response', r => {if(r.status() >= 400 && r.url().startsWith('http://localhost:8765/')) errors.push(r.status()+' '+r.url());});
+                await page.goto('http://localhost:8765/orquidea.html?id='+id);
+                const ficha = page.locator('#ficha');
+                await ficha.waitFor({state:'visible'});
+                await page.waitForFunction(() => document.querySelector('#ficha')?.innerText.trim().length > 300);
+                const body = await ficha.innerText();
+                if(id === 'maxillaria-jenischiana') {
+                  for(const word of ['Maxillaria jenischiana','amarelas','1,85','Esfagno']) assert.ok(body.toLowerCase().includes(word.toLowerCase()),word);
+                }
+                await page.evaluate(async()=>{for(const img of document.images){img.loading='eager';} await Promise.allSettled([...document.images].map(i=>i.decode()));});
+                if(id === 'maxillaria-jenischiana') {
+                  assert.equal(await page.locator('.galeria-v2').getAttribute('data-total-fotos'),'4');
+                  const photos = await page.locator('.galeria-v2 img').evaluateAll(imgs => imgs.map(i=>({src:i.src,loaded:i.complete && i.naturalWidth>0})));
+                  console.log('Fotos:',JSON.stringify(photos));
+                  assert.ok(photos.length>=4 && photos.every(i=>i.loaded),'Fotos externas não carregadas');
+                }
+                await page.screenshot({path:id+'-'+viewport.width+'.png',fullPage:true});
+                assert.deepEqual(errors,[],id);
+                await page.close();
+              }
+              const inactive = await browser.newPage({viewport});
+              await inactive.goto('http://localhost:8765/orquidea.html?id=maxillaria-imbricata');
+              await inactive.locator('#ficha-nao-encontrada').waitFor({state:'visible'});
+              await inactive.close();
+            }
+          } finally {await browser.close();}
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas-fmo
+          path: '*.png'

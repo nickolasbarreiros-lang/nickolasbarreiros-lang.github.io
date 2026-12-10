@@ -106,7 +106,7 @@
     "maxillaria-brasiliensis.js",
     "maxillaria-camaridii.js",
     "maxillaria-chrysantha.js",
-    "maxillaria-imbricata.js",
+    "maxillaria-jenischiana.js",
     "maxillaria-johannis.js",
     "maxillaria-leucaimata.js",
     "maxillaria-picta.js",
@@ -164,6 +164,7 @@
   "observacao": "O índice define as fichas publicadas. Os arquivos fora do catálogo são preservados no repositório, mas não importados.",
   "arquivos_fora_catalogo": [
     "epidendrum-hokulea-super-red.js",
+    "maxillaria-imbricata.js",
     "oncidium-summer-wind.js"
   ]
 }
