@@ -91,28 +91,28 @@ export const cattleyaABrazilianDream = {
             "nome": "Casca de macadâmia média",
             "proporcao": "40%",
             "nota": "estrutura",
-            "finalidade": "Partículas resistentes criam espaços de ar entre as raízes. Escolha partículas limpas e compatíveis com o tamanho das raízes, renovando o material quando perder sua estrutura."
+            "finalidade": "A casca de macadâmia média oferece pontos firmes de fixação às raízes do híbrido e mantém o cachepô aberto, com retenção hídrica relativamente limitada."
         },
         {
             "asset": "casca-pinus",
             "nome": "Casca de pinus média/grossa",
             "proporcao": "25%",
             "nota": "umidade moderada",
-            "finalidade": "Conserva alguma umidade sem fechar a mistura quando usada em granulometria adequada. Observe a umidade no interior do recipiente e ajuste as regas para evitar tanto a secagem brusca quanto o encharcamento."
+            "finalidade": "A casca de pinus combina apoio e retenção moderada, útil para evitar secagem abrupta entre regas. Fragmentos degradados devem ser substituídos para preservar a aeração."
         },
         {
             "asset": "casca-arroz-carbonizada",
             "nome": "Casca de arroz carbonizada",
             "proporcao": "20%",
             "nota": "aeração",
-            "finalidade": "Amplia a porosidade e reduz a compactação do recipiente. Use material sem excesso de pó e distribua uniformemente para preservar os espaços de ar entre as raízes."
+            "finalidade": "A casca de arroz carbonizada complementa a porosidade entre as cascas maiores, sem formar camada densa. Evite material pulverulento acumulado no fundo do cachepô."
         },
         {
             "asset": "carvao",
             "nome": "Carvão vegetal médio",
             "proporcao": "15%",
             "nota": "drenagem",
-            "finalidade": "Mantém partículas firmes e contribui para uma mistura aberta. Mantenha o rizoma descoberto e acompanhe a secagem do recipiente, evitando compactação junto às raízes em crescimento."
+            "finalidade": "O carvão médio cria pontos rígidos entre as cascas e reduz o adensamento do preenchimento, favorecendo a ventilação necessária às raízes epífitas do híbrido."
         }
     ],
     "alerta": "Observe a secagem e mantenha a drenagem.",
