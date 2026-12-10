@@ -23,7 +23,7 @@ export const octomeriaDiaphana = {
     "origem": "Brasil",
     "regiao": "Sul e Sudeste do Brasil",
     "habitat": "Epífita de florestas úmidas e matas ciliares do Sudeste e do Sul do Brasil, geralmente acima de 500 metros de altitude, inclusive em matas com araucária. Vive sobre troncos e galhos cobertos de musgo, em ambientes preservados.",
-    "clima": "Quente a fresco · úmido.",
+    "clima": "Quente a fresco conforme a procedência, com umidade regular, luz filtrada e ventilação junto às raízes.",
     "climaFloracao": "Gosta de clima quente a intermediário, sombra luminosa, umidade elevada e ventilação constante. Pode florescer no litoral e na montanha, com proteção contra calor abafado e frio intenso. Mantenha as raízes hidratadas, permitindo apenas uma leve secagem superficial entre regas. Não precisa de repouso seco nem de choque térmico. Em regiões quentes, o movimento do ar ajuda a manter a planta saudável e apta a florescer.",
     "iluminacao": {
         "sombrite": "60% a 75%",
@@ -62,9 +62,9 @@ export const octomeriaDiaphana = {
             { nome: "Compactação", valor: 1, icone: "🧱" }
         ],
         itens: [
-            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "40%", nota: "umidade", finalidade: "Mantêm reserva hídrica moderada no recipiente." },
-            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "Oferece fixação às raízes finas sem excesso de volume." },
-            { asset: "perlita", nome: "Perlita de granulometria adequada a miniaturas", proporcao: "30%", nota: "aeração", finalidade: "Mantém a mistura porosa e drenante." }
+            { asset: "chips-coco", nome: "Chips de coco pequenos lavados", proporcao: "40%", nota: "umidade", finalidade: "Os chips pequenos lavados conservam água junto às raízes finas da miniatura, compensando a evaporação do cesto sem reproduzir uma camada espessa de musgo." },
+            { asset: "casca-pinus", nome: "Casca de pinus fina", proporcao: "30%", nota: "estrutura", finalidade: "O pinus fino oferece pontos de fixação proporcionais às raízes delicadas, permitindo acomodar a pequena colônia em cuia rasa sem excesso de volume." },
+            { asset: "perlita", nome: "Perlita de granulometria adequada a miniaturas", proporcao: "30%", nota: "aeração", finalidade: "A perlita calibrada separa os chips das cascas, preservando canais de ar quando a umidade das condições montanas retarda a secagem do recipiente." }
         ],
         alerta: "Preservar a touceira inteira e evitar mudanças de suporte após fixação. Não compactar esfagno, permitir seca completa por vários dias ou aplicar adubação concentrada.",
         notaEvidencia: "MACS 1.1 — revisão documental: Octomeria diaphana Lindl. (1839), nome aceito em POWO. Estudo brasileiro de Octomeria no Paraná descreve fascículos com 1–4 flores brancas diáfanas e bainhas imbricadas; CNCFlora registra ocorrência em Sudeste e Sul, altitude de planícies costeiras a montanhas e floração entre novembro e maio. Orquidário Aparecida possui anúncio específico, mas sem receita de substrato; orientações gerais do SENAR e ESALQ não homologam percentuais. Nenhuma receita quantitativa específica identificada nesta passagem. miniatura epífita cespitosa sem pseudobulbos evidentes, raízes finas e necessidade de umidade regular; montagem principal em placa/tronco com lâmina fina de esfagno. Suportes placa/tronco 5 estrelas, cachepô madeira 4, plástico vasado 3, barro 2; não homologados. Receita visual alternativa para recipiente 40% chips coco pequenos + 30% pinus fino + 30% perlita de granulometria adequada = 100%; receitaTexto e itens concordam. A receita principal visual e textual coincidem; as duas alternativas qualitativas são distintas e não são tratadas como origem dos percentuais. Validar adequação de perlita grossa às raízes finas, retenção de chips e secagem em cuia/cesto; meta até 25 produtores brasileiros específicos não atingida. Percentuais e estrelas NÃO HOMOLOGADOS."
