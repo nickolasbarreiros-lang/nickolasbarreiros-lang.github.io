@@ -47,7 +47,7 @@ export const maxillariaJohannis = {
   "origem": "Brasil",
   "regiao": "Sul e Sudeste do Brasil",
   "habitat": "Epífita de florestas tropicais úmidas, incluindo matas de montanha da Mata Atlântica. Vive sobre árvores, em locais com umidade constante, boa ventilação e luz filtrada pela copa das árvores maiores.",
-  "clima": "Tropical a intermediário, úmido e ventilado.",
+  "clima": "Tropical a intermediário, com umidade regular, luminosidade filtrada pela copa e circulação de ar junto às raízes.",
   "climaFloracao": "O verão é uma referência para a floração. Mantenha crescimento vigoroso, umidade regular e luz filtrada. No litoral, proteja do calor excessivo; na montanha, ajuste a rega durante noites frias. Como referência de cultivo, procure dias entre 20 e 28 °C e noites entre 14 e 20 °C, sem impor choque térmico ou repouso seco. Uma diferença moderada entre dia e noite é bem-vinda, mas não obrigatória.",
   "iluminacao": {
     "sombrite": "60% a 70% (referência inicial); 70% a 80% no calor intenso",
@@ -146,21 +146,21 @@ export const maxillariaJohannis = {
         "nome": "Casca de pinus",
         "proporcao": "50%",
         "nota": "estrutura",
-        "finalidade": "Mantém espaços de ar."
+        "finalidade": "O pinus fino a médio fornece apoio às raízes epífitas, preservando espaços livres durante as regas regulares associadas ao cultivo em condições de floresta úmida."
       },
       {
         "asset": "chips-coco",
         "nome": "Chips de coco",
         "proporcao": "30%",
         "nota": "umidade",
-        "finalidade": "Conserva água disponível; lavar antes de usar."
+        "finalidade": "Os chips lavados conservam água perto das raízes ativas, compensando a ventilação do recipiente sem exigir uma camada contínua de material orgânico muito retentivo."
       },
       {
         "asset": "carvao-vegetal",
         "nome": "Carvão vegetal",
         "proporcao": "20%",
         "nota": "drenagem",
-        "finalidade": "Favorece estabilidade e aeração."
+        "finalidade": "O carvão granulado separa a casca dos chips, mantendo canais de ar quando a umidade ambiental das condições montanas reduz a velocidade de secagem."
       }
     ],
     "alerta": "Não enterre o rizoma nem mantenha a mistura saturada.",
