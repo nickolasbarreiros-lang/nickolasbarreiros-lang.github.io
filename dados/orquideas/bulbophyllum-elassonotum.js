@@ -115,28 +115,28 @@ export const bulbophyllumElassonotum = {
                 "nome": "Casca de pinus média",
                 "proporcao": "35%",
                 "nota": "estrutura",
-                "finalidade": "Sustenta as raízes com espaços de ar e secagem gradual. Renove a casca quando começar a se fragmentar e reter água demais."
+                "finalidade": "O pinus ancora as raízes superficiais no cesto raso, permitindo a expansão lateral do rizoma e mantendo livres as bordas por onde surgem inflorescências pendentes."
             },
             {
                 "asset": "chips-coco",
                 "nome": "Chips de coco médios lavados",
                 "proporcao": "25%",
                 "nota": "umidade residual",
-                "finalidade": "Amortecem os intervalos entre irrigações, mantendo umidade junto às raízes. Use chips lavados e preparados, substituindo o material quando começar a amolecer."
+                "finalidade": "Os chips lavados retardam a secagem das raízes próximas às bordas ventiladas do cesto, oferecendo umidade residual sem exigir que todo o recipiente permaneça molhado."
             },
             {
                 "asset": "perlita",
                 "nome": "Perlita grossa",
                 "proporcao": "25%",
                 "nota": "aeração",
-                "finalidade": "Evita que o meio se feche ao longo do uso. Misture uniformemente e evite partículas muito finas que possam reduzir a aeração."
+                "finalidade": "A perlita grossa mantém poros entre coco e pinus, especialmente no centro do cesto, onde a evaporação tende a ser menor que nas bordas."
             },
             {
                 "asset": "esfagno",
                 "nome": "Esfagno solto",
                 "proporcao": "15%",
                 "nota": "retenção controlada",
-                "finalidade": "Apenas uma fração pequena, sem cobrir o rizoma. Mantenha o esfagno solto e renove quando perder estrutura ou permanecer excessivamente úmido."
+                "finalidade": "O esfagno distribuído em pequenas porções conserva água perto das raízes novas, sem obstruir o espaço necessário ao desenvolvimento dos brotos e das inflorescências."
             }
         ],
         "alerta": "Mantenha a base da planta e os novos brotos livres; ajuste as regas pela secagem real do recipiente e substitua o meio quando perder estrutura.",
