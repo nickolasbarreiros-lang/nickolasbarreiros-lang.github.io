@@ -210,13 +210,13 @@ export const cochleanthesCandida = {
   ],
   "formasCultivo": {
     "destaque": "Vaso plástico vasado",
-    "resumo": "O vaso plástico vasado ajuda a conservar a umidade necessária às raízes sem impedir a troca de ar. Como a planta não forma pseudobulbos, a perda rápida de água merece atenção especial. Escolha um recipiente proporcional ao tamanho dos leques e deixe espaço para os novos crescimentos. A montagem em cachepô pode funcionar em ambientes úmidos, desde que o cultivador consiga acompanhar a secagem da mistura e manter a hidratação regular.",
+    "resumo": "O vaso plástico vasado conserva a umidade necessária às raízes sem impedir a troca de ar. Como a planta não forma pseudobulbos, evite secagem prolongada. Escolha um recipiente proporcional aos leques, com espaço para novos crescimentos.",
     "metodos": [
       {
         "nome": "Vaso plástico vasado",
         "asset": "vaso-plastico-vasado",
         "estrelas": 5,
-        "texto": "Escolha um vaso pequeno, com aberturas nas laterais e no fundo. Posicione a base dos leques acima da mistura, sem enterrar as bainhas das folhas. Distribua os fragmentos ao redor das raízes sem apertá-los. Se a planta ficar instável, utilize uma haste de apoio temporária em vez de compactar o substrato. Reserve espaço para novos leques, mas evite um recipiente muito maior que o sistema radicular. Após o plantio, observe a velocidade de secagem no centro do vaso. Ajuste a frequência de rega de acordo com a umidade interna, especialmente nos dias mais quentes.",
+        "texto": "Utilize um vaso pequeno com aberturas laterais e inferiores. Mantenha a base dos leques acima do substrato, sem enterrar as bainhas. Distribua a mistura sem compactar e fixe a planta se necessário. Reserve espaço para novos crescimentos e acompanhe a umidade no centro do vaso antes de regar novamente.",
         "status": "Avaliação editorial provisória, sem ensaio comparativo"
       },
       {
