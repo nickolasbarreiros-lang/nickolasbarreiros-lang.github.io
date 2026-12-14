@@ -1,4 +1,3 @@
-// Prévia de homologação; não publicar sem revisão fotográfica.
 export const cochleanthesCandida = {
   "id": "cochleanthes-candida",
   "nome": "Cochleanthes candida",
@@ -17,12 +16,7 @@ export const cochleanthesCandida = {
     "Hastes axilares",
     "Porte pequeno"
   ],
-  "fotos": [
-    "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
-    "https://www.br-orquidea.com.br/imagens/plantas/galeria/ID_24_Cochleanthes%20candida%201_G.jpg",
-    "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
-    "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg"
-  ],
+  "fotos": [],
   "mesesFloracao": [],
   "mesesFloracaoIndicativos": true,
   "floracao": "As flores claras medem aproximadamente três centímetros. Cada haste, com 10 a 12 centímetros, sustenta uma flor abaixo das folhas. Há indicação de floração no verão em cultivo brasileiro e de final do outono ao inverno em outra referência. O pico mensal, a duração das flores e a intensidade do perfume ainda não estão confirmados.",
@@ -259,26 +253,23 @@ export const cochleanthesCandida = {
       "faixa": "intermediario"
     }
   },
-  "creditosFotos": [
+  "creditosFotos": [],
+  "referenciasFotograficas": [
     {
-      "autor": "Jorge Gastin",
-      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
-      "nomeLicenca": "Não confirmada — prévia de homologação"
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
+      "fonte": "OrchidRoots — fotografia 05"
     },
     {
-      "autor": "Autor não confirmado",
-      "origem": "BR Orquídea",
-      "nomeLicenca": "Não confirmada — prévia de homologação"
+      "url": "https://www.br-orquidea.com.br/imagens/plantas/galeria/ID_24_Cochleanthes%20candida%201_G.jpg",
+      "fonte": "BR Orquídea"
     },
     {
-      "autor": "Autor não confirmado",
-      "origem": "Mercado Livre",
-      "nomeLicenca": "Não confirmada — prévia de homologação"
+      "url": "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
+      "fonte": "Mercado Livre"
     },
     {
-      "autor": "Jorge Gastin",
-      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
-      "nomeLicenca": "Não confirmada — prévia de homologação"
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg",
+      "fonte": "OrchidRoots — fotografia 01"
     }
   ]
 };
