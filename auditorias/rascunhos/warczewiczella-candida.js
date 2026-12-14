@@ -6,9 +6,9 @@ export const warczewiczellaCandida = {
   "tipo": "Espécie botânica",
   "sinonimo": "Cochleanthes candida (Lindl.) R.E.Schult. & Garay",
   "origem": "Brasil",
-  "regiao": "Leste brasileiro",
+  "regiao": "Bahia, Espírito Santo, Minas Gerais e Rio de Janeiro",
   "habitat": "Epífita das florestas úmidas da Mata Atlântica, cresce sobre árvores em locais protegidos pela vegetação. O IOSPE indica ocorrência a partir de 200 metros de altitude, em ambientes sombreados e úmidos.",
-  "descricao": "A Warczewiczella candida é uma pequena orquídea brasileira das florestas úmidas da Mata Atlântica. Cresce sobre árvores, protegida pela vegetação, e forma leques de folhas estreitas e alongadas, sem pseudobulbos. Suas hastes florais nascem junto à base das folhas e sustentam uma única flor clara, com cerca de três a quatro centímetros. A posição das flores, abaixo da folhagem, é uma característica interessante da espécie. O crescimento compacto permite acomodá-la em espaços pequenos do orquidário. Por viver em ambientes sombreados e úmidos, beneficia-se de condições que preservem a hidratação das raízes sem impedir a circulação de ar.",
+  "descricao": "A Warczewiczella candida é uma pequena orquídea brasileira das florestas úmidas da Mata Atlântica. Cresce sobre árvores, protegida pela vegetação, e forma leques de folhas estreitas e alongadas, sem pseudobulbos. Suas hastes florais nascem junto à base das folhas e sustentam uma única flor clara, com cerca de três centímetros. A posição das flores, abaixo da folhagem, é uma característica interessante da espécie. O crescimento compacto permite acomodá-la em espaços pequenos do orquidário. Por viver em ambientes sombreados e úmidos, beneficia-se de condições que preservem a hidratação das raízes sem impedir a circulação de ar.",
   "caracteristicas": [
     "Hábito epífita",
     "Folhas em leque",
@@ -20,7 +20,7 @@ export const warczewiczellaCandida = {
   "fotos": [],
   "mesesFloracao": [],
   "mesesFloracaoIndicativos": true,
-  "floracao": "As flores claras medem aproximadamente três a quatro centímetros. Cada haste, com 10 a 12 centímetros, sustenta uma flor abaixo das folhas. Há indicação de floração no verão em cultivo brasileiro e de final do outono ao inverno em outra referência. O pico mensal, a duração das flores e a intensidade do perfume ainda não estão confirmados.",
+  "floracao": "As flores claras medem aproximadamente três centímetros. Cada haste, com 10 a 12 centímetros, sustenta uma flor abaixo das folhas. Há indicação de floração no verão em cultivo brasileiro e de final do outono ao inverno em outra referência. O pico mensal, a duração das flores e a intensidade do perfume ainda não estão confirmados.",
   "clima": "Clima quente a ameno, com umidade regular e circulação de ar.",
   "iluminacao": {
     "sombrite": "70–80% como referência inicial",
@@ -35,7 +35,7 @@ export const warczewiczellaCandida = {
   ],
   "substratoVisual": {
     "receitaTexto": "35% Casca de pinus + 30% Chips de coco + 20% Esfagno + 15% Carvão vegetal",
-    "notaEvidencia": "Proposta por volume, nível D; sem ensaio específico.",
+    "notaEvidencia": "Formulação por volume de nível D para composição e proporções, sem ensaio específico. O habitat úmido e sombreado e a ausência de pseudobulbos, descritos pelo IOSPE, sustentam a necessidade de investigar uma mistura com reserva de água e aeração. Não demonstram superioridade de uma receita nem de um recipiente. A alternativa de pinus, fibra de coco e esfagno pode reter mais água conforme a granulometria; a alternativa de perlita, casca de arroz carbonizada e turfa exige controle da compactação e da secagem. Não há comparação experimental entre as três opções. Nenhum produtor com proporções quantitativas verificadas nesta etapa. As estrelas dos suportes permanecem sem homologação. A recomendação do vaso vasado é uma preferência técnica provisória, sujeita ao clima e à frequência de rega. Fontes: Kew e IOSPE, registradas na revisão científica.",
     "titulo": "Substrato ideal",
     "contexto": "Mistura para vaso plástico vasado, com reserva de umidade e espaços de ar entre os componentes.",
     "resumo": "A mistura combina materiais estruturais com componentes que conservam água, favorecendo a hidratação regular das raízes sem impedir a drenagem. Ajuste o manejo conforme a secagem.",
@@ -78,19 +78,20 @@ export const warczewiczellaCandida = {
   "avaliacoes": {
     "cultivo": 3,
     "floracao": 3,
-    "perfume": 5,
+    "perfume": 3,
     "luminosidade": 2,
     "agua": 5,
     "raridade": 3
   },
-  "notaAvaliacoes": "Notas provisórias; perfume 5 é hipótese anterior ainda não homologada, raridade sem levantamento comercial. BR Orquídea informa verão, IOSPE final do outono/inverno. IDC suspenso.",
+  "notaAvaliacoes": "Notas editoriais provisórias. Perfume 3 é marcador neutro, não intensidade observada; raridade 3 sem levantamento comercial. Cultivo 3, floração 3, luz 2 e água 5 inferidos do hábito epífita sem pseudobulbos e ambiente úmido sombreado. IDC suspenso.",
   "revisaoCientificaIAR": {
     "fontes": [
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661380-1",
       "https://orchidspecies.com/cochcandida.htm",
       "https://www.worldfloraonline.org/taxon/wfo-0000333865",
       "https://www.br-orquidea.com.br/english/default.asp?ct=1&id=plantas_detalhes2&pd=24",
-      "https://monografiasfloradobrasil.jbrj.gov.br/warczewiczella.pdf"
+      "https://monografiasfloradobrasil.jbrj.gov.br/warczewiczella.pdf",
+      "https://powo.science.kew.org/taxon/62449-2"
     ],
     "confianca": "Rascunho não homologado"
   },
