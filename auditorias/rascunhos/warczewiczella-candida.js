@@ -246,8 +246,39 @@ export const warczewiczellaCandida = {
       "status": "Referência indicada pelo responsável; acesso e licença não confirmados"
     },
     {
+      "id": 17781,
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg",
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
-      "status": "Página indicada pelo responsável; imagem individual e licença pendentes"
+      "autor": "Jorge Gastin",
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+    },
+    {
+      "id": 17780,
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017780.jpg",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "autor": "Jorge Gastin",
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+    },
+    {
+      "id": 61506,
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000180313_000214212.jpg",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "autor": "Jorge Gastin",
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+    },
+    {
+      "id": 17779,
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017779.jpg",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "autor": "Jorge Gastin",
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+    },
+    {
+      "id": 70814,
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "autor": "Jorge Gastin",
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
     }
   ]
 };
