@@ -93,7 +93,13 @@ export const warczewiczellaCandida = {
       "https://monografiasfloradobrasil.jbrj.gov.br/warczewiczella.pdf",
       "https://powo.science.kew.org/taxon/62449-2"
     ],
-    "confianca": "Rascunho não homologado"
+    "confianca": "Rascunho não homologado",
+    "statusTaxonomico": "Nome aceito pelo POWO/Kew",
+    "sinonimosPrincipais": "Cochleanthes candida (Lindl.) R.E.Schult. & Garay",
+    "distribuicaoGeografica": "Bahia, Espírito Santo, Minas Gerais e Rio de Janeiro",
+    "habitatAltitudeClima": "Epífita das florestas úmidas da Mata Atlântica, cresce sobre árvores em locais protegidos pela vegetação. O IOSPE indica ocorrência a partir de 200 metros de altitude, em ambientes sombreados e úmidos.",
+    "cultivoPremiacao": "Preferência técnica provisória pelo vaso plástico vasado; sem comparação experimental.",
+    "nome": "Warczewiczella candida"
   },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
@@ -181,13 +187,15 @@ export const warczewiczellaCandida = {
         "nome": "Vaso plástico vasado",
         "asset": "vaso-plastico-vasado",
         "estrelas": null,
-        "texto": "Escolha um vaso pequeno, com aberturas nas laterais e no fundo. Posicione a base dos leques acima da mistura, sem enterrar as bainhas das folhas. Distribua os fragmentos ao redor das raízes sem apertá-los. Se a planta ficar instável, utilize uma haste de apoio temporária em vez de compactar o substrato. Reserve espaço para novos leques, mas evite um recipiente muito maior que o sistema radicular. Após o plantio, observe a velocidade de secagem no centro do vaso. Ajuste a frequência de rega de acordo com a umidade interna, especialmente nos dias mais quentes."
+        "texto": "Escolha um vaso pequeno, com aberturas nas laterais e no fundo. Posicione a base dos leques acima da mistura, sem enterrar as bainhas das folhas. Distribua os fragmentos ao redor das raízes sem apertá-los. Se a planta ficar instável, utilize uma haste de apoio temporária em vez de compactar o substrato. Reserve espaço para novos leques, mas evite um recipiente muito maior que o sistema radicular. Após o plantio, observe a velocidade de secagem no centro do vaso. Ajuste a frequência de rega de acordo com a umidade interna, especialmente nos dias mais quentes.",
+        "status": "Preferência técnica provisória"
       },
       {
         "nome": "Cachepô de Madeira",
         "asset": "cesto-madeira",
         "estrelas": null,
-        "texto": "Utilize um cachepô pequeno com mistura retentiva e aerada. Fixe a planta sem comprimir as raízes. As laterais abertas aceleram a secagem, exigindo atenção adicional em períodos quentes e secos."
+        "texto": "Utilize um cachepô pequeno com mistura retentiva e aerada. Fixe a planta sem comprimir as raízes. As laterais abertas aceleram a secagem, exigindo atenção adicional em períodos quentes e secos.",
+        "status": "Alternativa provisória"
       }
     ],
     "perfilVisual": "epífita"
@@ -220,5 +228,6 @@ export const warczewiczellaCandida = {
     "climaFloracao": {
       "faixa": "intermediario"
     }
-  }
+  },
+  "creditosFotos": []
 };
