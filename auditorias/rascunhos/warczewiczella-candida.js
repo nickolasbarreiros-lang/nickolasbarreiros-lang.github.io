@@ -7,8 +7,8 @@ export const warczewiczellaCandida = {
   "sinonimo": "Cochleanthes candida (Lindl.) R.E.Schult. & Garay",
   "origem": "Brasil",
   "regiao": "Leste brasileiro",
-  "habitat": "Epífita das florestas úmidas da Mata Atlântica, encontrada em locais sombreados a partir de 200 metros segundo o IOSPE.",
-  "descricao": "A Warczewiczella candida é uma pequena orquídea brasileira que cresce sobre árvores em florestas úmidas. Suas folhas alongadas e estreitas formam leques, sem pseudobulbos. As flores claras surgem individualmente em hastes que partem da base das folhas. A espécie aprecia ambientes protegidos do sol intenso e com umidade regular. No cultivo, a ausência de pseudobulbos exige atenção à hidratação das raízes.",
+  "habitat": "Epífita das florestas úmidas da Mata Atlântica, cresce sobre árvores em locais protegidos pela vegetação. O IOSPE indica ocorrência a partir de 200 metros de altitude, em ambientes sombreados e úmidos.",
+  "descricao": "A Warczewiczella candida é uma pequena orquídea brasileira das florestas úmidas da Mata Atlântica. Cresce sobre árvores, protegida pela vegetação, e forma leques de folhas estreitas e alongadas, sem pseudobulbos. Suas hastes florais nascem junto à base das folhas e sustentam uma única flor clara, com cerca de três a quatro centímetros. A posição das flores, abaixo da folhagem, é uma característica interessante da espécie. O crescimento compacto permite acomodá-la em espaços pequenos do orquidário. Por viver em ambientes sombreados e úmidos, beneficia-se de condições que preservem a hidratação das raízes sem impedir a circulação de ar.",
   "caracteristicas": [
     "Hábito epífita",
     "Folhas em leque",
@@ -20,22 +20,60 @@ export const warczewiczellaCandida = {
   "fotos": [],
   "mesesFloracao": [],
   "mesesFloracaoIndicativos": true,
-  "floracao": "A floração é descrita principalmente no final do outono e durante o inverno pelo IOSPE. As hastes eretas ou arqueadas medem entre 10 e 12 cm e sustentam uma flor de aproximadamente 3 cm abaixo das folhas. O pico mensal no cultivo brasileiro, a intensidade do perfume e a duração floral ainda precisam de confirmação.",
+  "floracao": "As flores claras medem aproximadamente três a quatro centímetros. Cada haste, com 10 a 12 centímetros, sustenta uma flor abaixo das folhas. Há indicação de floração no verão em cultivo brasileiro e de final do outono ao inverno em outra referência. O pico mensal, a duração das flores e a intensidade do perfume ainda não estão confirmados.",
   "clima": "Clima quente a ameno, com umidade regular e circulação de ar.",
   "iluminacao": {
     "sombrite": "70–80% como referência inicial",
     "solDireto": "Não permitido",
     "horario": "Não permitido",
-    "observacoes": "Mantenha a planta sob luz filtrada e ajuste o sombreamento conforme o crescimento. Evite exposição direta ao sol, especialmente nos horários quentes. Folhas queimadas indicam necessidade de proteção adicional."
+    "observacoes": "Comece com sombreamento de 70 a 80%, ajustando conforme a intensidade do sol e a resposta da planta. Ofereça claridade difusa durante o dia, sem exposição direta. Folhas com manchas secas após mudanças de posição podem indicar excesso de luz. Se os novos leques crescerem fracos em sombra profunda, aumente a claridade gradualmente. Nos dias quentes, evite que a proteção contra o sol prejudique a circulação de ar ao redor da folhagem."
   },
-  "rega": "Mantenha a mistura levemente úmida, sem encharcar. No verão, regue no final da tarde; no inverno e nos dias frios, pela manhã. Evite água parada na base das folhas durante a noite.",
+  "rega": "Regue até que a água atravesse toda a mistura e saia pelo fundo do vaso. Repita quando a superfície começar a perder umidade, antes que o interior seque completamente. Em cachepôs e troncos, observe a secagem mais rápida das raízes expostas. No verão, prefira o final da tarde; no inverno e nos dias frios, regue pela manhã. Molhe apenas o substrato quando houver risco de água parada entre as folhas durante a noite. Se a mistura continuar encharcada, aumente a ventilação e reveja a drenagem antes de repetir a rega.",
   "substrato": [
     "Casca de pinus + fibra de coco + esfagno",
     "Perlita + casca de arroz carbonizada + turfa"
   ],
   "substratoVisual": {
     "receitaTexto": "35% Casca de pinus + 30% Chips de coco + 20% Esfagno + 15% Carvão vegetal",
-    "notaEvidencia": "Proposta por volume, nível D; sem ensaio específico."
+    "notaEvidencia": "Proposta por volume, nível D; sem ensaio específico.",
+    "titulo": "Substrato ideal",
+    "contexto": "Mistura para vaso plástico vasado, com reserva de umidade e espaços de ar entre os componentes.",
+    "resumo": "A mistura combina materiais estruturais com componentes que conservam água, favorecendo a hidratação regular das raízes sem impedir a drenagem. Ajuste o manejo conforme a secagem.",
+    "justificativa": "A casca de pinus forma a estrutura da mistura e oferece apoio às raízes. Os chips de coco conservam parte da água entre as regas, enquanto o esfagno prolonga a hidratação nas regiões mais secas do vaso. O carvão vegetal ajuda a manter espaços entre os fragmentos. Utilize granulometria proporcional ao pequeno recipiente e distribua o esfagno sem compactação, preservando a entrada de ar.",
+    "modeloComportamento": "MACS-1.2",
+    "itens": [
+      {
+        "asset": "casca-pinus",
+        "nome": "Casca de pinus",
+        "proporcao": "35%",
+        "finalidade": "Forma a estrutura da mistura, oferece apoio às raízes e mantém espaços de ar enquanto os fragmentos permanecem firmes e íntegros."
+      },
+      {
+        "asset": "chips-coco",
+        "nome": "Chips de coco",
+        "proporcao": "30%",
+        "finalidade": "Conservam água entre as regas e complementam a estrutura do pinus; utilize material previamente lavado e preparado para reduzir sais."
+      },
+      {
+        "asset": "esfagno",
+        "nome": "Esfagno",
+        "proporcao": "20%",
+        "finalidade": "Prolonga a hidratação das raízes nos pontos mais secos do recipiente; distribua pequenas porções soltas para não bloquear a circulação de ar."
+      },
+      {
+        "asset": "carvao-vegetal",
+        "nome": "Carvão vegetal",
+        "proporcao": "15%",
+        "finalidade": "Ajuda a manter espaços entre os componentes orgânicos e contribui para a estrutura física da mistura quando utilizado em fragmentos adequados."
+      }
+    ],
+    "alerta": "Evite compactar o esfagno ou utilizar chips de coco sem preparo. Confira a umidade interna antes de regar novamente. Substitua a mistura quando o pinus começar a se desfazer e os espaços de ar diminuírem.",
+    "perfil": [
+      "Umidade regular",
+      "Aeração",
+      "Drenagem livre"
+    ],
+    "comportamento": []
   },
   "avaliacoes": {
     "cultivo": 3,
@@ -45,12 +83,14 @@ export const warczewiczellaCandida = {
     "agua": 5,
     "raridade": 3
   },
-  "notaAvaliacoes": "Estimativas preliminares; perfume e raridade requerem confirmação.",
+  "notaAvaliacoes": "Notas provisórias; perfume 5 é hipótese anterior ainda não homologada, raridade sem levantamento comercial. BR Orquídea informa verão, IOSPE final do outono/inverno. IDC suspenso.",
   "revisaoCientificaIAR": {
     "fontes": [
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661380-1",
       "https://orchidspecies.com/cochcandida.htm",
-      "https://www.worldfloraonline.org/taxon/wfo-0000333865"
+      "https://www.worldfloraonline.org/taxon/wfo-0000333865",
+      "https://www.br-orquidea.com.br/english/default.asp?ct=1&id=plantas_detalhes2&pd=24",
+      "https://monografiasfloradobrasil.jbrj.gov.br/warczewiczella.pdf"
     ],
     "confianca": "Rascunho não homologado"
   },
@@ -124,6 +164,60 @@ export const warczewiczellaCandida = {
           "peso": 20
         }
       }
+    }
+  },
+  "climaFloracao": "Mantenha os leques saudáveis durante o crescimento, evitando períodos de desidratação que prejudiquem a formação de novas folhas. A floração é relatada em estações diferentes, sem comprovação de uma diferença obrigatória de temperatura entre dia e noite. Em ambientes quentes, proteja a planta do calor prolongado. Nas regiões de montanha, aproveite as temperaturas amenas, sem expor a planta ao frio intenso ou impor um repouso seco.",
+  "adubacao": "<strong>🌿 Orgânica:</strong> Bokashi ou Himitsu, uma colher de chá rasa em vaso de aproximadamente 500 mL, em porta-adubo afastado dos brotos e raízes. Renovar a cada 90 dias.\n<strong>🧪 Mineral / Liberação lenta:</strong> FORTH Cote 15-09-12 5M, referência de 4 g por vaso adequado, reduzindo em recipientes pequenos. Reavaliar após cinco meses.\n<strong>💧 Foliar / Líquido:</strong> FORTH 20-20-20, 1 g (½ colher de café rasa) por litro a cada 15 dias. Hidrate previamente e aplique na face inferior das folhas.\n<strong>🌱 Bioestimulantes / Raízes:</strong> SeaCrop 1 mL/L a cada 15 dias ou Rootex 0,5 g/L a cada 30 dias. Não somar doses integrais nem usar os dois bioestimulantes simultaneamente.",
+  "suporte": [
+    "Vaso plástico vasado",
+    "Cachepô de Madeira"
+  ],
+  "formasCultivo": {
+    "destaque": "Vaso plástico vasado",
+    "resumo": "O vaso plástico vasado ajuda a conservar a umidade necessária às raízes sem impedir a troca de ar. Como a planta não forma pseudobulbos, a perda rápida de água merece atenção especial. Escolha um recipiente proporcional ao tamanho dos leques e deixe espaço para os novos crescimentos. A montagem em cachepô pode funcionar em ambientes úmidos, desde que o cultivador consiga acompanhar a secagem da mistura e manter a hidratação regular.",
+    "metodos": [
+      {
+        "nome": "Vaso plástico vasado",
+        "asset": "vaso-plastico-vasado",
+        "estrelas": null,
+        "texto": "Escolha um vaso pequeno, com aberturas nas laterais e no fundo. Posicione a base dos leques acima da mistura, sem enterrar as bainhas das folhas. Distribua os fragmentos ao redor das raízes sem apertá-los. Se a planta ficar instável, utilize uma haste de apoio temporária em vez de compactar o substrato. Reserve espaço para novos leques, mas evite um recipiente muito maior que o sistema radicular. Após o plantio, observe a velocidade de secagem no centro do vaso. Ajuste a frequência de rega de acordo com a umidade interna, especialmente nos dias mais quentes."
+      },
+      {
+        "nome": "Cachepô de Madeira",
+        "asset": "cesto-madeira",
+        "estrelas": null,
+        "texto": "Utilize um cachepô pequeno com mistura retentiva e aerada. Fixe a planta sem comprimir as raízes. As laterais abertas aceleram a secagem, exigindo atenção adicional em períodos quentes e secos."
+      }
+    ],
+    "perfilVisual": "epífita"
+  },
+  "errosComuns": [
+    "Expor os leques ao sol intenso.",
+    "Deixar as raízes secarem por vários dias.",
+    "Compactar o esfagno dentro do vaso.",
+    "Enterrar a base dos leques no substrato.",
+    "Deixar água parada entre as folhas.",
+    "Impor repouso seco durante o inverno.",
+    "Aplicar fertilizante concentrado sobre raízes secas.",
+    "Utilizar recipientes grandes com drenagem insuficiente."
+  ],
+  "adaptacaoRegional": {
+    "tituloMontanha": "Regiões de montanha e noites frescas",
+    "litoral": {
+      "texto": "Adapta-se ao litoral quente quando protegida do calor excessivo. Não apresenta necessidade comprovada de frio para florescer, mas o calor prolongado pode prejudicar seu desenvolvimento. Durante o verão, mantenha a planta nos pontos mais frescos do orquidário, especialmente quando as noites estiverem abafadas."
+    },
+    "montanha": {
+      "texto": "Apresenta boa adaptação às regiões de montanha com temperaturas amenas e umidade regular. Não há comprovação de que necessite de frio intenso para florescer. Durante o inverno, proteja a planta das temperaturas muito baixas e evite que suas raízes permaneçam encharcadas por períodos prolongados."
+    }
+  },
+  "dica": "Observe o surgimento de novas pontas radiculares junto aos leques antes de trocar o substrato. Esse momento favorece a adaptação da planta ao novo recipiente, pois as raízes em crescimento podem ocupar os espaços disponíveis na mistura. Preserve as folhas saudáveis durante o replantio, mesmo quando houver poucas raízes. Sem pseudobulbos, a planta depende especialmente da folhagem para produzir energia e sustentar a recuperação.",
+  "dificuldade": "Não avaliada",
+  "selosCultivo": {
+    "rega": {
+      "nivel": "frequente"
+    },
+    "climaFloracao": {
+      "faixa": "intermediario"
     }
   }
 };
