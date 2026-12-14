@@ -108,7 +108,7 @@ export const cochleanthesCandida = {
     "agua": 5,
     "raridade": 3
   },
-  "notaAvaliacoes": "Notas editoriais provisórias. Perfume 3 é marcador neutro, não intensidade observada; raridade 3 sem levantamento comercial. Cultivo 3, floração 3, luz 2 e água 5 inferidos do hábito epífita sem pseudobulbos e ambiente úmido sombreado. IDC suspenso.",
+  "notaAvaliacoes": "Notas editoriais provisórias. Perfume 5 representa o potencial aromático intenso relatado pela American Orchid Society, com variação entre relatos de cultivo; raridade 3 sem levantamento comercial. Cultivo 3, floração 3, luz 2 e água 5 inferidos do hábito epífita sem pseudobulbos e ambiente úmido sombreado. IDC suspenso.",
   "revisaoCientificaIAR": {
     "fontes": [
       "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661380-1",
