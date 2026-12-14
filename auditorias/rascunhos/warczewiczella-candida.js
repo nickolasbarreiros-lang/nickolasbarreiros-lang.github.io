@@ -93,7 +93,8 @@ export const warczewiczellaCandida = {
       "https://monografiasfloradobrasil.jbrj.gov.br/warczewiczella.pdf",
       "https://powo.science.kew.org/taxon/62449-2",
       "https://commons.wikimedia.org/wiki/Jean_Jules_Linden_%E2%80%93_Pescatorea_%281860%29",
-      "https://commons.wikimedia.org/wiki/Alfred_Cogniaux_-_Flora_Brasiliensis_vol._3_pt._6_-_Orchidaceae"
+      "https://commons.wikimedia.org/wiki/Alfred_Cogniaux_-_Flora_Brasiliensis_vol._3_pt._6_-_Orchidaceae",
+      "https://www.orquideacia.com.br/cochleanthes-candida"
     ],
     "confianca": "Rascunho não homologado",
     "statusTaxonomico": "Nome aceito pelo POWO/Kew",
@@ -232,5 +233,26 @@ export const warczewiczellaCandida = {
       "faixa": "intermediario"
     }
   },
-  "creditosFotos": []
+  "creditosFotos": [],
+  "fotosCandidatas": [
+    {
+      "url": "https://orquidea.net.br/storage/2023/02/Cochleanthes20candida250-1.jpg",
+      "origem": "https://orquidea.net.br/produto/cochleanthes-candida-muda/",
+      "status": "Indicada pelo responsável; acesso e licença não confirmados"
+    },
+    {
+      "origem": "https://orchidspecies.com/cochcandida.htm",
+      "autor": "Jay Pfahl",
+      "status": "Foto identificada na página; licença não confirmada"
+    },
+    {
+      "origem": "https://orchidspecies.com/cochcandida.htm",
+      "autor": "Lourens Grobler",
+      "status": "Detalhe floral identificado na página; licença não confirmada"
+    },
+    {
+      "origem": "https://www.orquideacia.com.br/cochleanthes-candida",
+      "status": "Galeria comercial de seis imagens; selecionar imagem distinta e verificar licença"
+    }
+  ]
 };
