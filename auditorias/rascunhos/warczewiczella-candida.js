@@ -236,23 +236,18 @@ export const warczewiczellaCandida = {
   "creditosFotos": [],
   "fotosCandidatas": [
     {
-      "url": "https://orquidea.net.br/storage/2023/02/Cochleanthes20candida250-1.jpg",
-      "origem": "https://orquidea.net.br/produto/cochleanthes-candida-muda/",
-      "status": "Indicada pelo responsável; acesso e licença não confirmados"
+      "url": "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
+      "origem": "Mercado Livre",
+      "status": "Referência indicada pelo responsável; acesso e licença não confirmados"
     },
     {
-      "origem": "https://orchidspecies.com/cochcandida.htm",
-      "autor": "Jay Pfahl",
-      "status": "Foto identificada na página; licença não confirmada"
+      "url": "https://www.br-orquidea.com.br/imagens/plantas/galeria/ID_24_Cochleanthes%20candida%201_G.jpg",
+      "origem": "BR Orquídea",
+      "status": "Referência indicada pelo responsável; acesso e licença não confirmados"
     },
     {
-      "origem": "https://orchidspecies.com/cochcandida.htm",
-      "autor": "Lourens Grobler",
-      "status": "Detalhe floral identificado na página; licença não confirmada"
-    },
-    {
-      "origem": "https://www.orquideacia.com.br/cochleanthes-candida",
-      "status": "Galeria comercial de seis imagens; selecionar imagem distinta e verificar licença"
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "status": "Página indicada pelo responsável; imagem individual e licença pendentes"
     }
   ]
 };
