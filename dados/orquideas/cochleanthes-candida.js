@@ -22,7 +22,7 @@ export const cochleanthesCandida = {
     "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
     "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg"
   ],
-  "mesesFloracao": [],
+  "mesesFloracao": [1, 2, 3, 12],
   "mesesFloracaoIndicativos": true,
   "floracao": "Floresce principalmente no verão, podendo também florescer no final do outono e durante o inverno, dependendo das condições de cultivo e do microclima. Produz flores de 3 a 4 cm, em hastes individuais de 10 a 12 cm que surgem abaixo das folhas. Suas flores podem apresentar perfume intenso e agradável, capaz de perfumar o ambiente.",
   "clima": "Clima quente a ameno, com umidade regular e circulação de ar.",
