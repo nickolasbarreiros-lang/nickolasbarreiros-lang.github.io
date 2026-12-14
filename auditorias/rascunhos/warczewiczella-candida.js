@@ -236,6 +236,14 @@ export const warczewiczellaCandida = {
   "creditosFotos": [],
   "fotosCandidatas": [
     {
+      "id": 70814,
+      "url": "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "autor": "Jorge Gastin",
+      "status": "Inclusão obrigatória solicitada pelo responsável; licença e acesso pendentes",
+      "obrigatoria": true
+    },
+    {
       "url": "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
       "origem": "Mercado Livre",
       "status": "Referência indicada pelo responsável; acesso e licença não confirmados"
@@ -269,13 +277,6 @@ export const warczewiczellaCandida = {
     {
       "id": 17779,
       "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017779.jpg",
-      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
-      "autor": "Jorge Gastin",
-      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
-    },
-    {
-      "id": 70814,
-      "url": "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
       "autor": "Jorge Gastin",
       "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
