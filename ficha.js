@@ -1108,6 +1108,18 @@ function criarSelos(orquidea) {
 }
 
 function criarGaleria(fotos) {
+    if (Array.isArray(orquidea.referenciasFotograficas) && orquidea.referenciasFotograficas.length) {
+        const links = orquidea.referenciasFotograficas.map(({url, fonte}) => {
+            const a = document.createElement("a");
+            if (!/^https:\/\//i.test(url)) return "";
+            a.href = url;
+            a.textContent = fonte;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            return "<li>" + a.outerHTML + "</li>";
+        }).join("");
+        return '<div class="referencias-fotograficas-v5"><h3>Referências fotográficas</h3><p>Imagens disponíveis nas fontes externas. Licenças não confirmadas.</p><ul>' + links + '</ul></div>';
+    }
     if (fotos.length === 0) {
         return `
             <div class="galeria-v2-sem-foto">
