@@ -135,7 +135,28 @@ export const maxillariaJenischiana = {
       "Umidade regular",
       "Drenagem livre"
     ],
-    "comportamento": []
+    "comportamento": [
+      {
+        "nome": "Retenção",
+        "valor": 3,
+        "icone": "💧"
+      },
+      {
+        "nome": "Aeração",
+        "valor": 4,
+        "icone": "💨"
+      },
+      {
+        "nome": "Secagem",
+        "valor": 4,
+        "icone": "⚡"
+      },
+      {
+        "nome": "Compactação",
+        "valor": 2,
+        "icone": "🧱"
+      }
+    ]
   },
   "errosComuns": [
     "Expor as folhas ao sol intenso.",

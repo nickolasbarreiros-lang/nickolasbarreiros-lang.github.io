@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "catalogo": "Orquidário Digital",
-  "quantidade_esperada": 157,
+  "quantidade_esperada": 158,
   "arquivos_esperados": [
     "acianthera-auriculata.js",
     "acianthera-aveniformis.js",
@@ -49,6 +49,7 @@
     "cattleya-walkeriana.js",
     "cattleya-warneri.js",
     "cattlianthe-ctt-jewel-box.js",
+    "cochleanthes-candida.js",
     "cochleanthes-flabelliformis.js",
     "coelogyne-asperata.js",
     "coelogyne-cristata.js",
