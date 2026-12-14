@@ -24,7 +24,7 @@ export const cochleanthesCandida = {
   ],
   "mesesFloracao": [],
   "mesesFloracaoIndicativos": true,
-  "floracao": "As flores claras medem aproximadamente três centímetros. Cada haste, com 10 a 12 centímetros, sustenta uma flor abaixo das folhas. Há indicação de floração no verão em cultivo brasileiro e de final do outono ao inverno em outra referência. O pico mensal, a duração das flores e a intensidade do perfume ainda não estão confirmados.",
+  "floracao": "Floresce principalmente no verão, podendo também florescer no final do outono e durante o inverno, dependendo das condições de cultivo e do microclima. As flores claras medem aproximadamente 3 cm e surgem individualmente em hastes de 10 a 12 cm, abaixo das folhas. O pico mensal, a duração floral e a intensidade do perfume ainda não estão confirmados.",
   "clima": "Clima quente a ameno, com umidade regular e circulação de ar.",
   "iluminacao": {
     "sombrite": "70–80% como referência inicial",
