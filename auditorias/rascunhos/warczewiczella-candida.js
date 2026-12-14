@@ -91,7 +91,9 @@ export const warczewiczellaCandida = {
       "https://www.worldfloraonline.org/taxon/wfo-0000333865",
       "https://www.br-orquidea.com.br/english/default.asp?ct=1&id=plantas_detalhes2&pd=24",
       "https://monografiasfloradobrasil.jbrj.gov.br/warczewiczella.pdf",
-      "https://powo.science.kew.org/taxon/62449-2"
+      "https://powo.science.kew.org/taxon/62449-2",
+      "https://commons.wikimedia.org/wiki/Jean_Jules_Linden_%E2%80%93_Pescatorea_%281860%29",
+      "https://commons.wikimedia.org/wiki/Alfred_Cogniaux_-_Flora_Brasiliensis_vol._3_pt._6_-_Orchidaceae"
     ],
     "confianca": "Rascunho não homologado",
     "statusTaxonomico": "Nome aceito pelo POWO/Kew",
@@ -99,7 +101,8 @@ export const warczewiczellaCandida = {
     "distribuicaoGeografica": "Bahia, Espírito Santo, Minas Gerais e Rio de Janeiro",
     "habitatAltitudeClima": "Epífita das florestas úmidas da Mata Atlântica, cresce sobre árvores em locais protegidos pela vegetação. O IOSPE indica ocorrência a partir de 200 metros de altitude, em ambientes sombreados e úmidos.",
     "cultivoPremiacao": "Preferência técnica provisória pelo vaso plástico vasado; sem comparação experimental.",
-    "nome": "Warczewiczella candida"
+    "nome": "Warczewiczella candida",
+    "morfologiaDimensoes": "IOSPE: flor aproximadamente 3 cm, haste 10–12 cm. Referências iconográficas históricas: Pescatorea prancha 15 e Flora Brasiliensis prancha 97 (compartilhada com W. wailesiana). Não contabilizadas como fotografias."
   },
   "indiceAdaptacaoRegional": {
     "versao": "IAR 2.0",
