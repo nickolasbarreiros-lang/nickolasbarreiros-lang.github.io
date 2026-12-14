@@ -24,7 +24,7 @@ export const cochleanthesCandida = {
   ],
   "mesesFloracao": [],
   "mesesFloracaoIndicativos": true,
-  "floracao": "Floresce principalmente no verão, podendo também florescer no final do outono e durante o inverno, dependendo das condições de cultivo e do microclima. As flores claras medem aproximadamente 3 cm e surgem individualmente em hastes de 10 a 12 cm, abaixo das folhas. O pico mensal, a duração floral e a intensidade do perfume ainda não estão confirmados.",
+  "floracao": "Floresce principalmente no verão, podendo também florescer no final do outono e durante o inverno, dependendo das condições de cultivo e do microclima. Produz flores de 3 a 4 cm, em hastes individuais de 10 a 12 cm que surgem abaixo das folhas. Suas flores podem apresentar perfume intenso e agradável, capaz de perfumar o ambiente.",
   "clima": "Clima quente a ameno, com umidade regular e circulação de ar.",
   "iluminacao": {
     "sombrite": "70–80% como referência inicial",
@@ -103,7 +103,7 @@ export const cochleanthesCandida = {
   "avaliacoes": {
     "cultivo": 3,
     "floracao": 3,
-    "perfume": 3,
+    "perfume": 5,
     "luminosidade": 2,
     "agua": 5,
     "raridade": 3
