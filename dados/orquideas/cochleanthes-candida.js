@@ -78,7 +78,28 @@ export const cochleanthesCandida = {
       "Aeração",
       "Drenagem livre"
     ],
-    "comportamento": []
+    "comportamento": [
+      {
+        "nome": "Retenção",
+        "valor": 3,
+        "icone": "💧"
+      },
+      {
+        "nome": "Aeração",
+        "valor": 4,
+        "icone": "💨"
+      },
+      {
+        "nome": "Secagem",
+        "valor": 3,
+        "icone": "⚡"
+      },
+      {
+        "nome": "Compactação",
+        "valor": 2,
+        "icone": "🧱"
+      }
+    ]
   },
   "avaliacoes": {
     "cultivo": 3,
