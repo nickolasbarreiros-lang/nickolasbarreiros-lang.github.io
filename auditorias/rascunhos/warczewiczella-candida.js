@@ -241,45 +241,52 @@ export const warczewiczellaCandida = {
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
       "autor": "Jorge Gastin",
       "status": "Inclusão obrigatória solicitada pelo responsável; licença e acesso pendentes",
-      "obrigatoria": true
-    },
-    {
-      "url": "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
-      "origem": "Mercado Livre",
-      "status": "Referência indicada pelo responsável; acesso e licença não confirmados"
+      "obrigatoria": true,
+      "selecionada": true
     },
     {
       "url": "https://www.br-orquidea.com.br/imagens/plantas/galeria/ID_24_Cochleanthes%20candida%201_G.jpg",
       "origem": "BR Orquídea",
-      "status": "Referência indicada pelo responsável; acesso e licença não confirmados"
+      "status": "Referência indicada pelo responsável; acesso e licença não confirmados",
+      "selecionada": true
+    },
+    {
+      "url": "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
+      "origem": "Mercado Livre",
+      "status": "Referência indicada pelo responsável; acesso e licença não confirmados",
+      "selecionada": true
     },
     {
       "id": 17781,
       "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg",
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
       "autor": "Jorge Gastin",
-      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes",
+      "selecionada": true
     },
     {
       "id": 17780,
       "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017780.jpg",
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
       "autor": "Jorge Gastin",
-      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes",
+      "selecionada": false
     },
     {
       "id": 61506,
       "url": "https://orchidroots.com/static/utils/images/species/spc_000180313_000214212.jpg",
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
       "autor": "Jorge Gastin",
-      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes",
+      "selecionada": false
     },
     {
       "id": 17779,
       "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017779.jpg",
       "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
       "autor": "Jorge Gastin",
-      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes"
+      "status": "URL extraída da galeria; arquivo inacessível à ferramenta; identificação visual e licença pendentes",
+      "selecionada": false
     }
   ]
 };
