@@ -16,7 +16,12 @@ export const cochleanthesCandida = {
     "Hastes axilares",
     "Porte pequeno"
   ],
-  "fotos": [],
+  "fotos": [
+    "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
+    "https://www.br-orquidea.com.br/imagens/plantas/galeria/ID_24_Cochleanthes%20candida%201_G.jpg",
+    "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
+    "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg"
+  ],
   "mesesFloracao": [],
   "mesesFloracaoIndicativos": true,
   "floracao": "As flores claras medem aproximadamente três centímetros. Cada haste, com 10 a 12 centímetros, sustenta uma flor abaixo das folhas. Há indicação de floração no verão em cultivo brasileiro e de final do outono ao inverno em outra referência. O pico mensal, a duração das flores e a intensidade do perfume ainda não estão confirmados.",
@@ -253,23 +258,26 @@ export const cochleanthesCandida = {
       "faixa": "intermediario"
     }
   },
-  "creditosFotos": [],
-  "referenciasFotograficas": [
+  "creditosFotos": [
     {
-      "url": "https://orchidroots.com/static/utils/images/species/spc_000208214_000214212.jpg",
-      "fonte": "OrchidRoots — fotografia 05"
+      "autor": "Jorge Gastin",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "nomeLicenca": "Licença não confirmada"
     },
     {
-      "url": "https://www.br-orquidea.com.br/imagens/plantas/galeria/ID_24_Cochleanthes%20candida%201_G.jpg",
-      "fonte": "BR Orquídea"
+      "autor": "Autor não confirmado",
+      "origem": "BR Orquídea",
+      "nomeLicenca": "Licença não confirmada"
     },
     {
-      "url": "https://http2.mlstatic.com/D_NQ_NP_893312-MLB92036705854_092025-O.webp",
-      "fonte": "Mercado Livre"
+      "autor": "Autor não confirmado",
+      "origem": "Mercado Livre",
+      "nomeLicenca": "Licença não confirmada"
     },
     {
-      "url": "https://orchidroots.com/static/utils/images/species/spc_000214212_000017781.jpg",
-      "fonte": "OrchidRoots — fotografia 01"
+      "autor": "Jorge Gastin",
+      "origem": "https://orchidroots.com/display/summary/orchidaceae/214212/",
+      "nomeLicenca": "Licença não confirmada"
     }
   ]
 };
