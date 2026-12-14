@@ -35,7 +35,7 @@ export const warczewiczellaCandida = {
   ],
   "substratoVisual": {
     "receitaTexto": "35% Casca de pinus + 30% Chips de coco + 20% Esfagno + 15% Carvão vegetal",
-    "notaEvidencia": "Formulação por volume de nível D para composição e proporções, sem ensaio específico. O habitat úmido e sombreado e a ausência de pseudobulbos, descritos pelo IOSPE, sustentam a necessidade de investigar uma mistura com reserva de água e aeração. Não demonstram superioridade de uma receita nem de um recipiente. A alternativa de pinus, fibra de coco e esfagno pode reter mais água conforme a granulometria; a alternativa de perlita, casca de arroz carbonizada e turfa exige controle da compactação e da secagem. Não há comparação experimental entre as três opções. Nenhum produtor com proporções quantitativas verificadas nesta etapa. As estrelas dos suportes permanecem sem homologação. A recomendação do vaso vasado é uma preferência técnica provisória, sujeita ao clima e à frequência de rega. Fontes: Kew e IOSPE, registradas na revisão científica.",
+    "notaEvidencia": "Formulação por volume de nível D para composição e proporções, sem ensaio específico. O habitat úmido e sombreado e a ausência de pseudobulbos, descritos pelo IOSPE, sustentam a necessidade de investigar uma mistura com reserva de água e aeração. Não demonstram superioridade de uma receita nem de um recipiente. A alternativa de pinus, fibra de coco e esfagno pode reter mais água conforme a granulometria; a alternativa de perlita, casca de arroz carbonizada e turfa exige controle da compactação e da secagem. Não há comparação experimental entre as três opções. Nenhum produtor com proporções quantitativas verificadas nesta etapa. Estrelas editoriais provisórias: vaso vasado 5, cachepô 4, pela diferença esperada na velocidade de secagem; não homologadas experimentalmente. A recomendação do vaso vasado é uma preferência técnica provisória, sujeita ao clima e à frequência de rega. Fontes: Kew e IOSPE, registradas na revisão científica.",
     "titulo": "Substrato ideal",
     "contexto": "Mistura para vaso plástico vasado, com reserva de umidade e espaços de ar entre os componentes.",
     "resumo": "A mistura combina materiais estruturais com componentes que conservam água, favorecendo a hidratação regular das raízes sem impedir a drenagem. Ajuste o manejo conforme a secagem.",
@@ -186,16 +186,16 @@ export const warczewiczellaCandida = {
       {
         "nome": "Vaso plástico vasado",
         "asset": "vaso-plastico-vasado",
-        "estrelas": null,
+        "estrelas": 5,
         "texto": "Escolha um vaso pequeno, com aberturas nas laterais e no fundo. Posicione a base dos leques acima da mistura, sem enterrar as bainhas das folhas. Distribua os fragmentos ao redor das raízes sem apertá-los. Se a planta ficar instável, utilize uma haste de apoio temporária em vez de compactar o substrato. Reserve espaço para novos leques, mas evite um recipiente muito maior que o sistema radicular. Após o plantio, observe a velocidade de secagem no centro do vaso. Ajuste a frequência de rega de acordo com a umidade interna, especialmente nos dias mais quentes.",
-        "status": "Preferência técnica provisória"
+        "status": "Avaliação editorial provisória, sem ensaio comparativo"
       },
       {
         "nome": "Cachepô de Madeira",
         "asset": "cesto-madeira",
-        "estrelas": null,
+        "estrelas": 4,
         "texto": "Utilize um cachepô pequeno com mistura retentiva e aerada. Fixe a planta sem comprimir as raízes. As laterais abertas aceleram a secagem, exigindo atenção adicional em períodos quentes e secos.",
-        "status": "Alternativa provisória"
+        "status": "Avaliação editorial provisória, sem ensaio comparativo"
       }
     ],
     "perfilVisual": "epífita"
