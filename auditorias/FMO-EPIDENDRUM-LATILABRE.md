@@ -40,7 +40,7 @@ Descartadas: jardim.biz (descreve flores rosa, vermelhas ou laranja — incompat
 - Perfume: ausente segundo duas fontes de cultivo. Duração: ~20 dias por flor (uma fonte).
 
 ## 6. Fotografias
-Decisão do responsável (2026-12-18): usar as fotos de orquideasgauchas.net. A página não declara autor nem licença, e o uso fica registrado como autorização do responsável do catálogo. Recomenda-se obter o consentimento do site (desenvolvido por Jacques Klein).
+Decisão do responsável (2026-12-18): usar as fotos de orquideasgauchas.net. As imagens trazem a marca d'água "© L. F. Varella - www.orquideasgauchas.net" (confirmada pelo responsável em captura da ficha publicada, 2026-12-18). Não há licença declarada; o uso fica registrado como autorização do responsável do catálogo. Recomenda-se obter o consentimento de L. F. Varella / orquideasgauchas.net.
 
 | # | Ângulo | Arquivo | Data da foto | Situação |
 |---|---|---|---|---|
@@ -160,3 +160,7 @@ Adubação: 145 palavras, acima da meta de 90–140. As doses e as frases obriga
 4. Confirmar a ocorrência no Rio Grande do Sul (fora do POWO) e o sinônimo *E. althausenii*.
 5. Calendário de floração com apenas 2 fontes brasileiras; maio sem estado reprodutivo verificado.
 6. Branch, commit, CI e publicação aguardam a decisão do responsável.
+
+## 11. Pós-publicação (2026-12-18)
+- Fotos carregando no site publicado, com marca d'água de L. F. Varella; créditos atualizados.
+- O selo "Perfumada" aparecia por engano: `ficha.js` procura "perfum" nas características, e o texto "Sem perfume relatado" disparava a regra. A característica foi trocada por "Flores sem aroma relatado". A regra do renderizador continua frágil para qualquer ficha que diga "sem perfume".

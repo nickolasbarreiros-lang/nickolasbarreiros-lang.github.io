@@ -17,7 +17,7 @@ export const epidendrumLatilabre = {
     "Folhas coriáceas e suculentas",
     "1 a 5 flores verdes",
     "Labelo largo e reniforme",
-    "Sem perfume relatado",
+    "Flores sem aroma relatado",
     "Nativa do Brasil",
     "Grupo Epidendrum difforme"
   ],
@@ -28,16 +28,16 @@ export const epidendrumLatilabre = {
     "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01620_g.jpg"
   ],
   "creditosFotos": [
-    "Foto: Orquídeas Gaúchas (orquideasgauchas.net) — flores abertas, 08/04/2009",
-    "Foto: Orquídeas Gaúchas (orquideasgauchas.net) — detalhe da coluna e do labelo, 08/04/2009",
-    "Foto: Orquídeas Gaúchas (orquideasgauchas.net) — planta em fase vegetativa, 20/05/2008",
-    "Foto: Orquídeas Gaúchas (orquideasgauchas.net) — inflorescência com botões florais, 04/04/2009"
+    "© L. F. Varella — orquideasgauchas.net — flores abertas, 08/04/2009",
+    "© L. F. Varella — orquideasgauchas.net — detalhe da coluna e do labelo, 08/04/2009",
+    "© L. F. Varella — orquideasgauchas.net — planta em fase vegetativa, 20/05/2008",
+    "© L. F. Varella — orquideasgauchas.net — inflorescência com botões florais, 04/04/2009"
   ],
   "fotosReferencia": [
-    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1624", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01624_g.jpg", "autor": "Orquídeas Gaúchas — fotógrafo não identificado na página", "licenca": "Sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "flores abertas, 08/04/2009; identificação pela página da espécie (cod_especie=188); conferência visual pendente." },
-    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1630", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01630_g.jpg", "autor": "Orquídeas Gaúchas — fotógrafo não identificado na página", "licenca": "Sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "detalhe da coluna e do labelo, 08/04/2009; identificação pela página da espécie (cod_especie=188); conferência visual pendente." },
-    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1618", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01618_g.jpg", "autor": "Orquídeas Gaúchas — fotógrafo não identificado na página", "licenca": "Sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "planta em fase vegetativa, 20/05/2008; identificação pela página da espécie (cod_especie=188); conferência visual pendente." },
-    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1620", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01620_g.jpg", "autor": "Orquídeas Gaúchas — fotógrafo não identificado na página", "licenca": "Sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "inflorescência com botões florais, 04/04/2009; identificação pela página da espécie (cod_especie=188); conferência visual pendente." }
+    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1624", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01624_g.jpg", "autor": "L. F. Varella (marca d'água nas imagens)", "licenca": "Direitos reservados (©) na marca d'água; sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "flores abertas, 08/04/2009; identificação pela página da espécie (cod_especie=188); conferência visual pendente." },
+    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1630", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01630_g.jpg", "autor": "L. F. Varella (marca d'água nas imagens)", "licenca": "Direitos reservados (©) na marca d'água; sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "detalhe da coluna e do labelo, 08/04/2009; identificação pela página da espécie (cod_especie=188); conferência visual pendente." },
+    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1618", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01618_g.jpg", "autor": "L. F. Varella (marca d'água nas imagens)", "licenca": "Direitos reservados (©) na marca d'água; sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "planta em fase vegetativa, 20/05/2008; identificação pela página da espécie (cod_especie=188); conferência visual pendente." },
+    { "pagina": "https://www.orquideasgauchas.net/P_foto.php?id_foto=1620", "arquivo": "https://www.orquideasgauchas.net/Imagens/Fotos/IMG01620_g.jpg", "autor": "L. F. Varella (marca d'água nas imagens)", "licenca": "Direitos reservados (©) na marca d'água; sem licença declarada; uso autorizado pelo responsável do catálogo em 2026-12-18", "acesso": "2026-12-18", "observacao": "inflorescência com botões florais, 04/04/2009; identificação pela página da espécie (cod_especie=188); conferência visual pendente." }
   ],
   "selosCultivo": {
     "rega": { "nivel": "frequente" },
