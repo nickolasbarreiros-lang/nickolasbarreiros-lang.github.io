@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "catalogo": "Orquidário Digital",
-  "quantidade_esperada": 158,
+  "quantidade_esperada": 159,
   "arquivos_esperados": [
     "acianthera-auriculata.js",
     "acianthera-aveniformis.js",
@@ -79,6 +79,7 @@
     "epicattleya-rene-marques.js",
     "epidendrum-centropetalum.js",
     "epidendrum-fulgens.js",
+    "epidendrum-latilabre.js",
     "epidendrum-secundum.js",
     "eria-hyacinthoides.js",
     "gomesa-cornigera.js",

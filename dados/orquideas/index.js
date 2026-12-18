@@ -1,3 +1,4 @@
+import { epidendrumLatilabre } from "./epidendrum-latilabre.js";
 import { cochleanthesCandida } from "./cochleanthes-candida.js";
 import { miltoniaFlavescens } from "./miltonia-flavescens.js";
 import { dendrobiumAphyllum } from "./dendrobium-aphyllum.js";
@@ -320,6 +321,7 @@ bulbophyllumSyciobulbon,
     dendrobiumAphyllum,
     miltoniaFlavescens,
     cochleanthesCandida,
+    epidendrumLatilabre,
 ].map(orquidea => {
     // IDC 3.2: fonte única da classificação exibida no catálogo.
     const indice = orquidea.indiceDificuldadeCultivo?.indice;
